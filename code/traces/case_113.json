@@ -1,0 +1,1032 @@
+{
+  "case_id": "case_113",
+  "run_id": "20261213T082651Z-d322f2",
+  "calls": [
+    {
+      "role": "understand",
+      "model": "gpt-6.1-terra",
+      "case_id": "case_113",
+      "input_tokens": 348,
+      "output_tokens": 355,
+      "cache_creation_input_tokens": 0,
+      "cache_read_input_tokens": 2027,
+      "batch": false,
+      "cache_hit": false,
+      "latency_ms": 5356,
+      "stop_reason": "end_turn",
+      "prompt_hash": "05a7c6bb000059de07bd56fe9bc43da15ba45148a0a172fd1190ee5d0b1e0111",
+      "run_id": "20261213T082651Z-d322f2"
+    },
+    {
+      "role": "agent",
+      "model": "gpt-6.1-terra",
+      "case_id": "case_113",
+      "input_tokens": 1172,
+      "output_tokens": 216,
+      "cache_creation_input_tokens": 0,
+      "cache_read_input_tokens": 4642,
+      "batch": false,
+      "cache_hit": false,
+      "latency_ms": 3595,
+      "stop_reason": "tool_use",
+      "prompt_hash": "1831d91b154d7d6c6ce25c848ec0e97db12fd6d7e51fbf6eedc234409eab9b69",
+      "run_id": "20261213T082651Z-d322f2"
+    },
+    {
+      "role": "agent",
+      "model": "gpt-6.1-terra",
+      "case_id": "case_113",
+      "input_tokens": 1498,
+      "output_tokens": 206,
+      "cache_creation_input_tokens": 0,
+      "cache_read_input_tokens": 5811,
+      "batch": false,
+      "cache_hit": false,
+      "latency_ms": 3633,
+      "stop_reason": "tool_use",
+      "prompt_hash": "b9136a91b9edcb9dcb1fefdbf79ffe81ea722fdc7e5b423bd05e195ec348b7fd",
+      "run_id": "20261213T082651Z-d322f2"
+    },
+    {
+      "role": "agent",
+      "model": "gpt-6.1-terra",
+      "case_id": "case_113",
+      "input_tokens": 406,
+      "output_tokens": 1341,
+      "cache_creation_input_tokens": 0,
+      "cache_read_input_tokens": 7306,
+      "batch": false,
+      "cache_hit": false,
+      "latency_ms": 15967,
+      "stop_reason": "tool_use",
+      "prompt_hash": "0b7b44e50dc73f8dc41b0c890c9b4392fd91f3c306c840226cacbcbfc7c28983",
+      "run_id": "20261213T082651Z-d322f2"
+    },
+    {
+      "role": "agent",
+      "model": "gpt-6.1-terra",
+      "case_id": "case_113",
+      "input_tokens": 1009,
+      "output_tokens": 987,
+      "cache_creation_input_tokens": 0,
+      "cache_read_input_tokens": 7709,
+      "batch": false,
+      "cache_hit": false,
+      "latency_ms": 12247,
+      "stop_reason": "tool_use",
+      "prompt_hash": "de380fd6e0dc00630d60b6086eb742df33c73bae7b57cd6f73b430644e1b6db4",
+      "run_id": "20261213T082651Z-d322f2"
+    }
+  ],
+  "notes": [],
+  "request": {
+    "case_id": "case_113",
+    "campaign_id": "campaign_13",
+    "question": "Fanout wants first-time workspaces to publish to both channels. Recommend a text-only A/B test for the workspace prompt. Use the mature evidence to fund the approved rollout placements in US Eastern and US Pacific up to their applicable caps. Assess a separate test slot in US Eastern using the balance after those rollout allocations. A useful comparison requires at least $24 of media per arm. Specify the comparison, what would justify switching, and whether the budget and any stated review date support it. A workspace counts once its first announcement is confirmed live on both assigned channels.",
+    "as_of": "2026-04-07",
+    "decision_deadline": "2026-04-10",
+    "budget_usd": 174.0,
+    "objective": "cost_per_outcome",
+    "success_event": "first_confirmed_two_channel_cross_post",
+    "outcome_value_usd": null,
+    "incentive_cost_usd": null,
+    "secondary_metric": "two_channel_publication_failure_rate",
+    "secondary_operator": "<=",
+    "secondary_limit_pct": 12.0,
+    "request_set": "scored",
+    "source_id": "case_113"
+  },
+  "facts": {
+    "asks": [
+      {
+        "kind": "allocation",
+        "description": "Use mature evidence to fund approved rollout placements in US Eastern and US Pacific up to their applicable caps, then assess a separate US Eastern test slot using the remaining balance."
+      },
+      {
+        "kind": "opening_test",
+        "description": "Recommend a text-only A/B test for the workspace prompt; specify the comparison, what would justify switching, and whether the budget and any stated review date support it."
+      }
+    ],
+    "value_terms": [],
+    "test_pricing": {
+      "per_arm_usd": null,
+      "one_time_fees_usd": 0.0,
+      "min_per_arm_usd": 24.0
+    },
+    "result_needed_by": null,
+    "directives": {
+      "single_lead": false,
+      "max_placements": null,
+      "named_markets": [
+        "US Eastern",
+        "US Pacific"
+      ],
+      "fill_to_cap": true,
+      "reserve_usd": null,
+      "single_block": false,
+      "other": []
+    },
+    "block_quotes": [],
+    "projection_rule": null,
+    "counting_rule": "Count each workspace once its first announcement is confirmed live on both assigned channels.",
+    "named_ads": [
+      "ad_58",
+      "ad_61"
+    ],
+    "named_scopes": [
+      "scope_311",
+      "scope_312"
+    ],
+    "stated_secondary_window_days": null
+  },
+  "overview": "# Campaign block\ncampaign_id: campaign_13\nbrand: Fanout\nheadline: Publish the first cross-post\nabout: Help small marketing teams in the US Eastern and Pacific time zones schedule and publish their first launch announcement on two test channels using Fanout.\nprimary metric: Cost per first confirmed cross-post.\nqualifying outcome: One scheduled launch post reaches confirmed publication on both assigned test channels. Count each eligible workspace once.\ntotal budget usd: 560 | testing allowance usd: 280\ndecision deadline: Within three days of the reporting cutoff and after the scheduled posts have had time to settle.\n\n## Campaign ads (ad_id | media | cta | copy)\n- ad_58 | text | Schedule a test post | Schedule a test post\nOpen on the calendar\n- ad_59 | text | Schedule a test post | Schedule a test post\nOpen on the calendar\nScheduling checklist\n- ad_60 | text | Schedule a test post | Schedule a test post\nOpen on the scheduled post preview\n- ad_61 | text | Schedule a test post | Schedule a test post\nOpen on the scheduled post preview\nScheduling checklist\n- ad_62 | text | Schedule a test post | Schedule your launch announcement once. Then check that it has gone live on both of your assigned channels.\n- ad_162 | text | Schedule a test post | Open the preview and check both publishing destinations.\nSchedule a test post\nOpen on the calendar\n- ad_163 | text | Learn More | Open the preview and check both publishing destinations.\nSchedule a test post\nOpen on the calendar\n\n## Peer ads, benchmarks only, never funded (ad_id | brand | media | cta | copy)\n- none\n\n# Case block\ncase_id: case_113 | as_of: 2026-04-07 | decision_deadline: 2026-04-10\nbudget_usd: 174 | objective: cost_per_outcome | success_event: first_confirmed_two_channel_cross_post\noutcome_value_usd: - | incentive_cost_usd: -\nsecondary: two_channel_publication_failure_rate <= 12 percent\nquestion: Fanout wants first-time workspaces to publish to both channels. Recommend a text-only A/B test for the workspace prompt. Use the mature evidence to fund the approved rollout placements in US Eastern and US Pacific up to their applicable caps. Assess a separate test slot in US Eastern using the balance after those rollout allocations. A useful comparison requires at least $24 of media per arm. Specify the comparison, what would justify switching, and whether the budget and any stated review date support it. A workspace counts once its first announcement is confirmed live on both assigned channels.\n\n## Request facts (checked against the case)\n{\"asks\":[{\"kind\":\"allocation\",\"description\":\"Use mature evidence to fund approved rollout placements in US Eastern and US Pacific up to their applicable caps, then assess a separate US Eastern test slot using the remaining balance.\"},{\"kind\":\"opening_test\",\"description\":\"Recommend a text-only A/B test for the workspace prompt; specify the comparison, what would justify switching, and whether the budget and any stated review date support it.\"}],\"test_pricing\":{\"min_per_arm_usd\":24.0},\"directives\":{\"named_markets\":[\"US Eastern\",\"US Pacific\"],\"fill_to_cap\":true},\"counting_rule\":\"Count each workspace once its first announcement is confirmed live on both assigned channels.\",\"named_ads\":[\"ad_58\",\"ad_61\"],\"named_scopes\":[\"scope_311\",\"scope_312\"]}\n\n## Client scopes (scope_id | eligible | scope cap usd | country | region | audience | platform | channel | device | os | language | age band)\n- scope_311 | yes | 101 | US | US Eastern | eligible small marketing workspaces | Fanout | workspace_prompt | desktop | web | en-US | 18+\n- scope_312 | yes | 64 | US | US Pacific | eligible small marketing workspaces | Fanout | workspace_prompt | desktop | web | en-US | 18+\n\n## Deliveries (delivery_id | ad | scope | date | spend usd | impressions | clicks | first_confirmed_two_channel_cross_post: status count report | two_channel_publication_failure_rate: status numerator/denominator report)\n- delivery_786 | ad_58 | scope_311 | 2026-03-27 | 109 | 7945 | 222 | confirmed 26 outcome-report_1571 | confirmed 5/53 secondary-report_855\n- delivery_787 | ad_61 | scope_312 | 2026-03-27 | 109 | 8355 | 261 | confirmed 20 outcome-report_1573 | confirmed 5/50 secondary-report_856\n- delivery_788 | ad_61 | scope_311 | 2026-03-27 | 109 | 8765 | 300 | confirmed 33 outcome-report_1575 | confirmed 9/61 secondary-report_857\n\n## Ad limits (limit_id | ad | scope | state | max spend usd | remaining capacity | effective | reason)\n- ad-limit_45 | ad_58 | scope_311 | superseded | 93 | - | 2026-04-02 | Provisional clearance before the placement review.\n- ad-limit_46 | ad_58 | scope_311 | current | 45 | - | 2026-04-06 | Signed placement clearance for the current rollout.\n\n## A/B tests touching this case (comparison_id: arm_id -> delivery_id; changed; held fixed)\n- none\n\n## Video segment reports available (delivery_id: rows)\n- none",
+  "events": [
+    {
+      "kind": "turn",
+      "turn": 1,
+      "model": "gpt-6.1-terra",
+      "stop_reason": "tool_use",
+      "text": null,
+      "tool_calls": [
+        {
+          "id": "call_ea9f47e768aa4d6f966e8af7359ff0b1",
+          "name": "compute_all_pairs",
+          "input": {}
+        },
+        {
+          "id": "call_e0d8c4656f614f4587e38644976447f5",
+          "name": "get_ad_limits",
+          "input": {}
+        },
+        {
+          "id": "call_c630b3d685f3441f83207ad4f4417057",
+          "name": "get_creative",
+          "input": {
+            "ad_id": "ad_58"
+          }
+        },
+        {
+          "id": "call_15275d4c374c4012991489430560d636",
+          "name": "inspect_media",
+          "input": {
+            "ad_id": "ad_58",
+            "focus": "Identify media type for the text-only workspace prompt."
+          }
+        },
+        {
+          "id": "call_a39adf8ae1c141c6ba5a75dd529e0e24",
+          "name": "get_creative",
+          "input": {
+            "ad_id": "ad_61"
+          }
+        },
+        {
+          "id": "call_85613388338e476580fc9e68d8e7e9d0",
+          "name": "inspect_media",
+          "input": {
+            "ad_id": "ad_61",
+            "focus": "Identify media type for the text-only workspace prompt."
+          }
+        },
+        {
+          "id": "call_6bfa6159127846a0b56289cd96a746ea",
+          "name": "get_brief",
+          "input": {
+            "campaign_id": "campaign_13"
+          }
+        }
+      ]
+    },
+    {
+      "kind": "tool_result",
+      "turn": 1,
+      "id": "call_ea9f47e768aa4d6f966e8af7359ff0b1",
+      "name": "compute_all_pairs",
+      "is_error": false,
+      "result": {
+        "budget_usd": 174.0,
+        "how_to_read": "pair_cap_usd is the most new money this plan may give the pair. Past spend in decision_entry is history: do not subtract it from pair_cap_usd. To fill a pair to its cap, allocate pair_cap_usd (or less if scope_cap_usd, shared by every ad in the scope, or the budget runs out first).",
+        "objective": "cost_per_outcome",
+        "pairs": [
+          {
+            "ad_id": "ad_58",
+            "binding": "ad_limit",
+            "blockers": [],
+            "decision_entry": {
+              "ad_variant_id": "ad_58",
+              "primary": {
+                "name": "cost_per_outcome",
+                "status": "confirmed",
+                "unit": "USD",
+                "value": 4.19
+              },
+              "qualifying_outcomes": 26,
+              "scope": {
+                "scope_id": "scope_311"
+              },
+              "secondary": {
+                "limit": 12,
+                "meets_limit": true,
+                "name": "two_channel_publication_failure_rate",
+                "operator": "<=",
+                "status": "confirmed",
+                "unit": "percent",
+                "value": 9.43
+              },
+              "spend_usd": 109.0
+            },
+            "fundable": true,
+            "notes": [],
+            "pair_cap_usd": 45.0,
+            "rank_value": {
+              "exact": 4.1923076923076925,
+              "order": "lower is better",
+              "status": "confirmed",
+              "value": 4.19
+            },
+            "result_id": "calc_01",
+            "scope_cap_usd": 101.0,
+            "scope_id": "scope_311",
+            "upcoming_limits": []
+          },
+          {
+            "ad_id": "ad_61",
+            "binding": "scope_cap",
+            "blockers": [
+              "secondary misses the limit"
+            ],
+            "decision_entry": {
+              "ad_variant_id": "ad_61",
+              "primary": {
+                "name": "cost_per_outcome",
+                "status": "confirmed",
+                "unit": "USD",
+                "value": 3.3
+              },
+              "qualifying_outcomes": 33,
+              "scope": {
+                "scope_id": "scope_311"
+              },
+              "secondary": {
+                "limit": 12,
+                "meets_limit": false,
+                "name": "two_channel_publication_failure_rate",
+                "operator": "<=",
+                "status": "confirmed",
+                "unit": "percent",
+                "value": 14.75
+              },
+              "spend_usd": 109.0
+            },
+            "fundable": false,
+            "notes": [],
+            "pair_cap_usd": 101.0,
+            "rank_value": {
+              "exact": 3.303030303030303,
+              "order": "lower is better",
+              "status": "confirmed",
+              "value": 3.3
+            },
+            "result_id": "calc_02",
+            "scope_cap_usd": 101.0,
+            "scope_id": "scope_311",
+            "upcoming_limits": []
+          },
+          {
+            "ad_id": "ad_61",
+            "binding": "scope_cap",
+            "blockers": [],
+            "decision_entry": {
+              "ad_variant_id": "ad_61",
+              "primary": {
+                "name": "cost_per_outcome",
+                "status": "confirmed",
+                "unit": "USD",
+                "value": 5.45
+              },
+              "qualifying_outcomes": 20,
+              "scope": {
+                "scope_id": "scope_312"
+              },
+              "secondary": {
+                "limit": 12,
+                "meets_limit": true,
+                "name": "two_channel_publication_failure_rate",
+                "operator": "<=",
+                "status": "confirmed",
+                "unit": "percent",
+                "value": 10.0
+              },
+              "spend_usd": 109.0
+            },
+            "fundable": true,
+            "notes": [],
+            "pair_cap_usd": 64.0,
+            "rank_value": {
+              "exact": 5.45,
+              "order": "lower is better",
+              "status": "confirmed",
+              "value": 5.45
+            },
+            "result_id": "calc_03",
+            "scope_cap_usd": 64.0,
+            "scope_id": "scope_312",
+            "upcoming_limits": []
+          }
+        ]
+      }
+    },
+    {
+      "kind": "tool_result",
+      "turn": 1,
+      "id": "call_e0d8c4656f614f4587e38644976447f5",
+      "name": "get_ad_limits",
+      "is_error": false,
+      "result": {
+        "as_of": "2026-04-07",
+        "limits": [
+          {
+            "ad_id": "ad_58",
+            "effective_on": "2026-04-02",
+            "hard_stop": false,
+            "limit_id": "ad-limit_45",
+            "max_spend_usd": 93.0,
+            "reason": "Provisional clearance before the placement review.",
+            "remaining_capacity": null,
+            "reported_on": "2026-04-02",
+            "scope_id": "scope_311",
+            "source_id": "ad-limit_45",
+            "state": "superseded"
+          },
+          {
+            "ad_id": "ad_58",
+            "effective_on": "2026-04-06",
+            "hard_stop": false,
+            "limit_id": "ad-limit_46",
+            "max_spend_usd": 45.0,
+            "reason": "Signed placement clearance for the current rollout.",
+            "remaining_capacity": null,
+            "reported_on": "2026-04-06",
+            "scope_id": "scope_311",
+            "source_id": "ad-limit_46",
+            "state": "current"
+          }
+        ]
+      }
+    },
+    {
+      "kind": "tool_result",
+      "turn": 1,
+      "id": "call_c630b3d685f3441f83207ad4f4417057",
+      "name": "get_creative",
+      "is_error": false,
+      "result": {
+        "ad_copy": "Schedule a test post\nOpen on the calendar",
+        "ad_id": "ad_58",
+        "ad_source": "campaign",
+        "brand": "Fanout",
+        "campaign_id": "campaign_13",
+        "cta": "Schedule a test post",
+        "media_type": "text",
+        "notes": [
+          "Text-only ad: no image or video."
+        ]
+      }
+    },
+    {
+      "kind": "tool_result",
+      "turn": 1,
+      "id": "call_15275d4c374c4012991489430560d636",
+      "name": "inspect_media",
+      "is_error": false,
+      "result": {
+        "ad_copy": "Schedule a test post\nOpen on the calendar",
+        "ad_id": "ad_58",
+        "cta": "Schedule a test post",
+        "focus": "Identify media type for the text-only workspace prompt.",
+        "media_type": "text",
+        "notes": [
+          "Text-only ad: no image or video. Judge it from ad_copy and cta only."
+        ],
+        "reading": null
+      }
+    },
+    {
+      "kind": "tool_result",
+      "turn": 1,
+      "id": "call_a39adf8ae1c141c6ba5a75dd529e0e24",
+      "name": "get_creative",
+      "is_error": false,
+      "result": {
+        "ad_copy": "Schedule a test post\nOpen on the scheduled post preview\nScheduling checklist",
+        "ad_id": "ad_61",
+        "ad_source": "campaign",
+        "brand": "Fanout",
+        "campaign_id": "campaign_13",
+        "cta": "Schedule a test post",
+        "media_type": "text",
+        "notes": [
+          "Text-only ad: no image or video."
+        ]
+      }
+    },
+    {
+      "kind": "tool_result",
+      "turn": 1,
+      "id": "call_85613388338e476580fc9e68d8e7e9d0",
+      "name": "inspect_media",
+      "is_error": false,
+      "result": {
+        "ad_copy": "Schedule a test post\nOpen on the scheduled post preview\nScheduling checklist",
+        "ad_id": "ad_61",
+        "cta": "Schedule a test post",
+        "focus": "Identify media type for the text-only workspace prompt.",
+        "media_type": "text",
+        "notes": [
+          "Text-only ad: no image or video. Judge it from ad_copy and cta only."
+        ],
+        "reading": null
+      }
+    },
+    {
+      "kind": "tool_result",
+      "turn": 1,
+      "id": "call_6bfa6159127846a0b56289cd96a746ea",
+      "name": "get_brief",
+      "is_error": false,
+      "result": {
+        "brief": {
+          "about": "Help small marketing teams in the US Eastern and Pacific time zones schedule and publish their first launch announcement on two test channels using Fanout.",
+          "brand": "Fanout",
+          "campaign_id": "campaign_13",
+          "decision_deadline_text": "Within three days of the reporting cutoff and after the scheduled posts have had time to settle.",
+          "headline": "Publish the first cross-post",
+          "primary_metric_text": "Cost per first confirmed cross-post.",
+          "qualifying_outcome": "One scheduled launch post reaches confirmed publication on both assigned test channels. Count each eligible workspace once.",
+          "source_id": "campaign_13",
+          "testing_allowance_usd": 280.0,
+          "total_budget_usd": 560.0
+        }
+      }
+    },
+    {
+      "kind": "turn",
+      "turn": 2,
+      "model": "gpt-6.1-terra",
+      "stop_reason": "tool_use",
+      "text": null,
+      "tool_calls": [
+        {
+          "id": "call_0e2d88f716d44df289d2bbd905cd97fa",
+          "name": "estimate_test",
+          "input": {
+            "arms": 2,
+            "rollout_total_usd": 109,
+            "min_per_arm_usd": 24
+          }
+        },
+        {
+          "id": "call_f69ca6fb680449ea8cc6346c545a181a",
+          "name": "get_creative",
+          "input": {
+            "ad_id": "ad_60"
+          }
+        },
+        {
+          "id": "call_043ff63a74be4140900256aabab86ecc",
+          "name": "inspect_media",
+          "input": {
+            "ad_id": "ad_60",
+            "focus": "Confirm this prompt is text only for a proposed opening-destination test."
+          }
+        }
+      ]
+    },
+    {
+      "kind": "tool_result",
+      "turn": 2,
+      "id": "call_0e2d88f716d44df289d2bbd905cd97fa",
+      "name": "estimate_test",
+      "is_error": false,
+      "result": {
+        "arms": 2,
+        "available_for_test_usd": 65.0,
+        "estimated_cost_usd": 48.0,
+        "fits_budget": true,
+        "min_per_arm_usd": 24,
+        "notes": [],
+        "one_time_fees_usd": 0.0,
+        "per_arm_affordable_usd": 32.5,
+        "per_arm_usd": 24,
+        "result_id": "calc_04",
+        "room_after_test_usd": 17.0,
+        "shortfall_per_arm_usd": 0.0,
+        "shortfall_usd": 0.0,
+        "sources": [
+          "case_113",
+          "campaign_13"
+        ],
+        "testing_allowance_usd": 280.0
+      }
+    },
+    {
+      "kind": "tool_result",
+      "turn": 2,
+      "id": "call_f69ca6fb680449ea8cc6346c545a181a",
+      "name": "get_creative",
+      "is_error": false,
+      "result": {
+        "ad_copy": "Schedule a test post\nOpen on the scheduled post preview",
+        "ad_id": "ad_60",
+        "ad_source": "campaign",
+        "brand": "Fanout",
+        "campaign_id": "campaign_13",
+        "cta": "Schedule a test post",
+        "media_type": "text",
+        "notes": [
+          "Text-only ad: no image or video."
+        ]
+      }
+    },
+    {
+      "kind": "tool_result",
+      "turn": 2,
+      "id": "call_043ff63a74be4140900256aabab86ecc",
+      "name": "inspect_media",
+      "is_error": false,
+      "result": {
+        "ad_copy": "Schedule a test post\nOpen on the scheduled post preview",
+        "ad_id": "ad_60",
+        "cta": "Schedule a test post",
+        "focus": "Confirm this prompt is text only for a proposed opening-destination test.",
+        "media_type": "text",
+        "notes": [
+          "Text-only ad: no image or video. Judge it from ad_copy and cta only."
+        ],
+        "reading": null
+      }
+    },
+    {
+      "kind": "turn",
+      "turn": 3,
+      "model": "gpt-6.1-terra",
+      "stop_reason": "tool_use",
+      "text": null,
+      "tool_calls": [
+        {
+          "id": "call_4de79519d249498ea9503d00f55290ad",
+          "name": "check_plan",
+          "input": {
+            "plan": {
+              "allocations": [
+                {
+                  "ad_variant_id": "ad_58",
+                  "scope": {
+                    "scope_id": "scope_311"
+                  },
+                  "allocation_usd": 45
+                },
+                {
+                  "ad_variant_id": "ad_61",
+                  "scope": {
+                    "scope_id": "scope_312"
+                  },
+                  "allocation_usd": 64
+                }
+              ],
+              "decision_metrics": [
+                {
+                  "ad_variant_id": "ad_58",
+                  "primary": {
+                    "name": "cost_per_outcome",
+                    "status": "confirmed",
+                    "unit": "USD",
+                    "value": 4.19
+                  },
+                  "qualifying_outcomes": 26,
+                  "scope": {
+                    "scope_id": "scope_311"
+                  },
+                  "secondary": {
+                    "limit": 12,
+                    "meets_limit": true,
+                    "name": "two_channel_publication_failure_rate",
+                    "operator": "<=",
+                    "status": "confirmed",
+                    "unit": "percent",
+                    "value": 9.43
+                  },
+                  "spend_usd": 109
+                },
+                {
+                  "ad_variant_id": "ad_61",
+                  "primary": {
+                    "name": "cost_per_outcome",
+                    "status": "confirmed",
+                    "unit": "USD",
+                    "value": 3.3
+                  },
+                  "qualifying_outcomes": 33,
+                  "scope": {
+                    "scope_id": "scope_311"
+                  },
+                  "secondary": {
+                    "limit": 12,
+                    "meets_limit": false,
+                    "name": "two_channel_publication_failure_rate",
+                    "operator": "<=",
+                    "status": "confirmed",
+                    "unit": "percent",
+                    "value": 14.75
+                  },
+                  "spend_usd": 109
+                },
+                {
+                  "ad_variant_id": "ad_61",
+                  "primary": {
+                    "name": "cost_per_outcome",
+                    "status": "confirmed",
+                    "unit": "USD",
+                    "value": 5.45
+                  },
+                  "qualifying_outcomes": 20,
+                  "scope": {
+                    "scope_id": "scope_312"
+                  },
+                  "secondary": {
+                    "limit": 12,
+                    "meets_limit": true,
+                    "name": "two_channel_publication_failure_rate",
+                    "operator": "<=",
+                    "status": "confirmed",
+                    "unit": "percent",
+                    "value": 10
+                  },
+                  "spend_usd": 109
+                }
+              ],
+              "creative_recommendations": [
+                {
+                  "ad_variant_id": "ad_58",
+                  "element": "opening destination",
+                  "proposed_change": "Keep the text-only calendar prompt as the Eastern control: “Open on the calendar”.",
+                  "reference": "Open on the calendar",
+                  "reason": "The Eastern control meets the failure-rate limit.",
+                  "source_id": "ad_58"
+                },
+                {
+                  "ad_variant_id": "ad_60",
+                  "element": "opening destination",
+                  "proposed_change": "Test the text-only preview prompt: “Open on the scheduled post preview”.",
+                  "reference": "Open on the scheduled post preview",
+                  "reason": "It changes the opening destination line while retaining the control's other copy and CTA.",
+                  "source_id": "ad_60"
+                }
+              ],
+              "comparisons": [
+                {
+                  "status": "proposed",
+                  "comparison_id": null,
+                  "arms": [
+                    "ad_58 calendar control",
+                    "ad_60 preview"
+                  ],
+                  "varied": [
+                    "opening destination line"
+                  ],
+                  "held_fixed": [
+                    "US Eastern eligible workspace audience",
+                    "remaining prompt copy",
+                    "CTA",
+                    "offer",
+                    "desktop web workspace_prompt placement"
+                  ],
+                  "decision_rule": "Randomly assign workspaces; switch to preview only if confirmed cost per first two-channel cross-post is lower with adequate settled evidence and confirmed two-channel publication failure rate is <= 12%.",
+                  "estimated_cost_usd": 48,
+                  "available_for_test_usd": 65,
+                  "fits_budget": true,
+                  "per_arm_usd": 24,
+                  "min_per_arm_usd": 24,
+                  "per_arm_affordable_usd": 32.5,
+                  "shortfall_usd": 0,
+                  "shortfall_per_arm_usd": 0
+                }
+              ],
+              "evidence_refs": [
+                {
+                  "source_id": "case_113",
+                  "detail": "Budget, scope caps, secondary limit, minimum test media and request."
+                },
+                {
+                  "source_id": "campaign_13",
+                  "detail": "Qualifying cross-post and testing allowance."
+                },
+                {
+                  "source_id": "outcome-report_1571",
+                  "detail": "Eastern ad_58 confirmed outcomes."
+                },
+                {
+                  "source_id": "secondary-report_855",
+                  "detail": "Eastern ad_58 publication failures."
+                },
+                {
+                  "source_id": "outcome-report_1573",
+                  "detail": "Pacific ad_61 confirmed outcomes."
+                },
+                {
+                  "source_id": "secondary-report_856",
+                  "detail": "Pacific ad_61 publication failures."
+                },
+                {
+                  "source_id": "outcome-report_1575",
+                  "detail": "Eastern ad_61 confirmed outcomes."
+                },
+                {
+                  "source_id": "secondary-report_857",
+                  "detail": "Eastern ad_61 publication failures."
+                },
+                {
+                  "source_id": "ad-limit_46",
+                  "detail": "Current $45 Eastern ad_58 rollout clearance, replacing provisional limit."
+                },
+                {
+                  "source_id": "ad_58",
+                  "detail": "Calendar prompt copy and CTA."
+                },
+                {
+                  "source_id": "ad_60",
+                  "detail": "Preview prompt copy and CTA."
+                }
+              ],
+              "rationale": "Fund Eastern ad_58 to its $45 current ad limit and Pacific ad_61 to its $64 scope cap; Eastern ad_61 fails the 12% limit. Leave $65 unallocated pending the separate Eastern test; its $48 minimum leaves $17 if run. Switch only on settled evidence meeting the stated rule and applicable placement clearance. No result-needed-by review date was stated; the decision deadline alone does not establish test readiness.",
+              "calc_result_ids": [
+                "calc_01",
+                "calc_02",
+                "calc_03",
+                "calc_04"
+              ]
+            }
+          }
+        }
+      ]
+    },
+    {
+      "kind": "tool_result",
+      "turn": 3,
+      "id": "call_4de79519d249498ea9503d00f55290ad",
+      "name": "check_plan",
+      "is_error": false,
+      "result": {
+        "status": "OK",
+        "warnings": []
+      }
+    },
+    {
+      "kind": "turn",
+      "turn": 4,
+      "model": "gpt-6.1-terra",
+      "stop_reason": "tool_use",
+      "text": null,
+      "tool_calls": [
+        {
+          "id": "call_c2269d6fda684467b7618d6b815fc523",
+          "name": "submit_plan",
+          "input": {
+            "plan": {
+              "allocations": [
+                {
+                  "ad_variant_id": "ad_58",
+                  "scope": {
+                    "scope_id": "scope_311"
+                  },
+                  "allocation_usd": 45
+                },
+                {
+                  "ad_variant_id": "ad_61",
+                  "scope": {
+                    "scope_id": "scope_312"
+                  },
+                  "allocation_usd": 64
+                }
+              ],
+              "decision_metrics": [
+                {
+                  "ad_variant_id": "ad_58",
+                  "primary": {
+                    "name": "cost_per_outcome",
+                    "status": "confirmed",
+                    "unit": "USD",
+                    "value": 4.19
+                  },
+                  "qualifying_outcomes": 26,
+                  "scope": {
+                    "scope_id": "scope_311"
+                  },
+                  "secondary": {
+                    "limit": 12,
+                    "meets_limit": true,
+                    "name": "two_channel_publication_failure_rate",
+                    "operator": "<=",
+                    "status": "confirmed",
+                    "unit": "percent",
+                    "value": 9.43
+                  },
+                  "spend_usd": 109
+                },
+                {
+                  "ad_variant_id": "ad_61",
+                  "primary": {
+                    "name": "cost_per_outcome",
+                    "status": "confirmed",
+                    "unit": "USD",
+                    "value": 3.3
+                  },
+                  "qualifying_outcomes": 33,
+                  "scope": {
+                    "scope_id": "scope_311"
+                  },
+                  "secondary": {
+                    "limit": 12,
+                    "meets_limit": false,
+                    "name": "two_channel_publication_failure_rate",
+                    "operator": "<=",
+                    "status": "confirmed",
+                    "unit": "percent",
+                    "value": 14.75
+                  },
+                  "spend_usd": 109
+                },
+                {
+                  "ad_variant_id": "ad_61",
+                  "primary": {
+                    "name": "cost_per_outcome",
+                    "status": "confirmed",
+                    "unit": "USD",
+                    "value": 5.45
+                  },
+                  "qualifying_outcomes": 20,
+                  "scope": {
+                    "scope_id": "scope_312"
+                  },
+                  "secondary": {
+                    "limit": 12,
+                    "meets_limit": true,
+                    "name": "two_channel_publication_failure_rate",
+                    "operator": "<=",
+                    "status": "confirmed",
+                    "unit": "percent",
+                    "value": 10
+                  },
+                  "spend_usd": 109
+                }
+              ],
+              "creative_recommendations": [
+                {
+                  "ad_variant_id": "ad_58",
+                  "element": "opening destination",
+                  "proposed_change": "Keep the text-only calendar prompt as the Eastern control: “Open on the calendar”.",
+                  "reference": "Open on the calendar",
+                  "reason": "The Eastern control meets the failure-rate limit.",
+                  "source_id": "ad_58"
+                },
+                {
+                  "ad_variant_id": "ad_60",
+                  "element": "opening destination",
+                  "proposed_change": "Test the text-only preview prompt: “Open on the scheduled post preview”.",
+                  "reference": "Open on the scheduled post preview",
+                  "reason": "It changes the opening destination line while retaining the control's other copy and CTA.",
+                  "source_id": "ad_60"
+                }
+              ],
+              "comparisons": [
+                {
+                  "status": "proposed",
+                  "comparison_id": null,
+                  "arms": [
+                    "ad_58 calendar control",
+                    "ad_60 preview"
+                  ],
+                  "varied": [
+                    "opening destination line"
+                  ],
+                  "held_fixed": [
+                    "US Eastern eligible workspace audience",
+                    "remaining prompt copy",
+                    "CTA",
+                    "offer",
+                    "desktop web workspace_prompt placement"
+                  ],
+                  "decision_rule": "Randomly assign workspaces; switch to preview only if confirmed cost per first two-channel cross-post is lower with adequate settled evidence and confirmed two-channel publication failure rate is <= 12%.",
+                  "estimated_cost_usd": 48,
+                  "available_for_test_usd": 65,
+                  "fits_budget": true,
+                  "per_arm_usd": 24,
+                  "min_per_arm_usd": 24,
+                  "per_arm_affordable_usd": 32.5,
+                  "shortfall_usd": 0,
+                  "shortfall_per_arm_usd": 0
+                }
+              ],
+              "evidence_refs": [
+                {
+                  "source_id": "case_113",
+                  "detail": "Budget, scope caps, secondary limit, minimum test media and request."
+                },
+                {
+                  "source_id": "campaign_13",
+                  "detail": "Qualifying cross-post and testing allowance."
+                },
+                {
+                  "source_id": "outcome-report_1571",
+                  "detail": "Eastern ad_58 confirmed outcomes."
+                },
+                {
+                  "source_id": "secondary-report_855",
+                  "detail": "Eastern ad_58 publication failures."
+                },
+                {
+                  "source_id": "outcome-report_1573",
+                  "detail": "Pacific ad_61 confirmed outcomes."
+                },
+                {
+                  "source_id": "secondary-report_856",
+                  "detail": "Pacific ad_61 publication failures."
+                },
+                {
+                  "source_id": "outcome-report_1575",
+                  "detail": "Eastern ad_61 confirmed outcomes."
+                },
+                {
+                  "source_id": "secondary-report_857",
+                  "detail": "Eastern ad_61 publication failures."
+                },
+                {
+                  "source_id": "ad-limit_46",
+                  "detail": "Current $45 Eastern ad_58 rollout clearance, replacing provisional limit."
+                },
+                {
+                  "source_id": "ad_58",
+                  "detail": "Calendar prompt copy and CTA."
+                },
+                {
+                  "source_id": "ad_60",
+                  "detail": "Preview prompt copy and CTA."
+                }
+              ],
+              "rationale": "Fund Eastern ad_58 to its $45 current ad limit and Pacific ad_61 to its $64 scope cap; Eastern ad_61 fails the 12% limit. Leave $65 unallocated pending the separate Eastern test; its $48 minimum leaves $17 if run. Switch only on settled evidence meeting the stated rule and applicable placement clearance. No result-needed-by review date was stated; the decision deadline alone does not establish test readiness.",
+              "calc_result_ids": [
+                "calc_01",
+                "calc_02",
+                "calc_03",
+                "calc_04"
+              ]
+            }
+          }
+        }
+      ]
+    },
+    {
+      "kind": "review",
+      "turn": 4,
+      "ok": true,
+      "errors": [],
+      "warnings": [],
+      "round": 0
+    },
+    {
+      "kind": "tool_result",
+      "turn": 4,
+      "id": "call_c2269d6fda684467b7618d6b815fc523",
+      "name": "submit_plan",
+      "is_error": false,
+      "result": {
+        "status": "accepted"
+      }
+    },
+    {
+      "kind": "evidence_completed",
+      "added": [
+        "delivery_786",
+        "scope_311",
+        "delivery_787",
+        "scope_312"
+      ]
+    },
+    {
+      "kind": "final",
+      "status": "accepted",
+      "turns": 4,
+      "validation": []
+    }
+  ],
+  "final_row": {
+    "case_id": "case_113",
+    "allocations_json": "[{\"ad_variant_id\":\"ad_58\",\"scope\":{\"scope_id\":\"scope_311\"},\"allocation_usd\":45},{\"ad_variant_id\":\"ad_61\",\"scope\":{\"scope_id\":\"scope_312\"},\"allocation_usd\":64}]",
+    "unallocated_budget_usd": "65",
+    "decision_metrics_json": "[{\"ad_variant_id\":\"ad_58\",\"scope\":{\"scope_id\":\"scope_311\"},\"primary\":{\"name\":\"cost_per_outcome\",\"value\":4.19,\"unit\":\"USD\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"two_channel_publication_failure_rate\",\"value\":9.43,\"unit\":\"percent\",\"status\":\"confirmed\",\"operator\":\"<=\",\"limit\":12,\"meets_limit\":true},\"spend_usd\":109.0,\"qualifying_outcomes\":26.0},{\"ad_variant_id\":\"ad_61\",\"scope\":{\"scope_id\":\"scope_311\"},\"primary\":{\"name\":\"cost_per_outcome\",\"value\":3.3,\"unit\":\"USD\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"two_channel_publication_failure_rate\",\"value\":14.75,\"unit\":\"percent\",\"status\":\"confirmed\",\"operator\":\"<=\",\"limit\":12,\"meets_limit\":false},\"spend_usd\":109.0,\"qualifying_outcomes\":33.0},{\"ad_variant_id\":\"ad_61\",\"scope\":{\"scope_id\":\"scope_312\"},\"primary\":{\"name\":\"cost_per_outcome\",\"value\":5.45,\"unit\":\"USD\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"two_channel_publication_failure_rate\",\"value\":10.0,\"unit\":\"percent\",\"status\":\"confirmed\",\"operator\":\"<=\",\"limit\":12,\"meets_limit\":true},\"spend_usd\":109.0,\"qualifying_outcomes\":20.0}]",
+    "creative_recommendations_json": "[{\"ad_variant_id\":\"ad_58\",\"element\":\"opening destination\",\"proposed_change\":\"Keep the text-only calendar prompt as the Eastern control: “Open on the calendar”.\",\"reference\":\"Open on the calendar\",\"reason\":\"The Eastern control meets the failure-rate limit.\",\"source_id\":\"ad_58\"},{\"ad_variant_id\":\"ad_60\",\"element\":\"opening destination\",\"proposed_change\":\"Test the text-only preview prompt: “Open on the scheduled post preview”.\",\"reference\":\"Open on the scheduled post preview\",\"reason\":\"It changes the opening destination line while retaining the control's other copy and CTA.\",\"source_id\":\"ad_60\"}]",
+    "comparisons_json": "[{\"status\":\"proposed\",\"comparison_id\":null,\"arms\":[\"ad_58 calendar control\",\"ad_60 preview\"],\"varied\":[\"opening destination line\"],\"held_fixed\":[\"US Eastern eligible workspace audience\",\"remaining prompt copy\",\"CTA\",\"offer\",\"desktop web workspace_prompt placement\"],\"decision_rule\":\"Randomly assign workspaces; switch to preview only if confirmed cost per first two-channel cross-post is lower with adequate settled evidence and confirmed two-channel publication failure rate is <= 12%.\",\"estimated_cost_usd\":48.0,\"available_for_test_usd\":65.0,\"fits_budget\":true,\"per_arm_usd\":24.0,\"min_per_arm_usd\":24.0,\"per_arm_affordable_usd\":32.5,\"shortfall_usd\":0.0,\"shortfall_per_arm_usd\":0.0}]",
+    "evidence_refs_json": "[{\"source_id\":\"case_113\",\"detail\":\"Budget, scope caps, secondary limit, minimum test media and request.\"},{\"source_id\":\"campaign_13\",\"detail\":\"Qualifying cross-post and testing allowance.\"},{\"source_id\":\"outcome-report_1571\",\"detail\":\"Eastern ad_58 confirmed outcomes.\"},{\"source_id\":\"secondary-report_855\",\"detail\":\"Eastern ad_58 publication failures.\"},{\"source_id\":\"outcome-report_1573\",\"detail\":\"Pacific ad_61 confirmed outcomes.\"},{\"source_id\":\"secondary-report_856\",\"detail\":\"Pacific ad_61 publication failures.\"},{\"source_id\":\"outcome-report_1575\",\"detail\":\"Eastern ad_61 confirmed outcomes.\"},{\"source_id\":\"secondary-report_857\",\"detail\":\"Eastern ad_61 publication failures.\"},{\"source_id\":\"ad-limit_46\",\"detail\":\"Current $45 Eastern ad_58 rollout clearance, replacing provisional limit.\"},{\"source_id\":\"ad_58\",\"detail\":\"Calendar prompt copy and CTA.\"},{\"source_id\":\"ad_60\",\"detail\":\"Preview prompt copy and CTA.\"},{\"source_id\":\"delivery_786\",\"detail\":\"delivery behind the spend and outcomes of ad_58 in scope_311\"},{\"source_id\":\"scope_311\",\"detail\":\"shared scope cap for scope_311\"},{\"source_id\":\"delivery_787\",\"detail\":\"delivery behind the spend and outcomes of ad_61 in scope_312\"},{\"source_id\":\"scope_312\",\"detail\":\"shared scope cap for scope_312\"}]",
+    "rationale": "Fund Eastern ad_58 to its $45 current ad limit and Pacific ad_61 to its $64 scope cap; Eastern ad_61 fails the 12% limit. Leave $65 unallocated pending the separate Eastern test; its $48 minimum leaves $17 if run. Switch only on settled evidence meeting the stated rule and applicable placement clearance. No result-needed-by review date was stated; the decision deadline alone does not establish test readiness."
+  }
+}

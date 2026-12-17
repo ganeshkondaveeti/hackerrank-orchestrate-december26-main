@@ -1,0 +1,891 @@
+{
+  "case_id": "case_264",
+  "run_id": "20261213T082651Z-d322f2",
+  "calls": [
+    {
+      "role": "understand",
+      "model": "gpt-6.1-terra",
+      "case_id": "case_264",
+      "input_tokens": 409,
+      "output_tokens": 347,
+      "cache_creation_input_tokens": 0,
+      "cache_read_input_tokens": 2027,
+      "batch": false,
+      "cache_hit": false,
+      "latency_ms": 5211,
+      "stop_reason": "end_turn",
+      "prompt_hash": "291edbaa6b04f9d6a30f37b396e97e11c0d3db90adc63c65c4d6618e0d3c31d5",
+      "run_id": "20261213T082651Z-d322f2"
+    },
+    {
+      "role": "agent",
+      "model": "gpt-6.1-terra",
+      "case_id": "case_264",
+      "input_tokens": 1373,
+      "output_tokens": 242,
+      "cache_creation_input_tokens": 0,
+      "cache_read_input_tokens": 4642,
+      "batch": false,
+      "cache_hit": false,
+      "latency_ms": 3894,
+      "stop_reason": "tool_use",
+      "prompt_hash": "25354bceedd724c1ca78a4c8d0992bb2c56ecad4f13de03f06d7c444bcc47d35",
+      "run_id": "20261213T082651Z-d322f2"
+    },
+    {
+      "role": "agent",
+      "model": "gpt-6.1-terra",
+      "case_id": "case_264",
+      "input_tokens": 1987,
+      "output_tokens": 1023,
+      "cache_creation_input_tokens": 0,
+      "cache_read_input_tokens": 6012,
+      "batch": false,
+      "cache_hit": false,
+      "latency_ms": 12745,
+      "stop_reason": "tool_use",
+      "prompt_hash": "e1ad8315d01aa5621204f6ffbacdd021664277dd15d8cb20ffb6ede56b613603",
+      "run_id": "20261213T082651Z-d322f2"
+    },
+    {
+      "role": "agent",
+      "model": "gpt-6.1-terra",
+      "case_id": "case_264",
+      "input_tokens": 869,
+      "output_tokens": 847,
+      "cache_creation_input_tokens": 0,
+      "cache_read_input_tokens": 7996,
+      "batch": false,
+      "cache_hit": false,
+      "latency_ms": 10829,
+      "stop_reason": "tool_use",
+      "prompt_hash": "0318ef5e20ab59125cba68ee95341b537a0397c7c24a50d67a361c891d428ac8",
+      "run_id": "20261213T082651Z-d322f2"
+    }
+  ],
+  "notes": [
+    "question states $148; budget_usd 140 is the budget that wins"
+  ],
+  "request": {
+    "case_id": "case_264",
+    "campaign_id": "campaign_05",
+    "question": "The client has $140 left. How many dollars can go into next week’s budget to support unique intended PDF downloads, and how would you test the second variant later? The shared cap covers ad_24 and ad_25 together. The shared cap published and effective on 2026-02-11 was $148. The shared cap published and effective on 2026-02-17 is $140. The draft creative question is ‘could finance-specific examples make the right guide easier to recognize?’ The test is awaiting approval. Give the current rollout allocation and recommend a comparison if it addresses the question. Credit one download per eligible person when delivery of the guide advertised to them is confirmed.",
+    "as_of": "2026-02-18",
+    "decision_deadline": "2026-02-21",
+    "budget_usd": 140.0,
+    "objective": "cost_per_outcome",
+    "success_event": "unique_confirmed_intended_guide_download",
+    "outcome_value_usd": null,
+    "incentive_cost_usd": null,
+    "secondary_metric": "failed_guide_delivery_rate",
+    "secondary_operator": "<=",
+    "secondary_limit_pct": 8.0,
+    "request_set": "scored",
+    "source_id": "case_264"
+  },
+  "facts": {
+    "asks": [
+      {
+        "kind": "allocation",
+        "description": "Allocate the $140 left for next week's rollout to support unique intended PDF downloads."
+      },
+      {
+        "kind": "opening_test",
+        "description": "Recommend a later comparison of the second variant if it addresses whether finance-specific examples make the right guide easier to recognize."
+      }
+    ],
+    "value_terms": [],
+    "test_pricing": null,
+    "result_needed_by": null,
+    "directives": {
+      "single_lead": false,
+      "max_placements": null,
+      "named_markets": [],
+      "fill_to_cap": false,
+      "reserve_usd": null,
+      "single_block": false,
+      "other": [
+        "The shared cap covers ad_24 and ad_25 together.",
+        "The shared cap published and effective on 2026-02-11 was $148; the cap published and effective on 2026-02-17 is $140.",
+        "The test is awaiting approval."
+      ]
+    },
+    "block_quotes": [],
+    "projection_rule": null,
+    "counting_rule": "Credit one download per eligible person when delivery of the guide advertised to them is confirmed.",
+    "named_ads": [
+      "ad_24",
+      "ad_25"
+    ],
+    "named_scopes": [],
+    "stated_secondary_window_days": null
+  },
+  "overview": "# Campaign block\ncampaign_id: campaign_05\nbrand: Postman\nheadline: Get more platform engineering guide downloads\nabout: Get platform engineers, API architects and engineering leads in the US and Canada to download Postman’s guide to managing API sprawl. The campaign also offers an edition for financial-services teams.\nprimary metric: Cost per unique confirmed guide download. Divide ad spend by confirmed downloads from the same reporting cohort. If the cohort has zero confirmed downloads, report its spend and zero downloads and leave the ratio blank.\nqualifying outcome: An eligible person clicks an assigned ad and completes a download of its intended guide within 48 hours. Confirm successful PDF delivery in the exercise’s download log. Count the first qualifying download per person across the campaign.\ntotal budget usd: 560 | testing allowance usd: 280\ndecision deadline: Within 72 hours of the reporting cutoff.\n\n## Campaign ads (ad_id | media | cta | copy)\n- ad_24 | image | Download | Teams building the same API twice? Download Postman's platform engineering guide for ways to improve API ownership and governance.\n- ad_25 | image | Download | Building APIs in financial services? Get the FinServ edition of Postman's guide to managing API sprawl and avoiding unexpected changes.\n- ad_26 | image | Download | Short-term efficiency leads to long-term API debt. Learn how to avoid API sprawl, broken governance, and breaking changes that surprise everyone.\n- ad_27 | image | Download | Platform engineering leaders! This playbook demonstrates how short-term efficiency creates long-term debt, resulting in multiple implementations to maintain, governance that developers avoid, and breaking changes\n- ad_149 | image | Download | Find out who owns each API before your next platform review.\nTeams building the same API twice? Download Postman's platform engineering guide for ways to improve API ownership and governance.\n- ad_150 | image | Learn More | Find out who owns each API before your next platform review.\nTeams building the same API twice? Download Postman's platform engineering guide for ways to improve API ownership and governance.\n- ad_210 | image | Download | Download the assigned Postman guide to managing API sprawl.\n- ad_211 | image | Download | Download the assigned Postman guide to managing API sprawl.\n\n## Peer ads, benchmarks only, never funded (ad_id | brand | media | cta | copy)\n- none\n\n# Case block\ncase_id: case_264 | as_of: 2026-02-18 | decision_deadline: 2026-02-21\nbudget_usd: 140 | objective: cost_per_outcome | success_event: unique_confirmed_intended_guide_download\noutcome_value_usd: - | incentive_cost_usd: -\nsecondary: failed_guide_delivery_rate <= 8 percent\nquestion: The client has $140 left. How many dollars can go into next week’s budget to support unique intended PDF downloads, and how would you test the second variant later? The shared cap covers ad_24 and ad_25 together. The shared cap published and effective on 2026-02-11 was $148. The shared cap published and effective on 2026-02-17 is $140. The draft creative question is ‘could finance-specific examples make the right guide easier to recognize?’ The test is awaiting approval. Give the current rollout allocation and recommend a comparison if it addresses the question. Credit one download per eligible person when delivery of the guide advertised to them is confirmed.\n\n## Request facts (checked against the case)\n{\"asks\":[{\"kind\":\"allocation\",\"description\":\"Allocate the $140 left for next week's rollout to support unique intended PDF downloads.\"},{\"kind\":\"opening_test\",\"description\":\"Recommend a later comparison of the second variant if it addresses whether finance-specific examples make the right guide easier to recognize.\"}],\"directives\":{\"other\":[\"The shared cap covers ad_24 and ad_25 together.\",\"The shared cap published and effective on 2026-02-11 was $148; the cap published and effective on 2026-02-17 is $140.\",\"The test is awaiting approval.\"]},\"counting_rule\":\"Credit one download per eligible person when delivery of the guide advertised to them is confirmed.\",\"named_ads\":[\"ad_24\",\"ad_25\"]}\n\n## Client scopes (scope_id | eligible | scope cap usd | country | region | audience | platform | channel | device | os | language | age band)\n- scope_1400 | yes | 115 | US | United States | API owners who visited the governance guide page | LinkedIn | linkedin_feed | mobile | iOS | en-US | 18+\n- scope_1401 | yes | 140 | CA | Canada | API owners who visited the governance guide page | LinkedIn | linkedin_feed | mobile | Android | en-CA | 18+\n\n## Deliveries (delivery_id | ad | scope | date | spend usd | impressions | clicks | unique_confirmed_intended_guide_download: status count report | failed_guide_delivery_rate: status numerator/denominator report)\n- delivery_2400 | ad_24 | scope_1400 | 2025-09-06 | 336.12 | 20306 | 436 | confirmed 60 outcome-report_5036 | confirmed 12/261 secondary-report_2411\n- delivery_2401 | ad_25 | scope_1401 | 2025-09-06 | 336.12 | 20563 | 752 | confirmed 42 outcome-report_5038 | confirmed 15/264 secondary-report_2412\n\n## Ad limits (limit_id | ad | scope | state | max spend usd | remaining capacity | effective | reason)\n- ad-limit_525 | ad_24 | scope_1400 | superseded | 92 | - | 2026-02-11 | Earlier provisional allocation limit.\n- ad-limit_526 | ad_24 | scope_1400 | current | 80 | - | 2026-02-17 | Current signed spend clearance for this placement.\n- ad-limit_528 | ad_24 | scope_1400 | upcoming | 140 | - | 2026-02-22 | Next allocation window after the current booking closes.\n- ad-limit_527 | ad_25 | scope_1401 | current | 60 | - | 2026-02-17 | Current signed spend clearance for this placement.\n\n## A/B tests touching this case (comparison_id: arm_id -> delivery_id; changed; held fixed)\n- none\n\n## Video segment reports available (delivery_id: rows)\n- none",
+  "events": [
+    {
+      "kind": "turn",
+      "turn": 1,
+      "model": "gpt-6.1-terra",
+      "stop_reason": "tool_use",
+      "text": null,
+      "tool_calls": [
+        {
+          "id": "call_a7d28866f9034e1a98332fa9c72ab9b3",
+          "name": "compute_all_pairs",
+          "input": {}
+        },
+        {
+          "id": "call_288dadedfba746988b712ff033b92fe2",
+          "name": "get_ad_limits",
+          "input": {}
+        },
+        {
+          "id": "call_63abe30c9fdd4a519f5af2a116de105d",
+          "name": "list_case_scopes",
+          "input": {
+            "case_id": "case_264"
+          }
+        },
+        {
+          "id": "call_902f4e6015344615b910d5bedc292e21",
+          "name": "get_creative",
+          "input": {
+            "ad_id": "ad_25"
+          }
+        },
+        {
+          "id": "call_af12f5f38cee4e2db0dc1a84a5721964",
+          "name": "inspect_media",
+          "input": {
+            "ad_id": "ad_25",
+            "focus": "What does the image depict, and are finance-specific examples or guide-identifying text visible? Assess what could be varied in a later finance-specific recognition test."
+          }
+        },
+        {
+          "id": "call_5be2b2471fd149caaed0404c9e6075cc",
+          "name": "get_outcomes",
+          "input": {
+            "delivery_id": "delivery_2401"
+          }
+        },
+        {
+          "id": "call_272b07e352cf43858e7d5ceca4849701",
+          "name": "get_outcomes",
+          "input": {
+            "delivery_id": "delivery_2400"
+          }
+        }
+      ]
+    },
+    {
+      "kind": "tool_result",
+      "turn": 1,
+      "id": "call_a7d28866f9034e1a98332fa9c72ab9b3",
+      "name": "compute_all_pairs",
+      "is_error": false,
+      "result": {
+        "budget_usd": 140.0,
+        "how_to_read": "pair_cap_usd is the most new money this plan may give the pair. Past spend in decision_entry is history: do not subtract it from pair_cap_usd. To fill a pair to its cap, allocate pair_cap_usd (or less if scope_cap_usd, shared by every ad in the scope, or the budget runs out first).",
+        "objective": "cost_per_outcome",
+        "pairs": [
+          {
+            "ad_id": "ad_24",
+            "binding": "ad_limit",
+            "blockers": [],
+            "decision_entry": {
+              "ad_variant_id": "ad_24",
+              "primary": {
+                "name": "cost_per_outcome",
+                "status": "confirmed",
+                "unit": "USD",
+                "value": 5.6
+              },
+              "qualifying_outcomes": 60,
+              "scope": {
+                "scope_id": "scope_1400"
+              },
+              "secondary": {
+                "limit": 8,
+                "meets_limit": true,
+                "name": "failed_guide_delivery_rate",
+                "operator": "<=",
+                "status": "confirmed",
+                "unit": "percent",
+                "value": 4.6
+              },
+              "spend_usd": 336.12
+            },
+            "fundable": true,
+            "notes": [],
+            "pair_cap_usd": 80.0,
+            "rank_value": {
+              "exact": 5.602,
+              "order": "lower is better",
+              "status": "confirmed",
+              "value": 5.6
+            },
+            "result_id": "calc_01",
+            "scope_cap_usd": 115.0,
+            "scope_id": "scope_1400",
+            "upcoming_limits": [
+              {
+                "effective_on": "2026-02-22",
+                "limit_id": "ad-limit_528",
+                "max_spend_usd": 140.0,
+                "reason": "Next allocation window after the current booking closes.",
+                "remaining_capacity": null
+              }
+            ]
+          },
+          {
+            "ad_id": "ad_25",
+            "binding": "ad_limit",
+            "blockers": [],
+            "decision_entry": {
+              "ad_variant_id": "ad_25",
+              "primary": {
+                "name": "cost_per_outcome",
+                "status": "confirmed",
+                "unit": "USD",
+                "value": 8.0
+              },
+              "qualifying_outcomes": 42,
+              "scope": {
+                "scope_id": "scope_1401"
+              },
+              "secondary": {
+                "limit": 8,
+                "meets_limit": true,
+                "name": "failed_guide_delivery_rate",
+                "operator": "<=",
+                "status": "confirmed",
+                "unit": "percent",
+                "value": 5.68
+              },
+              "spend_usd": 336.12
+            },
+            "fundable": true,
+            "notes": [],
+            "pair_cap_usd": 60.0,
+            "rank_value": {
+              "exact": 8.002857142857144,
+              "order": "lower is better",
+              "status": "confirmed",
+              "value": 8.0
+            },
+            "result_id": "calc_02",
+            "scope_cap_usd": 140.0,
+            "scope_id": "scope_1401",
+            "upcoming_limits": []
+          }
+        ]
+      }
+    },
+    {
+      "kind": "tool_result",
+      "turn": 1,
+      "id": "call_288dadedfba746988b712ff033b92fe2",
+      "name": "get_ad_limits",
+      "is_error": false,
+      "result": {
+        "as_of": "2026-02-18",
+        "limits": [
+          {
+            "ad_id": "ad_24",
+            "effective_on": "2026-02-11",
+            "hard_stop": false,
+            "limit_id": "ad-limit_525",
+            "max_spend_usd": 92.0,
+            "reason": "Earlier provisional allocation limit.",
+            "remaining_capacity": null,
+            "reported_on": "2026-02-11",
+            "scope_id": "scope_1400",
+            "source_id": "ad-limit_525",
+            "state": "superseded"
+          },
+          {
+            "ad_id": "ad_24",
+            "effective_on": "2026-02-17",
+            "hard_stop": false,
+            "limit_id": "ad-limit_526",
+            "max_spend_usd": 80.0,
+            "reason": "Current signed spend clearance for this placement.",
+            "remaining_capacity": null,
+            "reported_on": "2026-02-17",
+            "scope_id": "scope_1400",
+            "source_id": "ad-limit_526",
+            "state": "current"
+          },
+          {
+            "ad_id": "ad_24",
+            "effective_on": "2026-02-22",
+            "hard_stop": false,
+            "limit_id": "ad-limit_528",
+            "max_spend_usd": 140.0,
+            "reason": "Next allocation window after the current booking closes.",
+            "remaining_capacity": null,
+            "reported_on": "2026-02-18",
+            "scope_id": "scope_1400",
+            "source_id": "ad-limit_528",
+            "state": "upcoming"
+          },
+          {
+            "ad_id": "ad_25",
+            "effective_on": "2026-02-17",
+            "hard_stop": false,
+            "limit_id": "ad-limit_527",
+            "max_spend_usd": 60.0,
+            "reason": "Current signed spend clearance for this placement.",
+            "remaining_capacity": null,
+            "reported_on": "2026-02-17",
+            "scope_id": "scope_1401",
+            "source_id": "ad-limit_527",
+            "state": "current"
+          }
+        ]
+      }
+    },
+    {
+      "kind": "tool_result",
+      "turn": 1,
+      "id": "call_63abe30c9fdd4a519f5af2a116de105d",
+      "name": "list_case_scopes",
+      "is_error": false,
+      "result": {
+        "case_id": "case_264",
+        "scopes": [
+          {
+            "age_band": "18+",
+            "audience": "API owners who visited the governance guide page",
+            "case_id": "case_264",
+            "channel": "linkedin_feed",
+            "country": "US",
+            "device": "mobile",
+            "eligible": true,
+            "language": "en-US",
+            "max_spend_usd": 115.0,
+            "os": "iOS",
+            "platform": "LinkedIn",
+            "region": "United States",
+            "scope_id": "scope_1400",
+            "source_id": "scope_1400"
+          },
+          {
+            "age_band": "18+",
+            "audience": "API owners who visited the governance guide page",
+            "case_id": "case_264",
+            "channel": "linkedin_feed",
+            "country": "CA",
+            "device": "mobile",
+            "eligible": true,
+            "language": "en-CA",
+            "max_spend_usd": 140.0,
+            "os": "Android",
+            "platform": "LinkedIn",
+            "region": "Canada",
+            "scope_id": "scope_1401",
+            "source_id": "scope_1401"
+          }
+        ]
+      }
+    },
+    {
+      "kind": "tool_result",
+      "turn": 1,
+      "id": "call_902f4e6015344615b910d5bedc292e21",
+      "name": "get_creative",
+      "is_error": false,
+      "result": {
+        "ad_copy": "Building APIs in financial services? Get the FinServ edition of Postman's guide to managing API sprawl and avoiding unexpected changes.",
+        "ad_id": "ad_25",
+        "ad_source": "campaign",
+        "brand": "Postman",
+        "campaign_id": "campaign_05",
+        "cta": "Download",
+        "file": "api-platform-finserv-guide-4126846444292440.jpg",
+        "media_type": "image",
+        "notes": []
+      }
+    },
+    {
+      "kind": "tool_result",
+      "turn": 1,
+      "id": "call_af12f5f38cee4e2db0dc1a84a5721964",
+      "name": "inspect_media",
+      "is_error": false,
+      "result": {
+        "ad_copy": "Building APIs in financial services? Get the FinServ edition of Postman's guide to managing API sprawl and avoiding unexpected changes.",
+        "ad_id": "ad_25",
+        "cta": "Download",
+        "focus": "What does the image depict, and are finance-specific examples or guide-identifying text visible? Assess what could be varied in a later finance-specific recognition test.",
+        "media_type": "image",
+        "notes": [],
+        "reading": {
+          "elements": [
+            "Postman logo at the top left",
+            "Large headline about API sprawl",
+            "Supporting text about platform engineering",
+            "Orange “Read the guide” button",
+            "Illustrated financial-services guide cover",
+            "White-to-peach gradient background"
+          ],
+          "notable_details": [
+            "The guide cover features illustrations of a bank, a dollar symbol, a chart, and connected interface panels.",
+            "No price or disclaimer is shown."
+          ],
+          "on_image_text": [
+            "POSTMAN",
+            "A faster way to tame\nAPI sprawl.",
+            "Platform\nengineering tips for\na growing API\nfootprint.",
+            "Read the guide",
+            "POSTMAN",
+            "Platform Engineering for\nFinancial Services:\nFrom API Sprawl to\nGoverned by Default"
+          ],
+          "people": null,
+          "product_visible": true,
+          "store_or_market_named": null,
+          "summary": "A Postman graphic promotes a guide about managing API sprawl through platform engineering. It asks viewers to read the guide.",
+          "text_language": "English"
+        }
+      }
+    },
+    {
+      "kind": "tool_result",
+      "turn": 1,
+      "id": "call_5be2b2471fd149caaed0404c9e6075cc",
+      "name": "get_outcomes",
+      "is_error": false,
+      "result": {
+        "as_of": "2026-02-18",
+        "delivery_id": "delivery_2401",
+        "snapshots": [
+          {
+            "count": 264,
+            "delivery_id": "delivery_2401",
+            "event": "guide_form_submitted",
+            "measurement_definition": null,
+            "report_id": "outcome-report_5037",
+            "reported_on": "2025-09-07",
+            "settles_on": null,
+            "source_id": "outcome-report_5037",
+            "stage": "funnel",
+            "status": "confirmed"
+          },
+          {
+            "count": 42,
+            "delivery_id": "delivery_2401",
+            "event": "unique_confirmed_intended_guide_download",
+            "measurement_definition": null,
+            "report_id": "outcome-report_5038",
+            "reported_on": "2025-09-09",
+            "settles_on": null,
+            "source_id": "outcome-report_5038",
+            "stage": "outcome",
+            "status": "confirmed"
+          }
+        ]
+      }
+    },
+    {
+      "kind": "tool_result",
+      "turn": 1,
+      "id": "call_272b07e352cf43858e7d5ceca4849701",
+      "name": "get_outcomes",
+      "is_error": false,
+      "result": {
+        "as_of": "2026-02-18",
+        "delivery_id": "delivery_2400",
+        "snapshots": [
+          {
+            "count": 261,
+            "delivery_id": "delivery_2400",
+            "event": "guide_form_submitted",
+            "measurement_definition": null,
+            "report_id": "outcome-report_5035",
+            "reported_on": "2025-09-09",
+            "settles_on": null,
+            "source_id": "outcome-report_5035",
+            "stage": "funnel",
+            "status": "confirmed"
+          },
+          {
+            "count": 60,
+            "delivery_id": "delivery_2400",
+            "event": "unique_confirmed_intended_guide_download",
+            "measurement_definition": null,
+            "report_id": "outcome-report_5036",
+            "reported_on": "2025-09-09",
+            "settles_on": null,
+            "source_id": "outcome-report_5036",
+            "stage": "outcome",
+            "status": "confirmed"
+          }
+        ]
+      }
+    },
+    {
+      "kind": "turn",
+      "turn": 2,
+      "model": "gpt-6.1-terra",
+      "stop_reason": "tool_use",
+      "text": null,
+      "tool_calls": [
+        {
+          "id": "call_38efa7c7a99849ed90201e9e767f76e4",
+          "name": "check_plan",
+          "input": {
+            "plan": {
+              "allocations": [
+                {
+                  "ad_variant_id": "ad_24",
+                  "scope": {
+                    "scope_id": "scope_1400"
+                  },
+                  "allocation_usd": 80
+                },
+                {
+                  "ad_variant_id": "ad_25",
+                  "scope": {
+                    "scope_id": "scope_1401"
+                  },
+                  "allocation_usd": 60
+                }
+              ],
+              "decision_metrics": [
+                {
+                  "ad_variant_id": "ad_24",
+                  "primary": {
+                    "name": "cost_per_outcome",
+                    "status": "confirmed",
+                    "unit": "USD",
+                    "value": 5.6
+                  },
+                  "qualifying_outcomes": 60,
+                  "scope": {
+                    "scope_id": "scope_1400"
+                  },
+                  "secondary": {
+                    "limit": 8,
+                    "meets_limit": true,
+                    "name": "failed_guide_delivery_rate",
+                    "operator": "<=",
+                    "status": "confirmed",
+                    "unit": "percent",
+                    "value": 4.6
+                  },
+                  "spend_usd": 336.12
+                },
+                {
+                  "ad_variant_id": "ad_25",
+                  "primary": {
+                    "name": "cost_per_outcome",
+                    "status": "confirmed",
+                    "unit": "USD",
+                    "value": 8.0
+                  },
+                  "qualifying_outcomes": 42,
+                  "scope": {
+                    "scope_id": "scope_1401"
+                  },
+                  "secondary": {
+                    "limit": 8,
+                    "meets_limit": true,
+                    "name": "failed_guide_delivery_rate",
+                    "operator": "<=",
+                    "status": "confirmed",
+                    "unit": "percent",
+                    "value": 5.68
+                  },
+                  "spend_usd": 336.12
+                }
+              ],
+              "creative_recommendations": [
+                {
+                  "ad_variant_id": "ad_25",
+                  "element": "On-image supporting text",
+                  "proposed_change": "After approval, test replacing the generic supporting text with a finance-specific API governance example; keep the guide cover and all other elements unchanged.",
+                  "reference": "Platform\nengineering tips for\na growing API\nfootprint.",
+                  "source_id": "ad_25",
+                  "reason": "The image identifies the financial-services edition on the guide cover, but its supporting text is general; testing one text change can assess whether an example improves guide recognition."
+                }
+              ],
+              "comparisons": [
+                {
+                  "status": "proposed",
+                  "comparison_id": null,
+                  "arms": [
+                    "ad_25 current supporting text",
+                    "ad_25 finance example"
+                  ],
+                  "varied": [
+                    "On-image supporting text: generic versus finance-specific example"
+                  ],
+                  "held_fixed": [
+                    "Financial-services guide and offer",
+                    "Audience and placement",
+                    "Ad copy and CTA",
+                    "Guide cover and other visual elements",
+                    "Landing page"
+                  ],
+                  "decision_rule": "Randomly assign eligible people to arms. Prefer lower cost per unique confirmed intended guide download, provided failed guide delivery rate is at most 8%; separately measure correct guide recognition with the same neutral question in both arms. Count each person once across the campaign. Test awaits approval."
+                }
+              ],
+              "evidence_refs": [
+                {
+                  "source_id": "case_264",
+                  "detail": "$140 rollout budget, current shared $140 cap, 8% failed-delivery limit, intended-guide counting rule and test awaiting approval."
+                },
+                {
+                  "source_id": "outcome-report_5036",
+                  "detail": "Confirmed intended guide downloads for ad_24 in scope_1400."
+                },
+                {
+                  "source_id": "secondary-report_2411",
+                  "detail": "Failed guide delivery rate for ad_24 in scope_1400."
+                },
+                {
+                  "source_id": "outcome-report_5038",
+                  "detail": "Confirmed intended guide downloads for ad_25 in scope_1401."
+                },
+                {
+                  "source_id": "secondary-report_2412",
+                  "detail": "Failed guide delivery rate for ad_25 in scope_1401."
+                },
+                {
+                  "source_id": "ad-limit_526",
+                  "detail": "Current $80 ad_24 limit."
+                },
+                {
+                  "source_id": "ad-limit_527",
+                  "detail": "Current $60 ad_25 limit."
+                },
+                {
+                  "source_id": "ad-limit_528",
+                  "detail": "Upcoming limit is not effective for the current booking."
+                },
+                {
+                  "source_id": "ad_25",
+                  "detail": "Creative copy, CTA and image reading support the finance-example test."
+                }
+              ],
+              "rationale": "Allocate $80 to ad_24 in US scope_1400 and $60 to ad_25 in Canada scope_1401: both pass the delivery limit, and ad_24 has the lower confirmed cost per download. The current $80 ad_24 limit binds; the current $140 shared cap and budget are fully used. The later test awaits approval; new settled results or changed effective limits could change the plan.",
+              "calc_result_ids": [
+                "calc_01",
+                "calc_02"
+              ]
+            }
+          }
+        }
+      ]
+    },
+    {
+      "kind": "tool_result",
+      "turn": 2,
+      "id": "call_38efa7c7a99849ed90201e9e767f76e4",
+      "name": "check_plan",
+      "is_error": false,
+      "result": {
+        "status": "OK",
+        "warnings": []
+      }
+    },
+    {
+      "kind": "turn",
+      "turn": 3,
+      "model": "gpt-6.1-terra",
+      "stop_reason": "tool_use",
+      "text": null,
+      "tool_calls": [
+        {
+          "id": "call_7fcafb2ed8ec4273b496567145ecfc3a",
+          "name": "submit_plan",
+          "input": {
+            "plan": {
+              "allocations": [
+                {
+                  "ad_variant_id": "ad_24",
+                  "scope": {
+                    "scope_id": "scope_1400"
+                  },
+                  "allocation_usd": 80
+                },
+                {
+                  "ad_variant_id": "ad_25",
+                  "scope": {
+                    "scope_id": "scope_1401"
+                  },
+                  "allocation_usd": 60
+                }
+              ],
+              "decision_metrics": [
+                {
+                  "ad_variant_id": "ad_24",
+                  "primary": {
+                    "name": "cost_per_outcome",
+                    "status": "confirmed",
+                    "unit": "USD",
+                    "value": 5.6
+                  },
+                  "qualifying_outcomes": 60,
+                  "scope": {
+                    "scope_id": "scope_1400"
+                  },
+                  "secondary": {
+                    "limit": 8,
+                    "meets_limit": true,
+                    "name": "failed_guide_delivery_rate",
+                    "operator": "<=",
+                    "status": "confirmed",
+                    "unit": "percent",
+                    "value": 4.6
+                  },
+                  "spend_usd": 336.12
+                },
+                {
+                  "ad_variant_id": "ad_25",
+                  "primary": {
+                    "name": "cost_per_outcome",
+                    "status": "confirmed",
+                    "unit": "USD",
+                    "value": 8.0
+                  },
+                  "qualifying_outcomes": 42,
+                  "scope": {
+                    "scope_id": "scope_1401"
+                  },
+                  "secondary": {
+                    "limit": 8,
+                    "meets_limit": true,
+                    "name": "failed_guide_delivery_rate",
+                    "operator": "<=",
+                    "status": "confirmed",
+                    "unit": "percent",
+                    "value": 5.68
+                  },
+                  "spend_usd": 336.12
+                }
+              ],
+              "creative_recommendations": [
+                {
+                  "ad_variant_id": "ad_25",
+                  "element": "On-image supporting text",
+                  "proposed_change": "After approval, test replacing the generic supporting text with a finance-specific API governance example; keep the guide cover and all other elements unchanged.",
+                  "reference": "Platform\nengineering tips for\na growing API\nfootprint.",
+                  "source_id": "ad_25",
+                  "reason": "The image identifies the financial-services edition on the guide cover, but its supporting text is general; testing one text change can assess whether an example improves guide recognition."
+                }
+              ],
+              "comparisons": [
+                {
+                  "status": "proposed",
+                  "comparison_id": null,
+                  "arms": [
+                    "ad_25 current supporting text",
+                    "ad_25 finance example"
+                  ],
+                  "varied": [
+                    "On-image supporting text: generic versus finance-specific example"
+                  ],
+                  "held_fixed": [
+                    "Financial-services guide and offer",
+                    "Audience and placement",
+                    "Ad copy and CTA",
+                    "Guide cover and other visual elements",
+                    "Landing page"
+                  ],
+                  "decision_rule": "Randomly assign eligible people to arms. Prefer lower cost per unique confirmed intended guide download, provided failed guide delivery rate is at most 8%; separately measure correct guide recognition with the same neutral question in both arms. Count each person once across the campaign. Test awaits approval."
+                }
+              ],
+              "evidence_refs": [
+                {
+                  "source_id": "case_264",
+                  "detail": "$140 rollout budget, current shared $140 cap, 8% failed-delivery limit, intended-guide counting rule and test awaiting approval."
+                },
+                {
+                  "source_id": "outcome-report_5036",
+                  "detail": "Confirmed intended guide downloads for ad_24 in scope_1400."
+                },
+                {
+                  "source_id": "secondary-report_2411",
+                  "detail": "Failed guide delivery rate for ad_24 in scope_1400."
+                },
+                {
+                  "source_id": "outcome-report_5038",
+                  "detail": "Confirmed intended guide downloads for ad_25 in scope_1401."
+                },
+                {
+                  "source_id": "secondary-report_2412",
+                  "detail": "Failed guide delivery rate for ad_25 in scope_1401."
+                },
+                {
+                  "source_id": "ad-limit_526",
+                  "detail": "Current $80 ad_24 limit."
+                },
+                {
+                  "source_id": "ad-limit_527",
+                  "detail": "Current $60 ad_25 limit."
+                },
+                {
+                  "source_id": "ad-limit_528",
+                  "detail": "Upcoming limit is not effective for the current booking."
+                },
+                {
+                  "source_id": "ad_25",
+                  "detail": "Creative copy, CTA and image reading support the finance-example test."
+                }
+              ],
+              "rationale": "Allocate $80 to ad_24 in US scope_1400 and $60 to ad_25 in Canada scope_1401: both pass the delivery limit, and ad_24 has the lower confirmed cost per download. The current $80 ad_24 limit binds; the current $140 shared cap and budget are fully used. The later test awaits approval; new settled results or changed effective limits could change the plan.",
+              "calc_result_ids": [
+                "calc_01",
+                "calc_02"
+              ]
+            }
+          }
+        }
+      ]
+    },
+    {
+      "kind": "review",
+      "turn": 3,
+      "ok": true,
+      "errors": [],
+      "warnings": [],
+      "round": 0
+    },
+    {
+      "kind": "tool_result",
+      "turn": 3,
+      "id": "call_7fcafb2ed8ec4273b496567145ecfc3a",
+      "name": "submit_plan",
+      "is_error": false,
+      "result": {
+        "status": "accepted"
+      }
+    },
+    {
+      "kind": "evidence_completed",
+      "added": [
+        "delivery_2400",
+        "scope_1400",
+        "delivery_2401",
+        "scope_1401"
+      ]
+    },
+    {
+      "kind": "final",
+      "status": "accepted",
+      "turns": 3,
+      "validation": []
+    }
+  ],
+  "final_row": {
+    "case_id": "case_264",
+    "allocations_json": "[{\"ad_variant_id\":\"ad_24\",\"scope\":{\"scope_id\":\"scope_1400\"},\"allocation_usd\":80},{\"ad_variant_id\":\"ad_25\",\"scope\":{\"scope_id\":\"scope_1401\"},\"allocation_usd\":60}]",
+    "unallocated_budget_usd": "0",
+    "decision_metrics_json": "[{\"ad_variant_id\":\"ad_24\",\"scope\":{\"scope_id\":\"scope_1400\"},\"primary\":{\"name\":\"cost_per_outcome\",\"value\":5.6,\"unit\":\"USD\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"failed_guide_delivery_rate\",\"value\":4.6,\"unit\":\"percent\",\"status\":\"confirmed\",\"operator\":\"<=\",\"limit\":8,\"meets_limit\":true},\"spend_usd\":336.12,\"qualifying_outcomes\":60.0},{\"ad_variant_id\":\"ad_25\",\"scope\":{\"scope_id\":\"scope_1401\"},\"primary\":{\"name\":\"cost_per_outcome\",\"value\":8.0,\"unit\":\"USD\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"failed_guide_delivery_rate\",\"value\":5.68,\"unit\":\"percent\",\"status\":\"confirmed\",\"operator\":\"<=\",\"limit\":8,\"meets_limit\":true},\"spend_usd\":336.12,\"qualifying_outcomes\":42.0}]",
+    "creative_recommendations_json": "[{\"ad_variant_id\":\"ad_25\",\"element\":\"On-image supporting text\",\"proposed_change\":\"After approval, test replacing the generic supporting text with a finance-specific API governance example; keep the guide cover and all other elements unchanged.\",\"reference\":\"Platform\\nengineering tips for\\na growing API\\nfootprint.\",\"reason\":\"The image identifies the financial-services edition on the guide cover, but its supporting text is general; testing one text change can assess whether an example improves guide recognition.\",\"source_id\":\"ad_25\"}]",
+    "comparisons_json": "[{\"status\":\"proposed\",\"comparison_id\":null,\"arms\":[\"ad_25 current supporting text\",\"ad_25 finance example\"],\"varied\":[\"On-image supporting text: generic versus finance-specific example\"],\"held_fixed\":[\"Financial-services guide and offer\",\"Audience and placement\",\"Ad copy and CTA\",\"Guide cover and other visual elements\",\"Landing page\"],\"decision_rule\":\"Randomly assign eligible people to arms. Prefer lower cost per unique confirmed intended guide download, provided failed guide delivery rate is at most 8%; separately measure correct guide recognition with the same neutral question in both arms. Count each person once across the campaign. Test awaits approval.\"}]",
+    "evidence_refs_json": "[{\"source_id\":\"case_264\",\"detail\":\"$140 rollout budget, current shared $140 cap, 8% failed-delivery limit, intended-guide counting rule and test awaiting approval.\"},{\"source_id\":\"outcome-report_5036\",\"detail\":\"Confirmed intended guide downloads for ad_24 in scope_1400.\"},{\"source_id\":\"secondary-report_2411\",\"detail\":\"Failed guide delivery rate for ad_24 in scope_1400.\"},{\"source_id\":\"outcome-report_5038\",\"detail\":\"Confirmed intended guide downloads for ad_25 in scope_1401.\"},{\"source_id\":\"secondary-report_2412\",\"detail\":\"Failed guide delivery rate for ad_25 in scope_1401.\"},{\"source_id\":\"ad-limit_526\",\"detail\":\"Current $80 ad_24 limit.\"},{\"source_id\":\"ad-limit_527\",\"detail\":\"Current $60 ad_25 limit.\"},{\"source_id\":\"ad-limit_528\",\"detail\":\"Upcoming limit is not effective for the current booking.\"},{\"source_id\":\"ad_25\",\"detail\":\"Creative copy, CTA and image reading support the finance-example test.\"},{\"source_id\":\"delivery_2400\",\"detail\":\"delivery behind the spend and outcomes of ad_24 in scope_1400\"},{\"source_id\":\"scope_1400\",\"detail\":\"shared scope cap for scope_1400\"},{\"source_id\":\"delivery_2401\",\"detail\":\"delivery behind the spend and outcomes of ad_25 in scope_1401\"},{\"source_id\":\"scope_1401\",\"detail\":\"shared scope cap for scope_1401\"}]",
+    "rationale": "Allocate $80 to ad_24 in US scope_1400 and $60 to ad_25 in Canada scope_1401: both pass the delivery limit, and ad_24 has the lower confirmed cost per download. The current $80 ad_24 limit binds; the current $140 shared cap and budget are fully used. The later test awaits approval; new settled results or changed effective limits could change the plan."
+  }
+}

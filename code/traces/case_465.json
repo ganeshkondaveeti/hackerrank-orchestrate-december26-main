@@ -1,0 +1,924 @@
+{
+  "case_id": "case_465",
+  "run_id": "20261213T082651Z-d322f2",
+  "calls": [
+    {
+      "role": "understand",
+      "model": "gpt-6.1-terra",
+      "case_id": "case_465",
+      "input_tokens": 332,
+      "output_tokens": 272,
+      "cache_creation_input_tokens": 0,
+      "cache_read_input_tokens": 2027,
+      "batch": false,
+      "cache_hit": false,
+      "latency_ms": 4341,
+      "stop_reason": "end_turn",
+      "prompt_hash": "e9df9a9e76fb6370c95361e62ffc65d99f51e4779ae87a82fd3409fb21e30041",
+      "run_id": "20261213T082651Z-d322f2"
+    },
+    {
+      "role": "agent",
+      "model": "gpt-6.1-terra",
+      "case_id": "case_465",
+      "input_tokens": 1279,
+      "output_tokens": 194,
+      "cache_creation_input_tokens": 0,
+      "cache_read_input_tokens": 4642,
+      "batch": false,
+      "cache_hit": false,
+      "latency_ms": 3386,
+      "stop_reason": "tool_use",
+      "prompt_hash": "4ceee35229c6ae2714bda404731bb6e8b139d4063a356fdcf3f97dd53ea91904",
+      "run_id": "20261213T082651Z-d322f2"
+    },
+    {
+      "role": "agent",
+      "model": "gpt-6.1-terra",
+      "case_id": "case_465",
+      "input_tokens": 1769,
+      "output_tokens": 953,
+      "cache_creation_input_tokens": 0,
+      "cache_read_input_tokens": 5918,
+      "batch": false,
+      "cache_hit": false,
+      "latency_ms": 11829,
+      "stop_reason": "tool_use",
+      "prompt_hash": "d61573ac5aff78466914a779c6d2301aca64b5972d45a81494c458e7053a3797",
+      "run_id": "20261213T082651Z-d322f2"
+    },
+    {
+      "role": "agent",
+      "model": "gpt-6.1-terra",
+      "case_id": "case_465",
+      "input_tokens": 929,
+      "output_tokens": 907,
+      "cache_creation_input_tokens": 0,
+      "cache_read_input_tokens": 7684,
+      "batch": false,
+      "cache_hit": false,
+      "latency_ms": 11355,
+      "stop_reason": "tool_use",
+      "prompt_hash": "56a2cbc19200407614e37f6d48197a9d29ad80e01695200a055d70154512102b",
+      "run_id": "20261213T082651Z-d322f2"
+    }
+  ],
+  "notes": [],
+  "request": {
+    "case_id": "case_465",
+    "campaign_id": "campaign_08",
+    "question": "How should we split $155 across the two approved markets for first completed eligible trade-in estimates? Say whether the proposed creative comparison should affect today’s spend. The draft creative question is ‘would a more explicit model check avoid low-quality starts?’ The test is awaiting approval. Give the current rollout allocation and recommend a comparison if it addresses the question. Count the first completed trade-in estimate for a supported device and condition.",
+    "as_of": "2026-11-04",
+    "decision_deadline": "2026-11-08",
+    "budget_usd": 155.0,
+    "objective": "cost_per_outcome",
+    "success_event": "first_completed_eligible_trade_in_estimate",
+    "outcome_value_usd": null,
+    "incentive_cost_usd": null,
+    "secondary_metric": "invalid_estimate_rate",
+    "secondary_operator": "<=",
+    "secondary_limit_pct": 8.0,
+    "request_set": "scored",
+    "source_id": "case_465"
+  },
+  "facts": {
+    "asks": [
+      {
+        "kind": "allocation",
+        "description": "Give the current rollout allocation, splitting $155 across the two approved markets for first completed eligible trade-in estimates."
+      },
+      {
+        "kind": "opening_test",
+        "description": "Say whether the proposed creative comparison should affect today's spend and recommend a comparison if it addresses whether a more explicit model check would avoid low-quality starts; the test is awaiting approval."
+      }
+    ],
+    "value_terms": [],
+    "test_pricing": null,
+    "result_needed_by": null,
+    "directives": {
+      "single_lead": false,
+      "max_placements": null,
+      "named_markets": [
+        "California",
+        "New York"
+      ],
+      "fill_to_cap": false,
+      "reserve_usd": null,
+      "single_block": false,
+      "other": []
+    },
+    "block_quotes": [],
+    "projection_rule": null,
+    "counting_rule": "Count the first completed trade-in estimate for a supported device and condition.",
+    "named_ads": [
+      "ad_37",
+      "ad_154",
+      "ad_38"
+    ],
+    "named_scopes": [
+      "scope_1431",
+      "scope_1432"
+    ],
+    "stated_secondary_window_days": null
+  },
+  "overview": "# Campaign block\ncampaign_id: campaign_08\nbrand: Apple\nheadline: Get more shoppers to price a phone trade-in\nabout: Encourage owners of eligible iPhones and Android phones in California and New York to complete a trade-in estimate when considering an iPhone 18 Pro upgrade.\nprimary metric: Cost per completed eligible trade-in estimate.\nqualifying outcome: Count the first completed estimate in the campaign’s trade-in flow for a supported device and condition.\ntotal budget usd: 780 | testing allowance usd: 390\ndecision deadline: Within four days of the reporting cutoff and before the modeled trade-in values change.\n\n## Campaign ads (ad_id | media | cta | copy)\n- ad_37 | image | Check trade-in value | Save on a new iPhone 18 Pro by trading in your Android phone.\n- ad_38 | image | Shop Now | Thinking about an upgrade? Check the trade-in estimate for your current iPhone based on its model and condition.\n- ad_39 | image | Shop Now | Save on a new iPhone 18 Pro by trading in your Android phone.\n- ad_40 | image | Shop Now | Save on a new iPhone 18 Pro by trading in your current iPhone.\n- ad_154 | image | Check trade-in value | Check whether your Android model qualifies before starting an estimate.\nSave on a new iPhone 18 Pro by trading in your Android phone.\n- ad_155 | image | Learn More | Check whether your Android model qualifies before starting an estimate.\nSave on a new iPhone 18 Pro by trading in your Android phone.\n- ad_214 | image | Check trade-in value | Check your current phone model and condition for an eligible trade-in estimate.\n- ad_215 | image | Check trade-in value | Check your current phone model and condition for an eligible trade-in estimate.\n\n## Peer ads, benchmarks only, never funded (ad_id | brand | media | cta | copy)\n- none\n\n# Case block\ncase_id: case_465 | as_of: 2026-11-04 | decision_deadline: 2026-11-08\nbudget_usd: 155 | objective: cost_per_outcome | success_event: first_completed_eligible_trade_in_estimate\noutcome_value_usd: - | incentive_cost_usd: -\nsecondary: invalid_estimate_rate <= 8 percent\nquestion: How should we split $155 across the two approved markets for first completed eligible trade-in estimates? Say whether the proposed creative comparison should affect today’s spend. The draft creative question is ‘would a more explicit model check avoid low-quality starts?’ The test is awaiting approval. Give the current rollout allocation and recommend a comparison if it addresses the question. Count the first completed trade-in estimate for a supported device and condition.\n\n## Request facts (checked against the case)\n{\"asks\":[{\"kind\":\"allocation\",\"description\":\"Give the current rollout allocation, splitting $155 across the two approved markets for first completed eligible trade-in estimates.\"},{\"kind\":\"opening_test\",\"description\":\"Say whether the proposed creative comparison should affect today's spend and recommend a comparison if it addresses whether a more explicit model check would avoid low-quality starts; the test is awaiting approval.\"}],\"directives\":{\"named_markets\":[\"California\",\"New York\"]},\"counting_rule\":\"Count the first completed trade-in estimate for a supported device and condition.\",\"named_ads\":[\"ad_37\",\"ad_154\",\"ad_38\"],\"named_scopes\":[\"scope_1431\",\"scope_1432\"]}\n\n## Client scopes (scope_id | eligible | scope cap usd | country | region | audience | platform | channel | device | os | language | age band)\n- scope_1431 | yes | 155 | US | California | Phone owners checking an upgrade trade-in estimate | Facebook | facebook_feed | mobile | iOS | en-US | 18-24\n- scope_1432 | yes | - | US | New York | Phone owners checking an upgrade trade-in estimate | Facebook | facebook_feed | mobile | Android | en-US | 18-24\n\n## Deliveries (delivery_id | ad | scope | date | spend usd | impressions | clicks | first_completed_eligible_trade_in_estimate: status count report | invalid_estimate_rate: status numerator/denominator report)\n- delivery_2438 | ad_37 | scope_1431 | 2026-10-24 | 1336.8 | 73647 | 2541 | confirmed 190 outcome-report_5112 | confirmed 40/640 secondary-report_2449\n- delivery_2439 | ad_38 | scope_1432 | 2026-10-24 | 1336.8 | 122779 | 4646 | confirmed 120 outcome-report_5114 | confirmed 72/1288 secondary-report_2450\n- delivery_2440 | ad_154 | scope_1431 | 2026-10-24 | 1336.8 | 88208 | 3137 | confirmed 270 outcome-report_5116 | confirmed 117/873 secondary-report_2451\n\n## Ad limits (limit_id | ad | scope | state | max spend usd | remaining capacity | effective | reason)\n- ad-limit_585 | ad_37 | scope_1431 | superseded | 72 | - | 2026-10-28 | Earlier provisional allocation limit.\n- ad-limit_586 | ad_37 | scope_1431 | current | 57 | - | 2026-11-03 | Current signed spend clearance for this placement.\n- ad-limit_588 | ad_37 | scope_1431 | upcoming | 155 | - | 2026-11-09 | Next allocation window after the current booking closes.\n- ad-limit_587 | ad_38 | scope_1432 | current | 88 | - | 2026-11-03 | Current signed spend clearance for this placement.\n\n## A/B tests touching this case (comparison_id: arm_id -> delivery_id; changed; held fixed)\n- none\n\n## Video segment reports available (delivery_id: rows)\n- none",
+  "events": [
+    {
+      "kind": "turn",
+      "turn": 1,
+      "model": "gpt-6.1-terra",
+      "stop_reason": "tool_use",
+      "text": null,
+      "tool_calls": [
+        {
+          "id": "call_c86c0f3dbe8a498fa95ea434916c55e1",
+          "name": "compute_all_pairs",
+          "input": {}
+        },
+        {
+          "id": "call_7bbca6d5172240edb1c89db759ccc0b1",
+          "name": "get_ad_limits",
+          "input": {}
+        },
+        {
+          "id": "call_1c87c255b1c64f89a1e861e17ba8322a",
+          "name": "get_creative",
+          "input": {
+            "ad_id": "ad_37"
+          }
+        },
+        {
+          "id": "call_856b7928805345828eb679c8eb5ea398",
+          "name": "get_creative",
+          "input": {
+            "ad_id": "ad_154"
+          }
+        },
+        {
+          "id": "call_f08f46d1faf046488ff5d9329d3dc2f9",
+          "name": "inspect_media",
+          "input": {
+            "ad_id": "ad_37",
+            "focus": "Identify image content and any on-image text for an explicit model-check creative comparison."
+          }
+        },
+        {
+          "id": "call_594c3264d17c437ba13ed898fa3ebe58",
+          "name": "inspect_media",
+          "input": {
+            "ad_id": "ad_154",
+            "focus": "Identify image content and any on-image text for an explicit model-check creative comparison."
+          }
+        }
+      ]
+    },
+    {
+      "kind": "tool_result",
+      "turn": 1,
+      "id": "call_c86c0f3dbe8a498fa95ea434916c55e1",
+      "name": "compute_all_pairs",
+      "is_error": false,
+      "result": {
+        "budget_usd": 155.0,
+        "how_to_read": "pair_cap_usd is the most new money this plan may give the pair. Past spend in decision_entry is history: do not subtract it from pair_cap_usd. To fill a pair to its cap, allocate pair_cap_usd (or less if scope_cap_usd, shared by every ad in the scope, or the budget runs out first).",
+        "objective": "cost_per_outcome",
+        "pairs": [
+          {
+            "ad_id": "ad_154",
+            "binding": "scope_cap",
+            "blockers": [
+              "secondary misses the limit"
+            ],
+            "decision_entry": {
+              "ad_variant_id": "ad_154",
+              "primary": {
+                "name": "cost_per_outcome",
+                "status": "confirmed",
+                "unit": "USD",
+                "value": 4.95
+              },
+              "qualifying_outcomes": 270,
+              "scope": {
+                "scope_id": "scope_1431"
+              },
+              "secondary": {
+                "limit": 8,
+                "meets_limit": false,
+                "name": "invalid_estimate_rate",
+                "operator": "<=",
+                "status": "confirmed",
+                "unit": "percent",
+                "value": 13.4
+              },
+              "spend_usd": 1336.8
+            },
+            "fundable": false,
+            "notes": [],
+            "pair_cap_usd": 155.0,
+            "rank_value": {
+              "exact": 4.9511111111111115,
+              "order": "lower is better",
+              "status": "confirmed",
+              "value": 4.95
+            },
+            "result_id": "calc_01",
+            "scope_cap_usd": 155.0,
+            "scope_id": "scope_1431",
+            "upcoming_limits": []
+          },
+          {
+            "ad_id": "ad_37",
+            "binding": "ad_limit",
+            "blockers": [],
+            "decision_entry": {
+              "ad_variant_id": "ad_37",
+              "primary": {
+                "name": "cost_per_outcome",
+                "status": "confirmed",
+                "unit": "USD",
+                "value": 7.04
+              },
+              "qualifying_outcomes": 190,
+              "scope": {
+                "scope_id": "scope_1431"
+              },
+              "secondary": {
+                "limit": 8,
+                "meets_limit": true,
+                "name": "invalid_estimate_rate",
+                "operator": "<=",
+                "status": "confirmed",
+                "unit": "percent",
+                "value": 6.25
+              },
+              "spend_usd": 1336.8
+            },
+            "fundable": true,
+            "notes": [],
+            "pair_cap_usd": 57.0,
+            "rank_value": {
+              "exact": 7.03578947368421,
+              "order": "lower is better",
+              "status": "confirmed",
+              "value": 7.04
+            },
+            "result_id": "calc_02",
+            "scope_cap_usd": 155.0,
+            "scope_id": "scope_1431",
+            "upcoming_limits": [
+              {
+                "effective_on": "2026-11-09",
+                "limit_id": "ad-limit_588",
+                "max_spend_usd": 155.0,
+                "reason": "Next allocation window after the current booking closes.",
+                "remaining_capacity": null
+              }
+            ]
+          },
+          {
+            "ad_id": "ad_38",
+            "binding": "ad_limit",
+            "blockers": [],
+            "decision_entry": {
+              "ad_variant_id": "ad_38",
+              "primary": {
+                "name": "cost_per_outcome",
+                "status": "confirmed",
+                "unit": "USD",
+                "value": 11.14
+              },
+              "qualifying_outcomes": 120,
+              "scope": {
+                "scope_id": "scope_1432"
+              },
+              "secondary": {
+                "limit": 8,
+                "meets_limit": true,
+                "name": "invalid_estimate_rate",
+                "operator": "<=",
+                "status": "confirmed",
+                "unit": "percent",
+                "value": 5.59
+              },
+              "spend_usd": 1336.8
+            },
+            "fundable": true,
+            "notes": [],
+            "pair_cap_usd": 88.0,
+            "rank_value": {
+              "exact": 11.14,
+              "order": "lower is better",
+              "status": "confirmed",
+              "value": 11.14
+            },
+            "result_id": "calc_03",
+            "scope_cap_usd": null,
+            "scope_id": "scope_1432",
+            "upcoming_limits": []
+          }
+        ]
+      }
+    },
+    {
+      "kind": "tool_result",
+      "turn": 1,
+      "id": "call_7bbca6d5172240edb1c89db759ccc0b1",
+      "name": "get_ad_limits",
+      "is_error": false,
+      "result": {
+        "as_of": "2026-11-04",
+        "limits": [
+          {
+            "ad_id": "ad_37",
+            "effective_on": "2026-10-28",
+            "hard_stop": false,
+            "limit_id": "ad-limit_585",
+            "max_spend_usd": 72.0,
+            "reason": "Earlier provisional allocation limit.",
+            "remaining_capacity": null,
+            "reported_on": "2026-10-28",
+            "scope_id": "scope_1431",
+            "source_id": "ad-limit_585",
+            "state": "superseded"
+          },
+          {
+            "ad_id": "ad_37",
+            "effective_on": "2026-11-03",
+            "hard_stop": false,
+            "limit_id": "ad-limit_586",
+            "max_spend_usd": 57.0,
+            "reason": "Current signed spend clearance for this placement.",
+            "remaining_capacity": null,
+            "reported_on": "2026-11-03",
+            "scope_id": "scope_1431",
+            "source_id": "ad-limit_586",
+            "state": "current"
+          },
+          {
+            "ad_id": "ad_37",
+            "effective_on": "2026-11-09",
+            "hard_stop": false,
+            "limit_id": "ad-limit_588",
+            "max_spend_usd": 155.0,
+            "reason": "Next allocation window after the current booking closes.",
+            "remaining_capacity": null,
+            "reported_on": "2026-11-04",
+            "scope_id": "scope_1431",
+            "source_id": "ad-limit_588",
+            "state": "upcoming"
+          },
+          {
+            "ad_id": "ad_38",
+            "effective_on": "2026-11-03",
+            "hard_stop": false,
+            "limit_id": "ad-limit_587",
+            "max_spend_usd": 88.0,
+            "reason": "Current signed spend clearance for this placement.",
+            "remaining_capacity": null,
+            "reported_on": "2026-11-03",
+            "scope_id": "scope_1432",
+            "source_id": "ad-limit_587",
+            "state": "current"
+          }
+        ]
+      }
+    },
+    {
+      "kind": "tool_result",
+      "turn": 1,
+      "id": "call_1c87c255b1c64f89a1e861e17ba8322a",
+      "name": "get_creative",
+      "is_error": false,
+      "result": {
+        "ad_copy": "Save on a new iPhone 18 Pro by trading in your Android phone.",
+        "ad_id": "ad_37",
+        "ad_source": "campaign",
+        "brand": "Apple",
+        "campaign_id": "campaign_08",
+        "cta": "Check trade-in value",
+        "file": "android-trade-in-1059952120380116.jpg",
+        "media_type": "image",
+        "notes": []
+      }
+    },
+    {
+      "kind": "tool_result",
+      "turn": 1,
+      "id": "call_856b7928805345828eb679c8eb5ea398",
+      "name": "get_creative",
+      "is_error": false,
+      "result": {
+        "ad_copy": "Check whether your Android model qualifies before starting an estimate.\nSave on a new iPhone 18 Pro by trading in your Android phone.",
+        "ad_id": "ad_154",
+        "ad_source": "campaign",
+        "brand": "Apple",
+        "campaign_id": "campaign_08",
+        "cta": "Check trade-in value",
+        "file": "android-trade-in-1059952120380116.jpg",
+        "media_type": "image",
+        "notes": []
+      }
+    },
+    {
+      "kind": "tool_result",
+      "turn": 1,
+      "id": "call_f08f46d1faf046488ff5d9329d3dc2f9",
+      "name": "inspect_media",
+      "is_error": false,
+      "result": {
+        "ad_copy": "Save on a new iPhone 18 Pro by trading in your Android phone.",
+        "ad_id": "ad_37",
+        "cta": "Check trade-in value",
+        "focus": "Identify image content and any on-image text for an explicit model-check creative comparison.",
+        "media_type": "image",
+        "notes": [],
+        "reading": {
+          "elements": [
+            "Black smartphone shown from front and back",
+            "Triple rear camera array",
+            "Apple logo on the back",
+            "White background"
+          ],
+          "notable_details": [
+            "No price, offer, or call-to-action graphic is visible."
+          ],
+          "on_image_text": [],
+          "people": null,
+          "product_visible": true,
+          "store_or_market_named": null,
+          "summary": "A black Apple smartphone is shown from the front and back against a white background. There is no visible call to action.",
+          "text_language": null
+        }
+      }
+    },
+    {
+      "kind": "tool_result",
+      "turn": 1,
+      "id": "call_594c3264d17c437ba13ed898fa3ebe58",
+      "name": "inspect_media",
+      "is_error": false,
+      "result": {
+        "ad_copy": "Check whether your Android model qualifies before starting an estimate.\nSave on a new iPhone 18 Pro by trading in your Android phone.",
+        "ad_id": "ad_154",
+        "cta": "Check trade-in value",
+        "focus": "Identify image content and any on-image text for an explicit model-check creative comparison.",
+        "media_type": "image",
+        "notes": [],
+        "reading": {
+          "elements": [
+            "Black smartphone shown from front and back",
+            "Triple rear camera array",
+            "Apple logo on the back",
+            "White background"
+          ],
+          "notable_details": [
+            "No price, offer, or call-to-action graphic is visible."
+          ],
+          "on_image_text": [],
+          "people": null,
+          "product_visible": true,
+          "store_or_market_named": null,
+          "summary": "A black Apple smartphone is shown from the front and back against a white background. There is no visible call to action.",
+          "text_language": null
+        }
+      }
+    },
+    {
+      "kind": "turn",
+      "turn": 2,
+      "model": "gpt-6.1-terra",
+      "stop_reason": "tool_use",
+      "text": null,
+      "tool_calls": [
+        {
+          "id": "call_e0c618270a9143f1af6a5787970428d3",
+          "name": "check_plan",
+          "input": {
+            "plan": {
+              "allocations": [
+                {
+                  "ad_variant_id": "ad_37",
+                  "scope": {
+                    "scope_id": "scope_1431"
+                  },
+                  "allocation_usd": 57
+                },
+                {
+                  "ad_variant_id": "ad_38",
+                  "scope": {
+                    "scope_id": "scope_1432"
+                  },
+                  "allocation_usd": 88
+                }
+              ],
+              "decision_metrics": [
+                {
+                  "ad_variant_id": "ad_154",
+                  "primary": {
+                    "name": "cost_per_outcome",
+                    "status": "confirmed",
+                    "unit": "USD",
+                    "value": 4.95
+                  },
+                  "qualifying_outcomes": 270,
+                  "scope": {
+                    "scope_id": "scope_1431"
+                  },
+                  "secondary": {
+                    "limit": 8,
+                    "meets_limit": false,
+                    "name": "invalid_estimate_rate",
+                    "operator": "<=",
+                    "status": "confirmed",
+                    "unit": "percent",
+                    "value": 13.4
+                  },
+                  "spend_usd": 1336.8
+                },
+                {
+                  "ad_variant_id": "ad_37",
+                  "primary": {
+                    "name": "cost_per_outcome",
+                    "status": "confirmed",
+                    "unit": "USD",
+                    "value": 7.04
+                  },
+                  "qualifying_outcomes": 190,
+                  "scope": {
+                    "scope_id": "scope_1431"
+                  },
+                  "secondary": {
+                    "limit": 8,
+                    "meets_limit": true,
+                    "name": "invalid_estimate_rate",
+                    "operator": "<=",
+                    "status": "confirmed",
+                    "unit": "percent",
+                    "value": 6.25
+                  },
+                  "spend_usd": 1336.8
+                },
+                {
+                  "ad_variant_id": "ad_38",
+                  "primary": {
+                    "name": "cost_per_outcome",
+                    "status": "confirmed",
+                    "unit": "USD",
+                    "value": 11.14
+                  },
+                  "qualifying_outcomes": 120,
+                  "scope": {
+                    "scope_id": "scope_1432"
+                  },
+                  "secondary": {
+                    "limit": 8,
+                    "meets_limit": true,
+                    "name": "invalid_estimate_rate",
+                    "operator": "<=",
+                    "status": "confirmed",
+                    "unit": "percent",
+                    "value": 5.59
+                  },
+                  "spend_usd": 1336.8
+                }
+              ],
+              "creative_recommendations": [
+                {
+                  "ad_variant_id": "ad_154",
+                  "element": "Opening copy",
+                  "proposed_change": "Test the added model-check opening against ad_37's existing copy; do not treat it as proven to reduce invalid estimates.",
+                  "reference": "Check whether your Android model qualifies before starting an estimate.",
+                  "reason": "The existing explicit-check ad has a higher observed invalid-estimate rate, but these deliveries do not establish causality.",
+                  "source_id": "ad_154"
+                }
+              ],
+              "comparisons": [
+                {
+                  "status": "proposed",
+                  "comparison_id": null,
+                  "arms": [
+                    "ad_37: existing opening",
+                    "ad_154: explicit model check"
+                  ],
+                  "varied": [
+                    "Model-check opening line"
+                  ],
+                  "held_fixed": [
+                    "Audience",
+                    "Placement",
+                    "Image",
+                    "Remaining copy",
+                    "CTA",
+                    "Offer"
+                  ],
+                  "decision_rule": "Randomize eligible audiences; prefer the lower cost per first completed eligible trade-in estimate only if invalid_estimate_rate is confirmed at or below 8 percent."
+                }
+              ],
+              "evidence_refs": [
+                {
+                  "source_id": "case_465",
+                  "detail": "Budget, approved markets, outcome definition and 8 percent invalid-estimate limit; test awaiting approval."
+                },
+                {
+                  "source_id": "outcome-report_5112",
+                  "detail": "ad_37 California confirmed estimates."
+                },
+                {
+                  "source_id": "secondary-report_2449",
+                  "detail": "ad_37 California invalid estimates."
+                },
+                {
+                  "source_id": "outcome-report_5114",
+                  "detail": "ad_38 New York confirmed estimates."
+                },
+                {
+                  "source_id": "secondary-report_2450",
+                  "detail": "ad_38 New York invalid estimates."
+                },
+                {
+                  "source_id": "outcome-report_5116",
+                  "detail": "ad_154 California confirmed estimates."
+                },
+                {
+                  "source_id": "secondary-report_2451",
+                  "detail": "ad_154 California invalid estimates."
+                },
+                {
+                  "source_id": "ad-limit_586",
+                  "detail": "Current ad_37 California clearance."
+                },
+                {
+                  "source_id": "ad-limit_587",
+                  "detail": "Current ad_38 New York clearance."
+                },
+                {
+                  "source_id": "ad-limit_588",
+                  "detail": "Later clearance applies after current booking."
+                },
+                {
+                  "source_id": "ad_37",
+                  "detail": "Control copy, CTA and image."
+                },
+                {
+                  "source_id": "ad_154",
+                  "detail": "Model-check opening, CTA and image."
+                }
+              ],
+              "rationale": "Allocate $57 to ad_37 in California and $88 to ad_38 in New York, the best eligible pairs up to their current ad caps. Leave $10 unallocated because the $57 and $88 ad limits bind; the proposed test awaits approval and does not affect today's spend. ad_154 fails the 8% invalid-rate limit despite cheaper estimates; a confirmed passing result or revised current limits could change the plan.",
+              "calc_result_ids": [
+                "calc_01",
+                "calc_02",
+                "calc_03"
+              ]
+            }
+          }
+        }
+      ]
+    },
+    {
+      "kind": "tool_result",
+      "turn": 2,
+      "id": "call_e0c618270a9143f1af6a5787970428d3",
+      "name": "check_plan",
+      "is_error": false,
+      "result": {
+        "status": "OK",
+        "warnings": []
+      }
+    },
+    {
+      "kind": "turn",
+      "turn": 3,
+      "model": "gpt-6.1-terra",
+      "stop_reason": "tool_use",
+      "text": null,
+      "tool_calls": [
+        {
+          "id": "call_09091b0ab98e40d8820c3e81219a22c5",
+          "name": "submit_plan",
+          "input": {
+            "plan": {
+              "allocations": [
+                {
+                  "ad_variant_id": "ad_37",
+                  "scope": {
+                    "scope_id": "scope_1431"
+                  },
+                  "allocation_usd": 57
+                },
+                {
+                  "ad_variant_id": "ad_38",
+                  "scope": {
+                    "scope_id": "scope_1432"
+                  },
+                  "allocation_usd": 88
+                }
+              ],
+              "decision_metrics": [
+                {
+                  "ad_variant_id": "ad_154",
+                  "primary": {
+                    "name": "cost_per_outcome",
+                    "status": "confirmed",
+                    "unit": "USD",
+                    "value": 4.95
+                  },
+                  "qualifying_outcomes": 270,
+                  "scope": {
+                    "scope_id": "scope_1431"
+                  },
+                  "secondary": {
+                    "limit": 8,
+                    "meets_limit": false,
+                    "name": "invalid_estimate_rate",
+                    "operator": "<=",
+                    "status": "confirmed",
+                    "unit": "percent",
+                    "value": 13.4
+                  },
+                  "spend_usd": 1336.8
+                },
+                {
+                  "ad_variant_id": "ad_37",
+                  "primary": {
+                    "name": "cost_per_outcome",
+                    "status": "confirmed",
+                    "unit": "USD",
+                    "value": 7.04
+                  },
+                  "qualifying_outcomes": 190,
+                  "scope": {
+                    "scope_id": "scope_1431"
+                  },
+                  "secondary": {
+                    "limit": 8,
+                    "meets_limit": true,
+                    "name": "invalid_estimate_rate",
+                    "operator": "<=",
+                    "status": "confirmed",
+                    "unit": "percent",
+                    "value": 6.25
+                  },
+                  "spend_usd": 1336.8
+                },
+                {
+                  "ad_variant_id": "ad_38",
+                  "primary": {
+                    "name": "cost_per_outcome",
+                    "status": "confirmed",
+                    "unit": "USD",
+                    "value": 11.14
+                  },
+                  "qualifying_outcomes": 120,
+                  "scope": {
+                    "scope_id": "scope_1432"
+                  },
+                  "secondary": {
+                    "limit": 8,
+                    "meets_limit": true,
+                    "name": "invalid_estimate_rate",
+                    "operator": "<=",
+                    "status": "confirmed",
+                    "unit": "percent",
+                    "value": 5.59
+                  },
+                  "spend_usd": 1336.8
+                }
+              ],
+              "creative_recommendations": [
+                {
+                  "ad_variant_id": "ad_154",
+                  "element": "Opening copy",
+                  "proposed_change": "Test the added model-check opening against ad_37's existing copy; do not treat it as proven to reduce invalid estimates.",
+                  "reference": "Check whether your Android model qualifies before starting an estimate.",
+                  "reason": "The existing explicit-check ad has a higher observed invalid-estimate rate, but these deliveries do not establish causality.",
+                  "source_id": "ad_154"
+                }
+              ],
+              "comparisons": [
+                {
+                  "status": "proposed",
+                  "comparison_id": null,
+                  "arms": [
+                    "ad_37: existing opening",
+                    "ad_154: explicit model check"
+                  ],
+                  "varied": [
+                    "Model-check opening line"
+                  ],
+                  "held_fixed": [
+                    "Audience",
+                    "Placement",
+                    "Image",
+                    "Remaining copy",
+                    "CTA",
+                    "Offer"
+                  ],
+                  "decision_rule": "Randomize eligible audiences; prefer the lower cost per first completed eligible trade-in estimate only if invalid_estimate_rate is confirmed at or below 8 percent."
+                }
+              ],
+              "evidence_refs": [
+                {
+                  "source_id": "case_465",
+                  "detail": "Budget, approved markets, outcome definition and 8 percent invalid-estimate limit; test awaiting approval."
+                },
+                {
+                  "source_id": "outcome-report_5112",
+                  "detail": "ad_37 California confirmed estimates."
+                },
+                {
+                  "source_id": "secondary-report_2449",
+                  "detail": "ad_37 California invalid estimates."
+                },
+                {
+                  "source_id": "outcome-report_5114",
+                  "detail": "ad_38 New York confirmed estimates."
+                },
+                {
+                  "source_id": "secondary-report_2450",
+                  "detail": "ad_38 New York invalid estimates."
+                },
+                {
+                  "source_id": "outcome-report_5116",
+                  "detail": "ad_154 California confirmed estimates."
+                },
+                {
+                  "source_id": "secondary-report_2451",
+                  "detail": "ad_154 California invalid estimates."
+                },
+                {
+                  "source_id": "ad-limit_586",
+                  "detail": "Current ad_37 California clearance."
+                },
+                {
+                  "source_id": "ad-limit_587",
+                  "detail": "Current ad_38 New York clearance."
+                },
+                {
+                  "source_id": "ad-limit_588",
+                  "detail": "Later clearance applies after current booking."
+                },
+                {
+                  "source_id": "ad_37",
+                  "detail": "Control copy, CTA and image."
+                },
+                {
+                  "source_id": "ad_154",
+                  "detail": "Model-check opening, CTA and image."
+                }
+              ],
+              "rationale": "Allocate $57 to ad_37 in California and $88 to ad_38 in New York, the best eligible pairs up to their current ad caps. Leave $10 unallocated because the $57 and $88 ad limits bind; the proposed test awaits approval and does not affect today's spend. ad_154 fails the 8% invalid-rate limit despite cheaper estimates; a confirmed passing result or revised current limits could change the plan.",
+              "calc_result_ids": [
+                "calc_01",
+                "calc_02",
+                "calc_03"
+              ]
+            }
+          }
+        }
+      ]
+    },
+    {
+      "kind": "review",
+      "turn": 3,
+      "ok": true,
+      "errors": [],
+      "warnings": [],
+      "round": 0
+    },
+    {
+      "kind": "tool_result",
+      "turn": 3,
+      "id": "call_09091b0ab98e40d8820c3e81219a22c5",
+      "name": "submit_plan",
+      "is_error": false,
+      "result": {
+        "status": "accepted"
+      }
+    },
+    {
+      "kind": "evidence_completed",
+      "added": [
+        "delivery_2438",
+        "scope_1431",
+        "delivery_2439"
+      ]
+    },
+    {
+      "kind": "final",
+      "status": "accepted",
+      "turns": 3,
+      "validation": []
+    }
+  ],
+  "final_row": {
+    "case_id": "case_465",
+    "allocations_json": "[{\"ad_variant_id\":\"ad_37\",\"scope\":{\"scope_id\":\"scope_1431\"},\"allocation_usd\":57},{\"ad_variant_id\":\"ad_38\",\"scope\":{\"scope_id\":\"scope_1432\"},\"allocation_usd\":88}]",
+    "unallocated_budget_usd": "10",
+    "decision_metrics_json": "[{\"ad_variant_id\":\"ad_154\",\"scope\":{\"scope_id\":\"scope_1431\"},\"primary\":{\"name\":\"cost_per_outcome\",\"value\":4.95,\"unit\":\"USD\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"invalid_estimate_rate\",\"value\":13.4,\"unit\":\"percent\",\"status\":\"confirmed\",\"operator\":\"<=\",\"limit\":8,\"meets_limit\":false},\"spend_usd\":1336.8,\"qualifying_outcomes\":270.0},{\"ad_variant_id\":\"ad_37\",\"scope\":{\"scope_id\":\"scope_1431\"},\"primary\":{\"name\":\"cost_per_outcome\",\"value\":7.04,\"unit\":\"USD\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"invalid_estimate_rate\",\"value\":6.25,\"unit\":\"percent\",\"status\":\"confirmed\",\"operator\":\"<=\",\"limit\":8,\"meets_limit\":true},\"spend_usd\":1336.8,\"qualifying_outcomes\":190.0},{\"ad_variant_id\":\"ad_38\",\"scope\":{\"scope_id\":\"scope_1432\"},\"primary\":{\"name\":\"cost_per_outcome\",\"value\":11.14,\"unit\":\"USD\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"invalid_estimate_rate\",\"value\":5.59,\"unit\":\"percent\",\"status\":\"confirmed\",\"operator\":\"<=\",\"limit\":8,\"meets_limit\":true},\"spend_usd\":1336.8,\"qualifying_outcomes\":120.0}]",
+    "creative_recommendations_json": "[{\"ad_variant_id\":\"ad_154\",\"element\":\"Opening copy\",\"proposed_change\":\"Test the added model-check opening against ad_37's existing copy; do not treat it as proven to reduce invalid estimates.\",\"reference\":\"Check whether your Android model qualifies before starting an estimate.\",\"reason\":\"The existing explicit-check ad has a higher observed invalid-estimate rate, but these deliveries do not establish causality.\",\"source_id\":\"ad_154\"}]",
+    "comparisons_json": "[{\"status\":\"proposed\",\"comparison_id\":null,\"arms\":[\"ad_37: existing opening\",\"ad_154: explicit model check\"],\"varied\":[\"Model-check opening line\"],\"held_fixed\":[\"Audience\",\"Placement\",\"Image\",\"Remaining copy\",\"CTA\",\"Offer\"],\"decision_rule\":\"Randomize eligible audiences; prefer the lower cost per first completed eligible trade-in estimate only if invalid_estimate_rate is confirmed at or below 8 percent.\"}]",
+    "evidence_refs_json": "[{\"source_id\":\"case_465\",\"detail\":\"Budget, approved markets, outcome definition and 8 percent invalid-estimate limit; test awaiting approval.\"},{\"source_id\":\"outcome-report_5112\",\"detail\":\"ad_37 California confirmed estimates.\"},{\"source_id\":\"secondary-report_2449\",\"detail\":\"ad_37 California invalid estimates.\"},{\"source_id\":\"outcome-report_5114\",\"detail\":\"ad_38 New York confirmed estimates.\"},{\"source_id\":\"secondary-report_2450\",\"detail\":\"ad_38 New York invalid estimates.\"},{\"source_id\":\"outcome-report_5116\",\"detail\":\"ad_154 California confirmed estimates.\"},{\"source_id\":\"secondary-report_2451\",\"detail\":\"ad_154 California invalid estimates.\"},{\"source_id\":\"ad-limit_586\",\"detail\":\"Current ad_37 California clearance.\"},{\"source_id\":\"ad-limit_587\",\"detail\":\"Current ad_38 New York clearance.\"},{\"source_id\":\"ad-limit_588\",\"detail\":\"Later clearance applies after current booking.\"},{\"source_id\":\"ad_37\",\"detail\":\"Control copy, CTA and image.\"},{\"source_id\":\"ad_154\",\"detail\":\"Model-check opening, CTA and image.\"},{\"source_id\":\"delivery_2438\",\"detail\":\"delivery behind the spend and outcomes of ad_37 in scope_1431\"},{\"source_id\":\"scope_1431\",\"detail\":\"shared scope cap for scope_1431\"},{\"source_id\":\"delivery_2439\",\"detail\":\"delivery behind the spend and outcomes of ad_38 in scope_1432\"}]",
+    "rationale": "Allocate $57 to ad_37 in California and $88 to ad_38 in New York, the best eligible pairs up to their current ad caps. Leave $10 unallocated because the $57 and $88 ad limits bind; the proposed test awaits approval and does not affect today's spend. ad_154 fails the 8% invalid-rate limit despite cheaper estimates; a confirmed passing result or revised current limits could change the plan."
+  }
+}

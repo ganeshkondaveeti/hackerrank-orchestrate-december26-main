@@ -1,0 +1,747 @@
+{
+  "case_id": "case_590",
+  "run_id": "20261213T082651Z-d322f2",
+  "calls": [
+    {
+      "role": "understand",
+      "model": "gpt-6.1-terra",
+      "case_id": "case_590",
+      "input_tokens": 271,
+      "output_tokens": 189,
+      "cache_creation_input_tokens": 0,
+      "cache_read_input_tokens": 2027,
+      "batch": false,
+      "cache_hit": false,
+      "latency_ms": 3681,
+      "stop_reason": "end_turn",
+      "prompt_hash": "24ab014df35fb347526aab54e9e99b858472c139df469231922c476dfe5737bb",
+      "run_id": "20261213T082651Z-d322f2"
+    },
+    {
+      "role": "agent",
+      "model": "gpt-6.1-terra",
+      "case_id": "case_590",
+      "input_tokens": 953,
+      "output_tokens": 211,
+      "cache_creation_input_tokens": 0,
+      "cache_read_input_tokens": 4642,
+      "batch": false,
+      "cache_hit": false,
+      "latency_ms": 3526,
+      "stop_reason": "tool_use",
+      "prompt_hash": "33eed2b7e841e5f2d280d38fd6619a177ccb733157430e9517c7cada85b5f26d",
+      "run_id": "20261213T082651Z-d322f2"
+    },
+    {
+      "role": "agent",
+      "model": "gpt-6.1-terra",
+      "case_id": "case_590",
+      "input_tokens": 1235,
+      "output_tokens": 121,
+      "cache_creation_input_tokens": 0,
+      "cache_read_input_tokens": 5592,
+      "batch": false,
+      "cache_hit": false,
+      "latency_ms": 2704,
+      "stop_reason": "tool_use",
+      "prompt_hash": "2edf65ac180efb26c0feeae9cd8ac64a1b4d2a8378f4f49cc05e1789e1a6bc20",
+      "run_id": "20261213T082651Z-d322f2"
+    },
+    {
+      "role": "agent",
+      "model": "gpt-6.1-terra",
+      "case_id": "case_590",
+      "input_tokens": 322,
+      "output_tokens": 559,
+      "cache_creation_input_tokens": 0,
+      "cache_read_input_tokens": 6824,
+      "batch": false,
+      "cache_hit": false,
+      "latency_ms": 7631,
+      "stop_reason": "tool_use",
+      "prompt_hash": "2cc6bb983fc1fcdc23736d1c86272fc6bc00d3ffc8885671d8f7912e1f0f1c2f",
+      "run_id": "20261213T082651Z-d322f2"
+    },
+    {
+      "role": "agent",
+      "model": "gpt-6.1-terra",
+      "case_id": "case_590",
+      "input_tokens": 502,
+      "output_tokens": 480,
+      "cache_creation_input_tokens": 0,
+      "cache_read_input_tokens": 7143,
+      "batch": false,
+      "cache_hit": false,
+      "latency_ms": 6565,
+      "stop_reason": "tool_use",
+      "prompt_hash": "d2d8616dcc3c4ec6294d42e3e999de1c83c5f9c59c2d2ffda0cb53034297394a",
+      "run_id": "20261213T082651Z-d322f2"
+    }
+  ],
+  "notes": [],
+  "request": {
+    "case_id": "case_590",
+    "campaign_id": "campaign_28",
+    "question": "Which creative earns the next $120 when the client is optimizing for verified first sandbox campaigns published and caps the first sandbox publish failure rate at 10%? Count each eligible organization once when its first campaign is verified as published in the sandbox.",
+    "as_of": "2026-08-29",
+    "decision_deadline": "2026-09-01",
+    "budget_usd": 120.0,
+    "objective": "cost_per_outcome",
+    "success_event": "verified_first_sandbox_campaign_published",
+    "outcome_value_usd": null,
+    "incentive_cost_usd": null,
+    "secondary_metric": "first_sandbox_publish_failure_rate",
+    "secondary_operator": "<=",
+    "secondary_limit_pct": 10.0,
+    "request_set": "scored",
+    "source_id": "case_590"
+  },
+  "facts": {
+    "asks": [
+      {
+        "kind": "allocation",
+        "description": "Choose the creative to receive the next $120, optimizing for verified first sandbox campaigns published with a first sandbox publish failure rate cap of 10%."
+      }
+    ],
+    "value_terms": [],
+    "test_pricing": null,
+    "result_needed_by": null,
+    "directives": {
+      "single_lead": true,
+      "max_placements": null,
+      "named_markets": [],
+      "fill_to_cap": false,
+      "reserve_usd": null,
+      "single_block": false,
+      "other": []
+    },
+    "block_quotes": [],
+    "projection_rule": null,
+    "counting_rule": "Count each eligible organization once when its first campaign is verified as published in the sandbox.",
+    "named_ads": [],
+    "named_scopes": [],
+    "stated_secondary_window_days": null
+  },
+  "overview": "# Campaign block\ncampaign_id: campaign_28\nbrand: LinkedIn\nheadline: Get B2B marketers to launch their first LinkedIn ad\nabout: Get B2B marketers at eligible organizations in Texas and New York to publish their first LinkedIn ad campaign in the exercise’s Campaign Manager sandbox.\nprimary metric: Cost per verified first campaign published.\nqualifying outcome: One first campaign per eligible organization reaches published status in the sandbox.\ntotal budget usd: 510 | testing allowance usd: 250\ndecision deadline: Within three days of the reporting cutoff and after publishing outcomes settle.\n\n## Campaign ads (ad_id | media | cta | copy)\n- ad_131 | image | Learn More | New to LinkedIn Campaign Manager? Use the sandbox exercise to take your first campaign from draft to published.\n- ad_132 | image | Try the campaign exercise | 3M+ views and no conversions? Smells a lot like bullspend. LinkedIn Ads\n- ad_133 | image | Learn More | Some things are designed to look good. Others are designed to work. Most marketing budgets confuse the two. Drive revenue with LinkedIn Ads.\n- ad_134 | image | Learn More | 3M+ views and no conversions? Smells a lot like bullspend. LinkedIn Ads\n- ad_184 | image | Learn More | Create a draft in the sandbox, then publish your first test campaign.\nNew to LinkedIn Campaign Manager? Use the sandbox exercise to take your first campaign from draft to published.\n\n## Peer ads, benchmarks only, never funded (ad_id | brand | media | cta | copy)\n- none\n\n# Case block\ncase_id: case_590 | as_of: 2026-08-29 | decision_deadline: 2026-09-01\nbudget_usd: 120 | objective: cost_per_outcome | success_event: verified_first_sandbox_campaign_published\noutcome_value_usd: - | incentive_cost_usd: -\nsecondary: first_sandbox_publish_failure_rate <= 10 percent\nquestion: Which creative earns the next $120 when the client is optimizing for verified first sandbox campaigns published and caps the first sandbox publish failure rate at 10%? Count each eligible organization once when its first campaign is verified as published in the sandbox.\n\n## Request facts (checked against the case)\n{\"asks\":[{\"kind\":\"allocation\",\"description\":\"Choose the creative to receive the next $120, optimizing for verified first sandbox campaigns published with a first sandbox publish failure rate cap of 10%.\"}],\"directives\":{\"single_lead\":true},\"counting_rule\":\"Count each eligible organization once when its first campaign is verified as published in the sandbox.\"}\n\n## Client scopes (scope_id | eligible | scope cap usd | country | region | audience | platform | channel | device | os | language | age band)\n- scope_640 | yes | 120 | US | Texas | New advertiser teams who opened the setup checklist | LinkedIn | linkedin_feed | desktop | Windows | en-US | 35-44\n- scope_641 | no | - | US | New York | New advertiser teams who opened the setup checklist | LinkedIn | linkedin_feed | desktop | Windows | en-US | 35-44\n\n## Deliveries (delivery_id | ad | scope | date | spend usd | impressions | clicks | verified_first_sandbox_campaign_published: status count report | first_sandbox_publish_failure_rate: status numerator/denominator report)\n- delivery_1290 | ad_131 | scope_640 | 2026-08-16 | 397.12 | 22575 | 457 | confirmed 80 outcome-report_2712 | confirmed 21/210 secondary-report_1359\n- delivery_1291 | ad_132 | scope_640 | 2026-08-16 | 397.12 | 26412 | 827 | confirmed 60 outcome-report_2714 | confirmed 32/400 secondary-report_1360\n- delivery_1292 | ad_131 | scope_641 | 2026-08-04 | 496.4 | 22261 | 617 | confirmed 104 outcome-report_2716 | confirmed 18/200 secondary-report_1361\n\n## Ad limits (limit_id | ad | scope | state | max spend usd | remaining capacity | effective | reason)\n- none\n\n## A/B tests touching this case (comparison_id: arm_id -> delivery_id; changed; held fixed)\n- none\n\n## Video segment reports available (delivery_id: rows)\n- none",
+  "events": [
+    {
+      "kind": "turn",
+      "turn": 1,
+      "model": "gpt-6.1-terra",
+      "stop_reason": "tool_use",
+      "text": null,
+      "tool_calls": [
+        {
+          "id": "call_47c243e7ec5748a780603d08fcf04e39",
+          "name": "compute_all_pairs",
+          "input": {}
+        },
+        {
+          "id": "call_9f96604a25e1445a84032841e146b148",
+          "name": "get_outcomes",
+          "input": {
+            "delivery_id": "delivery_1290"
+          }
+        },
+        {
+          "id": "call_15484793f8eb4be3a190ddfd6345c047",
+          "name": "get_outcomes",
+          "input": {
+            "delivery_id": "delivery_1291"
+          }
+        },
+        {
+          "id": "call_b255b0d3c72c49de911360e8a2f44dca",
+          "name": "get_creative",
+          "input": {
+            "ad_id": "ad_131"
+          }
+        },
+        {
+          "id": "call_5fa2f1603d384599988d72e8fb82e306",
+          "name": "inspect_media",
+          "input": {
+            "ad_id": "ad_131",
+            "focus": "What visual elements support a first campaign publishing exercise?"
+          }
+        }
+      ]
+    },
+    {
+      "kind": "tool_result",
+      "turn": 1,
+      "id": "call_47c243e7ec5748a780603d08fcf04e39",
+      "name": "compute_all_pairs",
+      "is_error": false,
+      "result": {
+        "budget_usd": 120.0,
+        "how_to_read": "pair_cap_usd is the most new money this plan may give the pair. Past spend in decision_entry is history: do not subtract it from pair_cap_usd. To fill a pair to its cap, allocate pair_cap_usd (or less if scope_cap_usd, shared by every ad in the scope, or the budget runs out first).",
+        "objective": "cost_per_outcome",
+        "pairs": [
+          {
+            "ad_id": "ad_131",
+            "binding": "scope_cap",
+            "blockers": [],
+            "decision_entry": {
+              "ad_variant_id": "ad_131",
+              "primary": {
+                "name": "cost_per_outcome",
+                "status": "confirmed",
+                "unit": "USD",
+                "value": 4.96
+              },
+              "qualifying_outcomes": 80,
+              "scope": {
+                "scope_id": "scope_640"
+              },
+              "secondary": {
+                "limit": 10,
+                "meets_limit": true,
+                "name": "first_sandbox_publish_failure_rate",
+                "operator": "<=",
+                "status": "confirmed",
+                "unit": "percent",
+                "value": 10.0
+              },
+              "spend_usd": 397.12
+            },
+            "fundable": true,
+            "notes": [],
+            "pair_cap_usd": 120.0,
+            "rank_value": {
+              "exact": 4.964,
+              "order": "lower is better",
+              "status": "confirmed",
+              "value": 4.96
+            },
+            "result_id": "calc_01",
+            "scope_cap_usd": 120.0,
+            "scope_id": "scope_640",
+            "upcoming_limits": []
+          },
+          {
+            "ad_id": "ad_132",
+            "binding": "scope_cap",
+            "blockers": [],
+            "decision_entry": {
+              "ad_variant_id": "ad_132",
+              "primary": {
+                "name": "cost_per_outcome",
+                "status": "confirmed",
+                "unit": "USD",
+                "value": 6.62
+              },
+              "qualifying_outcomes": 60,
+              "scope": {
+                "scope_id": "scope_640"
+              },
+              "secondary": {
+                "limit": 10,
+                "meets_limit": true,
+                "name": "first_sandbox_publish_failure_rate",
+                "operator": "<=",
+                "status": "confirmed",
+                "unit": "percent",
+                "value": 8.0
+              },
+              "spend_usd": 397.12
+            },
+            "fundable": true,
+            "notes": [],
+            "pair_cap_usd": 120.0,
+            "rank_value": {
+              "exact": 6.618666666666667,
+              "order": "lower is better",
+              "status": "confirmed",
+              "value": 6.62
+            },
+            "result_id": "calc_02",
+            "scope_cap_usd": 120.0,
+            "scope_id": "scope_640",
+            "upcoming_limits": []
+          }
+        ]
+      }
+    },
+    {
+      "kind": "tool_result",
+      "turn": 1,
+      "id": "call_9f96604a25e1445a84032841e146b148",
+      "name": "get_outcomes",
+      "is_error": false,
+      "result": {
+        "as_of": "2026-08-29",
+        "delivery_id": "delivery_1290",
+        "snapshots": [
+          {
+            "count": 216,
+            "delivery_id": "delivery_1290",
+            "event": "sandbox_campaign_draft_created",
+            "measurement_definition": null,
+            "report_id": "outcome-report_2711",
+            "reported_on": "2026-08-17",
+            "settles_on": null,
+            "source_id": "outcome-report_2711",
+            "stage": "funnel",
+            "status": "confirmed"
+          },
+          {
+            "count": 80,
+            "delivery_id": "delivery_1290",
+            "event": "verified_first_sandbox_campaign_published",
+            "measurement_definition": null,
+            "report_id": "outcome-report_2712",
+            "reported_on": "2026-08-20",
+            "settles_on": null,
+            "source_id": "outcome-report_2712",
+            "stage": "outcome",
+            "status": "confirmed"
+          }
+        ]
+      }
+    },
+    {
+      "kind": "tool_result",
+      "turn": 1,
+      "id": "call_15484793f8eb4be3a190ddfd6345c047",
+      "name": "get_outcomes",
+      "is_error": false,
+      "result": {
+        "as_of": "2026-08-29",
+        "delivery_id": "delivery_1291",
+        "snapshots": [
+          {
+            "count": 409,
+            "delivery_id": "delivery_1291",
+            "event": "sandbox_campaign_draft_created",
+            "measurement_definition": null,
+            "report_id": "outcome-report_2713",
+            "reported_on": "2026-08-17",
+            "settles_on": null,
+            "source_id": "outcome-report_2713",
+            "stage": "funnel",
+            "status": "confirmed"
+          },
+          {
+            "count": 60,
+            "delivery_id": "delivery_1291",
+            "event": "verified_first_sandbox_campaign_published",
+            "measurement_definition": null,
+            "report_id": "outcome-report_2714",
+            "reported_on": "2026-08-20",
+            "settles_on": null,
+            "source_id": "outcome-report_2714",
+            "stage": "outcome",
+            "status": "confirmed"
+          }
+        ]
+      }
+    },
+    {
+      "kind": "tool_result",
+      "turn": 1,
+      "id": "call_b255b0d3c72c49de911360e8a2f44dca",
+      "name": "get_creative",
+      "is_error": false,
+      "result": {
+        "ad_copy": "New to LinkedIn Campaign Manager? Use the sandbox exercise to take your first campaign from draft to published.",
+        "ad_id": "ad_131",
+        "ad_source": "campaign",
+        "brand": "LinkedIn",
+        "campaign_id": "campaign_28",
+        "cta": "Learn More",
+        "file": "designed-to-work-1117316390974202.jpg",
+        "media_type": "image",
+        "notes": []
+      }
+    },
+    {
+      "kind": "tool_result",
+      "turn": 1,
+      "id": "call_5fa2f1603d384599988d72e8fb82e306",
+      "name": "inspect_media",
+      "is_error": false,
+      "result": {
+        "ad_copy": "New to LinkedIn Campaign Manager? Use the sandbox exercise to take your first campaign from draft to published.",
+        "ad_id": "ad_131",
+        "cta": "Learn More",
+        "focus": "What visual elements support a first campaign publishing exercise?",
+        "media_type": "image",
+        "notes": [],
+        "reading": {
+          "elements": [
+            "Man reclining in an oversized green chair",
+            "Open laptop",
+            "Modern indoor setting",
+            "Large white headline",
+            "LinkedIn logo"
+          ],
+          "notable_details": [
+            "No price, button, or explicit call-to-action graphic is shown."
+          ],
+          "on_image_text": [
+            "Cut the\nbull$pend.",
+            "LinkedIn"
+          ],
+          "people": "One man reclining in a chair.",
+          "product_visible": false,
+          "store_or_market_named": null,
+          "summary": "A man reclines awkwardly in a large upholstered chair with an open laptop. The image features the LinkedIn logo and the message “Cut the bull$pend.”",
+          "text_language": "English"
+        }
+      }
+    },
+    {
+      "kind": "turn",
+      "turn": 2,
+      "model": "gpt-6.1-terra",
+      "stop_reason": "tool_use",
+      "text": null,
+      "tool_calls": [
+        {
+          "id": "call_22863adda1db46c9a469e9ba62e99537",
+          "name": "get_ad_limits",
+          "input": {
+            "scope_id": "scope_640"
+          }
+        },
+        {
+          "id": "call_38d5c7d9d79a489c912febbdf82f6183",
+          "name": "sensitivity",
+          "input": {
+            "ad_id": "ad_131",
+            "scope_id": "scope_640",
+            "change": "secondary_numerator",
+            "delta": 1
+          }
+        }
+      ]
+    },
+    {
+      "kind": "tool_result",
+      "turn": 2,
+      "id": "call_22863adda1db46c9a469e9ba62e99537",
+      "name": "get_ad_limits",
+      "is_error": false,
+      "result": {
+        "as_of": "2026-08-29",
+        "limits": []
+      }
+    },
+    {
+      "kind": "tool_result",
+      "turn": 2,
+      "id": "call_38d5c7d9d79a489c912febbdf82f6183",
+      "name": "sensitivity",
+      "is_error": false,
+      "result": {
+        "after": {
+          "cushion_pp": -0.48,
+          "denominator": 210,
+          "exact": 10.476190476190476,
+          "limit": 10,
+          "meets_limit": false,
+          "name": "first_sandbox_publish_failure_rate",
+          "note": "sensitivity",
+          "numerator": 22,
+          "operator": "<=",
+          "sources": [
+            "delivery_1290",
+            "secondary-report_1359"
+          ],
+          "status": "confirmed",
+          "tolerance_numerator": 21,
+          "unit": "percent",
+          "value": 10.48,
+          "window_days": [
+            3
+          ]
+        },
+        "before": {
+          "cushion_pp": 0.0,
+          "denominator": 210,
+          "exact": 10.0,
+          "limit": 10,
+          "meets_limit": true,
+          "name": "first_sandbox_publish_failure_rate",
+          "numerator": 21,
+          "operator": "<=",
+          "sources": [
+            "delivery_1290",
+            "secondary-report_1359"
+          ],
+          "status": "confirmed",
+          "tolerance_numerator": 21,
+          "unit": "percent",
+          "value": 10.0,
+          "window_days": [
+            3
+          ]
+        },
+        "change": "secondary_numerator",
+        "delta": 1,
+        "result_id": "calc_03"
+      }
+    },
+    {
+      "kind": "turn",
+      "turn": 3,
+      "model": "gpt-6.1-terra",
+      "stop_reason": "tool_use",
+      "text": null,
+      "tool_calls": [
+        {
+          "id": "call_55390aec018348b3a5998d8f238238fe",
+          "name": "check_plan",
+          "input": {
+            "plan": {
+              "allocations": [
+                {
+                  "ad_variant_id": "ad_131",
+                  "scope": {
+                    "scope_id": "scope_640"
+                  },
+                  "allocation_usd": 120
+                }
+              ],
+              "decision_metrics": [
+                {
+                  "ad_variant_id": "ad_131",
+                  "primary": {
+                    "name": "cost_per_outcome",
+                    "status": "confirmed",
+                    "unit": "USD",
+                    "value": 4.96
+                  },
+                  "qualifying_outcomes": 80,
+                  "scope": {
+                    "scope_id": "scope_640"
+                  },
+                  "secondary": {
+                    "limit": 10,
+                    "meets_limit": true,
+                    "name": "first_sandbox_publish_failure_rate",
+                    "operator": "<=",
+                    "status": "confirmed",
+                    "unit": "percent",
+                    "value": 10.0
+                  },
+                  "spend_usd": 397.12
+                },
+                {
+                  "ad_variant_id": "ad_132",
+                  "primary": {
+                    "name": "cost_per_outcome",
+                    "status": "confirmed",
+                    "unit": "USD",
+                    "value": 6.62
+                  },
+                  "qualifying_outcomes": 60,
+                  "scope": {
+                    "scope_id": "scope_640"
+                  },
+                  "secondary": {
+                    "limit": 10,
+                    "meets_limit": true,
+                    "name": "first_sandbox_publish_failure_rate",
+                    "operator": "<=",
+                    "status": "confirmed",
+                    "unit": "percent",
+                    "value": 8.0
+                  },
+                  "spend_usd": 397.12
+                }
+              ],
+              "creative_recommendations": [],
+              "comparisons": [],
+              "evidence_refs": [
+                {
+                  "source_id": "case_590",
+                  "detail": "Budget, eligible Texas placement, single lead, outcome counting rule and failure-rate limit."
+                },
+                {
+                  "source_id": "outcome-report_2712",
+                  "detail": "Confirmed verified first published campaigns for ad_131."
+                },
+                {
+                  "source_id": "secondary-report_1359",
+                  "detail": "First publish failures for ad_131."
+                },
+                {
+                  "source_id": "outcome-report_2714",
+                  "detail": "Confirmed verified first published campaigns for ad_132."
+                },
+                {
+                  "source_id": "secondary-report_1360",
+                  "detail": "First publish failures for ad_132."
+                }
+              ],
+              "rationale": "Fund ad_131 with $120 in eligible Texas scope_640: its $4.96 per verified first publish beats ad_132's $6.62, and its 10% failure rate meets the cap. Nothing remains unallocated. Ad_131 has no failure-rate cushion: one additional failure with the same denominator would raise it to 10.48%, making ad_132 the eligible alternative if its results remain unchanged.",
+              "calc_result_ids": [
+                "calc_01",
+                "calc_02",
+                "calc_03"
+              ]
+            }
+          }
+        }
+      ]
+    },
+    {
+      "kind": "tool_result",
+      "turn": 3,
+      "id": "call_55390aec018348b3a5998d8f238238fe",
+      "name": "check_plan",
+      "is_error": false,
+      "result": {
+        "status": "OK",
+        "warnings": []
+      }
+    },
+    {
+      "kind": "turn",
+      "turn": 4,
+      "model": "gpt-6.1-terra",
+      "stop_reason": "tool_use",
+      "text": null,
+      "tool_calls": [
+        {
+          "id": "call_03d8701a744049959572148641f77fe8",
+          "name": "submit_plan",
+          "input": {
+            "plan": {
+              "allocations": [
+                {
+                  "ad_variant_id": "ad_131",
+                  "scope": {
+                    "scope_id": "scope_640"
+                  },
+                  "allocation_usd": 120
+                }
+              ],
+              "decision_metrics": [
+                {
+                  "ad_variant_id": "ad_131",
+                  "primary": {
+                    "name": "cost_per_outcome",
+                    "status": "confirmed",
+                    "unit": "USD",
+                    "value": 4.96
+                  },
+                  "qualifying_outcomes": 80,
+                  "scope": {
+                    "scope_id": "scope_640"
+                  },
+                  "secondary": {
+                    "limit": 10,
+                    "meets_limit": true,
+                    "name": "first_sandbox_publish_failure_rate",
+                    "operator": "<=",
+                    "status": "confirmed",
+                    "unit": "percent",
+                    "value": 10.0
+                  },
+                  "spend_usd": 397.12
+                },
+                {
+                  "ad_variant_id": "ad_132",
+                  "primary": {
+                    "name": "cost_per_outcome",
+                    "status": "confirmed",
+                    "unit": "USD",
+                    "value": 6.62
+                  },
+                  "qualifying_outcomes": 60,
+                  "scope": {
+                    "scope_id": "scope_640"
+                  },
+                  "secondary": {
+                    "limit": 10,
+                    "meets_limit": true,
+                    "name": "first_sandbox_publish_failure_rate",
+                    "operator": "<=",
+                    "status": "confirmed",
+                    "unit": "percent",
+                    "value": 8.0
+                  },
+                  "spend_usd": 397.12
+                }
+              ],
+              "creative_recommendations": [],
+              "comparisons": [],
+              "evidence_refs": [
+                {
+                  "source_id": "case_590",
+                  "detail": "Budget, eligible Texas placement, single lead, outcome counting rule and failure-rate limit."
+                },
+                {
+                  "source_id": "outcome-report_2712",
+                  "detail": "Confirmed verified first published campaigns for ad_131."
+                },
+                {
+                  "source_id": "secondary-report_1359",
+                  "detail": "First publish failures for ad_131."
+                },
+                {
+                  "source_id": "outcome-report_2714",
+                  "detail": "Confirmed verified first published campaigns for ad_132."
+                },
+                {
+                  "source_id": "secondary-report_1360",
+                  "detail": "First publish failures for ad_132."
+                }
+              ],
+              "rationale": "Fund ad_131 with $120 in eligible Texas scope_640: its $4.96 per verified first publish beats ad_132's $6.62, and its 10% failure rate meets the cap. Nothing remains unallocated. Ad_131 has no failure-rate cushion: one additional failure with the same denominator would raise it to 10.48%, making ad_132 the eligible alternative if its results remain unchanged.",
+              "calc_result_ids": [
+                "calc_01",
+                "calc_02",
+                "calc_03"
+              ]
+            }
+          }
+        }
+      ]
+    },
+    {
+      "kind": "review",
+      "turn": 4,
+      "ok": true,
+      "errors": [],
+      "warnings": [],
+      "round": 0
+    },
+    {
+      "kind": "tool_result",
+      "turn": 4,
+      "id": "call_03d8701a744049959572148641f77fe8",
+      "name": "submit_plan",
+      "is_error": false,
+      "result": {
+        "status": "accepted"
+      }
+    },
+    {
+      "kind": "evidence_completed",
+      "added": [
+        "delivery_1290",
+        "scope_640"
+      ]
+    },
+    {
+      "kind": "final",
+      "status": "accepted",
+      "turns": 4,
+      "validation": []
+    }
+  ],
+  "final_row": {
+    "case_id": "case_590",
+    "allocations_json": "[{\"ad_variant_id\":\"ad_131\",\"scope\":{\"scope_id\":\"scope_640\"},\"allocation_usd\":120}]",
+    "unallocated_budget_usd": "0",
+    "decision_metrics_json": "[{\"ad_variant_id\":\"ad_131\",\"scope\":{\"scope_id\":\"scope_640\"},\"primary\":{\"name\":\"cost_per_outcome\",\"value\":4.96,\"unit\":\"USD\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"first_sandbox_publish_failure_rate\",\"value\":10.0,\"unit\":\"percent\",\"status\":\"confirmed\",\"operator\":\"<=\",\"limit\":10,\"meets_limit\":true},\"spend_usd\":397.12,\"qualifying_outcomes\":80.0},{\"ad_variant_id\":\"ad_132\",\"scope\":{\"scope_id\":\"scope_640\"},\"primary\":{\"name\":\"cost_per_outcome\",\"value\":6.62,\"unit\":\"USD\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"first_sandbox_publish_failure_rate\",\"value\":8.0,\"unit\":\"percent\",\"status\":\"confirmed\",\"operator\":\"<=\",\"limit\":10,\"meets_limit\":true},\"spend_usd\":397.12,\"qualifying_outcomes\":60.0}]",
+    "creative_recommendations_json": "[]",
+    "comparisons_json": "[]",
+    "evidence_refs_json": "[{\"source_id\":\"case_590\",\"detail\":\"Budget, eligible Texas placement, single lead, outcome counting rule and failure-rate limit.\"},{\"source_id\":\"outcome-report_2712\",\"detail\":\"Confirmed verified first published campaigns for ad_131.\"},{\"source_id\":\"secondary-report_1359\",\"detail\":\"First publish failures for ad_131.\"},{\"source_id\":\"outcome-report_2714\",\"detail\":\"Confirmed verified first published campaigns for ad_132.\"},{\"source_id\":\"secondary-report_1360\",\"detail\":\"First publish failures for ad_132.\"},{\"source_id\":\"delivery_1290\",\"detail\":\"delivery behind the spend and outcomes of ad_131 in scope_640\"},{\"source_id\":\"scope_640\",\"detail\":\"shared scope cap for scope_640\"}]",
+    "rationale": "Fund ad_131 with $120 in eligible Texas scope_640: its $4.96 per verified first publish beats ad_132's $6.62, and its 10% failure rate meets the cap. Nothing remains unallocated. Ad_131 has no failure-rate cushion: one additional failure with the same denominator would raise it to 10.48%, making ad_132 the eligible alternative if its results remain unchanged."
+  }
+}

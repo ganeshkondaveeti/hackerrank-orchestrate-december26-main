@@ -1,0 +1,790 @@
+{
+  "case_id": "case_580",
+  "run_id": "20261213T082651Z-d322f2",
+  "calls": [
+    {
+      "role": "understand",
+      "model": "gpt-6.1-terra",
+      "case_id": "case_580",
+      "input_tokens": 268,
+      "output_tokens": 143,
+      "cache_creation_input_tokens": 0,
+      "cache_read_input_tokens": 2027,
+      "batch": false,
+      "cache_hit": false,
+      "latency_ms": 3163,
+      "stop_reason": "end_turn",
+      "prompt_hash": "782a6a14cd26be75b30eb0fc60a65336cea6e49aaeb9e18dec13ae361037658d",
+      "run_id": "20261213T082651Z-d322f2"
+    },
+    {
+      "role": "agent",
+      "model": "gpt-6.1-terra",
+      "case_id": "case_580",
+      "input_tokens": 998,
+      "output_tokens": 233,
+      "cache_creation_input_tokens": 0,
+      "cache_read_input_tokens": 4642,
+      "batch": false,
+      "cache_hit": false,
+      "latency_ms": 3789,
+      "stop_reason": "tool_use",
+      "prompt_hash": "e2f739dc33e76d457ebd1fe1877e00ff75633ae933636b97b19309679d92e3cc",
+      "run_id": "20261213T082651Z-d322f2"
+    },
+    {
+      "role": "agent",
+      "model": "gpt-6.1-terra",
+      "case_id": "case_580",
+      "input_tokens": 2378,
+      "output_tokens": 724,
+      "cache_creation_input_tokens": 0,
+      "cache_read_input_tokens": 5637,
+      "batch": false,
+      "cache_hit": false,
+      "latency_ms": 9358,
+      "stop_reason": "tool_use",
+      "prompt_hash": "861cc7f21fe418e45665db6c3a133a4c8d935d0d80f5643ee1da1ffcb58538ce",
+      "run_id": "20261213T082651Z-d322f2"
+    },
+    {
+      "role": "agent",
+      "model": "gpt-6.1-terra",
+      "case_id": "case_580",
+      "input_tokens": 611,
+      "output_tokens": 589,
+      "cache_creation_input_tokens": 0,
+      "cache_read_input_tokens": 8012,
+      "batch": false,
+      "cache_hit": false,
+      "latency_ms": 8140,
+      "stop_reason": "tool_use",
+      "prompt_hash": "6c7000288981d277ccf2306bc3429a4926805a3a1024afb1a27b545678b3859e",
+      "run_id": "20261213T082651Z-d322f2"
+    }
+  ],
+  "notes": [],
+  "request": {
+    "case_id": "case_580",
+    "campaign_id": "campaign_18",
+    "question": "Which creative earns the next $160 when the client is optimizing for fulfilled first grocery orders and caps the substitution rate at 10%? Count one paid and fulfilled first grocery order per eligible customer.",
+    "as_of": "2026-07-05",
+    "decision_deadline": "2026-07-09",
+    "budget_usd": 160.0,
+    "objective": "cost_per_outcome",
+    "success_event": "fulfilled_eligible_first_grocery_order",
+    "outcome_value_usd": null,
+    "incentive_cost_usd": null,
+    "secondary_metric": "substitution_rate",
+    "secondary_operator": "<=",
+    "secondary_limit_pct": 10.0,
+    "request_set": "scored",
+    "source_id": "case_580"
+  },
+  "facts": {
+    "asks": [
+      {
+        "kind": "allocation",
+        "description": "Choose which creative earns the next $160, optimizing for fulfilled first grocery orders with a substitution rate cap of 10%."
+      }
+    ],
+    "value_terms": [],
+    "test_pricing": null,
+    "result_needed_by": null,
+    "directives": {
+      "single_lead": true,
+      "max_placements": null,
+      "named_markets": [],
+      "fill_to_cap": false,
+      "reserve_usd": null,
+      "single_block": false,
+      "other": []
+    },
+    "block_quotes": [],
+    "projection_rule": null,
+    "counting_rule": "One paid and fulfilled first grocery order per eligible customer.",
+    "named_ads": [],
+    "named_scopes": [],
+    "stated_secondary_window_days": null
+  },
+  "overview": "# Campaign block\ncampaign_id: campaign_18\nbrand: Amazon\nheadline: Win the first Amazon Grocery basket\nabout: Get shoppers who are new to Amazon Grocery to place and receive their first grocery order in eligible delivery ZIP codes in Atlanta and Chicago.\nprimary metric: Cost per fulfilled first grocery order.\nqualifying outcome: One paid, fulfilled first grocery order per eligible customer.\ntotal budget usd: 640 | testing allowance usd: 320\ndecision deadline: Within four days of the reporting cutoff and after orders from the comparison window settle.\n\n## Campaign ads (ad_id | media | cta | copy)\n- ad_81 | video | Shop Now | Planning dinners for the week? Build your first Amazon Grocery basket and check delivery for your ZIP code.\n- ad_82 | video | Shop Now | Restock the pantry with your first Amazon Grocery order. See which grocery staples are available for delivery where you live.\n- ad_83 | video | Shop Now | Spend less on the many, many, many mouths you feed on Amazon Grocery. 🥪🥪🥪 Spend Less. Amazon Grocery. Shop 1000+ items under $5\n- ad_84 | video | Shop Now | Fibermaxxing leading to walletmaxxing? Spend less on your latest health trends on Amazon Grocery. 🥬🍎🥕 Spend Less. Amazon Grocery. Shop 1000+ items under $5\n- ad_170 | video | Shop Now | Check grocery delivery for your ZIP code before building a basket.\nPlanning dinners for the week? Build your first Amazon Grocery basket and check delivery for your ZIP code.\n- ad_220 | video | Shop Now | Check delivery for your ZIP code before building your first Amazon Grocery basket.\n- ad_221 | video | Shop Now | Check delivery for your ZIP code before building your first Amazon Grocery basket.\n\n## Peer ads, benchmarks only, never funded (ad_id | brand | media | cta | copy)\n- none\n\n# Case block\ncase_id: case_580 | as_of: 2026-07-05 | decision_deadline: 2026-07-09\nbudget_usd: 160 | objective: cost_per_outcome | success_event: fulfilled_eligible_first_grocery_order\noutcome_value_usd: - | incentive_cost_usd: -\nsecondary: substitution_rate <= 10 percent\nquestion: Which creative earns the next $160 when the client is optimizing for fulfilled first grocery orders and caps the substitution rate at 10%? Count one paid and fulfilled first grocery order per eligible customer.\n\n## Request facts (checked against the case)\n{\"asks\":[{\"kind\":\"allocation\",\"description\":\"Choose which creative earns the next $160, optimizing for fulfilled first grocery orders with a substitution rate cap of 10%.\"}],\"directives\":{\"single_lead\":true},\"counting_rule\":\"One paid and fulfilled first grocery order per eligible customer.\"}\n\n## Client scopes (scope_id | eligible | scope cap usd | country | region | audience | platform | channel | device | os | language | age band)\n- scope_634 | yes | 160 | US | Atlanta | First-order shoppers comparing evening delivery slots | Instagram | instagram_reels | mobile | iOS | en-US | 35-54\n- scope_635 | no | - | US | Chicago | First-order shoppers comparing evening delivery slots | Instagram | instagram_reels | mobile | Android | en-US | 35-54\n\n## Deliveries (delivery_id | ad | scope | date | spend usd | impressions | clicks | fulfilled_eligible_first_grocery_order: status count report | substitution_rate: status numerator/denominator report)\n- delivery_1281 | ad_81 | scope_634 | 2026-06-22 | 1198.68 | 87215 | 2227 | confirmed 204 outcome-report_2693 | confirmed 121/1100 secondary-report_1350\n- delivery_1282 | ad_82 | scope_634 | 2026-06-22 | 1198.68 | 95409 | 2945 | confirmed 144 outcome-report_2695 | confirmed 96/1200 secondary-report_1351\n- delivery_1283 | ad_81 | scope_635 | 2026-06-10 | 1498.32 | 111344 | 4265 | confirmed 276 outcome-report_2697 | confirmed 108/1200 secondary-report_1352\n\n## Ad limits (limit_id | ad | scope | state | max spend usd | remaining capacity | effective | reason)\n- none\n\n## A/B tests touching this case (comparison_id: arm_id -> delivery_id; changed; held fixed)\n- none\n\n## Video segment reports available (delivery_id: rows)\n- none",
+  "events": [
+    {
+      "kind": "turn",
+      "turn": 1,
+      "model": "gpt-6.1-terra",
+      "stop_reason": "tool_use",
+      "text": null,
+      "tool_calls": [
+        {
+          "id": "call_1645f95c916d4c079c08ac0e9bc6ebe4",
+          "name": "compute_all_pairs",
+          "input": {}
+        },
+        {
+          "id": "call_622489ff45d04ab9b5119fd28d9bd775",
+          "name": "get_creative",
+          "input": {
+            "ad_id": "ad_81"
+          }
+        },
+        {
+          "id": "call_bbc70610a7cb462f8138a5ec3a37e70d",
+          "name": "get_creative",
+          "input": {
+            "ad_id": "ad_82"
+          }
+        },
+        {
+          "id": "call_aedbd0cba74f490bb6a963cf790f7806",
+          "name": "inspect_media",
+          "input": {
+            "ad_id": "ad_81",
+            "focus": "Identify the visible creative and any useful creative distinction for the allocation decision."
+          }
+        },
+        {
+          "id": "call_7ad9326942544e94a3f31d35230807b8",
+          "name": "inspect_media",
+          "input": {
+            "ad_id": "ad_82",
+            "focus": "Identify the visible creative and any useful creative distinction for the allocation decision."
+          }
+        }
+      ]
+    },
+    {
+      "kind": "tool_result",
+      "turn": 1,
+      "id": "call_1645f95c916d4c079c08ac0e9bc6ebe4",
+      "name": "compute_all_pairs",
+      "is_error": false,
+      "result": {
+        "budget_usd": 160.0,
+        "how_to_read": "pair_cap_usd is the most new money this plan may give the pair. Past spend in decision_entry is history: do not subtract it from pair_cap_usd. To fill a pair to its cap, allocate pair_cap_usd (or less if scope_cap_usd, shared by every ad in the scope, or the budget runs out first).",
+        "objective": "cost_per_outcome",
+        "pairs": [
+          {
+            "ad_id": "ad_81",
+            "binding": "scope_cap",
+            "blockers": [
+              "secondary misses the limit"
+            ],
+            "decision_entry": {
+              "ad_variant_id": "ad_81",
+              "primary": {
+                "name": "cost_per_outcome",
+                "status": "confirmed",
+                "unit": "USD",
+                "value": 5.88
+              },
+              "qualifying_outcomes": 204,
+              "scope": {
+                "scope_id": "scope_634"
+              },
+              "secondary": {
+                "limit": 10,
+                "meets_limit": false,
+                "name": "substitution_rate",
+                "operator": "<=",
+                "status": "confirmed",
+                "unit": "percent",
+                "value": 11.0
+              },
+              "spend_usd": 1198.68
+            },
+            "fundable": false,
+            "notes": [],
+            "pair_cap_usd": 160.0,
+            "rank_value": {
+              "exact": 5.875882352941177,
+              "order": "lower is better",
+              "status": "confirmed",
+              "value": 5.88
+            },
+            "result_id": "calc_01",
+            "scope_cap_usd": 160.0,
+            "scope_id": "scope_634",
+            "upcoming_limits": []
+          },
+          {
+            "ad_id": "ad_82",
+            "binding": "scope_cap",
+            "blockers": [],
+            "decision_entry": {
+              "ad_variant_id": "ad_82",
+              "primary": {
+                "name": "cost_per_outcome",
+                "status": "confirmed",
+                "unit": "USD",
+                "value": 8.32
+              },
+              "qualifying_outcomes": 144,
+              "scope": {
+                "scope_id": "scope_634"
+              },
+              "secondary": {
+                "limit": 10,
+                "meets_limit": true,
+                "name": "substitution_rate",
+                "operator": "<=",
+                "status": "confirmed",
+                "unit": "percent",
+                "value": 8.0
+              },
+              "spend_usd": 1198.68
+            },
+            "fundable": true,
+            "notes": [],
+            "pair_cap_usd": 160.0,
+            "rank_value": {
+              "exact": 8.324166666666667,
+              "order": "lower is better",
+              "status": "confirmed",
+              "value": 8.32
+            },
+            "result_id": "calc_02",
+            "scope_cap_usd": 160.0,
+            "scope_id": "scope_634",
+            "upcoming_limits": []
+          }
+        ]
+      }
+    },
+    {
+      "kind": "tool_result",
+      "turn": 1,
+      "id": "call_622489ff45d04ab9b5119fd28d9bd775",
+      "name": "get_creative",
+      "is_error": false,
+      "result": {
+        "ad_copy": "Planning dinners for the week? Build your first Amazon Grocery basket and check delivery for your ZIP code.",
+        "ad_id": "ad_81",
+        "ad_source": "campaign",
+        "brand": "Amazon",
+        "campaign_id": "campaign_18",
+        "cta": "Shop Now",
+        "duration": "00:15.01",
+        "file": "grocery-feeding-a-household-1075967455322605.mp4",
+        "media_type": "video",
+        "notes": []
+      }
+    },
+    {
+      "kind": "tool_result",
+      "turn": 1,
+      "id": "call_bbc70610a7cb462f8138a5ec3a37e70d",
+      "name": "get_creative",
+      "is_error": false,
+      "result": {
+        "ad_copy": "Restock the pantry with your first Amazon Grocery order. See which grocery staples are available for delivery where you live.",
+        "ad_id": "ad_82",
+        "ad_source": "campaign",
+        "brand": "Amazon",
+        "campaign_id": "campaign_18",
+        "cta": "Shop Now",
+        "duration": "00:15.01",
+        "file": "grocery-fiber-staples-1651592216504856.mp4",
+        "media_type": "video",
+        "notes": []
+      }
+    },
+    {
+      "kind": "tool_result",
+      "turn": 1,
+      "id": "call_aedbd0cba74f490bb6a963cf790f7806",
+      "name": "inspect_media",
+      "is_error": false,
+      "result": {
+        "ad_copy": "Planning dinners for the week? Build your first Amazon Grocery basket and check delivery for your ZIP code.",
+        "ad_id": "ad_81",
+        "cta": "Shop Now",
+        "duration": "00:15.01",
+        "focus": "Identify the visible creative and any useful creative distinction for the allocation decision.",
+        "frames": [
+          "t=00:00.000",
+          "t=00:01.500",
+          "t=00:02.000",
+          "t=00:02.669",
+          "t=00:03.000",
+          "t=00:04.004",
+          "t=00:04.900",
+          "t=00:05.339",
+          "t=00:05.800",
+          "t=00:06.700",
+          "t=00:07.797",
+          "t=00:08.895",
+          "t=00:09.697",
+          "t=00:10.000",
+          "t=00:10.500",
+          "t=00:12.000",
+          "t=00:14.000",
+          "t=00:14.510"
+        ],
+        "media_type": "video",
+        "notes": [
+          "Audio is not analyzed: frames cannot show voice-over, music or sound."
+        ],
+        "reading": {
+          "elements": [
+            "Amazon Grocery paper bags at a front door",
+            "Woman outside a house",
+            "Phone displaying an Amazon grocery promotion",
+            "Woman and two young people at a table of food",
+            "Grocery-filled bag and slogan end card"
+          ],
+          "notable_details": [
+            "The phone screen shows a low-price message but no specific price.",
+            "No explicit button or call to action is visible.",
+            "Small packaging text at the table is not legible."
+          ],
+          "on_image_text": [
+            "amazon\ngrocery",
+            "amazon",
+            "Low prices,\nevery day.",
+            "Spend less.\nSmile more."
+          ],
+          "people": "A woman and two young people; a hand holding a phone",
+          "product_visible": true,
+          "scene_timeline": [
+            {
+              "description": "A woman steps out of a house toward several Amazon Grocery paper bags on the doorstep.",
+              "end_ms": 1500,
+              "on_screen_text": "amazon\ngrocery",
+              "range": "00:00–00:01.5",
+              "start_ms": 0
+            },
+            {
+              "description": "Closer view of the woman at the doorway.",
+              "end_ms": 2669,
+              "on_screen_text": null,
+              "range": "00:01.5–00:02.669",
+              "start_ms": 1500
+            },
+            {
+              "description": "A hand holds a phone displaying an Amazon screen with a green grocery promotion and a bag filled with food.",
+              "end_ms": 5339,
+              "on_screen_text": "amazon\nLow prices,\nevery day.\namazon\ngrocery",
+              "range": "00:02.669–00:05.339",
+              "start_ms": 2669
+            },
+            {
+              "description": "The woman stands with two young people in blue-and-white shirts at a table covered with sandwiches, fruit and other groceries; they handle and eat food.",
+              "end_ms": 12000,
+              "on_screen_text": null,
+              "range": "00:05.339–00:12",
+              "start_ms": 5339
+            },
+            {
+              "description": "End card shows a paper grocery bag filled with vegetables, herbs and bread on a table, with a white slogan above it.",
+              "end_ms": 14510,
+              "on_screen_text": "Spend less.\nSmile more.\namazon\ngrocery",
+              "range": "00:12–00:14.51",
+              "start_ms": 12000
+            }
+          ],
+          "store_or_market_named": "Amazon Grocery",
+          "summary": "A woman finds Amazon Grocery bags outside her door, followed by a phone screen promoting low prices and a scene of her with two young people at a food-filled table. The video ends with a grocery bag and the slogan “Spend less. Smile more.”",
+          "text_language": "English"
+        }
+      }
+    },
+    {
+      "kind": "tool_result",
+      "turn": 1,
+      "id": "call_7ad9326942544e94a3f31d35230807b8",
+      "name": "inspect_media",
+      "is_error": false,
+      "result": {
+        "ad_copy": "Restock the pantry with your first Amazon Grocery order. See which grocery staples are available for delivery where you live.",
+        "ad_id": "ad_82",
+        "cta": "Shop Now",
+        "duration": "00:15.01",
+        "focus": "Identify the visible creative and any useful creative distinction for the allocation decision.",
+        "frames": [
+          "t=00:00.000",
+          "t=00:01.500",
+          "t=00:02.000",
+          "t=00:02.669",
+          "t=00:03.000",
+          "t=00:03.753",
+          "t=00:04.838",
+          "t=00:05.800",
+          "t=00:06.700",
+          "t=00:07.797",
+          "t=00:08.895",
+          "t=00:09.697",
+          "t=00:10.000",
+          "t=00:10.500",
+          "t=00:12.000",
+          "t=00:14.000",
+          "t=00:14.510"
+        ],
+        "media_type": "video",
+        "notes": [
+          "Audio is not analyzed: frames cannot show voice-over, music or sound."
+        ],
+        "reading": {
+          "elements": [
+            "Amazon Grocery paper delivery bags",
+            "Woman at a front door and kitchen table",
+            "Phone displaying an Amazon grocery promotion",
+            "Man drinking a green beverage in a kitchen",
+            "Produce and bread in a branded grocery bag",
+            "Closing slogan"
+          ],
+          "notable_details": [
+            "The closing shot features a branded grocery bag and slogan.",
+            "No numerical price, QR code or app store badge is visible."
+          ],
+          "on_image_text": [
+            "amazon\ngrocery",
+            "amazon",
+            "Low prices,\nevery day.",
+            "Spend less.\nSmile more."
+          ],
+          "people": "A dark-haired woman and a dark-haired, bearded man.",
+          "product_visible": true,
+          "scene_timeline": [
+            {
+              "description": "A woman walks out of a house toward several Amazon Grocery bags on the doorstep.",
+              "end_ms": 1500,
+              "on_screen_text": "amazon\ngrocery",
+              "range": "00:00–00:01.5",
+              "start_ms": 0
+            },
+            {
+              "description": "Close-up of the woman facing the camera at the doorway.",
+              "end_ms": 2669,
+              "on_screen_text": null,
+              "range": "00:01.5–00:02.669",
+              "start_ms": 1500
+            },
+            {
+              "description": "A hand holds a phone showing an Amazon screen with a green grocery promotion and a bag filled with groceries.",
+              "end_ms": 4838,
+              "on_screen_text": "amazon\nLow prices,\nevery day.\namazon\ngrocery",
+              "range": "00:02.669–00:04.838",
+              "start_ms": 2669
+            },
+            {
+              "description": "The woman sits at a kitchen table with a white mug, facing the camera and lifting the mug.",
+              "end_ms": 7797,
+              "on_screen_text": null,
+              "range": "00:04.838–00:07.797",
+              "start_ms": 4838
+            },
+            {
+              "description": "A man in a gray sweatshirt stands in the kitchen and drinks a green beverage; food is visible on the counter.",
+              "end_ms": 9697,
+              "on_screen_text": null,
+              "range": "00:07.797–00:09.697",
+              "start_ms": 7797
+            },
+            {
+              "description": "The woman holds and raises her white mug at the kitchen table.",
+              "end_ms": 12000,
+              "on_screen_text": null,
+              "range": "00:09.697–00:12",
+              "start_ms": 9697
+            },
+            {
+              "description": "Closing shot of an Amazon Grocery bag filled with vegetables, herbs, tomatoes and bread on a table, with a slogan above it.",
+              "end_ms": 14510,
+              "on_screen_text": "Spend less.\nSmile more.\namazon\ngrocery",
+              "range": "00:12–00:14.51",
+              "start_ms": 12000
+            }
+          ],
+          "store_or_market_named": "Amazon Grocery",
+          "summary": "A woman finds Amazon Grocery bags at her doorstep, followed by a phone screen promoting low prices and scenes of a woman and man in a kitchen. The video ends with a grocery bag full of produce and bread beneath the message “Spend less. Smile more.”",
+          "text_language": "English"
+        }
+      }
+    },
+    {
+      "kind": "turn",
+      "turn": 2,
+      "model": "gpt-6.1-terra",
+      "stop_reason": "tool_use",
+      "text": null,
+      "tool_calls": [
+        {
+          "id": "call_c2aca2cf9c834ac8a6c96d48b0bc0962",
+          "name": "check_plan",
+          "input": {
+            "plan": {
+              "allocations": [
+                {
+                  "ad_variant_id": "ad_82",
+                  "scope": {
+                    "scope_id": "scope_634"
+                  },
+                  "allocation_usd": 160
+                }
+              ],
+              "decision_metrics": [
+                {
+                  "ad_variant_id": "ad_81",
+                  "primary": {
+                    "name": "cost_per_outcome",
+                    "status": "confirmed",
+                    "unit": "USD",
+                    "value": 5.88
+                  },
+                  "qualifying_outcomes": 204,
+                  "scope": {
+                    "scope_id": "scope_634"
+                  },
+                  "secondary": {
+                    "limit": 10,
+                    "meets_limit": false,
+                    "name": "substitution_rate",
+                    "operator": "<=",
+                    "status": "confirmed",
+                    "unit": "percent",
+                    "value": 11.0
+                  },
+                  "spend_usd": 1198.68
+                },
+                {
+                  "ad_variant_id": "ad_82",
+                  "primary": {
+                    "name": "cost_per_outcome",
+                    "status": "confirmed",
+                    "unit": "USD",
+                    "value": 8.32
+                  },
+                  "qualifying_outcomes": 144,
+                  "scope": {
+                    "scope_id": "scope_634"
+                  },
+                  "secondary": {
+                    "limit": 10,
+                    "meets_limit": true,
+                    "name": "substitution_rate",
+                    "operator": "<=",
+                    "status": "confirmed",
+                    "unit": "percent",
+                    "value": 8.0
+                  },
+                  "spend_usd": 1198.68
+                }
+              ],
+              "creative_recommendations": [
+                {
+                  "ad_variant_id": "ad_82",
+                  "element": "video and copy",
+                  "proposed_change": "Keep the pantry-restock video and its existing Shop Now CTA as the single lead.",
+                  "reference": "Restock the pantry with your first Amazon Grocery order. See which grocery staples are available for delivery where you live.",
+                  "reason": "Its confirmed fulfilled-order cost qualifies and its substitution rate meets the limit; the creative elements are not independently proven.",
+                  "source_id": "ad_82"
+                }
+              ],
+              "comparisons": [],
+              "evidence_refs": [
+                {
+                  "source_id": "case_580",
+                  "detail": "$160 budget, single-lead directive, eligible Atlanta scope and substitution rate limit of 10%."
+                },
+                {
+                  "source_id": "outcome-report_2693",
+                  "detail": "ad_81 confirmed fulfilled first grocery orders in scope_634."
+                },
+                {
+                  "source_id": "secondary-report_1350",
+                  "detail": "ad_81 substitution rate exceeds the limit in scope_634."
+                },
+                {
+                  "source_id": "outcome-report_2695",
+                  "detail": "ad_82 confirmed fulfilled first grocery orders in scope_634."
+                },
+                {
+                  "source_id": "secondary-report_1351",
+                  "detail": "ad_82 substitution rate meets the limit in scope_634."
+                },
+                {
+                  "source_id": "ad_82",
+                  "detail": "Verified video, copy and CTA."
+                }
+              ],
+              "rationale": "Fund ad_82 with $160 in Atlanta scope_634: $8.32 per fulfilled first order and 8% substitutions. Cheaper ad_81 costs $5.88 but its 11% substitution rate fails the 10% cap. Nothing remains unallocated; a newly confirmed rate at or below 10% for ad_81 could change the lead.",
+              "calc_result_ids": [
+                "calc_01",
+                "calc_02"
+              ]
+            }
+          }
+        }
+      ]
+    },
+    {
+      "kind": "tool_result",
+      "turn": 2,
+      "id": "call_c2aca2cf9c834ac8a6c96d48b0bc0962",
+      "name": "check_plan",
+      "is_error": false,
+      "result": {
+        "status": "OK",
+        "warnings": []
+      }
+    },
+    {
+      "kind": "turn",
+      "turn": 3,
+      "model": "gpt-6.1-terra",
+      "stop_reason": "tool_use",
+      "text": null,
+      "tool_calls": [
+        {
+          "id": "call_0c2f3860be254a57b052c5e7401aa8e8",
+          "name": "submit_plan",
+          "input": {
+            "plan": {
+              "allocations": [
+                {
+                  "ad_variant_id": "ad_82",
+                  "scope": {
+                    "scope_id": "scope_634"
+                  },
+                  "allocation_usd": 160
+                }
+              ],
+              "decision_metrics": [
+                {
+                  "ad_variant_id": "ad_81",
+                  "primary": {
+                    "name": "cost_per_outcome",
+                    "status": "confirmed",
+                    "unit": "USD",
+                    "value": 5.88
+                  },
+                  "qualifying_outcomes": 204,
+                  "scope": {
+                    "scope_id": "scope_634"
+                  },
+                  "secondary": {
+                    "limit": 10,
+                    "meets_limit": false,
+                    "name": "substitution_rate",
+                    "operator": "<=",
+                    "status": "confirmed",
+                    "unit": "percent",
+                    "value": 11.0
+                  },
+                  "spend_usd": 1198.68
+                },
+                {
+                  "ad_variant_id": "ad_82",
+                  "primary": {
+                    "name": "cost_per_outcome",
+                    "status": "confirmed",
+                    "unit": "USD",
+                    "value": 8.32
+                  },
+                  "qualifying_outcomes": 144,
+                  "scope": {
+                    "scope_id": "scope_634"
+                  },
+                  "secondary": {
+                    "limit": 10,
+                    "meets_limit": true,
+                    "name": "substitution_rate",
+                    "operator": "<=",
+                    "status": "confirmed",
+                    "unit": "percent",
+                    "value": 8.0
+                  },
+                  "spend_usd": 1198.68
+                }
+              ],
+              "creative_recommendations": [
+                {
+                  "ad_variant_id": "ad_82",
+                  "element": "video and copy",
+                  "proposed_change": "Keep the pantry-restock video and its existing Shop Now CTA as the single lead.",
+                  "reference": "Restock the pantry with your first Amazon Grocery order. See which grocery staples are available for delivery where you live.",
+                  "reason": "Its confirmed fulfilled-order cost qualifies and its substitution rate meets the limit; the creative elements are not independently proven.",
+                  "source_id": "ad_82"
+                }
+              ],
+              "comparisons": [],
+              "evidence_refs": [
+                {
+                  "source_id": "case_580",
+                  "detail": "$160 budget, single-lead directive, eligible Atlanta scope and substitution rate limit of 10%."
+                },
+                {
+                  "source_id": "outcome-report_2693",
+                  "detail": "ad_81 confirmed fulfilled first grocery orders in scope_634."
+                },
+                {
+                  "source_id": "secondary-report_1350",
+                  "detail": "ad_81 substitution rate exceeds the limit in scope_634."
+                },
+                {
+                  "source_id": "outcome-report_2695",
+                  "detail": "ad_82 confirmed fulfilled first grocery orders in scope_634."
+                },
+                {
+                  "source_id": "secondary-report_1351",
+                  "detail": "ad_82 substitution rate meets the limit in scope_634."
+                },
+                {
+                  "source_id": "ad_82",
+                  "detail": "Verified video, copy and CTA."
+                }
+              ],
+              "rationale": "Fund ad_82 with $160 in Atlanta scope_634: $8.32 per fulfilled first order and 8% substitutions. Cheaper ad_81 costs $5.88 but its 11% substitution rate fails the 10% cap. Nothing remains unallocated; a newly confirmed rate at or below 10% for ad_81 could change the lead.",
+              "calc_result_ids": [
+                "calc_01",
+                "calc_02"
+              ]
+            }
+          }
+        }
+      ]
+    },
+    {
+      "kind": "review",
+      "turn": 3,
+      "ok": true,
+      "errors": [],
+      "warnings": [],
+      "round": 0
+    },
+    {
+      "kind": "tool_result",
+      "turn": 3,
+      "id": "call_0c2f3860be254a57b052c5e7401aa8e8",
+      "name": "submit_plan",
+      "is_error": false,
+      "result": {
+        "status": "accepted"
+      }
+    },
+    {
+      "kind": "evidence_completed",
+      "added": [
+        "delivery_1282",
+        "scope_634"
+      ]
+    },
+    {
+      "kind": "final",
+      "status": "accepted",
+      "turns": 3,
+      "validation": []
+    }
+  ],
+  "final_row": {
+    "case_id": "case_580",
+    "allocations_json": "[{\"ad_variant_id\":\"ad_82\",\"scope\":{\"scope_id\":\"scope_634\"},\"allocation_usd\":160}]",
+    "unallocated_budget_usd": "0",
+    "decision_metrics_json": "[{\"ad_variant_id\":\"ad_81\",\"scope\":{\"scope_id\":\"scope_634\"},\"primary\":{\"name\":\"cost_per_outcome\",\"value\":5.88,\"unit\":\"USD\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"substitution_rate\",\"value\":11.0,\"unit\":\"percent\",\"status\":\"confirmed\",\"operator\":\"<=\",\"limit\":10,\"meets_limit\":false},\"spend_usd\":1198.68,\"qualifying_outcomes\":204.0},{\"ad_variant_id\":\"ad_82\",\"scope\":{\"scope_id\":\"scope_634\"},\"primary\":{\"name\":\"cost_per_outcome\",\"value\":8.32,\"unit\":\"USD\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"substitution_rate\",\"value\":8.0,\"unit\":\"percent\",\"status\":\"confirmed\",\"operator\":\"<=\",\"limit\":10,\"meets_limit\":true},\"spend_usd\":1198.68,\"qualifying_outcomes\":144.0}]",
+    "creative_recommendations_json": "[{\"ad_variant_id\":\"ad_82\",\"element\":\"video and copy\",\"proposed_change\":\"Keep the pantry-restock video and its existing Shop Now CTA as the single lead.\",\"reference\":\"Restock the pantry with your first Amazon Grocery order. See which grocery staples are available for delivery where you live.\",\"reason\":\"Its confirmed fulfilled-order cost qualifies and its substitution rate meets the limit; the creative elements are not independently proven.\",\"source_id\":\"ad_82\"}]",
+    "comparisons_json": "[]",
+    "evidence_refs_json": "[{\"source_id\":\"case_580\",\"detail\":\"$160 budget, single-lead directive, eligible Atlanta scope and substitution rate limit of 10%.\"},{\"source_id\":\"outcome-report_2693\",\"detail\":\"ad_81 confirmed fulfilled first grocery orders in scope_634.\"},{\"source_id\":\"secondary-report_1350\",\"detail\":\"ad_81 substitution rate exceeds the limit in scope_634.\"},{\"source_id\":\"outcome-report_2695\",\"detail\":\"ad_82 confirmed fulfilled first grocery orders in scope_634.\"},{\"source_id\":\"secondary-report_1351\",\"detail\":\"ad_82 substitution rate meets the limit in scope_634.\"},{\"source_id\":\"ad_82\",\"detail\":\"Verified video, copy and CTA.\"},{\"source_id\":\"delivery_1282\",\"detail\":\"delivery behind the spend and outcomes of ad_82 in scope_634\"},{\"source_id\":\"scope_634\",\"detail\":\"shared scope cap for scope_634\"}]",
+    "rationale": "Fund ad_82 with $160 in Atlanta scope_634: $8.32 per fulfilled first order and 8% substitutions. Cheaper ad_81 costs $5.88 but its 11% substitution rate fails the 10% cap. Nothing remains unallocated; a newly confirmed rate at or below 10% for ad_81 could change the lead."
+  }
+}

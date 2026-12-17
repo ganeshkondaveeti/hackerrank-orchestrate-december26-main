@@ -1,0 +1,608 @@
+{
+  "case_id": "case_70",
+  "run_id": "20261213T082651Z-d322f2",
+  "calls": [
+    {
+      "role": "understand",
+      "model": "gpt-6.1-terra",
+      "case_id": "case_70",
+      "input_tokens": 268,
+      "output_tokens": 172,
+      "cache_creation_input_tokens": 0,
+      "cache_read_input_tokens": 2027,
+      "batch": false,
+      "cache_hit": false,
+      "latency_ms": 3308,
+      "stop_reason": "end_turn",
+      "prompt_hash": "3a82de1eaef760d633c3c284b745cbbdabaaa3146b4228cd170a64d9def3263e",
+      "run_id": "20261213T082651Z-d322f2"
+    },
+    {
+      "role": "agent",
+      "model": "gpt-6.1-terra",
+      "case_id": "case_70",
+      "input_tokens": 959,
+      "output_tokens": 109,
+      "cache_creation_input_tokens": 0,
+      "cache_read_input_tokens": 4642,
+      "batch": false,
+      "cache_hit": false,
+      "latency_ms": 2414,
+      "stop_reason": "tool_use",
+      "prompt_hash": "add49d36f5532d306f874c0d301e3d9087759b775b6862ecd3b62b436c77cc0d",
+      "run_id": "20261213T082651Z-d322f2"
+    },
+    {
+      "role": "agent",
+      "model": "gpt-6.1-terra",
+      "case_id": "case_70",
+      "input_tokens": 1028,
+      "output_tokens": 511,
+      "cache_creation_input_tokens": 0,
+      "cache_read_input_tokens": 5598,
+      "batch": false,
+      "cache_hit": false,
+      "latency_ms": 7049,
+      "stop_reason": "tool_use",
+      "prompt_hash": "597a807e634365d9bfe6e76e9660e54abbe751b1b036efdbfe69e90b0a552170",
+      "run_id": "20261213T082651Z-d322f2"
+    },
+    {
+      "role": "agent",
+      "model": "gpt-6.1-terra",
+      "case_id": "case_70",
+      "input_tokens": 498,
+      "output_tokens": 476,
+      "cache_creation_input_tokens": 0,
+      "cache_read_input_tokens": 6623,
+      "batch": false,
+      "cache_hit": false,
+      "latency_ms": 7090,
+      "stop_reason": "tool_use",
+      "prompt_hash": "3f5a7c7b7803cd8fc74a878d0d8ad60f1aaebcd768b724af1f748ee7fc9e5f97",
+      "run_id": "20261213T082651Z-d322f2"
+    }
+  ],
+  "notes": [],
+  "request": {
+    "case_id": "case_70",
+    "campaign_id": "campaign_20",
+    "question": "Can we commit the last $125 today? The client needs retained eligible Air Monarch IV orders and wants a plan before the booking deadline. Require at least 8 confirmed outcomes before funding an unproven option. An Air Monarch IV order counts once it is paid for, fulfilled, and kept through the return window.",
+    "as_of": "2026-09-23",
+    "decision_deadline": "2026-09-26",
+    "budget_usd": 125.0,
+    "objective": "cost_per_outcome",
+    "success_event": "retained_eligible_air_monarch_iv_order",
+    "outcome_value_usd": null,
+    "incentive_cost_usd": null,
+    "secondary_metric": "eligible_air_monarch_iv_return_rate",
+    "secondary_operator": "<=",
+    "secondary_limit_pct": 10.0,
+    "request_set": "scored",
+    "source_id": "case_70"
+  },
+  "facts": {
+    "asks": [
+      {
+        "kind": "allocation",
+        "description": "Recommend whether and how to commit the last $125 before the booking deadline for retained eligible Air Monarch IV orders."
+      }
+    ],
+    "value_terms": [],
+    "test_pricing": null,
+    "result_needed_by": null,
+    "directives": {
+      "single_lead": false,
+      "max_placements": null,
+      "named_markets": [],
+      "fill_to_cap": false,
+      "reserve_usd": null,
+      "single_block": false,
+      "other": [
+        "Require at least 8 confirmed outcomes before funding an unproven option."
+      ]
+    },
+    "block_quotes": [],
+    "projection_rule": null,
+    "counting_rule": "An Air Monarch IV order counts once it is paid for, fulfilled, and kept through the return window.",
+    "named_ads": [],
+    "named_scopes": [],
+    "stated_secondary_window_days": null
+  },
+  "overview": "# Campaign block\ncampaign_id: campaign_20\nbrand: Nike\nheadline: Sell the Air Monarch IV on and off the field\nabout: Sell more Nike Air Monarch IV shoes to adults shopping for everyday trainers in eligible California and New York delivery areas.\nprimary metric: Cost per retained Air Monarch IV order.\nqualifying outcome: One Air Monarch IV order paid, fulfilled and retained after the exercise return window.\ntotal budget usd: 540 | testing allowance usd: 270\ndecision deadline: Within three days of the reporting cutoff, using settled returns from the comparison cohort.\n\n## Campaign ads (ad_id | media | cta | copy)\n- ad_92 | image | Shop Now | A trainer for days on and off the field. See available sizes for the Nike Air Monarch IV.\n- ad_93 | image | See available sizes | Get the gear not afraid to put in the work. Nike Air Monarch IV\n- ad_94 | image | Shop Now | Get the gear that goes hard on and off the field. Nike Air Monarch IV\n- ad_96 | image | Shop Now | Get the gear not afraid to put in the work. Nike Air Monarch IV\n- ad_173 | image | Shop Now | Check available Air Monarch IV sizes before ordering.\nA trainer for days on and off the field. See available sizes for the Nike Air Monarch IV.\n- ad_218 | image | Shop Now | See available sizes for the Nike Air Monarch IV before ordering.\n- ad_219 | image | Shop Now | See available sizes for the Nike Air Monarch IV before ordering.\n\n## Peer ads, benchmarks only, never funded (ad_id | brand | media | cta | copy)\n- ad_95 | New Balance | image | Get Directions | Take up to 40% off select styles. Valid in participating stores now through December 28, 2026.\n\n# Case block\ncase_id: case_70 | as_of: 2026-09-23 | decision_deadline: 2026-09-26\nbudget_usd: 125 | objective: cost_per_outcome | success_event: retained_eligible_air_monarch_iv_order\noutcome_value_usd: - | incentive_cost_usd: -\nsecondary: eligible_air_monarch_iv_return_rate <= 10 percent\nquestion: Can we commit the last $125 today? The client needs retained eligible Air Monarch IV orders and wants a plan before the booking deadline. Require at least 8 confirmed outcomes before funding an unproven option. An Air Monarch IV order counts once it is paid for, fulfilled, and kept through the return window.\n\n## Request facts (checked against the case)\n{\"asks\":[{\"kind\":\"allocation\",\"description\":\"Recommend whether and how to commit the last $125 before the booking deadline for retained eligible Air Monarch IV orders.\"}],\"directives\":{\"other\":[\"Require at least 8 confirmed outcomes before funding an unproven option.\"]},\"counting_rule\":\"An Air Monarch IV order counts once it is paid for, fulfilled, and kept through the return window.\"}\n\n## Client scopes (scope_id | eligible | scope cap usd | country | region | audience | platform | channel | device | os | language | age band)\n- scope_351 | yes | - | US | California | Air Monarch IV visitors who opened the size guide | Facebook | facebook_feed | mobile | iOS | en-US | 55+\n\n## Deliveries (delivery_id | ad | scope | date | spend usd | impressions | clicks | retained_eligible_air_monarch_iv_order: status count report | eligible_air_monarch_iv_return_rate: status numerator/denominator report)\n- delivery_846 | ad_92 | scope_351 | 2026-09-12 | 79.45 | 5725 | 184 | confirmed 19 outcome-report_1703 | confirmed 3/38 secondary-report_915\n- delivery_847 | ad_93 | scope_351 | 2026-09-12 | 79.45 | 7705 | 216 | confirmed 10 outcome-report_1701 | confirmed 3/39 secondary-report_916\n\n## Ad limits (limit_id | ad | scope | state | max spend usd | remaining capacity | effective | reason)\n- ad-limit_73 | ad_93 | scope_351 | current | 62 | - | 2026-09-22 | Current approved ceiling for this delivery line.\n\n## A/B tests touching this case (comparison_id: arm_id -> delivery_id; changed; held fixed)\n- none\n\n## Video segment reports available (delivery_id: rows)\n- none",
+  "events": [
+    {
+      "kind": "turn",
+      "turn": 1,
+      "model": "gpt-6.1-terra",
+      "stop_reason": "tool_use",
+      "text": null,
+      "tool_calls": [
+        {
+          "id": "call_d10e414c75b247fe90e7eee011121cc0",
+          "name": "compute_all_pairs",
+          "input": {}
+        },
+        {
+          "id": "call_96677e5fc63e44ca9d0d6058e18c2c06",
+          "name": "get_ad_limits",
+          "input": {}
+        },
+        {
+          "id": "call_eee7ea96bb54470b9639f91612d6d2e1",
+          "name": "get_outcomes",
+          "input": {
+            "delivery_id": "delivery_846"
+          }
+        },
+        {
+          "id": "call_d0a1c5dce40a44dba6494014ea71fcef",
+          "name": "get_outcomes",
+          "input": {
+            "delivery_id": "delivery_847"
+          }
+        }
+      ]
+    },
+    {
+      "kind": "tool_result",
+      "turn": 1,
+      "id": "call_d10e414c75b247fe90e7eee011121cc0",
+      "name": "compute_all_pairs",
+      "is_error": false,
+      "result": {
+        "budget_usd": 125.0,
+        "how_to_read": "pair_cap_usd is the most new money this plan may give the pair. Past spend in decision_entry is history: do not subtract it from pair_cap_usd. To fill a pair to its cap, allocate pair_cap_usd (or less if scope_cap_usd, shared by every ad in the scope, or the budget runs out first).",
+        "objective": "cost_per_outcome",
+        "pairs": [
+          {
+            "ad_id": "ad_92",
+            "binding": null,
+            "blockers": [],
+            "decision_entry": {
+              "ad_variant_id": "ad_92",
+              "primary": {
+                "name": "cost_per_outcome",
+                "status": "confirmed",
+                "unit": "USD",
+                "value": 4.18
+              },
+              "qualifying_outcomes": 19,
+              "scope": {
+                "scope_id": "scope_351"
+              },
+              "secondary": {
+                "limit": 10,
+                "meets_limit": true,
+                "name": "eligible_air_monarch_iv_return_rate",
+                "operator": "<=",
+                "status": "confirmed",
+                "unit": "percent",
+                "value": 7.89
+              },
+              "spend_usd": 79.45
+            },
+            "fundable": true,
+            "notes": [],
+            "pair_cap_usd": null,
+            "rank_value": {
+              "exact": 4.181578947368421,
+              "order": "lower is better",
+              "status": "confirmed",
+              "value": 4.18
+            },
+            "result_id": "calc_01",
+            "scope_cap_usd": null,
+            "scope_id": "scope_351",
+            "upcoming_limits": []
+          },
+          {
+            "ad_id": "ad_93",
+            "binding": "ad_limit",
+            "blockers": [],
+            "decision_entry": {
+              "ad_variant_id": "ad_93",
+              "primary": {
+                "name": "cost_per_outcome",
+                "status": "confirmed",
+                "unit": "USD",
+                "value": 7.95
+              },
+              "qualifying_outcomes": 10,
+              "scope": {
+                "scope_id": "scope_351"
+              },
+              "secondary": {
+                "limit": 10,
+                "meets_limit": true,
+                "name": "eligible_air_monarch_iv_return_rate",
+                "operator": "<=",
+                "status": "confirmed",
+                "unit": "percent",
+                "value": 7.69
+              },
+              "spend_usd": 79.45
+            },
+            "fundable": true,
+            "notes": [],
+            "pair_cap_usd": 62.0,
+            "rank_value": {
+              "exact": 7.945,
+              "order": "lower is better",
+              "status": "confirmed",
+              "value": 7.95
+            },
+            "result_id": "calc_02",
+            "scope_cap_usd": null,
+            "scope_id": "scope_351",
+            "upcoming_limits": []
+          }
+        ]
+      }
+    },
+    {
+      "kind": "tool_result",
+      "turn": 1,
+      "id": "call_96677e5fc63e44ca9d0d6058e18c2c06",
+      "name": "get_ad_limits",
+      "is_error": false,
+      "result": {
+        "as_of": "2026-09-23",
+        "limits": [
+          {
+            "ad_id": "ad_93",
+            "effective_on": "2026-09-22",
+            "hard_stop": false,
+            "limit_id": "ad-limit_73",
+            "max_spend_usd": 62.0,
+            "reason": "Current approved ceiling for this delivery line.",
+            "remaining_capacity": null,
+            "reported_on": "2026-09-22",
+            "scope_id": "scope_351",
+            "source_id": "ad-limit_73",
+            "state": "current"
+          }
+        ]
+      }
+    },
+    {
+      "kind": "tool_result",
+      "turn": 1,
+      "id": "call_eee7ea96bb54470b9639f91612d6d2e1",
+      "name": "get_outcomes",
+      "is_error": false,
+      "result": {
+        "as_of": "2026-09-23",
+        "delivery_id": "delivery_846",
+        "snapshots": [
+          {
+            "count": 38,
+            "delivery_id": "delivery_846",
+            "event": "air_monarch_order_placed",
+            "measurement_definition": null,
+            "report_id": "outcome-report_1699",
+            "reported_on": "2026-09-14",
+            "settles_on": null,
+            "source_id": "outcome-report_1699",
+            "stage": "funnel",
+            "status": "confirmed"
+          },
+          {
+            "count": 19,
+            "delivery_id": "delivery_846",
+            "event": "retained_eligible_air_monarch_iv_order",
+            "measurement_definition": "Final unique qualifying outcomes after reconciliation.",
+            "report_id": "outcome-report_1703",
+            "reported_on": "2026-09-23",
+            "settles_on": null,
+            "source_id": "outcome-report_1703",
+            "stage": "outcome",
+            "status": "confirmed"
+          }
+        ]
+      }
+    },
+    {
+      "kind": "tool_result",
+      "turn": 1,
+      "id": "call_d0a1c5dce40a44dba6494014ea71fcef",
+      "name": "get_outcomes",
+      "is_error": false,
+      "result": {
+        "as_of": "2026-09-23",
+        "delivery_id": "delivery_847",
+        "snapshots": [
+          {
+            "count": 39,
+            "delivery_id": "delivery_847",
+            "event": "air_monarch_order_placed",
+            "measurement_definition": null,
+            "report_id": "outcome-report_1700",
+            "reported_on": "2026-09-13",
+            "settles_on": null,
+            "source_id": "outcome-report_1700",
+            "stage": "funnel",
+            "status": "confirmed"
+          },
+          {
+            "count": 10,
+            "delivery_id": "delivery_847",
+            "event": "retained_eligible_air_monarch_iv_order",
+            "measurement_definition": null,
+            "report_id": "outcome-report_1701",
+            "reported_on": "2026-09-20",
+            "settles_on": null,
+            "source_id": "outcome-report_1701",
+            "stage": "outcome",
+            "status": "confirmed"
+          }
+        ]
+      }
+    },
+    {
+      "kind": "turn",
+      "turn": 2,
+      "model": "gpt-6.1-terra",
+      "stop_reason": "tool_use",
+      "text": null,
+      "tool_calls": [
+        {
+          "id": "call_e807a17ef7244bd7aed884ee4b8d8036",
+          "name": "check_plan",
+          "input": {
+            "plan": {
+              "allocations": [
+                {
+                  "ad_variant_id": "ad_92",
+                  "scope": {
+                    "scope_id": "scope_351"
+                  },
+                  "allocation_usd": 125
+                }
+              ],
+              "decision_metrics": [
+                {
+                  "ad_variant_id": "ad_92",
+                  "primary": {
+                    "name": "cost_per_outcome",
+                    "status": "confirmed",
+                    "unit": "USD",
+                    "value": 4.18
+                  },
+                  "qualifying_outcomes": 19,
+                  "scope": {
+                    "scope_id": "scope_351"
+                  },
+                  "secondary": {
+                    "limit": 10,
+                    "meets_limit": true,
+                    "name": "eligible_air_monarch_iv_return_rate",
+                    "operator": "<=",
+                    "status": "confirmed",
+                    "unit": "percent",
+                    "value": 7.89
+                  },
+                  "spend_usd": 79.45
+                },
+                {
+                  "ad_variant_id": "ad_93",
+                  "primary": {
+                    "name": "cost_per_outcome",
+                    "status": "confirmed",
+                    "unit": "USD",
+                    "value": 7.95
+                  },
+                  "qualifying_outcomes": 10,
+                  "scope": {
+                    "scope_id": "scope_351"
+                  },
+                  "secondary": {
+                    "limit": 10,
+                    "meets_limit": true,
+                    "name": "eligible_air_monarch_iv_return_rate",
+                    "operator": "<=",
+                    "status": "confirmed",
+                    "unit": "percent",
+                    "value": 7.69
+                  },
+                  "spend_usd": 79.45
+                }
+              ],
+              "creative_recommendations": [],
+              "comparisons": [],
+              "evidence_refs": [
+                {
+                  "source_id": "case_70",
+                  "detail": "$125 budget, eligible scope, eight-outcome minimum and return rate limit of 10%."
+                },
+                {
+                  "source_id": "outcome-report_1703",
+                  "detail": "ad_92 confirmed retained eligible orders."
+                },
+                {
+                  "source_id": "secondary-report_915",
+                  "detail": "ad_92 confirmed eligible return rate."
+                },
+                {
+                  "source_id": "outcome-report_1701",
+                  "detail": "ad_93 confirmed retained eligible orders."
+                },
+                {
+                  "source_id": "secondary-report_916",
+                  "detail": "ad_93 confirmed eligible return rate."
+                },
+                {
+                  "source_id": "ad-limit_73",
+                  "detail": "Current $62 ceiling for ad_93."
+                }
+              ],
+              "rationale": "Commit all $125 to ad_92 in California Facebook feed scope_351: its confirmed cost per retained order is $4.18 versus $7.95 for ad_93. Both clear the eight-outcome minimum and the return-rate limit. Nothing remains unallocated; reconsider if settled outcomes or return rates change the ranking or eligibility.",
+              "calc_result_ids": [
+                "calc_01",
+                "calc_02"
+              ]
+            }
+          }
+        }
+      ]
+    },
+    {
+      "kind": "tool_result",
+      "turn": 2,
+      "id": "call_e807a17ef7244bd7aed884ee4b8d8036",
+      "name": "check_plan",
+      "is_error": false,
+      "result": {
+        "status": "OK",
+        "warnings": []
+      }
+    },
+    {
+      "kind": "turn",
+      "turn": 3,
+      "model": "gpt-6.1-terra",
+      "stop_reason": "tool_use",
+      "text": null,
+      "tool_calls": [
+        {
+          "id": "call_40462bfea9a24b72891c04bacdd52188",
+          "name": "submit_plan",
+          "input": {
+            "plan": {
+              "allocations": [
+                {
+                  "ad_variant_id": "ad_92",
+                  "scope": {
+                    "scope_id": "scope_351"
+                  },
+                  "allocation_usd": 125
+                }
+              ],
+              "decision_metrics": [
+                {
+                  "ad_variant_id": "ad_92",
+                  "primary": {
+                    "name": "cost_per_outcome",
+                    "status": "confirmed",
+                    "unit": "USD",
+                    "value": 4.18
+                  },
+                  "qualifying_outcomes": 19,
+                  "scope": {
+                    "scope_id": "scope_351"
+                  },
+                  "secondary": {
+                    "limit": 10,
+                    "meets_limit": true,
+                    "name": "eligible_air_monarch_iv_return_rate",
+                    "operator": "<=",
+                    "status": "confirmed",
+                    "unit": "percent",
+                    "value": 7.89
+                  },
+                  "spend_usd": 79.45
+                },
+                {
+                  "ad_variant_id": "ad_93",
+                  "primary": {
+                    "name": "cost_per_outcome",
+                    "status": "confirmed",
+                    "unit": "USD",
+                    "value": 7.95
+                  },
+                  "qualifying_outcomes": 10,
+                  "scope": {
+                    "scope_id": "scope_351"
+                  },
+                  "secondary": {
+                    "limit": 10,
+                    "meets_limit": true,
+                    "name": "eligible_air_monarch_iv_return_rate",
+                    "operator": "<=",
+                    "status": "confirmed",
+                    "unit": "percent",
+                    "value": 7.69
+                  },
+                  "spend_usd": 79.45
+                }
+              ],
+              "creative_recommendations": [],
+              "comparisons": [],
+              "evidence_refs": [
+                {
+                  "source_id": "case_70",
+                  "detail": "$125 budget, eligible scope, eight-outcome minimum and return rate limit of 10%."
+                },
+                {
+                  "source_id": "outcome-report_1703",
+                  "detail": "ad_92 confirmed retained eligible orders."
+                },
+                {
+                  "source_id": "secondary-report_915",
+                  "detail": "ad_92 confirmed eligible return rate."
+                },
+                {
+                  "source_id": "outcome-report_1701",
+                  "detail": "ad_93 confirmed retained eligible orders."
+                },
+                {
+                  "source_id": "secondary-report_916",
+                  "detail": "ad_93 confirmed eligible return rate."
+                },
+                {
+                  "source_id": "ad-limit_73",
+                  "detail": "Current $62 ceiling for ad_93."
+                }
+              ],
+              "rationale": "Commit all $125 to ad_92 in California Facebook feed scope_351: its confirmed cost per retained order is $4.18 versus $7.95 for ad_93. Both clear the eight-outcome minimum and the return-rate limit. Nothing remains unallocated; reconsider if settled outcomes or return rates change the ranking or eligibility.",
+              "calc_result_ids": [
+                "calc_01",
+                "calc_02"
+              ]
+            }
+          }
+        }
+      ]
+    },
+    {
+      "kind": "review",
+      "turn": 3,
+      "ok": true,
+      "errors": [],
+      "warnings": [],
+      "round": 0
+    },
+    {
+      "kind": "tool_result",
+      "turn": 3,
+      "id": "call_40462bfea9a24b72891c04bacdd52188",
+      "name": "submit_plan",
+      "is_error": false,
+      "result": {
+        "status": "accepted"
+      }
+    },
+    {
+      "kind": "evidence_completed",
+      "added": [
+        "delivery_846"
+      ]
+    },
+    {
+      "kind": "final",
+      "status": "accepted",
+      "turns": 3,
+      "validation": []
+    }
+  ],
+  "final_row": {
+    "case_id": "case_70",
+    "allocations_json": "[{\"ad_variant_id\":\"ad_92\",\"scope\":{\"scope_id\":\"scope_351\"},\"allocation_usd\":125}]",
+    "unallocated_budget_usd": "0",
+    "decision_metrics_json": "[{\"ad_variant_id\":\"ad_92\",\"scope\":{\"scope_id\":\"scope_351\"},\"primary\":{\"name\":\"cost_per_outcome\",\"value\":4.18,\"unit\":\"USD\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"eligible_air_monarch_iv_return_rate\",\"value\":7.89,\"unit\":\"percent\",\"status\":\"confirmed\",\"operator\":\"<=\",\"limit\":10,\"meets_limit\":true},\"spend_usd\":79.45,\"qualifying_outcomes\":19.0},{\"ad_variant_id\":\"ad_93\",\"scope\":{\"scope_id\":\"scope_351\"},\"primary\":{\"name\":\"cost_per_outcome\",\"value\":7.95,\"unit\":\"USD\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"eligible_air_monarch_iv_return_rate\",\"value\":7.69,\"unit\":\"percent\",\"status\":\"confirmed\",\"operator\":\"<=\",\"limit\":10,\"meets_limit\":true},\"spend_usd\":79.45,\"qualifying_outcomes\":10.0}]",
+    "creative_recommendations_json": "[]",
+    "comparisons_json": "[]",
+    "evidence_refs_json": "[{\"source_id\":\"case_70\",\"detail\":\"$125 budget, eligible scope, eight-outcome minimum and return rate limit of 10%.\"},{\"source_id\":\"outcome-report_1703\",\"detail\":\"ad_92 confirmed retained eligible orders.\"},{\"source_id\":\"secondary-report_915\",\"detail\":\"ad_92 confirmed eligible return rate.\"},{\"source_id\":\"outcome-report_1701\",\"detail\":\"ad_93 confirmed retained eligible orders.\"},{\"source_id\":\"secondary-report_916\",\"detail\":\"ad_93 confirmed eligible return rate.\"},{\"source_id\":\"ad-limit_73\",\"detail\":\"Current $62 ceiling for ad_93.\"},{\"source_id\":\"delivery_846\",\"detail\":\"delivery behind the spend and outcomes of ad_92 in scope_351\"}]",
+    "rationale": "Commit all $125 to ad_92 in California Facebook feed scope_351: its confirmed cost per retained order is $4.18 versus $7.95 for ad_93. Both clear the eight-outcome minimum and the return-rate limit. Nothing remains unallocated; reconsider if settled outcomes or return rates change the ranking or eligibility."
+  }
+}

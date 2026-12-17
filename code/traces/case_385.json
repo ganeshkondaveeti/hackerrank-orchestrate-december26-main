@@ -1,0 +1,584 @@
+{
+  "case_id": "case_385",
+  "run_id": "20261213T082651Z-d322f2",
+  "calls": [
+    {
+      "role": "understand",
+      "model": "gpt-6.1-terra",
+      "case_id": "case_385",
+      "input_tokens": 263,
+      "output_tokens": 170,
+      "cache_creation_input_tokens": 0,
+      "cache_read_input_tokens": 2027,
+      "batch": false,
+      "cache_hit": false,
+      "latency_ms": 3344,
+      "stop_reason": "end_turn",
+      "prompt_hash": "356fe3c2c8baa40dc3f08b7256871d34c4a7d5364ec038d1825c4e6356d372e6",
+      "run_id": "20261213T082651Z-d322f2"
+    },
+    {
+      "role": "agent",
+      "model": "gpt-6.1-terra",
+      "case_id": "case_385",
+      "input_tokens": 1037,
+      "output_tokens": 63,
+      "cache_creation_input_tokens": 0,
+      "cache_read_input_tokens": 4642,
+      "batch": false,
+      "cache_hit": false,
+      "latency_ms": 1841,
+      "stop_reason": "tool_use",
+      "prompt_hash": "8651305018a496e357abca36fedf12577bed2f6ef6858d05c2ba6f9232421a16",
+      "run_id": "20261213T082651Z-d322f2"
+    },
+    {
+      "role": "agent",
+      "model": "gpt-6.1-terra",
+      "case_id": "case_385",
+      "input_tokens": 970,
+      "output_tokens": 546,
+      "cache_creation_input_tokens": 0,
+      "cache_read_input_tokens": 5676,
+      "batch": false,
+      "cache_hit": false,
+      "latency_ms": 7310,
+      "stop_reason": "tool_use",
+      "prompt_hash": "794ead42a517dbe9ad595681b1970ebd450aa09d3da32010e54a06a75c9ae373",
+      "run_id": "20261213T082651Z-d322f2"
+    },
+    {
+      "role": "agent",
+      "model": "gpt-6.1-terra",
+      "case_id": "case_385",
+      "input_tokens": 540,
+      "output_tokens": 518,
+      "cache_creation_input_tokens": 0,
+      "cache_read_input_tokens": 6643,
+      "batch": false,
+      "cache_hit": false,
+      "latency_ms": 7110,
+      "stop_reason": "tool_use",
+      "prompt_hash": "507272c65d9b6e070035a53675dbc025b615e1b81ab33d59c24373d2496fc1ba",
+      "run_id": "20261213T082651Z-d322f2"
+    }
+  ],
+  "notes": [],
+  "request": {
+    "case_id": "case_385",
+    "campaign_id": "campaign_21",
+    "question": "Which additional spend can we actually use for fulfilled first app orders before the next operating cutoff? Use the first paid app order after an ad-attributed new install, once the order is fulfilled.",
+    "as_of": "2026-10-15",
+    "decision_deadline": "2026-10-19",
+    "budget_usd": 130.0,
+    "objective": "cost_per_outcome",
+    "success_event": "fulfilled_first_app_order_from_new_install",
+    "outcome_value_usd": null,
+    "incentive_cost_usd": null,
+    "secondary_metric": "seven_day_uninstall_rate",
+    "secondary_operator": "<=",
+    "secondary_limit_pct": 10.0,
+    "request_set": "scored",
+    "source_id": "case_385"
+  },
+  "facts": {
+    "asks": [
+      {
+        "kind": "allocation",
+        "description": "Determine which additional spend can be used for fulfilled first app orders before the next operating cutoff."
+      }
+    ],
+    "value_terms": [],
+    "test_pricing": null,
+    "result_needed_by": null,
+    "directives": {
+      "single_lead": false,
+      "max_placements": null,
+      "named_markets": [],
+      "fill_to_cap": false,
+      "reserve_usd": null,
+      "single_block": false,
+      "other": []
+    },
+    "block_quotes": [],
+    "projection_rule": null,
+    "counting_rule": "The first paid app order after an ad-attributed new install, once fulfilled.",
+    "named_ads": [],
+    "named_scopes": [],
+    "stated_secondary_window_days": null
+  },
+  "overview": "# Campaign block\ncampaign_id: campaign_21\nbrand: PUMA\nheadline: Turn early-access interest into a first PUMA app order\nabout: Turn interest in early access and app exclusives into first PUMA app orders. The campaign targets mobile shoppers in Colorado and Texas who have yet to place an order through the app.\nprimary metric: Cost per fulfilled first app order.\nqualifying outcome: One paid, fulfilled first order after an attributed new installation.\ntotal budget usd: 740 | testing allowance usd: 370\ndecision deadline: Within four days of the reporting cutoff and before the featured drop expires.\n\n## Campaign ads (ad_id | media | cta | copy)\n- ad_97 | image | Install Now | Looking for early-access drops? Check what’s available in the PUMA app before placing your first order.\n- ad_98 | image | Install Now | Shopping PUMA on your phone? Open the app to browse what’s available and place your first app order.\n- ad_99 | image | Install Now | Shop the PUMA App for exclusive drops, offers, and more. It's Better On The App\n- ad_100 | image | Install Now | Early Access and much more are waiting for you on the PUMA App PUMA APP\n- ad_174 | image | Install Now | Check the PUMA app for products you can order during the drop.\nLooking for early-access drops? Check what’s available in the PUMA app before placing your first order.\n\n## Peer ads, benchmarks only, never funded (ad_id | brand | media | cta | copy)\n- none\n\n# Case block\ncase_id: case_385 | as_of: 2026-10-15 | decision_deadline: 2026-10-19\nbudget_usd: 130 | objective: cost_per_outcome | success_event: fulfilled_first_app_order_from_new_install\noutcome_value_usd: - | incentive_cost_usd: -\nsecondary: seven_day_uninstall_rate <= 10 percent\nquestion: Which additional spend can we actually use for fulfilled first app orders before the next operating cutoff? Use the first paid app order after an ad-attributed new install, once the order is fulfilled.\n\n## Request facts (checked against the case)\n{\"asks\":[{\"kind\":\"allocation\",\"description\":\"Determine which additional spend can be used for fulfilled first app orders before the next operating cutoff.\"}],\"counting_rule\":\"The first paid app order after an ad-attributed new install, once fulfilled.\"}\n\n## Client scopes (scope_id | eligible | scope cap usd | country | region | audience | platform | channel | device | os | language | age band)\n- scope_890 | yes | - | US | Colorado | New PUMA app users who saved an item from the drop | Google Ads | google_display | mobile | iOS | en-US | 25-44\n- scope_891 | yes | 115 | US | Texas | New PUMA app users who saved an item from the drop | Google Ads | google_display | mobile | Android | en-US | 25-44\n\n## Deliveries (delivery_id | ad | scope | date | spend usd | impressions | clicks | fulfilled_first_app_order_from_new_install: status count report | seven_day_uninstall_rate: status numerator/denominator report)\n- delivery_1679 | ad_97 | scope_890 | 2026-07-22 | 1435.56 | 98061 | 2428 | confirmed 252 outcome-report_3530 | confirmed 36/588 secondary-report_1748\n- delivery_1680 | ad_98 | scope_891 | 2026-07-22 | 1435.56 | 124828 | 3119 | confirmed 180 outcome-report_3532 | confirmed 48/744 secondary-report_1749\n\n## Ad limits (limit_id | ad | scope | state | max spend usd | remaining capacity | effective | reason)\n- ad-limit_314 | ad_97 | scope_890 | superseded | 130 | - | 2026-10-09 | Provisional allocation before review of eligible first-order stock while drop is live.\n- ad-limit_315 | ad_97 | scope_890 | current | 0 | 0 | 2026-10-14 | Updated operations approval for eligible first-order stock while drop is live. Availability is local and cannot be transferred.\n- ad-limit_316 | ad_97 | scope_890 | upcoming | 130 | - | 2026-10-20 | Next release for eligible first-order stock while drop is live.\n- ad-limit_317 | ad_98 | scope_891 | current | 65 | - | 2026-10-14 | Approved local backup capacity.\n\n## A/B tests touching this case (comparison_id: arm_id -> delivery_id; changed; held fixed)\n- none\n\n## Video segment reports available (delivery_id: rows)\n- none",
+  "events": [
+    {
+      "kind": "turn",
+      "turn": 1,
+      "model": "gpt-6.1-terra",
+      "stop_reason": "tool_use",
+      "text": null,
+      "tool_calls": [
+        {
+          "id": "call_9beab166818d4c1984dc1c924554e0f4",
+          "name": "compute_all_pairs",
+          "input": {}
+        },
+        {
+          "id": "call_cb8359ab45aa4d3888b1a0feffc7867e",
+          "name": "get_ad_limits",
+          "input": {}
+        }
+      ]
+    },
+    {
+      "kind": "tool_result",
+      "turn": 1,
+      "id": "call_9beab166818d4c1984dc1c924554e0f4",
+      "name": "compute_all_pairs",
+      "is_error": false,
+      "result": {
+        "budget_usd": 130.0,
+        "how_to_read": "pair_cap_usd is the most new money this plan may give the pair. Past spend in decision_entry is history: do not subtract it from pair_cap_usd. To fill a pair to its cap, allocate pair_cap_usd (or less if scope_cap_usd, shared by every ad in the scope, or the budget runs out first).",
+        "objective": "cost_per_outcome",
+        "pairs": [
+          {
+            "ad_id": "ad_97",
+            "binding": "ad_limit",
+            "blockers": [
+              "hard stop"
+            ],
+            "decision_entry": {
+              "ad_variant_id": "ad_97",
+              "primary": {
+                "name": "cost_per_outcome",
+                "status": "confirmed",
+                "unit": "USD",
+                "value": 5.7
+              },
+              "qualifying_outcomes": 252,
+              "scope": {
+                "scope_id": "scope_890"
+              },
+              "secondary": {
+                "limit": 10,
+                "meets_limit": true,
+                "name": "seven_day_uninstall_rate",
+                "operator": "<=",
+                "status": "confirmed",
+                "unit": "percent",
+                "value": 6.12
+              },
+              "spend_usd": 1435.56
+            },
+            "fundable": false,
+            "notes": [],
+            "pair_cap_usd": 0.0,
+            "rank_value": {
+              "exact": 5.696666666666666,
+              "order": "lower is better",
+              "status": "confirmed",
+              "value": 5.7
+            },
+            "result_id": "calc_01",
+            "scope_cap_usd": null,
+            "scope_id": "scope_890",
+            "upcoming_limits": [
+              {
+                "effective_on": "2026-10-20",
+                "limit_id": "ad-limit_316",
+                "max_spend_usd": 130.0,
+                "reason": "Next release for eligible first-order stock while drop is live.",
+                "remaining_capacity": null
+              }
+            ]
+          },
+          {
+            "ad_id": "ad_98",
+            "binding": "ad_limit",
+            "blockers": [],
+            "decision_entry": {
+              "ad_variant_id": "ad_98",
+              "primary": {
+                "name": "cost_per_outcome",
+                "status": "confirmed",
+                "unit": "USD",
+                "value": 7.98
+              },
+              "qualifying_outcomes": 180,
+              "scope": {
+                "scope_id": "scope_891"
+              },
+              "secondary": {
+                "limit": 10,
+                "meets_limit": true,
+                "name": "seven_day_uninstall_rate",
+                "operator": "<=",
+                "status": "confirmed",
+                "unit": "percent",
+                "value": 6.45
+              },
+              "spend_usd": 1435.56
+            },
+            "fundable": true,
+            "notes": [],
+            "pair_cap_usd": 65.0,
+            "rank_value": {
+              "exact": 7.975333333333333,
+              "order": "lower is better",
+              "status": "confirmed",
+              "value": 7.98
+            },
+            "result_id": "calc_02",
+            "scope_cap_usd": 115.0,
+            "scope_id": "scope_891",
+            "upcoming_limits": []
+          }
+        ]
+      }
+    },
+    {
+      "kind": "tool_result",
+      "turn": 1,
+      "id": "call_cb8359ab45aa4d3888b1a0feffc7867e",
+      "name": "get_ad_limits",
+      "is_error": false,
+      "result": {
+        "as_of": "2026-10-15",
+        "limits": [
+          {
+            "ad_id": "ad_97",
+            "effective_on": "2026-10-09",
+            "hard_stop": false,
+            "limit_id": "ad-limit_314",
+            "max_spend_usd": 130.0,
+            "reason": "Provisional allocation before review of eligible first-order stock while drop is live.",
+            "remaining_capacity": null,
+            "reported_on": "2026-10-09",
+            "scope_id": "scope_890",
+            "source_id": "ad-limit_314",
+            "state": "superseded"
+          },
+          {
+            "ad_id": "ad_97",
+            "effective_on": "2026-10-14",
+            "hard_stop": true,
+            "limit_id": "ad-limit_315",
+            "max_spend_usd": 0.0,
+            "reason": "Updated operations approval for eligible first-order stock while drop is live. Availability is local and cannot be transferred.",
+            "remaining_capacity": 0,
+            "reported_on": "2026-10-14",
+            "scope_id": "scope_890",
+            "source_id": "ad-limit_315",
+            "state": "current"
+          },
+          {
+            "ad_id": "ad_97",
+            "effective_on": "2026-10-20",
+            "hard_stop": false,
+            "limit_id": "ad-limit_316",
+            "max_spend_usd": 130.0,
+            "reason": "Next release for eligible first-order stock while drop is live.",
+            "remaining_capacity": null,
+            "reported_on": "2026-10-15",
+            "scope_id": "scope_890",
+            "source_id": "ad-limit_316",
+            "state": "upcoming"
+          },
+          {
+            "ad_id": "ad_98",
+            "effective_on": "2026-10-14",
+            "hard_stop": false,
+            "limit_id": "ad-limit_317",
+            "max_spend_usd": 65.0,
+            "reason": "Approved local backup capacity.",
+            "remaining_capacity": null,
+            "reported_on": "2026-10-14",
+            "scope_id": "scope_891",
+            "source_id": "ad-limit_317",
+            "state": "current"
+          }
+        ]
+      }
+    },
+    {
+      "kind": "turn",
+      "turn": 2,
+      "model": "gpt-6.1-terra",
+      "stop_reason": "tool_use",
+      "text": null,
+      "tool_calls": [
+        {
+          "id": "call_ff2b5d7d6ab948868ce8934913424e6d",
+          "name": "check_plan",
+          "input": {
+            "plan": {
+              "allocations": [
+                {
+                  "ad_variant_id": "ad_98",
+                  "scope": {
+                    "scope_id": "scope_891"
+                  },
+                  "allocation_usd": 65
+                }
+              ],
+              "decision_metrics": [
+                {
+                  "ad_variant_id": "ad_97",
+                  "primary": {
+                    "name": "cost_per_outcome",
+                    "status": "confirmed",
+                    "unit": "USD",
+                    "value": 5.7
+                  },
+                  "qualifying_outcomes": 252,
+                  "scope": {
+                    "scope_id": "scope_890"
+                  },
+                  "secondary": {
+                    "limit": 10,
+                    "meets_limit": true,
+                    "name": "seven_day_uninstall_rate",
+                    "operator": "<=",
+                    "status": "confirmed",
+                    "unit": "percent",
+                    "value": 6.12
+                  },
+                  "spend_usd": 1435.56
+                },
+                {
+                  "ad_variant_id": "ad_98",
+                  "primary": {
+                    "name": "cost_per_outcome",
+                    "status": "confirmed",
+                    "unit": "USD",
+                    "value": 7.98
+                  },
+                  "qualifying_outcomes": 180,
+                  "scope": {
+                    "scope_id": "scope_891"
+                  },
+                  "secondary": {
+                    "limit": 10,
+                    "meets_limit": true,
+                    "name": "seven_day_uninstall_rate",
+                    "operator": "<=",
+                    "status": "confirmed",
+                    "unit": "percent",
+                    "value": 6.45
+                  },
+                  "spend_usd": 1435.56
+                }
+              ],
+              "creative_recommendations": [],
+              "comparisons": [],
+              "evidence_refs": [
+                {
+                  "source_id": "case_385",
+                  "detail": "Budget, qualifying event, 10% uninstall limit and operating deadline."
+                },
+                {
+                  "source_id": "outcome-report_3530",
+                  "detail": "Colorado confirmed fulfilled first orders."
+                },
+                {
+                  "source_id": "secondary-report_1748",
+                  "detail": "Colorado seven-day uninstall rate."
+                },
+                {
+                  "source_id": "outcome-report_3532",
+                  "detail": "Texas confirmed fulfilled first orders."
+                },
+                {
+                  "source_id": "secondary-report_1749",
+                  "detail": "Texas seven-day uninstall rate."
+                },
+                {
+                  "source_id": "ad-limit_315",
+                  "detail": "Current Colorado hard stop and nontransferable local availability."
+                },
+                {
+                  "source_id": "ad-limit_316",
+                  "detail": "Next Colorado release is after the operating deadline."
+                },
+                {
+                  "source_id": "ad-limit_317",
+                  "detail": "Current Texas ad capacity."
+                }
+              ],
+              "rationale": "Allocate $65 to ad_98 in Texas; its confirmed cost per fulfilled first order is $7.98 and its uninstall rate passes. Leave $65 unallocated: ad_98 has a $65 ad cap, while the cheaper ad_97 in Colorado has a $0 hard stop and its local capacity cannot transfer. An earlier Colorado approval could change the plan; its next release is October 20, after the cutoff.",
+              "calc_result_ids": [
+                "calc_01",
+                "calc_02"
+              ]
+            }
+          }
+        }
+      ]
+    },
+    {
+      "kind": "tool_result",
+      "turn": 2,
+      "id": "call_ff2b5d7d6ab948868ce8934913424e6d",
+      "name": "check_plan",
+      "is_error": false,
+      "result": {
+        "status": "OK",
+        "warnings": []
+      }
+    },
+    {
+      "kind": "turn",
+      "turn": 3,
+      "model": "gpt-6.1-terra",
+      "stop_reason": "tool_use",
+      "text": null,
+      "tool_calls": [
+        {
+          "id": "call_a340b2b2bb6646048dbbea534b04ccbf",
+          "name": "submit_plan",
+          "input": {
+            "plan": {
+              "allocations": [
+                {
+                  "ad_variant_id": "ad_98",
+                  "scope": {
+                    "scope_id": "scope_891"
+                  },
+                  "allocation_usd": 65
+                }
+              ],
+              "decision_metrics": [
+                {
+                  "ad_variant_id": "ad_97",
+                  "primary": {
+                    "name": "cost_per_outcome",
+                    "status": "confirmed",
+                    "unit": "USD",
+                    "value": 5.7
+                  },
+                  "qualifying_outcomes": 252,
+                  "scope": {
+                    "scope_id": "scope_890"
+                  },
+                  "secondary": {
+                    "limit": 10,
+                    "meets_limit": true,
+                    "name": "seven_day_uninstall_rate",
+                    "operator": "<=",
+                    "status": "confirmed",
+                    "unit": "percent",
+                    "value": 6.12
+                  },
+                  "spend_usd": 1435.56
+                },
+                {
+                  "ad_variant_id": "ad_98",
+                  "primary": {
+                    "name": "cost_per_outcome",
+                    "status": "confirmed",
+                    "unit": "USD",
+                    "value": 7.98
+                  },
+                  "qualifying_outcomes": 180,
+                  "scope": {
+                    "scope_id": "scope_891"
+                  },
+                  "secondary": {
+                    "limit": 10,
+                    "meets_limit": true,
+                    "name": "seven_day_uninstall_rate",
+                    "operator": "<=",
+                    "status": "confirmed",
+                    "unit": "percent",
+                    "value": 6.45
+                  },
+                  "spend_usd": 1435.56
+                }
+              ],
+              "creative_recommendations": [],
+              "comparisons": [],
+              "evidence_refs": [
+                {
+                  "source_id": "case_385",
+                  "detail": "Budget, qualifying event, 10% uninstall limit and operating deadline."
+                },
+                {
+                  "source_id": "outcome-report_3530",
+                  "detail": "Colorado confirmed fulfilled first orders."
+                },
+                {
+                  "source_id": "secondary-report_1748",
+                  "detail": "Colorado seven-day uninstall rate."
+                },
+                {
+                  "source_id": "outcome-report_3532",
+                  "detail": "Texas confirmed fulfilled first orders."
+                },
+                {
+                  "source_id": "secondary-report_1749",
+                  "detail": "Texas seven-day uninstall rate."
+                },
+                {
+                  "source_id": "ad-limit_315",
+                  "detail": "Current Colorado hard stop and nontransferable local availability."
+                },
+                {
+                  "source_id": "ad-limit_316",
+                  "detail": "Next Colorado release is after the operating deadline."
+                },
+                {
+                  "source_id": "ad-limit_317",
+                  "detail": "Current Texas ad capacity."
+                }
+              ],
+              "rationale": "Allocate $65 to ad_98 in Texas; its confirmed cost per fulfilled first order is $7.98 and its uninstall rate passes. Leave $65 unallocated: ad_98 has a $65 ad cap, while the cheaper ad_97 in Colorado has a $0 hard stop and its local capacity cannot transfer. An earlier Colorado approval could change the plan; its next release is October 20, after the cutoff.",
+              "calc_result_ids": [
+                "calc_01",
+                "calc_02"
+              ]
+            }
+          }
+        }
+      ]
+    },
+    {
+      "kind": "review",
+      "turn": 3,
+      "ok": true,
+      "errors": [],
+      "warnings": [],
+      "round": 0
+    },
+    {
+      "kind": "tool_result",
+      "turn": 3,
+      "id": "call_a340b2b2bb6646048dbbea534b04ccbf",
+      "name": "submit_plan",
+      "is_error": false,
+      "result": {
+        "status": "accepted"
+      }
+    },
+    {
+      "kind": "evidence_completed",
+      "added": [
+        "delivery_1680",
+        "scope_891"
+      ]
+    },
+    {
+      "kind": "final",
+      "status": "accepted",
+      "turns": 3,
+      "validation": []
+    }
+  ],
+  "final_row": {
+    "case_id": "case_385",
+    "allocations_json": "[{\"ad_variant_id\":\"ad_98\",\"scope\":{\"scope_id\":\"scope_891\"},\"allocation_usd\":65}]",
+    "unallocated_budget_usd": "65",
+    "decision_metrics_json": "[{\"ad_variant_id\":\"ad_97\",\"scope\":{\"scope_id\":\"scope_890\"},\"primary\":{\"name\":\"cost_per_outcome\",\"value\":5.7,\"unit\":\"USD\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"seven_day_uninstall_rate\",\"value\":6.12,\"unit\":\"percent\",\"status\":\"confirmed\",\"operator\":\"<=\",\"limit\":10,\"meets_limit\":true},\"spend_usd\":1435.56,\"qualifying_outcomes\":252.0},{\"ad_variant_id\":\"ad_98\",\"scope\":{\"scope_id\":\"scope_891\"},\"primary\":{\"name\":\"cost_per_outcome\",\"value\":7.98,\"unit\":\"USD\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"seven_day_uninstall_rate\",\"value\":6.45,\"unit\":\"percent\",\"status\":\"confirmed\",\"operator\":\"<=\",\"limit\":10,\"meets_limit\":true},\"spend_usd\":1435.56,\"qualifying_outcomes\":180.0}]",
+    "creative_recommendations_json": "[]",
+    "comparisons_json": "[]",
+    "evidence_refs_json": "[{\"source_id\":\"case_385\",\"detail\":\"Budget, qualifying event, 10% uninstall limit and operating deadline.\"},{\"source_id\":\"outcome-report_3530\",\"detail\":\"Colorado confirmed fulfilled first orders.\"},{\"source_id\":\"secondary-report_1748\",\"detail\":\"Colorado seven-day uninstall rate.\"},{\"source_id\":\"outcome-report_3532\",\"detail\":\"Texas confirmed fulfilled first orders.\"},{\"source_id\":\"secondary-report_1749\",\"detail\":\"Texas seven-day uninstall rate.\"},{\"source_id\":\"ad-limit_315\",\"detail\":\"Current Colorado hard stop and nontransferable local availability.\"},{\"source_id\":\"ad-limit_316\",\"detail\":\"Next Colorado release is after the operating deadline.\"},{\"source_id\":\"ad-limit_317\",\"detail\":\"Current Texas ad capacity.\"},{\"source_id\":\"delivery_1680\",\"detail\":\"delivery behind the spend and outcomes of ad_98 in scope_891\"},{\"source_id\":\"scope_891\",\"detail\":\"shared scope cap for scope_891\"}]",
+    "rationale": "Allocate $65 to ad_98 in Texas; its confirmed cost per fulfilled first order is $7.98 and its uninstall rate passes. Leave $65 unallocated: ad_98 has a $65 ad cap, while the cheaper ad_97 in Colorado has a $0 hard stop and its local capacity cannot transfer. An earlier Colorado approval could change the plan; its next release is October 20, after the cutoff."
+  }
+}

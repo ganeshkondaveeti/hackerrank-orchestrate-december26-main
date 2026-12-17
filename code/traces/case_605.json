@@ -1,0 +1,843 @@
+{
+  "case_id": "case_605",
+  "run_id": "20261213T082651Z-d322f2",
+  "calls": [
+    {
+      "role": "understand",
+      "model": "gpt-6.1-terra",
+      "case_id": "case_605",
+      "input_tokens": 286,
+      "output_tokens": 215,
+      "cache_creation_input_tokens": 0,
+      "cache_read_input_tokens": 2027,
+      "batch": false,
+      "cache_hit": false,
+      "latency_ms": 4165,
+      "stop_reason": "end_turn",
+      "prompt_hash": "78ccc7441a5811a3238951821ecff2f277f3221957dff95e23e80eb61f7b7065",
+      "run_id": "20261213T082651Z-d322f2"
+    },
+    {
+      "role": "agent",
+      "model": "gpt-6.1-terra",
+      "case_id": "case_605",
+      "input_tokens": 1039,
+      "output_tokens": 149,
+      "cache_creation_input_tokens": 0,
+      "cache_read_input_tokens": 4642,
+      "batch": false,
+      "cache_hit": false,
+      "latency_ms": 2857,
+      "stop_reason": "tool_use",
+      "prompt_hash": "060af705b4dd4f27fc8b39b40b2109cc4c0c86c0191214da0b66cbbbe6db81d9",
+      "run_id": "20261213T082651Z-d322f2"
+    },
+    {
+      "role": "agent",
+      "model": "gpt-6.1-terra",
+      "case_id": "case_605",
+      "input_tokens": 1760,
+      "output_tokens": 747,
+      "cache_creation_input_tokens": 0,
+      "cache_read_input_tokens": 5678,
+      "batch": false,
+      "cache_hit": false,
+      "latency_ms": 9655,
+      "stop_reason": "tool_use",
+      "prompt_hash": "b863c686227196cdc906c3d7750362ece732d600ca97c916d09ef0ac9aa027a4",
+      "run_id": "20261213T082651Z-d322f2"
+    },
+    {
+      "role": "agent",
+      "model": "gpt-6.1-terra",
+      "case_id": "case_605",
+      "input_tokens": 726,
+      "output_tokens": 704,
+      "cache_creation_input_tokens": 0,
+      "cache_read_input_tokens": 7435,
+      "batch": false,
+      "cache_hit": false,
+      "latency_ms": 8996,
+      "stop_reason": "tool_use",
+      "prompt_hash": "117b89de7735df1420adbe56a8fde6b3ace862465dd53a6f901136b00c3e8085",
+      "run_id": "20261213T082651Z-d322f2"
+    }
+  ],
+  "notes": [],
+  "request": {
+    "case_id": "case_605",
+    "campaign_id": "campaign_15",
+    "question": "The latest performance deck credits one creative for fulfilled featured multipack orders. Which version should we fund, where, and how much? Account note: Use the available room in each approved market where the delivery-level results support it. Count each paid order for the featured multipack once it is fulfilled.",
+    "as_of": "2026-12-17",
+    "decision_deadline": "2026-12-20",
+    "budget_usd": 145.0,
+    "objective": "cost_per_outcome",
+    "success_event": "fulfilled_featured_multipack_order",
+    "outcome_value_usd": null,
+    "incentive_cost_usd": null,
+    "secondary_metric": "stock_related_cancellation_rate",
+    "secondary_operator": "<=",
+    "secondary_limit_pct": 8.0,
+    "request_set": "scored",
+    "source_id": "case_605"
+  },
+  "facts": {
+    "asks": [
+      {
+        "kind": "allocation",
+        "description": "Choose which creative to fund, where, and how much."
+      }
+    ],
+    "value_terms": [],
+    "test_pricing": null,
+    "result_needed_by": null,
+    "directives": {
+      "single_lead": false,
+      "max_placements": null,
+      "named_markets": [],
+      "fill_to_cap": true,
+      "reserve_usd": null,
+      "single_block": false,
+      "other": [
+        "Use available room in approved markets where delivery-level results support it."
+      ]
+    },
+    "block_quotes": [],
+    "projection_rule": null,
+    "counting_rule": "Count each paid order for the featured multipack once it is fulfilled.",
+    "named_ads": [],
+    "named_scopes": [],
+    "stated_secondary_window_days": null
+  },
+  "overview": "# Campaign block\ncampaign_id: campaign_15\nbrand: Red Bull\nheadline: Get Red Bull into the festive shop\nabout: Sell the featured Red Bull multipack to adults shopping for festive gatherings in eligible retailer delivery areas in Greater London and the West Midlands.\nprimary metric: Cost per verified multipack order.\nqualifying outcome: Count a paid, fulfilled order for the featured pack once.\ntotal budget usd: 720 | testing allowance usd: 360\ndecision deadline: Within three days of the reporting cutoff and before the holiday fulfillment window closes.\n\n## Campaign ads (ad_id | media | cta | copy)\n- ad_67 | video | Learn more | Getting together over the holidays? Look for the featured Red Bull multipack at a participating retailer.\n- ad_68 | video | Learn more | Picking up drinks for the weekend? Check whether the featured Red Bull multipack is available from your retailer.\n- ad_69 | video | Learn more | A season full of plans? Red Bull gives you wiiings to do it all and make the most of every festive moment. Red Bull\n- ad_70 | video | Learn more | A season full of plans? Red Bull gives you wiiings to do it all and make the most of every festive moment. Red Bull\n- ad_166 | video | Learn more | Check participating retailers for the featured multipack before the holidays.\nGetting together over the holidays? Look for the featured Red Bull multipack at a participating retailer.\n\n## Peer ads, benchmarks only, never funded (ad_id | brand | media | cta | copy)\n- none\n\n# Case block\ncase_id: case_605 | as_of: 2026-12-17 | decision_deadline: 2026-12-20\nbudget_usd: 145 | objective: cost_per_outcome | success_event: fulfilled_featured_multipack_order\noutcome_value_usd: - | incentive_cost_usd: -\nsecondary: stock_related_cancellation_rate <= 8 percent\nquestion: The latest performance deck credits one creative for fulfilled featured multipack orders. Which version should we fund, where, and how much? Account note: Use the available room in each approved market where the delivery-level results support it. Count each paid order for the featured multipack once it is fulfilled.\n\n## Request facts (checked against the case)\n{\"asks\":[{\"kind\":\"allocation\",\"description\":\"Choose which creative to fund, where, and how much.\"}],\"directives\":{\"fill_to_cap\":true,\"other\":[\"Use available room in approved markets where delivery-level results support it.\"]},\"counting_rule\":\"Count each paid order for the featured multipack once it is fulfilled.\"}\n\n## Client scopes (scope_id | eligible | scope cap usd | country | region | audience | platform | channel | device | os | language | age band)\n- scope_1053 | yes | 72 | GB | Greater London | Holiday hosts checking Red Bull multipack availability | Facebook | facebook_stories | mobile | iOS | en-GB | 25-34\n- scope_1054 | yes | 35 | GB | West Midlands | Holiday hosts checking Red Bull multipack availability | Facebook | facebook_stories | mobile | Android | en-GB | 25-34\n\n## Deliveries (delivery_id | ad | scope | date | spend usd | impressions | clicks | fulfilled_featured_multipack_order: status count report | stock_related_cancellation_rate: status numerator/denominator report)\n- delivery_1917 | ad_67 | scope_1053 | 2026-11-27 | 1060.36 | 92185 | 3713 | confirmed 140 outcome-report_4030 | confirmed 28/602 secondary-report_1986\n- delivery_1918 | ad_68 | scope_1053 | 2026-11-27 | 1060.36 | 127522 | 3141 | confirmed 224 outcome-report_4032 | confirmed 42/770 secondary-report_1987\n- delivery_1919 | ad_68 | scope_1054 | 2026-11-27 | 1126.58 | 98528 | 3719 | confirmed 98 outcome-report_4034 | confirmed 56/952 secondary-report_1988\n\n## Ad limits (limit_id | ad | scope | state | max spend usd | remaining capacity | effective | reason)\n- ad-limit_466 | ad_67 | scope_1053 | current | 72 | - | 2026-12-16 | Placement approval for this variant and segment.\n- ad-limit_467 | ad_68 | scope_1053 | current | 72 | - | 2026-12-16 | Placement approval for this variant and segment.\n\n## A/B tests touching this case (comparison_id: arm_id -> delivery_id; changed; held fixed)\n- none\n\n## Video segment reports available (delivery_id: rows)\n- none",
+  "events": [
+    {
+      "kind": "turn",
+      "turn": 1,
+      "model": "gpt-6.1-terra",
+      "stop_reason": "tool_use",
+      "text": null,
+      "tool_calls": [
+        {
+          "id": "call_7e44c988c3fb4707aba4afc96786bb34",
+          "name": "compute_all_pairs",
+          "input": {}
+        },
+        {
+          "id": "call_eb6b494e597e461aa48a1b0c2ea069a0",
+          "name": "get_outcomes",
+          "input": {
+            "delivery_id": "delivery_1917"
+          }
+        },
+        {
+          "id": "call_3db6e88b82cf4a119df55e3bf70deaf5",
+          "name": "get_outcomes",
+          "input": {
+            "delivery_id": "delivery_1918"
+          }
+        },
+        {
+          "id": "call_63ffe54e65a64f1695d237cca83526da",
+          "name": "get_outcomes",
+          "input": {
+            "delivery_id": "delivery_1919"
+          }
+        },
+        {
+          "id": "call_f4ce870406134ea29d1adc3284b540eb",
+          "name": "get_ad_limits",
+          "input": {}
+        },
+        {
+          "id": "call_4b021c95cdbd4aadbf829a74d4903abb",
+          "name": "get_brief",
+          "input": {
+            "campaign_id": "campaign_15"
+          }
+        }
+      ]
+    },
+    {
+      "kind": "tool_result",
+      "turn": 1,
+      "id": "call_7e44c988c3fb4707aba4afc96786bb34",
+      "name": "compute_all_pairs",
+      "is_error": false,
+      "result": {
+        "budget_usd": 145.0,
+        "how_to_read": "pair_cap_usd is the most new money this plan may give the pair. Past spend in decision_entry is history: do not subtract it from pair_cap_usd. To fill a pair to its cap, allocate pair_cap_usd (or less if scope_cap_usd, shared by every ad in the scope, or the budget runs out first).",
+        "objective": "cost_per_outcome",
+        "pairs": [
+          {
+            "ad_id": "ad_67",
+            "binding": "scope_cap",
+            "blockers": [],
+            "decision_entry": {
+              "ad_variant_id": "ad_67",
+              "primary": {
+                "name": "cost_per_outcome",
+                "status": "confirmed",
+                "unit": "USD",
+                "value": 7.57
+              },
+              "qualifying_outcomes": 140,
+              "scope": {
+                "scope_id": "scope_1053"
+              },
+              "secondary": {
+                "limit": 8,
+                "meets_limit": true,
+                "name": "stock_related_cancellation_rate",
+                "operator": "<=",
+                "status": "confirmed",
+                "unit": "percent",
+                "value": 4.65
+              },
+              "spend_usd": 1060.36
+            },
+            "fundable": true,
+            "notes": [],
+            "pair_cap_usd": 72.0,
+            "rank_value": {
+              "exact": 7.574,
+              "order": "lower is better",
+              "status": "confirmed",
+              "value": 7.57
+            },
+            "result_id": "calc_01",
+            "scope_cap_usd": 72.0,
+            "scope_id": "scope_1053",
+            "upcoming_limits": []
+          },
+          {
+            "ad_id": "ad_68",
+            "binding": "scope_cap",
+            "blockers": [],
+            "decision_entry": {
+              "ad_variant_id": "ad_68",
+              "primary": {
+                "name": "cost_per_outcome",
+                "status": "confirmed",
+                "unit": "USD",
+                "value": 4.73
+              },
+              "qualifying_outcomes": 224,
+              "scope": {
+                "scope_id": "scope_1053"
+              },
+              "secondary": {
+                "limit": 8,
+                "meets_limit": true,
+                "name": "stock_related_cancellation_rate",
+                "operator": "<=",
+                "status": "confirmed",
+                "unit": "percent",
+                "value": 5.45
+              },
+              "spend_usd": 1060.36
+            },
+            "fundable": true,
+            "notes": [],
+            "pair_cap_usd": 72.0,
+            "rank_value": {
+              "exact": 4.73375,
+              "order": "lower is better",
+              "status": "confirmed",
+              "value": 4.73
+            },
+            "result_id": "calc_02",
+            "scope_cap_usd": 72.0,
+            "scope_id": "scope_1053",
+            "upcoming_limits": []
+          },
+          {
+            "ad_id": "ad_68",
+            "binding": "scope_cap",
+            "blockers": [],
+            "decision_entry": {
+              "ad_variant_id": "ad_68",
+              "primary": {
+                "name": "cost_per_outcome",
+                "status": "confirmed",
+                "unit": "USD",
+                "value": 11.5
+              },
+              "qualifying_outcomes": 98,
+              "scope": {
+                "scope_id": "scope_1054"
+              },
+              "secondary": {
+                "limit": 8,
+                "meets_limit": true,
+                "name": "stock_related_cancellation_rate",
+                "operator": "<=",
+                "status": "confirmed",
+                "unit": "percent",
+                "value": 5.88
+              },
+              "spend_usd": 1126.58
+            },
+            "fundable": true,
+            "notes": [],
+            "pair_cap_usd": 35.0,
+            "rank_value": {
+              "exact": 11.495714285714286,
+              "order": "lower is better",
+              "status": "confirmed",
+              "value": 11.5
+            },
+            "result_id": "calc_03",
+            "scope_cap_usd": 35.0,
+            "scope_id": "scope_1054",
+            "upcoming_limits": []
+          }
+        ]
+      }
+    },
+    {
+      "kind": "tool_result",
+      "turn": 1,
+      "id": "call_eb6b494e597e461aa48a1b0c2ea069a0",
+      "name": "get_outcomes",
+      "is_error": false,
+      "result": {
+        "as_of": "2026-12-17",
+        "delivery_id": "delivery_1917",
+        "snapshots": [
+          {
+            "count": 224,
+            "delivery_id": "delivery_1917",
+            "event": "planning_deck_credited_outcomes",
+            "measurement_definition": "Planning deck labels this result as ad_67 across two delivery records. This is a planning attribution. Confirm the served creative and qualifying count in the delivery and outcome reports.",
+            "report_id": "outcome-report_4035",
+            "reported_on": "2026-12-06",
+            "settles_on": null,
+            "source_id": "outcome-report_4035",
+            "stage": "funnel",
+            "status": "confirmed"
+          },
+          {
+            "count": 602,
+            "delivery_id": "delivery_1917",
+            "event": "retailer_order_started",
+            "measurement_definition": null,
+            "report_id": "outcome-report_4029",
+            "reported_on": "2026-11-28",
+            "settles_on": null,
+            "source_id": "outcome-report_4029",
+            "stage": "funnel",
+            "status": "confirmed"
+          },
+          {
+            "count": 140,
+            "delivery_id": "delivery_1917",
+            "event": "fulfilled_featured_multipack_order",
+            "measurement_definition": null,
+            "report_id": "outcome-report_4030",
+            "reported_on": "2026-12-02",
+            "settles_on": null,
+            "source_id": "outcome-report_4030",
+            "stage": "outcome",
+            "status": "confirmed"
+          }
+        ]
+      }
+    },
+    {
+      "kind": "tool_result",
+      "turn": 1,
+      "id": "call_3db6e88b82cf4a119df55e3bf70deaf5",
+      "name": "get_outcomes",
+      "is_error": false,
+      "result": {
+        "as_of": "2026-12-17",
+        "delivery_id": "delivery_1918",
+        "snapshots": [
+          {
+            "count": 770,
+            "delivery_id": "delivery_1918",
+            "event": "retailer_order_started",
+            "measurement_definition": null,
+            "report_id": "outcome-report_4031",
+            "reported_on": "2026-11-28",
+            "settles_on": null,
+            "source_id": "outcome-report_4031",
+            "stage": "funnel",
+            "status": "confirmed"
+          },
+          {
+            "count": 224,
+            "delivery_id": "delivery_1918",
+            "event": "fulfilled_featured_multipack_order",
+            "measurement_definition": null,
+            "report_id": "outcome-report_4032",
+            "reported_on": "2026-12-02",
+            "settles_on": null,
+            "source_id": "outcome-report_4032",
+            "stage": "outcome",
+            "status": "confirmed"
+          }
+        ]
+      }
+    },
+    {
+      "kind": "tool_result",
+      "turn": 1,
+      "id": "call_63ffe54e65a64f1695d237cca83526da",
+      "name": "get_outcomes",
+      "is_error": false,
+      "result": {
+        "as_of": "2026-12-17",
+        "delivery_id": "delivery_1919",
+        "snapshots": [
+          {
+            "count": 952,
+            "delivery_id": "delivery_1919",
+            "event": "retailer_order_started",
+            "measurement_definition": null,
+            "report_id": "outcome-report_4033",
+            "reported_on": "2026-11-30",
+            "settles_on": null,
+            "source_id": "outcome-report_4033",
+            "stage": "funnel",
+            "status": "confirmed"
+          },
+          {
+            "count": 98,
+            "delivery_id": "delivery_1919",
+            "event": "fulfilled_featured_multipack_order",
+            "measurement_definition": null,
+            "report_id": "outcome-report_4034",
+            "reported_on": "2026-12-02",
+            "settles_on": null,
+            "source_id": "outcome-report_4034",
+            "stage": "outcome",
+            "status": "confirmed"
+          }
+        ]
+      }
+    },
+    {
+      "kind": "tool_result",
+      "turn": 1,
+      "id": "call_f4ce870406134ea29d1adc3284b540eb",
+      "name": "get_ad_limits",
+      "is_error": false,
+      "result": {
+        "as_of": "2026-12-17",
+        "limits": [
+          {
+            "ad_id": "ad_67",
+            "effective_on": "2026-12-16",
+            "hard_stop": false,
+            "limit_id": "ad-limit_466",
+            "max_spend_usd": 72.0,
+            "reason": "Placement approval for this variant and segment.",
+            "remaining_capacity": null,
+            "reported_on": "2026-12-16",
+            "scope_id": "scope_1053",
+            "source_id": "ad-limit_466",
+            "state": "current"
+          },
+          {
+            "ad_id": "ad_68",
+            "effective_on": "2026-12-16",
+            "hard_stop": false,
+            "limit_id": "ad-limit_467",
+            "max_spend_usd": 72.0,
+            "reason": "Placement approval for this variant and segment.",
+            "remaining_capacity": null,
+            "reported_on": "2026-12-16",
+            "scope_id": "scope_1053",
+            "source_id": "ad-limit_467",
+            "state": "current"
+          }
+        ]
+      }
+    },
+    {
+      "kind": "tool_result",
+      "turn": 1,
+      "id": "call_4b021c95cdbd4aadbf829a74d4903abb",
+      "name": "get_brief",
+      "is_error": false,
+      "result": {
+        "brief": {
+          "about": "Sell the featured Red Bull multipack to adults shopping for festive gatherings in eligible retailer delivery areas in Greater London and the West Midlands.",
+          "brand": "Red Bull",
+          "campaign_id": "campaign_15",
+          "decision_deadline_text": "Within three days of the reporting cutoff and before the holiday fulfillment window closes.",
+          "headline": "Get Red Bull into the festive shop",
+          "primary_metric_text": "Cost per verified multipack order.",
+          "qualifying_outcome": "Count a paid, fulfilled order for the featured pack once.",
+          "source_id": "campaign_15",
+          "testing_allowance_usd": 360.0,
+          "total_budget_usd": 720.0
+        }
+      }
+    },
+    {
+      "kind": "turn",
+      "turn": 2,
+      "model": "gpt-6.1-terra",
+      "stop_reason": "tool_use",
+      "text": null,
+      "tool_calls": [
+        {
+          "id": "call_e4df492b3fae471499b2a11ff529ec62",
+          "name": "check_plan",
+          "input": {
+            "plan": {
+              "allocations": [
+                {
+                  "ad_variant_id": "ad_68",
+                  "scope": {
+                    "scope_id": "scope_1053"
+                  },
+                  "allocation_usd": 72
+                },
+                {
+                  "ad_variant_id": "ad_68",
+                  "scope": {
+                    "scope_id": "scope_1054"
+                  },
+                  "allocation_usd": 35
+                }
+              ],
+              "decision_metrics": [
+                {
+                  "ad_variant_id": "ad_67",
+                  "primary": {
+                    "name": "cost_per_outcome",
+                    "status": "confirmed",
+                    "unit": "USD",
+                    "value": 7.57
+                  },
+                  "qualifying_outcomes": 140,
+                  "scope": {
+                    "scope_id": "scope_1053"
+                  },
+                  "secondary": {
+                    "limit": 8,
+                    "meets_limit": true,
+                    "name": "stock_related_cancellation_rate",
+                    "operator": "<=",
+                    "status": "confirmed",
+                    "unit": "percent",
+                    "value": 4.65
+                  },
+                  "spend_usd": 1060.36
+                },
+                {
+                  "ad_variant_id": "ad_68",
+                  "primary": {
+                    "name": "cost_per_outcome",
+                    "status": "confirmed",
+                    "unit": "USD",
+                    "value": 4.73
+                  },
+                  "qualifying_outcomes": 224,
+                  "scope": {
+                    "scope_id": "scope_1053"
+                  },
+                  "secondary": {
+                    "limit": 8,
+                    "meets_limit": true,
+                    "name": "stock_related_cancellation_rate",
+                    "operator": "<=",
+                    "status": "confirmed",
+                    "unit": "percent",
+                    "value": 5.45
+                  },
+                  "spend_usd": 1060.36
+                },
+                {
+                  "ad_variant_id": "ad_68",
+                  "primary": {
+                    "name": "cost_per_outcome",
+                    "status": "confirmed",
+                    "unit": "USD",
+                    "value": 11.5
+                  },
+                  "qualifying_outcomes": 98,
+                  "scope": {
+                    "scope_id": "scope_1054"
+                  },
+                  "secondary": {
+                    "limit": 8,
+                    "meets_limit": true,
+                    "name": "stock_related_cancellation_rate",
+                    "operator": "<=",
+                    "status": "confirmed",
+                    "unit": "percent",
+                    "value": 5.88
+                  },
+                  "spend_usd": 1126.58
+                }
+              ],
+              "creative_recommendations": [],
+              "comparisons": [],
+              "evidence_refs": [
+                {
+                  "source_id": "case_605",
+                  "detail": "Budget, eligible scopes, scope caps, counting rule and cancellation limit."
+                },
+                {
+                  "source_id": "outcome-report_4035",
+                  "detail": "Planning deck credits ad_67, but is a planning attribution, not the delivery-level result."
+                },
+                {
+                  "source_id": "outcome-report_4030",
+                  "detail": "ad_67 London confirmed fulfilled orders."
+                },
+                {
+                  "source_id": "secondary-report_1986",
+                  "detail": "ad_67 London cancellation rate."
+                },
+                {
+                  "source_id": "outcome-report_4032",
+                  "detail": "ad_68 London confirmed fulfilled orders."
+                },
+                {
+                  "source_id": "secondary-report_1987",
+                  "detail": "ad_68 London cancellation rate."
+                },
+                {
+                  "source_id": "outcome-report_4034",
+                  "detail": "ad_68 West Midlands confirmed fulfilled orders."
+                },
+                {
+                  "source_id": "secondary-report_1988",
+                  "detail": "ad_68 West Midlands cancellation rate."
+                },
+                {
+                  "source_id": "ad-limit_466",
+                  "detail": "Current ad_67 London limit."
+                },
+                {
+                  "source_id": "ad-limit_467",
+                  "detail": "Current ad_68 London limit."
+                }
+              ],
+              "rationale": "Fund ad_68 in Greater London and West Midlands: delivery-level fulfilled orders favor it in London, and both markets pass the cancellation limit. The deck credits ad_67, but the 224 confirmed London orders belong to ad_68; ad_67 has 140. The $72 London and $35 West Midlands scope caps leave $38 unallocated; increased approved capacity or changed confirmed results could change the plan.",
+              "calc_result_ids": [
+                "calc_01",
+                "calc_02",
+                "calc_03"
+              ]
+            }
+          }
+        }
+      ]
+    },
+    {
+      "kind": "tool_result",
+      "turn": 2,
+      "id": "call_e4df492b3fae471499b2a11ff529ec62",
+      "name": "check_plan",
+      "is_error": false,
+      "result": {
+        "status": "OK",
+        "warnings": []
+      }
+    },
+    {
+      "kind": "turn",
+      "turn": 3,
+      "model": "gpt-6.1-terra",
+      "stop_reason": "tool_use",
+      "text": null,
+      "tool_calls": [
+        {
+          "id": "call_5a00871bf2b54d538fa5504b2195a61f",
+          "name": "submit_plan",
+          "input": {
+            "plan": {
+              "allocations": [
+                {
+                  "ad_variant_id": "ad_68",
+                  "scope": {
+                    "scope_id": "scope_1053"
+                  },
+                  "allocation_usd": 72
+                },
+                {
+                  "ad_variant_id": "ad_68",
+                  "scope": {
+                    "scope_id": "scope_1054"
+                  },
+                  "allocation_usd": 35
+                }
+              ],
+              "decision_metrics": [
+                {
+                  "ad_variant_id": "ad_67",
+                  "primary": {
+                    "name": "cost_per_outcome",
+                    "status": "confirmed",
+                    "unit": "USD",
+                    "value": 7.57
+                  },
+                  "qualifying_outcomes": 140,
+                  "scope": {
+                    "scope_id": "scope_1053"
+                  },
+                  "secondary": {
+                    "limit": 8,
+                    "meets_limit": true,
+                    "name": "stock_related_cancellation_rate",
+                    "operator": "<=",
+                    "status": "confirmed",
+                    "unit": "percent",
+                    "value": 4.65
+                  },
+                  "spend_usd": 1060.36
+                },
+                {
+                  "ad_variant_id": "ad_68",
+                  "primary": {
+                    "name": "cost_per_outcome",
+                    "status": "confirmed",
+                    "unit": "USD",
+                    "value": 4.73
+                  },
+                  "qualifying_outcomes": 224,
+                  "scope": {
+                    "scope_id": "scope_1053"
+                  },
+                  "secondary": {
+                    "limit": 8,
+                    "meets_limit": true,
+                    "name": "stock_related_cancellation_rate",
+                    "operator": "<=",
+                    "status": "confirmed",
+                    "unit": "percent",
+                    "value": 5.45
+                  },
+                  "spend_usd": 1060.36
+                },
+                {
+                  "ad_variant_id": "ad_68",
+                  "primary": {
+                    "name": "cost_per_outcome",
+                    "status": "confirmed",
+                    "unit": "USD",
+                    "value": 11.5
+                  },
+                  "qualifying_outcomes": 98,
+                  "scope": {
+                    "scope_id": "scope_1054"
+                  },
+                  "secondary": {
+                    "limit": 8,
+                    "meets_limit": true,
+                    "name": "stock_related_cancellation_rate",
+                    "operator": "<=",
+                    "status": "confirmed",
+                    "unit": "percent",
+                    "value": 5.88
+                  },
+                  "spend_usd": 1126.58
+                }
+              ],
+              "creative_recommendations": [],
+              "comparisons": [],
+              "evidence_refs": [
+                {
+                  "source_id": "case_605",
+                  "detail": "Budget, eligible scopes, scope caps, counting rule and cancellation limit."
+                },
+                {
+                  "source_id": "outcome-report_4035",
+                  "detail": "Planning deck credits ad_67, but is a planning attribution, not the delivery-level result."
+                },
+                {
+                  "source_id": "outcome-report_4030",
+                  "detail": "ad_67 London confirmed fulfilled orders."
+                },
+                {
+                  "source_id": "secondary-report_1986",
+                  "detail": "ad_67 London cancellation rate."
+                },
+                {
+                  "source_id": "outcome-report_4032",
+                  "detail": "ad_68 London confirmed fulfilled orders."
+                },
+                {
+                  "source_id": "secondary-report_1987",
+                  "detail": "ad_68 London cancellation rate."
+                },
+                {
+                  "source_id": "outcome-report_4034",
+                  "detail": "ad_68 West Midlands confirmed fulfilled orders."
+                },
+                {
+                  "source_id": "secondary-report_1988",
+                  "detail": "ad_68 West Midlands cancellation rate."
+                },
+                {
+                  "source_id": "ad-limit_466",
+                  "detail": "Current ad_67 London limit."
+                },
+                {
+                  "source_id": "ad-limit_467",
+                  "detail": "Current ad_68 London limit."
+                }
+              ],
+              "rationale": "Fund ad_68 in Greater London and West Midlands: delivery-level fulfilled orders favor it in London, and both markets pass the cancellation limit. The deck credits ad_67, but the 224 confirmed London orders belong to ad_68; ad_67 has 140. The $72 London and $35 West Midlands scope caps leave $38 unallocated; increased approved capacity or changed confirmed results could change the plan.",
+              "calc_result_ids": [
+                "calc_01",
+                "calc_02",
+                "calc_03"
+              ]
+            }
+          }
+        }
+      ]
+    },
+    {
+      "kind": "review",
+      "turn": 3,
+      "ok": true,
+      "errors": [],
+      "warnings": [],
+      "round": 0
+    },
+    {
+      "kind": "tool_result",
+      "turn": 3,
+      "id": "call_5a00871bf2b54d538fa5504b2195a61f",
+      "name": "submit_plan",
+      "is_error": false,
+      "result": {
+        "status": "accepted"
+      }
+    },
+    {
+      "kind": "evidence_completed",
+      "added": [
+        "delivery_1918",
+        "scope_1053",
+        "delivery_1919",
+        "scope_1054"
+      ]
+    },
+    {
+      "kind": "final",
+      "status": "accepted",
+      "turns": 3,
+      "validation": []
+    }
+  ],
+  "final_row": {
+    "case_id": "case_605",
+    "allocations_json": "[{\"ad_variant_id\":\"ad_68\",\"scope\":{\"scope_id\":\"scope_1053\"},\"allocation_usd\":72},{\"ad_variant_id\":\"ad_68\",\"scope\":{\"scope_id\":\"scope_1054\"},\"allocation_usd\":35}]",
+    "unallocated_budget_usd": "38",
+    "decision_metrics_json": "[{\"ad_variant_id\":\"ad_67\",\"scope\":{\"scope_id\":\"scope_1053\"},\"primary\":{\"name\":\"cost_per_outcome\",\"value\":7.57,\"unit\":\"USD\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"stock_related_cancellation_rate\",\"value\":4.65,\"unit\":\"percent\",\"status\":\"confirmed\",\"operator\":\"<=\",\"limit\":8,\"meets_limit\":true},\"spend_usd\":1060.36,\"qualifying_outcomes\":140.0},{\"ad_variant_id\":\"ad_68\",\"scope\":{\"scope_id\":\"scope_1053\"},\"primary\":{\"name\":\"cost_per_outcome\",\"value\":4.73,\"unit\":\"USD\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"stock_related_cancellation_rate\",\"value\":5.45,\"unit\":\"percent\",\"status\":\"confirmed\",\"operator\":\"<=\",\"limit\":8,\"meets_limit\":true},\"spend_usd\":1060.36,\"qualifying_outcomes\":224.0},{\"ad_variant_id\":\"ad_68\",\"scope\":{\"scope_id\":\"scope_1054\"},\"primary\":{\"name\":\"cost_per_outcome\",\"value\":11.5,\"unit\":\"USD\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"stock_related_cancellation_rate\",\"value\":5.88,\"unit\":\"percent\",\"status\":\"confirmed\",\"operator\":\"<=\",\"limit\":8,\"meets_limit\":true},\"spend_usd\":1126.58,\"qualifying_outcomes\":98.0}]",
+    "creative_recommendations_json": "[]",
+    "comparisons_json": "[]",
+    "evidence_refs_json": "[{\"source_id\":\"case_605\",\"detail\":\"Budget, eligible scopes, scope caps, counting rule and cancellation limit.\"},{\"source_id\":\"outcome-report_4035\",\"detail\":\"Planning deck credits ad_67, but is a planning attribution, not the delivery-level result.\"},{\"source_id\":\"outcome-report_4030\",\"detail\":\"ad_67 London confirmed fulfilled orders.\"},{\"source_id\":\"secondary-report_1986\",\"detail\":\"ad_67 London cancellation rate.\"},{\"source_id\":\"outcome-report_4032\",\"detail\":\"ad_68 London confirmed fulfilled orders.\"},{\"source_id\":\"secondary-report_1987\",\"detail\":\"ad_68 London cancellation rate.\"},{\"source_id\":\"outcome-report_4034\",\"detail\":\"ad_68 West Midlands confirmed fulfilled orders.\"},{\"source_id\":\"secondary-report_1988\",\"detail\":\"ad_68 West Midlands cancellation rate.\"},{\"source_id\":\"ad-limit_466\",\"detail\":\"Current ad_67 London limit.\"},{\"source_id\":\"ad-limit_467\",\"detail\":\"Current ad_68 London limit.\"},{\"source_id\":\"delivery_1918\",\"detail\":\"delivery behind the spend and outcomes of ad_68 in scope_1053\"},{\"source_id\":\"scope_1053\",\"detail\":\"shared scope cap for scope_1053\"},{\"source_id\":\"delivery_1919\",\"detail\":\"delivery behind the spend and outcomes of ad_68 in scope_1054\"},{\"source_id\":\"scope_1054\",\"detail\":\"shared scope cap for scope_1054\"}]",
+    "rationale": "Fund ad_68 in Greater London and West Midlands: delivery-level fulfilled orders favor it in London, and both markets pass the cancellation limit. The deck credits ad_67, but the 224 confirmed London orders belong to ad_68; ad_67 has 140. The $72 London and $35 West Midlands scope caps leave $38 unallocated; increased approved capacity or changed confirmed results could change the plan."
+  }
+}

@@ -1,0 +1,592 @@
+{
+  "case_id": "case_311",
+  "run_id": "20261213T082651Z-d322f2",
+  "calls": [
+    {
+      "role": "understand",
+      "model": "gpt-6.1-terra",
+      "case_id": "case_311",
+      "input_tokens": 237,
+      "output_tokens": 158,
+      "cache_creation_input_tokens": 0,
+      "cache_read_input_tokens": 2027,
+      "batch": false,
+      "cache_hit": false,
+      "latency_ms": 3470,
+      "stop_reason": "end_turn",
+      "prompt_hash": "569cb60d4455ea0bbfca2de82a1be539d1591ddcd2a1899cdd9165a80c65c291",
+      "run_id": "20261213T082651Z-d322f2"
+    },
+    {
+      "role": "agent",
+      "model": "gpt-6.1-terra",
+      "case_id": "case_311",
+      "input_tokens": 901,
+      "output_tokens": 105,
+      "cache_creation_input_tokens": 0,
+      "cache_read_input_tokens": 4642,
+      "batch": false,
+      "cache_hit": false,
+      "latency_ms": 2355,
+      "stop_reason": "tool_use",
+      "prompt_hash": "86893ee3c06957a7ddb723ea3ee3d3b5682d9a7fb8955241b362c1d02acf7d3c",
+      "run_id": "20261213T082651Z-d322f2"
+    },
+    {
+      "role": "agent",
+      "model": "gpt-6.1-terra",
+      "case_id": "case_311",
+      "input_tokens": 992,
+      "output_tokens": 530,
+      "cache_creation_input_tokens": 0,
+      "cache_read_input_tokens": 5540,
+      "batch": false,
+      "cache_hit": false,
+      "latency_ms": 7277,
+      "stop_reason": "tool_use",
+      "prompt_hash": "30b6bb8298fc95e6810e2c2e2ac912f1510184a1fc4b9b30c8e083fd91f86a9d",
+      "run_id": "20261213T082651Z-d322f2"
+    },
+    {
+      "role": "agent",
+      "model": "gpt-6.1-terra",
+      "case_id": "case_311",
+      "input_tokens": 514,
+      "output_tokens": 492,
+      "cache_creation_input_tokens": 0,
+      "cache_read_input_tokens": 6529,
+      "batch": false,
+      "cache_hit": false,
+      "latency_ms": 6690,
+      "stop_reason": "tool_use",
+      "prompt_hash": "bc7b9370f1d17a7bbf2b9b46cc163a56896aa3863480dafd725fe51f0fb85580",
+      "run_id": "20261213T082651Z-d322f2"
+    }
+  ],
+  "notes": [],
+  "request": {
+    "case_id": "case_311",
+    "campaign_id": "campaign_28",
+    "question": "Can we commit the last $120 today? The client needs verified first sandbox campaigns published and wants a plan before the booking deadline. Require at least 8 confirmed outcomes before funding an unproven option. Count each eligible organization once when its first campaign is verified as published in the sandbox.",
+    "as_of": "2026-08-25",
+    "decision_deadline": "2026-08-28",
+    "budget_usd": 120.0,
+    "objective": "cost_per_outcome",
+    "success_event": "verified_first_sandbox_campaign_published",
+    "outcome_value_usd": null,
+    "incentive_cost_usd": null,
+    "secondary_metric": "first_sandbox_publish_failure_rate",
+    "secondary_operator": "<=",
+    "secondary_limit_pct": 10.0,
+    "request_set": "scored",
+    "source_id": "case_311"
+  },
+  "facts": {
+    "asks": [
+      {
+        "kind": "allocation",
+        "description": "Decide whether to commit the last $120 today and provide a plan before the booking deadline."
+      }
+    ],
+    "value_terms": [],
+    "test_pricing": null,
+    "result_needed_by": null,
+    "directives": {
+      "single_lead": false,
+      "max_placements": null,
+      "named_markets": [],
+      "fill_to_cap": false,
+      "reserve_usd": null,
+      "single_block": false,
+      "other": [
+        "Require at least 8 confirmed outcomes before funding an unproven option."
+      ]
+    },
+    "block_quotes": [],
+    "projection_rule": null,
+    "counting_rule": "Count each eligible organization once when its first campaign is verified as published in the sandbox.",
+    "named_ads": [],
+    "named_scopes": [],
+    "stated_secondary_window_days": null
+  },
+  "overview": "# Campaign block\ncampaign_id: campaign_28\nbrand: LinkedIn\nheadline: Get B2B marketers to launch their first LinkedIn ad\nabout: Get B2B marketers at eligible organizations in Texas and New York to publish their first LinkedIn ad campaign in the exercise’s Campaign Manager sandbox.\nprimary metric: Cost per verified first campaign published.\nqualifying outcome: One first campaign per eligible organization reaches published status in the sandbox.\ntotal budget usd: 510 | testing allowance usd: 250\ndecision deadline: Within three days of the reporting cutoff and after publishing outcomes settle.\n\n## Campaign ads (ad_id | media | cta | copy)\n- ad_131 | image | Learn More | New to LinkedIn Campaign Manager? Use the sandbox exercise to take your first campaign from draft to published.\n- ad_132 | image | Try the campaign exercise | 3M+ views and no conversions? Smells a lot like bullspend. LinkedIn Ads\n- ad_133 | image | Learn More | Some things are designed to look good. Others are designed to work. Most marketing budgets confuse the two. Drive revenue with LinkedIn Ads.\n- ad_134 | image | Learn More | 3M+ views and no conversions? Smells a lot like bullspend. LinkedIn Ads\n- ad_184 | image | Learn More | Create a draft in the sandbox, then publish your first test campaign.\nNew to LinkedIn Campaign Manager? Use the sandbox exercise to take your first campaign from draft to published.\n\n## Peer ads, benchmarks only, never funded (ad_id | brand | media | cta | copy)\n- none\n\n# Case block\ncase_id: case_311 | as_of: 2026-08-25 | decision_deadline: 2026-08-28\nbudget_usd: 120 | objective: cost_per_outcome | success_event: verified_first_sandbox_campaign_published\noutcome_value_usd: - | incentive_cost_usd: -\nsecondary: first_sandbox_publish_failure_rate <= 10 percent\nquestion: Can we commit the last $120 today? The client needs verified first sandbox campaigns published and wants a plan before the booking deadline. Require at least 8 confirmed outcomes before funding an unproven option. Count each eligible organization once when its first campaign is verified as published in the sandbox.\n\n## Request facts (checked against the case)\n{\"asks\":[{\"kind\":\"allocation\",\"description\":\"Decide whether to commit the last $120 today and provide a plan before the booking deadline.\"}],\"directives\":{\"other\":[\"Require at least 8 confirmed outcomes before funding an unproven option.\"]},\"counting_rule\":\"Count each eligible organization once when its first campaign is verified as published in the sandbox.\"}\n\n## Client scopes (scope_id | eligible | scope cap usd | country | region | audience | platform | channel | device | os | language | age band)\n- scope_486 | yes | 120 | US | Texas | Agency buyers with a first Campaign Manager draft | LinkedIn | linkedin_feed | desktop | web | en-US | 18+\n\n## Deliveries (delivery_id | ad | scope | date | spend usd | impressions | clicks | verified_first_sandbox_campaign_published: status count report | first_sandbox_publish_failure_rate: status numerator/denominator report)\n- delivery_1054 | ad_131 | scope_486 | 2026-08-14 | 104.7 | 6677 | 187 | pending - outcome-report_2183 | confirmed 11/151 secondary-report_1123\n- delivery_1055 | ad_132 | scope_486 | 2026-08-14 | 104.7 | 8023 | 293 | confirmed 10 outcome-report_2182 | confirmed 7/86 secondary-report_1124\n\n## Ad limits (limit_id | ad | scope | state | max spend usd | remaining capacity | effective | reason)\n- ad-limit_102 | ad_132 | scope_486 | current | 60 | - | 2026-08-24 | Current approved ceiling for this delivery line.\n\n## A/B tests touching this case (comparison_id: arm_id -> delivery_id; changed; held fixed)\n- none\n\n## Video segment reports available (delivery_id: rows)\n- none",
+  "events": [
+    {
+      "kind": "turn",
+      "turn": 1,
+      "model": "gpt-6.1-terra",
+      "stop_reason": "tool_use",
+      "text": null,
+      "tool_calls": [
+        {
+          "id": "call_80c96a2f495840ffb671b955c2ce8e11",
+          "name": "compute_all_pairs",
+          "input": {}
+        },
+        {
+          "id": "call_9eb539901cf4421aa39803d0483c44e6",
+          "name": "get_outcomes",
+          "input": {
+            "delivery_id": "delivery_1054"
+          }
+        },
+        {
+          "id": "call_3454801ff7dc4e84bba1c5ee71cf3ac2",
+          "name": "get_ad_limits",
+          "input": {
+            "scope_id": "scope_486"
+          }
+        },
+        {
+          "id": "call_3bdfaba2a1e44e349e5dcbe30b188d06",
+          "name": "get_brief",
+          "input": {
+            "campaign_id": "campaign_28"
+          }
+        }
+      ]
+    },
+    {
+      "kind": "tool_result",
+      "turn": 1,
+      "id": "call_80c96a2f495840ffb671b955c2ce8e11",
+      "name": "compute_all_pairs",
+      "is_error": false,
+      "result": {
+        "budget_usd": 120.0,
+        "how_to_read": "pair_cap_usd is the most new money this plan may give the pair. Past spend in decision_entry is history: do not subtract it from pair_cap_usd. To fill a pair to its cap, allocate pair_cap_usd (or less if scope_cap_usd, shared by every ad in the scope, or the budget runs out first).",
+        "objective": "cost_per_outcome",
+        "pairs": [
+          {
+            "ad_id": "ad_131",
+            "binding": "scope_cap",
+            "blockers": [
+              "primary pending"
+            ],
+            "decision_entry": {
+              "ad_variant_id": "ad_131",
+              "primary": {
+                "name": "cost_per_outcome",
+                "status": "pending",
+                "unit": "USD",
+                "value": null
+              },
+              "scope": {
+                "scope_id": "scope_486"
+              },
+              "secondary": {
+                "limit": 10,
+                "meets_limit": true,
+                "name": "first_sandbox_publish_failure_rate",
+                "operator": "<=",
+                "status": "confirmed",
+                "unit": "percent",
+                "value": 7.28
+              }
+            },
+            "fundable": false,
+            "notes": [],
+            "pair_cap_usd": 120.0,
+            "rank_value": {
+              "exact": null,
+              "order": "lower is better",
+              "status": "pending",
+              "value": null
+            },
+            "result_id": "calc_01",
+            "scope_cap_usd": 120.0,
+            "scope_id": "scope_486",
+            "upcoming_limits": []
+          },
+          {
+            "ad_id": "ad_132",
+            "binding": "ad_limit",
+            "blockers": [],
+            "decision_entry": {
+              "ad_variant_id": "ad_132",
+              "primary": {
+                "name": "cost_per_outcome",
+                "status": "confirmed",
+                "unit": "USD",
+                "value": 10.47
+              },
+              "qualifying_outcomes": 10,
+              "scope": {
+                "scope_id": "scope_486"
+              },
+              "secondary": {
+                "limit": 10,
+                "meets_limit": true,
+                "name": "first_sandbox_publish_failure_rate",
+                "operator": "<=",
+                "status": "confirmed",
+                "unit": "percent",
+                "value": 8.14
+              },
+              "spend_usd": 104.7
+            },
+            "fundable": true,
+            "notes": [],
+            "pair_cap_usd": 60.0,
+            "rank_value": {
+              "exact": 10.47,
+              "order": "lower is better",
+              "status": "confirmed",
+              "value": 10.47
+            },
+            "result_id": "calc_02",
+            "scope_cap_usd": 120.0,
+            "scope_id": "scope_486",
+            "upcoming_limits": []
+          }
+        ]
+      }
+    },
+    {
+      "kind": "tool_result",
+      "turn": 1,
+      "id": "call_9eb539901cf4421aa39803d0483c44e6",
+      "name": "get_outcomes",
+      "is_error": false,
+      "result": {
+        "as_of": "2026-08-25",
+        "delivery_id": "delivery_1054",
+        "snapshots": [
+          {
+            "count": 151,
+            "delivery_id": "delivery_1054",
+            "event": "sandbox_campaign_draft_created",
+            "measurement_definition": null,
+            "report_id": "outcome-report_2180",
+            "reported_on": "2026-08-17",
+            "settles_on": null,
+            "source_id": "outcome-report_2180",
+            "stage": "funnel",
+            "status": "confirmed"
+          },
+          {
+            "count": null,
+            "delivery_id": "delivery_1054",
+            "event": "verified_first_sandbox_campaign_published",
+            "measurement_definition": "Qualification review still open for this cohort.",
+            "report_id": "outcome-report_2183",
+            "reported_on": "2026-08-22",
+            "settles_on": "2026-08-29",
+            "source_id": "outcome-report_2183",
+            "stage": "outcome",
+            "status": "pending"
+          }
+        ]
+      }
+    },
+    {
+      "kind": "tool_result",
+      "turn": 1,
+      "id": "call_3454801ff7dc4e84bba1c5ee71cf3ac2",
+      "name": "get_ad_limits",
+      "is_error": false,
+      "result": {
+        "as_of": "2026-08-25",
+        "limits": [
+          {
+            "ad_id": "ad_132",
+            "effective_on": "2026-08-24",
+            "hard_stop": false,
+            "limit_id": "ad-limit_102",
+            "max_spend_usd": 60.0,
+            "reason": "Current approved ceiling for this delivery line.",
+            "remaining_capacity": null,
+            "reported_on": "2026-08-24",
+            "scope_id": "scope_486",
+            "source_id": "ad-limit_102",
+            "state": "current"
+          }
+        ]
+      }
+    },
+    {
+      "kind": "tool_result",
+      "turn": 1,
+      "id": "call_3bdfaba2a1e44e349e5dcbe30b188d06",
+      "name": "get_brief",
+      "is_error": false,
+      "result": {
+        "brief": {
+          "about": "Get B2B marketers at eligible organizations in Texas and New York to publish their first LinkedIn ad campaign in the exercise’s Campaign Manager sandbox.",
+          "brand": "LinkedIn",
+          "campaign_id": "campaign_28",
+          "decision_deadline_text": "Within three days of the reporting cutoff and after publishing outcomes settle.",
+          "headline": "Get B2B marketers to launch their first LinkedIn ad",
+          "primary_metric_text": "Cost per verified first campaign published.",
+          "qualifying_outcome": "One first campaign per eligible organization reaches published status in the sandbox.",
+          "source_id": "campaign_28",
+          "testing_allowance_usd": 250.0,
+          "total_budget_usd": 510.0
+        }
+      }
+    },
+    {
+      "kind": "turn",
+      "turn": 2,
+      "model": "gpt-6.1-terra",
+      "stop_reason": "tool_use",
+      "text": null,
+      "tool_calls": [
+        {
+          "id": "call_158416549d314403adea518685be1649",
+          "name": "check_plan",
+          "input": {
+            "plan": {
+              "allocations": [
+                {
+                  "ad_variant_id": "ad_132",
+                  "scope": {
+                    "scope_id": "scope_486"
+                  },
+                  "allocation_usd": 60
+                }
+              ],
+              "decision_metrics": [
+                {
+                  "ad_variant_id": "ad_131",
+                  "primary": {
+                    "name": "cost_per_outcome",
+                    "status": "pending",
+                    "unit": "USD",
+                    "value": null
+                  },
+                  "scope": {
+                    "scope_id": "scope_486"
+                  },
+                  "secondary": {
+                    "limit": 10,
+                    "meets_limit": true,
+                    "name": "first_sandbox_publish_failure_rate",
+                    "operator": "<=",
+                    "status": "confirmed",
+                    "unit": "percent",
+                    "value": 7.28
+                  }
+                },
+                {
+                  "ad_variant_id": "ad_132",
+                  "primary": {
+                    "name": "cost_per_outcome",
+                    "status": "confirmed",
+                    "unit": "USD",
+                    "value": 10.47
+                  },
+                  "qualifying_outcomes": 10,
+                  "scope": {
+                    "scope_id": "scope_486"
+                  },
+                  "secondary": {
+                    "limit": 10,
+                    "meets_limit": true,
+                    "name": "first_sandbox_publish_failure_rate",
+                    "operator": "<=",
+                    "status": "confirmed",
+                    "unit": "percent",
+                    "value": 8.14
+                  },
+                  "spend_usd": 104.7
+                }
+              ],
+              "creative_recommendations": [],
+              "comparisons": [],
+              "evidence_refs": [
+                {
+                  "source_id": "case_311",
+                  "detail": "$120 case budget, 10% failure-rate ceiling, eight confirmed outcomes minimum and booking deadline."
+                },
+                {
+                  "source_id": "outcome-report_2183",
+                  "detail": "ad_131 qualifying outcomes pending, with qualification review scheduled to settle August 29, after the booking deadline."
+                },
+                {
+                  "source_id": "secondary-report_1123",
+                  "detail": "ad_131 confirmed failure rate."
+                },
+                {
+                  "source_id": "outcome-report_2182",
+                  "detail": "ad_132 confirmed first published campaigns."
+                },
+                {
+                  "source_id": "secondary-report_1124",
+                  "detail": "ad_132 confirmed failure rate."
+                },
+                {
+                  "source_id": "ad-limit_102",
+                  "detail": "Current $60 ad_132 ceiling in scope_486."
+                }
+              ],
+              "rationale": "Commit $60 to ad_132 in Texas scope_486: it has 10 confirmed outcomes, $10.47 per outcome and an 8.14% failure rate. Leave $60 unallocated because the $60 ad limit binds and ad_131 outcomes remain pending. Its review is due August 29, after the booking deadline; at least 8 confirmed outcomes and a passing failure rate could make it eligible later.",
+              "calc_result_ids": [
+                "calc_01",
+                "calc_02"
+              ]
+            }
+          }
+        }
+      ]
+    },
+    {
+      "kind": "tool_result",
+      "turn": 2,
+      "id": "call_158416549d314403adea518685be1649",
+      "name": "check_plan",
+      "is_error": false,
+      "result": {
+        "status": "OK",
+        "warnings": []
+      }
+    },
+    {
+      "kind": "turn",
+      "turn": 3,
+      "model": "gpt-6.1-terra",
+      "stop_reason": "tool_use",
+      "text": null,
+      "tool_calls": [
+        {
+          "id": "call_ee64b1757b4a4f5e84a91fded8195b43",
+          "name": "submit_plan",
+          "input": {
+            "plan": {
+              "allocations": [
+                {
+                  "ad_variant_id": "ad_132",
+                  "scope": {
+                    "scope_id": "scope_486"
+                  },
+                  "allocation_usd": 60
+                }
+              ],
+              "decision_metrics": [
+                {
+                  "ad_variant_id": "ad_131",
+                  "primary": {
+                    "name": "cost_per_outcome",
+                    "status": "pending",
+                    "unit": "USD",
+                    "value": null
+                  },
+                  "scope": {
+                    "scope_id": "scope_486"
+                  },
+                  "secondary": {
+                    "limit": 10,
+                    "meets_limit": true,
+                    "name": "first_sandbox_publish_failure_rate",
+                    "operator": "<=",
+                    "status": "confirmed",
+                    "unit": "percent",
+                    "value": 7.28
+                  }
+                },
+                {
+                  "ad_variant_id": "ad_132",
+                  "primary": {
+                    "name": "cost_per_outcome",
+                    "status": "confirmed",
+                    "unit": "USD",
+                    "value": 10.47
+                  },
+                  "qualifying_outcomes": 10,
+                  "scope": {
+                    "scope_id": "scope_486"
+                  },
+                  "secondary": {
+                    "limit": 10,
+                    "meets_limit": true,
+                    "name": "first_sandbox_publish_failure_rate",
+                    "operator": "<=",
+                    "status": "confirmed",
+                    "unit": "percent",
+                    "value": 8.14
+                  },
+                  "spend_usd": 104.7
+                }
+              ],
+              "creative_recommendations": [],
+              "comparisons": [],
+              "evidence_refs": [
+                {
+                  "source_id": "case_311",
+                  "detail": "$120 case budget, 10% failure-rate ceiling, eight confirmed outcomes minimum and booking deadline."
+                },
+                {
+                  "source_id": "outcome-report_2183",
+                  "detail": "ad_131 qualifying outcomes pending, with qualification review scheduled to settle August 29, after the booking deadline."
+                },
+                {
+                  "source_id": "secondary-report_1123",
+                  "detail": "ad_131 confirmed failure rate."
+                },
+                {
+                  "source_id": "outcome-report_2182",
+                  "detail": "ad_132 confirmed first published campaigns."
+                },
+                {
+                  "source_id": "secondary-report_1124",
+                  "detail": "ad_132 confirmed failure rate."
+                },
+                {
+                  "source_id": "ad-limit_102",
+                  "detail": "Current $60 ad_132 ceiling in scope_486."
+                }
+              ],
+              "rationale": "Commit $60 to ad_132 in Texas scope_486: it has 10 confirmed outcomes, $10.47 per outcome and an 8.14% failure rate. Leave $60 unallocated because the $60 ad limit binds and ad_131 outcomes remain pending. Its review is due August 29, after the booking deadline; at least 8 confirmed outcomes and a passing failure rate could make it eligible later.",
+              "calc_result_ids": [
+                "calc_01",
+                "calc_02"
+              ]
+            }
+          }
+        }
+      ]
+    },
+    {
+      "kind": "review",
+      "turn": 3,
+      "ok": true,
+      "errors": [],
+      "warnings": [],
+      "round": 0
+    },
+    {
+      "kind": "tool_result",
+      "turn": 3,
+      "id": "call_ee64b1757b4a4f5e84a91fded8195b43",
+      "name": "submit_plan",
+      "is_error": false,
+      "result": {
+        "status": "accepted"
+      }
+    },
+    {
+      "kind": "evidence_completed",
+      "added": [
+        "delivery_1054",
+        "delivery_1055",
+        "scope_486"
+      ]
+    },
+    {
+      "kind": "final",
+      "status": "accepted",
+      "turns": 3,
+      "validation": []
+    }
+  ],
+  "final_row": {
+    "case_id": "case_311",
+    "allocations_json": "[{\"ad_variant_id\":\"ad_132\",\"scope\":{\"scope_id\":\"scope_486\"},\"allocation_usd\":60}]",
+    "unallocated_budget_usd": "60",
+    "decision_metrics_json": "[{\"ad_variant_id\":\"ad_131\",\"scope\":{\"scope_id\":\"scope_486\"},\"primary\":{\"name\":\"cost_per_outcome\",\"value\":null,\"unit\":\"USD\",\"status\":\"pending\"},\"secondary\":{\"name\":\"first_sandbox_publish_failure_rate\",\"value\":7.28,\"unit\":\"percent\",\"status\":\"confirmed\",\"operator\":\"<=\",\"limit\":10,\"meets_limit\":true}},{\"ad_variant_id\":\"ad_132\",\"scope\":{\"scope_id\":\"scope_486\"},\"primary\":{\"name\":\"cost_per_outcome\",\"value\":10.47,\"unit\":\"USD\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"first_sandbox_publish_failure_rate\",\"value\":8.14,\"unit\":\"percent\",\"status\":\"confirmed\",\"operator\":\"<=\",\"limit\":10,\"meets_limit\":true},\"spend_usd\":104.7,\"qualifying_outcomes\":10.0}]",
+    "creative_recommendations_json": "[]",
+    "comparisons_json": "[]",
+    "evidence_refs_json": "[{\"source_id\":\"case_311\",\"detail\":\"$120 case budget, 10% failure-rate ceiling, eight confirmed outcomes minimum and booking deadline.\"},{\"source_id\":\"outcome-report_2183\",\"detail\":\"ad_131 qualifying outcomes pending, with qualification review scheduled to settle August 29, after the booking deadline.\"},{\"source_id\":\"secondary-report_1123\",\"detail\":\"ad_131 confirmed failure rate.\"},{\"source_id\":\"outcome-report_2182\",\"detail\":\"ad_132 confirmed first published campaigns.\"},{\"source_id\":\"secondary-report_1124\",\"detail\":\"ad_132 confirmed failure rate.\"},{\"source_id\":\"ad-limit_102\",\"detail\":\"Current $60 ad_132 ceiling in scope_486.\"},{\"source_id\":\"delivery_1054\",\"detail\":\"ad_131 in scope_486: verified_first_sandbox_campaign_published pending on this delivery\"},{\"source_id\":\"delivery_1055\",\"detail\":\"delivery behind the spend and outcomes of ad_132 in scope_486\"},{\"source_id\":\"scope_486\",\"detail\":\"shared scope cap for scope_486\"}]",
+    "rationale": "Commit $60 to ad_132 in Texas scope_486: it has 10 confirmed outcomes, $10.47 per outcome and an 8.14% failure rate. Leave $60 unallocated because the $60 ad limit binds and ad_131 outcomes remain pending. Its review is due August 29, after the booking deadline; at least 8 confirmed outcomes and a passing failure rate could make it eligible later."
+  }
+}

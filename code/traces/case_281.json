@@ -1,0 +1,991 @@
+{
+  "case_id": "case_281",
+  "run_id": "20261213T082651Z-d322f2",
+  "calls": [
+    {
+      "role": "understand",
+      "model": "gpt-6.1-terra",
+      "case_id": "case_281",
+      "input_tokens": 335,
+      "output_tokens": 259,
+      "cache_creation_input_tokens": 0,
+      "cache_read_input_tokens": 2027,
+      "batch": false,
+      "cache_hit": false,
+      "latency_ms": 4639,
+      "stop_reason": "end_turn",
+      "prompt_hash": "48287c295608dee222be6066b5002a4772a98f5264ec050c645c8251dbfc3a51",
+      "run_id": "20261213T082651Z-d322f2"
+    },
+    {
+      "role": "agent",
+      "model": "gpt-6.1-terra",
+      "case_id": "case_281",
+      "input_tokens": 1202,
+      "output_tokens": 248,
+      "cache_creation_input_tokens": 0,
+      "cache_read_input_tokens": 4642,
+      "batch": false,
+      "cache_hit": false,
+      "latency_ms": 4181,
+      "stop_reason": "tool_use",
+      "prompt_hash": "3c37c3233d1e7b2f95426b9ac1eded7a3efa393745aaf8caa3c47bc735ff573b",
+      "run_id": "20261213T082651Z-d322f2"
+    },
+    {
+      "role": "agent",
+      "model": "gpt-6.1-terra",
+      "case_id": "case_281",
+      "input_tokens": 2930,
+      "output_tokens": 859,
+      "cache_creation_input_tokens": 0,
+      "cache_read_input_tokens": 5841,
+      "batch": false,
+      "cache_hit": false,
+      "latency_ms": 10819,
+      "stop_reason": "tool_use",
+      "prompt_hash": "13c0047a8921d22618eea196fe5b243d34a93b49ccc0dcdc02e997abc4bd0499",
+      "run_id": "20261213T082651Z-d322f2"
+    },
+    {
+      "role": "agent",
+      "model": "gpt-6.1-terra",
+      "case_id": "case_281",
+      "input_tokens": 788,
+      "output_tokens": 766,
+      "cache_creation_input_tokens": 0,
+      "cache_read_input_tokens": 8768,
+      "batch": false,
+      "cache_hit": false,
+      "latency_ms": 10067,
+      "stop_reason": "tool_use",
+      "prompt_hash": "76c53059c84adfd218ebe040073877abc6f5f7e8442a3c2435c5c459c298d5db",
+      "run_id": "20261213T082651Z-d322f2"
+    }
+  ],
+  "notes": [],
+  "request": {
+    "case_id": "case_281",
+    "campaign_id": "campaign_29",
+    "question": "The client asks whether to revise the next creative after a disappointing launch for first submitted reviews of passing agent changes. What can we commit now, and what should happen to the test? Account note: Recommend a follow-up creative test for ad_135 only if the current cohort has a settled count of zero. Credit one review per eligible developer once the assigned change passes the tests and they submit the review.",
+    "as_of": "2026-10-06",
+    "decision_deadline": "2026-10-09",
+    "budget_usd": 125.0,
+    "objective": "cost_per_outcome",
+    "success_event": "first_submitted_review_of_passing_agent_change",
+    "outcome_value_usd": null,
+    "incentive_cost_usd": null,
+    "secondary_metric": "first_exercise_test_failure_rate",
+    "secondary_operator": "<=",
+    "secondary_limit_pct": 12.0,
+    "request_set": "scored",
+    "source_id": "case_281"
+  },
+  "facts": {
+    "asks": [
+      {
+        "kind": "creative_brief",
+        "description": "What can be committed now about revising the next creative after the disappointing launch?"
+      },
+      {
+        "kind": "opening_test",
+        "description": "What should happen to the follow-up creative test for ad_135, given the current cohort's settled count?"
+      }
+    ],
+    "value_terms": [],
+    "test_pricing": null,
+    "result_needed_by": null,
+    "directives": {
+      "single_lead": false,
+      "max_placements": null,
+      "named_markets": [],
+      "fill_to_cap": false,
+      "reserve_usd": null,
+      "single_block": false,
+      "other": [
+        "Recommend a follow-up creative test for ad_135 only if the current cohort has a settled count of 0."
+      ]
+    },
+    "block_quotes": [],
+    "projection_rule": null,
+    "counting_rule": "Credit one review per eligible developer once the assigned change passes the tests and they submit the review.",
+    "named_ads": [
+      "ad_135"
+    ],
+    "named_scopes": [],
+    "stated_secondary_window_days": null
+  },
+  "overview": "# Campaign block\ncampaign_id: campaign_29\nbrand: Cursor\nheadline: Get developers to review their first Cursor agent change\nabout: Get developers in the US Northeast and on the West Coast to review their first tested Cursor agent change in a supplied starter repository.\nprimary metric: Cost per first verified agent-change review.\nqualifying outcome: Count one review per eligible developer when the assigned change passes the exercise tests and the review is submitted.\ntotal budget usd: 660 | testing allowance usd: 330\ndecision deadline: Within three days of the reporting cutoff and after the verification window.\n\n## Campaign ads (ad_id | media | cta | copy)\n- ad_135 | video | Open the starter exercise | Run one prompt across multiple models. Pick the best output, then ship. Review your agent’s work, faster. Review demos, not diffs.\n- ad_136 | video | Sign Up | Try Cursor on the starter repository. Check that the assigned change passes the exercise tests before submitting your first review.\n- ad_137 | video | Sign Up | Run one prompt across multiple models. Pick the best output, then ship. Review demos, not diffs.\n- ad_138 | video | Sign Up | Run one prompt across multiple models. Pick the best output, then ship. Review your agent’s work, faster. Review demos, not diffs.\n- ad_185 | video | Open the starter exercise | Run the starter tests before submitting your first agent-change review.\nRun one prompt across multiple models. Pick the best output, then ship. Review your agent’s work, faster. Review demos, not diffs.\n- ad_186 | video | Learn More | Run the starter tests before submitting your first agent-change review.\nRun one prompt across multiple models. Pick the best output, then ship. Review your agent’s work, faster. Review demos, not diffs.\n- ad_206 | video | Open the starter exercise | Open the assigned starter repository, run the tests, then submit your first review.\n- ad_207 | video | Sign Up | Open the assigned starter repository, run the tests, then submit your first review.\n\n## Peer ads, benchmarks only, never funded (ad_id | brand | media | cta | copy)\n- none\n\n# Case block\ncase_id: case_281 | as_of: 2026-10-06 | decision_deadline: 2026-10-09\nbudget_usd: 125 | objective: cost_per_outcome | success_event: first_submitted_review_of_passing_agent_change\noutcome_value_usd: - | incentive_cost_usd: -\nsecondary: first_exercise_test_failure_rate <= 12 percent\nquestion: The client asks whether to revise the next creative after a disappointing launch for first submitted reviews of passing agent changes. What can we commit now, and what should happen to the test? Account note: Recommend a follow-up creative test for ad_135 only if the current cohort has a settled count of zero. Credit one review per eligible developer once the assigned change passes the tests and they submit the review.\n\n## Request facts (checked against the case)\n{\"asks\":[{\"kind\":\"creative_brief\",\"description\":\"What can be committed now about revising the next creative after the disappointing launch?\"},{\"kind\":\"opening_test\",\"description\":\"What should happen to the follow-up creative test for ad_135, given the current cohort's settled count?\"}],\"directives\":{\"other\":[\"Recommend a follow-up creative test for ad_135 only if the current cohort has a settled count of 0.\"]},\"counting_rule\":\"Credit one review per eligible developer once the assigned change passes the tests and they submit the review.\",\"named_ads\":[\"ad_135\"]}\n\n## Client scopes (scope_id | eligible | scope cap usd | country | region | audience | platform | channel | device | os | language | age band)\n- scope_469 | yes | - | US | Northeast | Developers who cloned the starter repo and opened setup | YouTube | youtube_in_feed | desktop | Windows | en-US | 18-24\n- scope_470 | no | - | US | West Coast | Developers who cloned the starter repo and opened setup | YouTube | youtube_in_feed | desktop | Windows | en-US | 18-24\n\n## Deliveries (delivery_id | ad | scope | date | spend usd | impressions | clicks | first_submitted_review_of_passing_agent_change: status count report | first_exercise_test_failure_rate: status numerator/denominator report)\n- delivery_1028 | ad_135 | scope_469 | 2026-09-22 | 440.28 | 36623 | 1080 | confirmed 0 outcome-report_2125 | confirmed 52/512 secondary-report_1097\n- delivery_1029 | ad_136 | scope_469 | 2026-09-22 | 522.84 | 30261 | 1105 | confirmed 44 outcome-report_2123 | confirmed 36/344 secondary-report_1098\n- delivery_1030 | ad_135 | scope_470 | 2026-09-13 | 220.16 | 21210 | 570 | confirmed 8 outcome-report_2127 | confirmed 20/236 secondary-report_1099\n\n## Ad limits (limit_id | ad | scope | state | max spend usd | remaining capacity | effective | reason)\n- ad-limit_100 | ad_136 | scope_469 | current | 62 | - | 2026-10-05 | Current approved ceiling for this delivery line.\n\n## A/B tests touching this case (comparison_id: arm_id -> delivery_id; changed; held fixed)\n- none\n\n## Video segment reports available (delivery_id: rows)\n- none",
+  "events": [
+    {
+      "kind": "turn",
+      "turn": 1,
+      "model": "gpt-6.1-terra",
+      "stop_reason": "tool_use",
+      "text": null,
+      "tool_calls": [
+        {
+          "id": "call_dd062e3c01314ede98588b4d3b8222d0",
+          "name": "compute_all_pairs",
+          "input": {}
+        },
+        {
+          "id": "call_5f7e58818fa649ddbe3ab68490d5cfe1",
+          "name": "get_outcomes",
+          "input": {
+            "delivery_id": "delivery_1028"
+          }
+        },
+        {
+          "id": "call_0c523129936449cda4589e50f3bd34ee",
+          "name": "get_outcomes",
+          "input": {
+            "delivery_id": "delivery_1029"
+          }
+        },
+        {
+          "id": "call_8ef0440df00e466e91f40eb2970bfa2c",
+          "name": "get_ad_limits",
+          "input": {}
+        },
+        {
+          "id": "call_9c1135ebdea243c1a280a6990b56d0ab",
+          "name": "get_creative",
+          "input": {
+            "ad_id": "ad_135"
+          }
+        },
+        {
+          "id": "call_72bc09db33714aea9c120a87581e7d94",
+          "name": "inspect_media",
+          "input": {
+            "ad_id": "ad_135",
+            "focus": "Describe the visual creative and any visible text relevant to whether a revision can be recommended."
+          }
+        },
+        {
+          "id": "call_f200810cdbdf4c9096a0b0ca5806719e",
+          "name": "get_creative",
+          "input": {
+            "ad_id": "ad_136"
+          }
+        },
+        {
+          "id": "call_71b12a69df75436c924d96daa9bd4728",
+          "name": "inspect_media",
+          "input": {
+            "ad_id": "ad_136",
+            "focus": "Describe the visual creative and any visible text relevant to a possible next creative."
+          }
+        }
+      ]
+    },
+    {
+      "kind": "tool_result",
+      "turn": 1,
+      "id": "call_dd062e3c01314ede98588b4d3b8222d0",
+      "name": "compute_all_pairs",
+      "is_error": false,
+      "result": {
+        "budget_usd": 125.0,
+        "how_to_read": "pair_cap_usd is the most new money this plan may give the pair. Past spend in decision_entry is history: do not subtract it from pair_cap_usd. To fill a pair to its cap, allocate pair_cap_usd (or less if scope_cap_usd, shared by every ad in the scope, or the budget runs out first).",
+        "objective": "cost_per_outcome",
+        "pairs": [
+          {
+            "ad_id": "ad_135",
+            "binding": null,
+            "blockers": [
+              "primary unavailable"
+            ],
+            "decision_entry": {
+              "ad_variant_id": "ad_135",
+              "primary": {
+                "name": "cost_per_outcome",
+                "status": "unavailable",
+                "unit": "USD",
+                "value": null
+              },
+              "qualifying_outcomes": 0,
+              "scope": {
+                "scope_id": "scope_469"
+              },
+              "secondary": {
+                "limit": 12,
+                "meets_limit": true,
+                "name": "first_exercise_test_failure_rate",
+                "operator": "<=",
+                "status": "confirmed",
+                "unit": "percent",
+                "value": 10.16
+              },
+              "spend_usd": 440.28
+            },
+            "fundable": false,
+            "notes": [],
+            "pair_cap_usd": null,
+            "rank_value": {
+              "exact": null,
+              "order": "lower is better",
+              "status": "unavailable",
+              "value": null
+            },
+            "result_id": "calc_01",
+            "scope_cap_usd": null,
+            "scope_id": "scope_469",
+            "upcoming_limits": []
+          },
+          {
+            "ad_id": "ad_136",
+            "binding": "ad_limit",
+            "blockers": [],
+            "decision_entry": {
+              "ad_variant_id": "ad_136",
+              "primary": {
+                "name": "cost_per_outcome",
+                "status": "confirmed",
+                "unit": "USD",
+                "value": 11.88
+              },
+              "qualifying_outcomes": 44,
+              "scope": {
+                "scope_id": "scope_469"
+              },
+              "secondary": {
+                "limit": 12,
+                "meets_limit": true,
+                "name": "first_exercise_test_failure_rate",
+                "operator": "<=",
+                "status": "confirmed",
+                "unit": "percent",
+                "value": 10.47
+              },
+              "spend_usd": 522.84
+            },
+            "fundable": true,
+            "notes": [],
+            "pair_cap_usd": 62.0,
+            "rank_value": {
+              "exact": 11.882727272727273,
+              "order": "lower is better",
+              "status": "confirmed",
+              "value": 11.88
+            },
+            "result_id": "calc_02",
+            "scope_cap_usd": null,
+            "scope_id": "scope_469",
+            "upcoming_limits": []
+          }
+        ]
+      }
+    },
+    {
+      "kind": "tool_result",
+      "turn": 1,
+      "id": "call_5f7e58818fa649ddbe3ab68490d5cfe1",
+      "name": "get_outcomes",
+      "is_error": false,
+      "result": {
+        "as_of": "2026-10-06",
+        "delivery_id": "delivery_1028",
+        "snapshots": [
+          {
+            "count": 0,
+            "delivery_id": "delivery_1028",
+            "event": "dashboard_display_count",
+            "measurement_definition": "Dashboard placeholder. The signed qualifying outcome report controls the decision.",
+            "report_id": "outcome-report_2128",
+            "reported_on": "2026-10-06",
+            "settles_on": null,
+            "source_id": "outcome-report_2128",
+            "stage": "funnel",
+            "status": "confirmed"
+          },
+          {
+            "count": 512,
+            "delivery_id": "delivery_1028",
+            "event": "starter_review_opened",
+            "measurement_definition": null,
+            "report_id": "outcome-report_2121",
+            "reported_on": "2026-09-26",
+            "settles_on": null,
+            "source_id": "outcome-report_2121",
+            "stage": "funnel",
+            "status": "confirmed"
+          },
+          {
+            "count": 0,
+            "delivery_id": "delivery_1028",
+            "event": "first_submitted_review_of_passing_agent_change",
+            "measurement_definition": "Final unique qualifying outcomes after reconciliation.",
+            "report_id": "outcome-report_2125",
+            "reported_on": "2026-10-06",
+            "settles_on": null,
+            "source_id": "outcome-report_2125",
+            "stage": "outcome",
+            "status": "confirmed"
+          }
+        ]
+      }
+    },
+    {
+      "kind": "tool_result",
+      "turn": 1,
+      "id": "call_0c523129936449cda4589e50f3bd34ee",
+      "name": "get_outcomes",
+      "is_error": false,
+      "result": {
+        "as_of": "2026-10-06",
+        "delivery_id": "delivery_1029",
+        "snapshots": [
+          {
+            "count": 344,
+            "delivery_id": "delivery_1029",
+            "event": "starter_review_opened",
+            "measurement_definition": null,
+            "report_id": "outcome-report_2122",
+            "reported_on": "2026-09-26",
+            "settles_on": null,
+            "source_id": "outcome-report_2122",
+            "stage": "funnel",
+            "status": "confirmed"
+          },
+          {
+            "count": 44,
+            "delivery_id": "delivery_1029",
+            "event": "first_submitted_review_of_passing_agent_change",
+            "measurement_definition": null,
+            "report_id": "outcome-report_2123",
+            "reported_on": "2026-09-29",
+            "settles_on": null,
+            "source_id": "outcome-report_2123",
+            "stage": "outcome",
+            "status": "confirmed"
+          }
+        ]
+      }
+    },
+    {
+      "kind": "tool_result",
+      "turn": 1,
+      "id": "call_8ef0440df00e466e91f40eb2970bfa2c",
+      "name": "get_ad_limits",
+      "is_error": false,
+      "result": {
+        "as_of": "2026-10-06",
+        "limits": [
+          {
+            "ad_id": "ad_136",
+            "effective_on": "2026-10-05",
+            "hard_stop": false,
+            "limit_id": "ad-limit_100",
+            "max_spend_usd": 62.0,
+            "reason": "Current approved ceiling for this delivery line.",
+            "remaining_capacity": null,
+            "reported_on": "2026-10-05",
+            "scope_id": "scope_469",
+            "source_id": "ad-limit_100",
+            "state": "current"
+          }
+        ]
+      }
+    },
+    {
+      "kind": "tool_result",
+      "turn": 1,
+      "id": "call_9c1135ebdea243c1a280a6990b56d0ab",
+      "name": "get_creative",
+      "is_error": false,
+      "result": {
+        "ad_copy": "Run one prompt across multiple models. Pick the best output, then ship. Review your agent’s work, faster. Review demos, not diffs.",
+        "ad_id": "ad_135",
+        "ad_source": "campaign",
+        "brand": "Cursor",
+        "campaign_id": "campaign_29",
+        "cta": "Open the starter exercise",
+        "duration": "00:27.86",
+        "file": "review-agent-work-faster-1594766782215046.mp4",
+        "media_type": "video",
+        "notes": []
+      }
+    },
+    {
+      "kind": "tool_result",
+      "turn": 1,
+      "id": "call_72bc09db33714aea9c120a87581e7d94",
+      "name": "inspect_media",
+      "is_error": false,
+      "result": {
+        "ad_copy": "Run one prompt across multiple models. Pick the best output, then ship. Review your agent’s work, faster. Review demos, not diffs.",
+        "ad_id": "ad_135",
+        "cta": "Open the starter exercise",
+        "duration": "00:27.86",
+        "focus": "Describe the visual creative and any visible text relevant to whether a revision can be recommended.",
+        "frames": [
+          "t=00:00.000",
+          "t=00:00.466",
+          "t=00:00.933",
+          "t=00:01.500",
+          "t=00:02.071",
+          "t=00:02.485",
+          "t=00:03.000",
+          "t=00:04.000",
+          "t=00:05.172",
+          "t=00:06.000",
+          "t=00:07.132",
+          "t=00:08.000",
+          "t=00:10.000",
+          "t=00:12.000",
+          "t=00:14.000",
+          "t=00:16.000",
+          "t=00:18.000",
+          "t=00:20.000",
+          "t=00:22.000",
+          "t=00:24.000",
+          "t=00:26.000",
+          "t=00:27.360"
+        ],
+        "media_type": "video",
+        "notes": [
+          "Audio is not analyzed: frames cannot show voice-over, music or sound."
+        ],
+        "reading": {
+          "elements": [
+            "Two men in interview-style shots",
+            "Wooden table and office-like background",
+            "Apple laptop",
+            "Cursor logo end card"
+          ],
+          "notable_details": [
+            "The laptop screen is not visible; an Apple logo is visible on its back.",
+            "The final frame shows the Cursor wordmark and geometric logo, with no visible CTA, price, or URL."
+          ],
+          "on_image_text": [
+            "CURSOR"
+          ],
+          "people": "Two adult men, one brown-haired in a dark green sweater and one dark-haired in a navy sweater.",
+          "product_visible": false,
+          "scene_timeline": [
+            {
+              "description": "A brown-haired man in a dark green sweater sits at a wooden table, with framed artwork and a dark board behind him.",
+              "end_ms": 4000,
+              "on_screen_text": null,
+              "range": "00:00–00:04",
+              "start_ms": 0
+            },
+            {
+              "description": "Close-up of a dark-haired man in a navy sweater against a plain background.",
+              "end_ms": 7132,
+              "on_screen_text": null,
+              "range": "00:04–00:07.132",
+              "start_ms": 4000
+            },
+            {
+              "description": "The dark-haired man sits behind an open Apple laptop at the table, gesturing; a dark board and framed art are in the background.",
+              "end_ms": 12000,
+              "on_screen_text": null,
+              "range": "00:07.132–00:12",
+              "start_ms": 7132
+            },
+            {
+              "description": "Close-up of the dark-haired man.",
+              "end_ms": 14000,
+              "on_screen_text": null,
+              "range": "00:12–00:14",
+              "start_ms": 12000
+            },
+            {
+              "description": "The dark-haired man is shown again behind the open laptop.",
+              "end_ms": 18000,
+              "on_screen_text": null,
+              "range": "00:14–00:18",
+              "start_ms": 14000
+            },
+            {
+              "description": "Close-up of the dark-haired man.",
+              "end_ms": 22000,
+              "on_screen_text": null,
+              "range": "00:18–00:22",
+              "start_ms": 18000
+            },
+            {
+              "description": "The dark-haired man sits behind the laptop, looking to the side and gesturing.",
+              "end_ms": 26000,
+              "on_screen_text": null,
+              "range": "00:22–00:26",
+              "start_ms": 22000
+            },
+            {
+              "description": "A black geometric logo appears centered on a white background, followed by the Cursor wordmark.",
+              "end_ms": 27360,
+              "on_screen_text": "CURSOR",
+              "range": "00:26–00:27.36",
+              "start_ms": 26000
+            }
+          ],
+          "store_or_market_named": null,
+          "summary": "A vertical video shows two men seated in an office-like setting, followed by a white end card with the Cursor logo. No on-screen call to action is shown.",
+          "text_language": "English"
+        }
+      }
+    },
+    {
+      "kind": "tool_result",
+      "turn": 1,
+      "id": "call_f200810cdbdf4c9096a0b0ca5806719e",
+      "name": "get_creative",
+      "is_error": false,
+      "result": {
+        "ad_copy": "Try Cursor on the starter repository. Check that the assigned change passes the exercise tests before submitting your first review.",
+        "ad_id": "ad_136",
+        "ad_source": "campaign",
+        "brand": "Cursor",
+        "campaign_id": "campaign_29",
+        "cta": "Sign Up",
+        "duration": "00:26.35",
+        "file": "demo-first-review-1533986461599660.mp4",
+        "media_type": "video",
+        "notes": []
+      }
+    },
+    {
+      "kind": "tool_result",
+      "turn": 1,
+      "id": "call_71b12a69df75436c924d96daa9bd4728",
+      "name": "inspect_media",
+      "is_error": false,
+      "result": {
+        "ad_copy": "Try Cursor on the starter repository. Check that the assigned change passes the exercise tests before submitting your first review.",
+        "ad_id": "ad_136",
+        "cta": "Sign Up",
+        "duration": "00:26.35",
+        "focus": "Describe the visual creative and any visible text relevant to a possible next creative.",
+        "frames": [
+          "t=00:00.000",
+          "t=00:00.480",
+          "t=00:00.960",
+          "t=00:01.500",
+          "t=00:01.856",
+          "t=00:02.131",
+          "t=00:02.565",
+          "t=00:03.000",
+          "t=00:03.712",
+          "t=00:04.000",
+          "t=00:06.000",
+          "t=00:06.986",
+          "t=00:08.000",
+          "t=00:10.000",
+          "t=00:10.260",
+          "t=00:12.000",
+          "t=00:14.000",
+          "t=00:16.000",
+          "t=00:18.000",
+          "t=00:20.000",
+          "t=00:22.000",
+          "t=00:24.000",
+          "t=00:25.850"
+        ],
+        "media_type": "video",
+        "notes": [
+          "Audio is not analyzed: frames cannot show voice-over, music or sound."
+        ],
+        "reading": {
+          "elements": [
+            "Man in a dark sweater seated at a wooden table",
+            "Apple laptop",
+            "Office-like background with chalkboard, framed pictures and plants",
+            "CURSOR logo end card"
+          ],
+          "notable_details": [
+            "The laptop bears an Apple logo; no Cursor interface is shown.",
+            "Chalkboard markings in the background are not legible.",
+            "No price, offer or call-to-action graphic is visible."
+          ],
+          "on_image_text": [
+            "CURSOR"
+          ],
+          "people": "One dark-haired man in a dark sweater.",
+          "product_visible": false,
+          "scene_timeline": [
+            {
+              "description": "Wide shot of a man seated behind an open laptop at a wooden table, with a chalkboard, framed pictures and plants behind him.",
+              "end_ms": 3712,
+              "on_screen_text": null,
+              "range": "00:00–00:03.712",
+              "start_ms": 0
+            },
+            {
+              "description": "Close-up of the same man as he changes expression and gestures.",
+              "end_ms": 10260,
+              "on_screen_text": null,
+              "range": "00:03.712–00:10.26",
+              "start_ms": 3712
+            },
+            {
+              "description": "Wide shot returns, showing the man gesturing behind the laptop.",
+              "end_ms": 16000,
+              "on_screen_text": null,
+              "range": "00:10.26–00:16",
+              "start_ms": 10260
+            },
+            {
+              "description": "Close-up of the man looking down and gesturing.",
+              "end_ms": 24000,
+              "on_screen_text": null,
+              "range": "00:16–00:24",
+              "start_ms": 16000
+            },
+            {
+              "description": "A black geometric shape appears on a white background, followed by the CURSOR logo.",
+              "end_ms": 25850,
+              "on_screen_text": "CURSOR",
+              "range": "00:24–00:25.85",
+              "start_ms": 24000
+            }
+          ],
+          "store_or_market_named": null,
+          "summary": "A man sits behind a laptop in an office-like setting, gesturing as the video alternates between wide and close-up shots. The video ends with the CURSOR logo; no explicit call to action is shown.",
+          "text_language": "English"
+        }
+      }
+    },
+    {
+      "kind": "turn",
+      "turn": 2,
+      "model": "gpt-6.1-terra",
+      "stop_reason": "tool_use",
+      "text": null,
+      "tool_calls": [
+        {
+          "id": "call_caf8ad44ba1841a483419f0fef71e4fa",
+          "name": "check_plan",
+          "input": {
+            "plan": {
+              "allocations": [
+                {
+                  "ad_variant_id": "ad_136",
+                  "scope": {
+                    "scope_id": "scope_469"
+                  },
+                  "allocation_usd": 62
+                }
+              ],
+              "decision_metrics": [
+                {
+                  "ad_variant_id": "ad_135",
+                  "primary": {
+                    "name": "cost_per_outcome",
+                    "status": "unavailable",
+                    "unit": "USD",
+                    "value": null
+                  },
+                  "qualifying_outcomes": 0,
+                  "scope": {
+                    "scope_id": "scope_469"
+                  },
+                  "secondary": {
+                    "limit": 12,
+                    "meets_limit": true,
+                    "name": "first_exercise_test_failure_rate",
+                    "operator": "<=",
+                    "status": "confirmed",
+                    "unit": "percent",
+                    "value": 10.16
+                  },
+                  "spend_usd": 440.28
+                },
+                {
+                  "ad_variant_id": "ad_136",
+                  "primary": {
+                    "name": "cost_per_outcome",
+                    "status": "confirmed",
+                    "unit": "USD",
+                    "value": 11.88
+                  },
+                  "qualifying_outcomes": 44,
+                  "scope": {
+                    "scope_id": "scope_469"
+                  },
+                  "secondary": {
+                    "limit": 12,
+                    "meets_limit": true,
+                    "name": "first_exercise_test_failure_rate",
+                    "operator": "<=",
+                    "status": "confirmed",
+                    "unit": "percent",
+                    "value": 10.47
+                  },
+                  "spend_usd": 522.84
+                }
+              ],
+              "creative_recommendations": [
+                {
+                  "ad_variant_id": "ad_135",
+                  "element": "Ad copy",
+                  "proposed_change": "For the next creative, test adding the instruction: “Check that the assigned change passes the exercise tests before submitting your first review.” Retain the current video and “Open the starter exercise” CTA for the test; do not commit to a permanent revision before results.",
+                  "reference": "Run one prompt across multiple models. Pick the best output, then ship. Review your agent’s work, faster. Review demos, not diffs.",
+                  "reason": "The current eligible cohort has zero confirmed qualifying reviews; explicit steps are a testable hypothesis, not a proven cause.",
+                  "source_id": "ad_135"
+                }
+              ],
+              "comparisons": [
+                {
+                  "status": "proposed",
+                  "comparison_id": null,
+                  "arms": [
+                    "Current ad_135 copy",
+                    "ad_135 copy plus exercise instruction"
+                  ],
+                  "varied": [
+                    "Ad copy: add the exercise-test and review instruction"
+                  ],
+                  "held_fixed": [
+                    "Video",
+                    "CTA",
+                    "offer",
+                    "audience",
+                    "placement"
+                  ],
+                  "decision_rule": "Choose the arm with lower confirmed cost per first submitted review of a passing agent change, provided its confirmed first exercise test failure rate is <= 12%; otherwise do not fund it."
+                }
+              ],
+              "evidence_refs": [
+                {
+                  "source_id": "case_281",
+                  "detail": "Budget, eligibility, counting rule, failure-rate limit and zero-count test directive."
+                },
+                {
+                  "source_id": "outcome-report_2125",
+                  "detail": "ad_135 eligible cohort final reconciled qualifying outcomes."
+                },
+                {
+                  "source_id": "secondary-report_1097",
+                  "detail": "ad_135 eligible cohort test-failure rate."
+                },
+                {
+                  "source_id": "outcome-report_2123",
+                  "detail": "ad_136 eligible cohort confirmed qualifying outcomes."
+                },
+                {
+                  "source_id": "secondary-report_1098",
+                  "detail": "ad_136 eligible cohort test-failure rate."
+                },
+                {
+                  "source_id": "ad-limit_100",
+                  "detail": "Current ad_136 scope_469 spending ceiling."
+                },
+                {
+                  "source_id": "ad_135",
+                  "detail": "Current copy, CTA, and video reading."
+                },
+                {
+                  "source_id": "ad_136",
+                  "detail": "Source of the exact exercise instruction proposed for testing."
+                }
+              ],
+              "rationale": "Fund ad_136 in Northeast scope_469: its confirmed cost per review is $11.88 and failure rate is 10.47%. Leave $63 unallocated because the $62 ad limit binds and ad_135 has zero confirmed reviews. The settled zero permits a follow-up ad_135 copy test, not a proven permanent revision; confirmed qualifying outcomes and a passing failure rate could change the allocation.",
+              "calc_result_ids": [
+                "calc_01",
+                "calc_02"
+              ]
+            }
+          }
+        }
+      ]
+    },
+    {
+      "kind": "tool_result",
+      "turn": 2,
+      "id": "call_caf8ad44ba1841a483419f0fef71e4fa",
+      "name": "check_plan",
+      "is_error": false,
+      "result": {
+        "status": "OK",
+        "warnings": []
+      }
+    },
+    {
+      "kind": "turn",
+      "turn": 3,
+      "model": "gpt-6.1-terra",
+      "stop_reason": "tool_use",
+      "text": null,
+      "tool_calls": [
+        {
+          "id": "call_ef0137b373d84abb8e5debc68f21c53c",
+          "name": "submit_plan",
+          "input": {
+            "plan": {
+              "allocations": [
+                {
+                  "ad_variant_id": "ad_136",
+                  "scope": {
+                    "scope_id": "scope_469"
+                  },
+                  "allocation_usd": 62
+                }
+              ],
+              "decision_metrics": [
+                {
+                  "ad_variant_id": "ad_135",
+                  "primary": {
+                    "name": "cost_per_outcome",
+                    "status": "unavailable",
+                    "unit": "USD",
+                    "value": null
+                  },
+                  "qualifying_outcomes": 0,
+                  "scope": {
+                    "scope_id": "scope_469"
+                  },
+                  "secondary": {
+                    "limit": 12,
+                    "meets_limit": true,
+                    "name": "first_exercise_test_failure_rate",
+                    "operator": "<=",
+                    "status": "confirmed",
+                    "unit": "percent",
+                    "value": 10.16
+                  },
+                  "spend_usd": 440.28
+                },
+                {
+                  "ad_variant_id": "ad_136",
+                  "primary": {
+                    "name": "cost_per_outcome",
+                    "status": "confirmed",
+                    "unit": "USD",
+                    "value": 11.88
+                  },
+                  "qualifying_outcomes": 44,
+                  "scope": {
+                    "scope_id": "scope_469"
+                  },
+                  "secondary": {
+                    "limit": 12,
+                    "meets_limit": true,
+                    "name": "first_exercise_test_failure_rate",
+                    "operator": "<=",
+                    "status": "confirmed",
+                    "unit": "percent",
+                    "value": 10.47
+                  },
+                  "spend_usd": 522.84
+                }
+              ],
+              "creative_recommendations": [
+                {
+                  "ad_variant_id": "ad_135",
+                  "element": "Ad copy",
+                  "proposed_change": "For the next creative, test adding the instruction: “Check that the assigned change passes the exercise tests before submitting your first review.” Retain the current video and “Open the starter exercise” CTA for the test; do not commit to a permanent revision before results.",
+                  "reference": "Run one prompt across multiple models. Pick the best output, then ship. Review your agent’s work, faster. Review demos, not diffs.",
+                  "reason": "The current eligible cohort has zero confirmed qualifying reviews; explicit steps are a testable hypothesis, not a proven cause.",
+                  "source_id": "ad_135"
+                }
+              ],
+              "comparisons": [
+                {
+                  "status": "proposed",
+                  "comparison_id": null,
+                  "arms": [
+                    "Current ad_135 copy",
+                    "ad_135 copy plus exercise instruction"
+                  ],
+                  "varied": [
+                    "Ad copy: add the exercise-test and review instruction"
+                  ],
+                  "held_fixed": [
+                    "Video",
+                    "CTA",
+                    "offer",
+                    "audience",
+                    "placement"
+                  ],
+                  "decision_rule": "Choose the arm with lower confirmed cost per first submitted review of a passing agent change, provided its confirmed first exercise test failure rate is <= 12%; otherwise do not fund it."
+                }
+              ],
+              "evidence_refs": [
+                {
+                  "source_id": "case_281",
+                  "detail": "Budget, eligibility, counting rule, failure-rate limit and zero-count test directive."
+                },
+                {
+                  "source_id": "outcome-report_2125",
+                  "detail": "ad_135 eligible cohort final reconciled qualifying outcomes."
+                },
+                {
+                  "source_id": "secondary-report_1097",
+                  "detail": "ad_135 eligible cohort test-failure rate."
+                },
+                {
+                  "source_id": "outcome-report_2123",
+                  "detail": "ad_136 eligible cohort confirmed qualifying outcomes."
+                },
+                {
+                  "source_id": "secondary-report_1098",
+                  "detail": "ad_136 eligible cohort test-failure rate."
+                },
+                {
+                  "source_id": "ad-limit_100",
+                  "detail": "Current ad_136 scope_469 spending ceiling."
+                },
+                {
+                  "source_id": "ad_135",
+                  "detail": "Current copy, CTA, and video reading."
+                },
+                {
+                  "source_id": "ad_136",
+                  "detail": "Source of the exact exercise instruction proposed for testing."
+                }
+              ],
+              "rationale": "Fund ad_136 in Northeast scope_469: its confirmed cost per review is $11.88 and failure rate is 10.47%. Leave $63 unallocated because the $62 ad limit binds and ad_135 has zero confirmed reviews. The settled zero permits a follow-up ad_135 copy test, not a proven permanent revision; confirmed qualifying outcomes and a passing failure rate could change the allocation.",
+              "calc_result_ids": [
+                "calc_01",
+                "calc_02"
+              ]
+            }
+          }
+        }
+      ]
+    },
+    {
+      "kind": "review",
+      "turn": 3,
+      "ok": true,
+      "errors": [],
+      "warnings": [],
+      "round": 0
+    },
+    {
+      "kind": "tool_result",
+      "turn": 3,
+      "id": "call_ef0137b373d84abb8e5debc68f21c53c",
+      "name": "submit_plan",
+      "is_error": false,
+      "result": {
+        "status": "accepted"
+      }
+    },
+    {
+      "kind": "evidence_completed",
+      "added": [
+        "delivery_1029"
+      ]
+    },
+    {
+      "kind": "final",
+      "status": "accepted",
+      "turns": 3,
+      "validation": []
+    }
+  ],
+  "final_row": {
+    "case_id": "case_281",
+    "allocations_json": "[{\"ad_variant_id\":\"ad_136\",\"scope\":{\"scope_id\":\"scope_469\"},\"allocation_usd\":62}]",
+    "unallocated_budget_usd": "63",
+    "decision_metrics_json": "[{\"ad_variant_id\":\"ad_135\",\"scope\":{\"scope_id\":\"scope_469\"},\"primary\":{\"name\":\"cost_per_outcome\",\"value\":null,\"unit\":\"USD\",\"status\":\"unavailable\"},\"secondary\":{\"name\":\"first_exercise_test_failure_rate\",\"value\":10.16,\"unit\":\"percent\",\"status\":\"confirmed\",\"operator\":\"<=\",\"limit\":12,\"meets_limit\":true},\"spend_usd\":440.28,\"qualifying_outcomes\":0.0},{\"ad_variant_id\":\"ad_136\",\"scope\":{\"scope_id\":\"scope_469\"},\"primary\":{\"name\":\"cost_per_outcome\",\"value\":11.88,\"unit\":\"USD\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"first_exercise_test_failure_rate\",\"value\":10.47,\"unit\":\"percent\",\"status\":\"confirmed\",\"operator\":\"<=\",\"limit\":12,\"meets_limit\":true},\"spend_usd\":522.84,\"qualifying_outcomes\":44.0}]",
+    "creative_recommendations_json": "[{\"ad_variant_id\":\"ad_135\",\"element\":\"Ad copy\",\"proposed_change\":\"For the next creative, test adding the instruction: “Check that the assigned change passes the exercise tests before submitting your first review.” Retain the current video and “Open the starter exercise” CTA for the test; do not commit to a permanent revision before results.\",\"reference\":\"Run one prompt across multiple models. Pick the best output, then ship. Review your agent’s work, faster. Review demos, not diffs.\",\"reason\":\"The current eligible cohort has zero confirmed qualifying reviews; explicit steps are a testable hypothesis, not a proven cause.\",\"source_id\":\"ad_135\"}]",
+    "comparisons_json": "[{\"status\":\"proposed\",\"comparison_id\":null,\"arms\":[\"Current ad_135 copy\",\"ad_135 copy plus exercise instruction\"],\"varied\":[\"Ad copy: add the exercise-test and review instruction\"],\"held_fixed\":[\"Video\",\"CTA\",\"offer\",\"audience\",\"placement\"],\"decision_rule\":\"Choose the arm with lower confirmed cost per first submitted review of a passing agent change, provided its confirmed first exercise test failure rate is <= 12%; otherwise do not fund it.\"}]",
+    "evidence_refs_json": "[{\"source_id\":\"case_281\",\"detail\":\"Budget, eligibility, counting rule, failure-rate limit and zero-count test directive.\"},{\"source_id\":\"outcome-report_2125\",\"detail\":\"ad_135 eligible cohort final reconciled qualifying outcomes.\"},{\"source_id\":\"secondary-report_1097\",\"detail\":\"ad_135 eligible cohort test-failure rate.\"},{\"source_id\":\"outcome-report_2123\",\"detail\":\"ad_136 eligible cohort confirmed qualifying outcomes.\"},{\"source_id\":\"secondary-report_1098\",\"detail\":\"ad_136 eligible cohort test-failure rate.\"},{\"source_id\":\"ad-limit_100\",\"detail\":\"Current ad_136 scope_469 spending ceiling.\"},{\"source_id\":\"ad_135\",\"detail\":\"Current copy, CTA, and video reading.\"},{\"source_id\":\"ad_136\",\"detail\":\"Source of the exact exercise instruction proposed for testing.\"},{\"source_id\":\"delivery_1029\",\"detail\":\"delivery behind the spend and outcomes of ad_136 in scope_469\"}]",
+    "rationale": "Fund ad_136 in Northeast scope_469: its confirmed cost per review is $11.88 and failure rate is 10.47%. Leave $63 unallocated because the $62 ad limit binds and ad_135 has zero confirmed reviews. The settled zero permits a follow-up ad_135 copy test, not a proven permanent revision; confirmed qualifying outcomes and a passing failure rate could change the allocation."
+  }
+}

@@ -1,0 +1,666 @@
+{
+  "case_id": "case_209",
+  "run_id": "20261213T082651Z-d322f2",
+  "calls": [
+    {
+      "role": "understand",
+      "model": "gpt-6.1-terra",
+      "case_id": "case_209",
+      "input_tokens": 323,
+      "output_tokens": 266,
+      "cache_creation_input_tokens": 0,
+      "cache_read_input_tokens": 2027,
+      "batch": false,
+      "cache_hit": false,
+      "latency_ms": 4195,
+      "stop_reason": "end_turn",
+      "prompt_hash": "dc49204509bd6ca1d083bf78633785237a7f2cdf78e49f17050cec8bb83ed6e2",
+      "run_id": "20261213T082651Z-d322f2"
+    },
+    {
+      "role": "agent",
+      "model": "gpt-6.1-terra",
+      "case_id": "case_209",
+      "input_tokens": 1137,
+      "output_tokens": 15,
+      "cache_creation_input_tokens": 0,
+      "cache_read_input_tokens": 4642,
+      "batch": false,
+      "cache_hit": false,
+      "latency_ms": 1276,
+      "stop_reason": "tool_use",
+      "prompt_hash": "71f0894243a18513e5da1c9f493a8c874d921576cd2ebc489ad0f9891fc899b0",
+      "run_id": "20261213T082651Z-d322f2"
+    },
+    {
+      "role": "agent",
+      "model": "gpt-6.1-terra",
+      "case_id": "case_209",
+      "input_tokens": 512,
+      "output_tokens": 133,
+      "cache_creation_input_tokens": 0,
+      "cache_read_input_tokens": 5776,
+      "batch": false,
+      "cache_hit": false,
+      "latency_ms": 2598,
+      "stop_reason": "tool_use",
+      "prompt_hash": "875fcd36d635105c10ea03440600a38151b0591da7586d3a0b966edc0da12b31",
+      "run_id": "20261213T082651Z-d322f2"
+    },
+    {
+      "role": "agent",
+      "model": "gpt-6.1-terra",
+      "case_id": "case_209",
+      "input_tokens": 661,
+      "output_tokens": 538,
+      "cache_creation_input_tokens": 0,
+      "cache_read_input_tokens": 6285,
+      "batch": false,
+      "cache_hit": false,
+      "latency_ms": 6870,
+      "stop_reason": "tool_use",
+      "prompt_hash": "e1b0a96f925442c006addb8614d81a16a4fb8ae96562db12759bb99885b175be",
+      "run_id": "20261213T082651Z-d322f2"
+    },
+    {
+      "role": "agent",
+      "model": "gpt-6.1-terra",
+      "case_id": "case_209",
+      "input_tokens": 507,
+      "output_tokens": 485,
+      "cache_creation_input_tokens": 0,
+      "cache_read_input_tokens": 6943,
+      "batch": false,
+      "cache_hit": false,
+      "latency_ms": 6406,
+      "stop_reason": "tool_use",
+      "prompt_hash": "dd2aec179777d40347946ebc049b806158a1fe74b693d79215dbe6e4e34b4f48",
+      "run_id": "20261213T082651Z-d322f2"
+    }
+  ],
+  "notes": [],
+  "request": {
+    "case_id": "case_209",
+    "campaign_id": "campaign_12",
+    "question": "Ramp’s Northeast team is nearly out of demo slots. Reserve the ad that buys attended Token Spend Management demos most efficiently after checking whether the audited bookings reached the intended buyers. Count one attended demo per eligible company. The audited rate must be at least 80%. Divide audited bookings from companies with at least two supported AI providers and an attending budget owner identified at booking by all audited demo bookings. This booking audit includes people who later did not attend.",
+    "as_of": "2026-01-15",
+    "decision_deadline": "2026-01-19",
+    "budget_usd": 130.0,
+    "objective": "cost_per_outcome",
+    "success_event": "attended_qualified_token_spend_demo",
+    "outcome_value_usd": null,
+    "incentive_cost_usd": null,
+    "secondary_metric": "target_company_share_of_booked_demos",
+    "secondary_operator": ">=",
+    "secondary_limit_pct": 80.0,
+    "request_set": "scored",
+    "source_id": "case_209"
+  },
+  "facts": {
+    "asks": [
+      {
+        "kind": "allocation",
+        "description": "Reserve the ad that buys attended Token Spend Management demos most efficiently, after checking whether the audited booking rate for intended buyers is at least 80%."
+      }
+    ],
+    "value_terms": [],
+    "test_pricing": null,
+    "result_needed_by": null,
+    "directives": {
+      "single_lead": true,
+      "max_placements": null,
+      "named_markets": [
+        "Northeast"
+      ],
+      "fill_to_cap": false,
+      "reserve_usd": null,
+      "single_block": false,
+      "other": [
+        "Include bookings from people who later did not attend in the booking audit."
+      ]
+    },
+    "block_quotes": [],
+    "projection_rule": null,
+    "counting_rule": "Count one attended demo per eligible company. For the booking audit, divide audited bookings from companies with at least two supported AI providers and an attending budget owner identified at booking by all audited demo bookings.",
+    "named_ads": [
+      "ad_54",
+      "ad_55"
+    ],
+    "named_scopes": [
+      "scope_425"
+    ],
+    "stated_secondary_window_days": null
+  },
+  "overview": "# Campaign block\ncampaign_id: campaign_12\nbrand: Ramp\nheadline: Get finance teams to attend a Ramp AI-spend demo\nabout: Get finance and operations leads in the US Northeast and on the West Coast to attend a Ramp Token Spend Management demo. The campaign targets companies using supported AI providers that want to see what they spend and who owns the costs.\nprimary metric: Cost per attended qualified demo.\nqualifying outcome: Count one attended demo per qualifying company for the featured workflow.\ntotal budget usd: 770 | testing allowance usd: 380\ndecision deadline: Within four days of the reporting cutoff, once attendance records have settled.\n\n## Campaign ads (ad_id | media | cta | copy)\n- ad_54 | image | Learn More | Need to know which teams own your AI spend? See how Ramp Token Spend Management helps finance trace costs to the people and projects behind them.\n- ad_55 | image | Request a demo | Give Finance a clearer view of connected AI spend across supported providers with Ramp Token Spend Management. Explore it in a demo.\n- ad_56 | image | Learn More | Bring clearer ownership to connected AI spend. Ramp Token Spend Management helps teams investigate cost by team, project or key where available.\n- ad_57 | image | Learn More | Give Finance a clearer view of connected AI spend across supported providers with Ramp Token Spend Management. Explore it in a demo.\n- ad_160 | image | Learn More | See which team owns a charge before your next AI-spend review.\nNeed to know which teams own your AI spend? See how Ramp Token Spend Management helps finance trace costs to the people and projects behind them.\n- ad_161 | image | See Details | See which team owns a charge before your next AI-spend review.\nNeed to know which teams own your AI spend? See how Ramp Token Spend Management helps finance trace costs to the people and projects behind them.\n\n## Peer ads, benchmarks only, never funded (ad_id | brand | media | cta | copy)\n- none\n\n# Case block\ncase_id: case_209 | as_of: 2026-01-15 | decision_deadline: 2026-01-19\nbudget_usd: 130 | objective: cost_per_outcome | success_event: attended_qualified_token_spend_demo\noutcome_value_usd: - | incentive_cost_usd: -\nsecondary: target_company_share_of_booked_demos >= 80 percent\nquestion: Ramp’s Northeast team is nearly out of demo slots. Reserve the ad that buys attended Token Spend Management demos most efficiently after checking whether the audited bookings reached the intended buyers. Count one attended demo per eligible company. The audited rate must be at least 80%. Divide audited bookings from companies with at least two supported AI providers and an attending budget owner identified at booking by all audited demo bookings. This booking audit includes people who later did not attend.\n\n## Request facts (checked against the case)\n{\"asks\":[{\"kind\":\"allocation\",\"description\":\"Reserve the ad that buys attended Token Spend Management demos most efficiently, after checking whether the audited booking rate for intended buyers is at least 80%.\"}],\"directives\":{\"single_lead\":true,\"named_markets\":[\"Northeast\"],\"other\":[\"Include bookings from people who later did not attend in the booking audit.\"]},\"counting_rule\":\"Count one attended demo per eligible company. For the booking audit, divide audited bookings from companies with at least two supported AI providers and an attending budget owner identified at booking by all audited demo bookings.\",\"named_ads\":[\"ad_54\",\"ad_55\"],\"named_scopes\":[\"scope_425\"]}\n\n## Client scopes (scope_id | eligible | scope cap usd | country | region | audience | platform | channel | device | os | language | age band)\n- scope_425 | yes | 130 | US | Northeast | Controllers looking for a way to assign AI spend by team | LinkedIn | linkedin_feed | desktop | Windows | en-US | 18+\n- scope_426 | no | - | SG | Singapore | Controllers looking for a way to assign AI spend by team | LinkedIn | linkedin_feed | desktop | Windows | en-US | 18+\n\n## Deliveries (delivery_id | ad | scope | date | spend usd | impressions | clicks | attended_qualified_token_spend_demo: status count report | target_company_share_of_booked_demos: status numerator/denominator report)\n- delivery_961 | ad_54 | scope_425 | 2026-01-03 | 425.46 | 28448 | 829 | confirmed 150 outcome-report_1966 | confirmed 93/120 secondary-report_2506\n- delivery_962 | ad_55 | scope_425 | 2026-01-03 | 425.46 | 30080 | 1040 | confirmed 114 outcome-report_1968 | confirmed 99/120 secondary-report_2508\n- delivery_963 | ad_54 | scope_426 | 2026-01-03 | 425.46 | 27209 | 738 | confirmed 180 outcome-report_1971 | unavailable -/- -\n\n## Ad limits (limit_id | ad | scope | state | max spend usd | remaining capacity | effective | reason)\n- none\n\n## A/B tests touching this case (comparison_id: arm_id -> delivery_id; changed; held fixed)\n- none\n\n## Video segment reports available (delivery_id: rows)\n- none",
+  "events": [
+    {
+      "kind": "turn",
+      "turn": 1,
+      "model": "gpt-6.1-terra",
+      "stop_reason": "tool_use",
+      "text": null,
+      "tool_calls": [
+        {
+          "id": "call_ef5baa28fd364cb29a2ae7869cefc345",
+          "name": "compute_all_pairs",
+          "input": {}
+        }
+      ]
+    },
+    {
+      "kind": "tool_result",
+      "turn": 1,
+      "id": "call_ef5baa28fd364cb29a2ae7869cefc345",
+      "name": "compute_all_pairs",
+      "is_error": false,
+      "result": {
+        "budget_usd": 130.0,
+        "how_to_read": "pair_cap_usd is the most new money this plan may give the pair. Past spend in decision_entry is history: do not subtract it from pair_cap_usd. To fill a pair to its cap, allocate pair_cap_usd (or less if scope_cap_usd, shared by every ad in the scope, or the budget runs out first).",
+        "objective": "cost_per_outcome",
+        "pairs": [
+          {
+            "ad_id": "ad_54",
+            "binding": "scope_cap",
+            "blockers": [
+              "secondary misses the limit"
+            ],
+            "decision_entry": {
+              "ad_variant_id": "ad_54",
+              "primary": {
+                "name": "cost_per_outcome",
+                "status": "confirmed",
+                "unit": "USD",
+                "value": 2.84
+              },
+              "qualifying_outcomes": 150,
+              "scope": {
+                "scope_id": "scope_425"
+              },
+              "secondary": {
+                "limit": 80,
+                "meets_limit": false,
+                "name": "target_company_share_of_booked_demos",
+                "operator": ">=",
+                "status": "confirmed",
+                "unit": "percent",
+                "value": 77.5
+              },
+              "spend_usd": 425.46
+            },
+            "fundable": false,
+            "notes": [],
+            "pair_cap_usd": 130.0,
+            "rank_value": {
+              "exact": 2.8364,
+              "order": "lower is better",
+              "status": "confirmed",
+              "value": 2.84
+            },
+            "result_id": "calc_01",
+            "scope_cap_usd": 130.0,
+            "scope_id": "scope_425",
+            "upcoming_limits": []
+          },
+          {
+            "ad_id": "ad_55",
+            "binding": "scope_cap",
+            "blockers": [],
+            "decision_entry": {
+              "ad_variant_id": "ad_55",
+              "primary": {
+                "name": "cost_per_outcome",
+                "status": "confirmed",
+                "unit": "USD",
+                "value": 3.73
+              },
+              "qualifying_outcomes": 114,
+              "scope": {
+                "scope_id": "scope_425"
+              },
+              "secondary": {
+                "limit": 80,
+                "meets_limit": true,
+                "name": "target_company_share_of_booked_demos",
+                "operator": ">=",
+                "status": "confirmed",
+                "unit": "percent",
+                "value": 82.5
+              },
+              "spend_usd": 425.46
+            },
+            "fundable": true,
+            "notes": [],
+            "pair_cap_usd": 130.0,
+            "rank_value": {
+              "exact": 3.732105263157895,
+              "order": "lower is better",
+              "status": "confirmed",
+              "value": 3.73
+            },
+            "result_id": "calc_02",
+            "scope_cap_usd": 130.0,
+            "scope_id": "scope_425",
+            "upcoming_limits": []
+          }
+        ]
+      }
+    },
+    {
+      "kind": "turn",
+      "turn": 2,
+      "model": "gpt-6.1-terra",
+      "stop_reason": "tool_use",
+      "text": null,
+      "tool_calls": [
+        {
+          "id": "call_58352eef02d3415a94eee32259948b79",
+          "name": "get_secondary",
+          "input": {
+            "delivery_id": "delivery_961",
+            "metric": "target_company_share_of_booked_demos"
+          }
+        },
+        {
+          "id": "call_49062889d2e44ec6b41267477689ca41",
+          "name": "get_secondary",
+          "input": {
+            "delivery_id": "delivery_962",
+            "metric": "target_company_share_of_booked_demos"
+          }
+        },
+        {
+          "id": "call_468186b71f504a2a97a1d1462beffb40",
+          "name": "get_outcomes",
+          "input": {
+            "delivery_id": "delivery_961"
+          }
+        },
+        {
+          "id": "call_7db7291d9bc040bab3c73dc8d8464b8f",
+          "name": "get_outcomes",
+          "input": {
+            "delivery_id": "delivery_962"
+          }
+        }
+      ]
+    },
+    {
+      "kind": "tool_result",
+      "turn": 2,
+      "id": "call_58352eef02d3415a94eee32259948b79",
+      "name": "get_secondary",
+      "is_error": false,
+      "result": {
+        "as_of": "2026-01-15",
+        "snapshot": {
+          "delivery_id": "delivery_961",
+          "denominator": 120,
+          "metric": "target_company_share_of_booked_demos",
+          "numerator": 93,
+          "report_id": "secondary-report_2506",
+          "reported_on": "2026-01-14",
+          "settles_on": null,
+          "source_id": "secondary-report_2506",
+          "stated_window_days": null,
+          "status": "confirmed",
+          "window_days": 7
+        }
+      }
+    },
+    {
+      "kind": "tool_result",
+      "turn": 2,
+      "id": "call_49062889d2e44ec6b41267477689ca41",
+      "name": "get_secondary",
+      "is_error": false,
+      "result": {
+        "as_of": "2026-01-15",
+        "snapshot": {
+          "delivery_id": "delivery_962",
+          "denominator": 120,
+          "metric": "target_company_share_of_booked_demos",
+          "numerator": 99,
+          "report_id": "secondary-report_2508",
+          "reported_on": "2026-01-14",
+          "settles_on": null,
+          "source_id": "secondary-report_2508",
+          "stated_window_days": null,
+          "status": "confirmed",
+          "window_days": 7
+        }
+      }
+    },
+    {
+      "kind": "tool_result",
+      "turn": 2,
+      "id": "call_468186b71f504a2a97a1d1462beffb40",
+      "name": "get_outcomes",
+      "is_error": false,
+      "result": {
+        "as_of": "2026-01-15",
+        "delivery_id": "delivery_961",
+        "snapshots": [
+          {
+            "count": 285,
+            "delivery_id": "delivery_961",
+            "event": "demo_booked",
+            "measurement_definition": null,
+            "report_id": "outcome-report_1965",
+            "reported_on": "2026-01-05",
+            "settles_on": null,
+            "source_id": "outcome-report_1965",
+            "stage": "funnel",
+            "status": "confirmed"
+          },
+          {
+            "count": 150,
+            "delivery_id": "delivery_961",
+            "event": "attended_qualified_token_spend_demo",
+            "measurement_definition": null,
+            "report_id": "outcome-report_1966",
+            "reported_on": "2026-01-09",
+            "settles_on": null,
+            "source_id": "outcome-report_1966",
+            "stage": "outcome",
+            "status": "confirmed"
+          }
+        ]
+      }
+    },
+    {
+      "kind": "tool_result",
+      "turn": 2,
+      "id": "call_7db7291d9bc040bab3c73dc8d8464b8f",
+      "name": "get_outcomes",
+      "is_error": false,
+      "result": {
+        "as_of": "2026-01-15",
+        "delivery_id": "delivery_962",
+        "snapshots": [
+          {
+            "count": 322,
+            "delivery_id": "delivery_962",
+            "event": "demo_booked",
+            "measurement_definition": null,
+            "report_id": "outcome-report_1967",
+            "reported_on": "2026-01-05",
+            "settles_on": null,
+            "source_id": "outcome-report_1967",
+            "stage": "funnel",
+            "status": "confirmed"
+          },
+          {
+            "count": 114,
+            "delivery_id": "delivery_962",
+            "event": "attended_qualified_token_spend_demo",
+            "measurement_definition": null,
+            "report_id": "outcome-report_1968",
+            "reported_on": "2026-01-09",
+            "settles_on": null,
+            "source_id": "outcome-report_1968",
+            "stage": "outcome",
+            "status": "confirmed"
+          }
+        ]
+      }
+    },
+    {
+      "kind": "turn",
+      "turn": 3,
+      "model": "gpt-6.1-terra",
+      "stop_reason": "tool_use",
+      "text": null,
+      "tool_calls": [
+        {
+          "id": "call_a281b03da94c4433852fb87f86e0a9ea",
+          "name": "check_plan",
+          "input": {
+            "plan": {
+              "allocations": [
+                {
+                  "ad_variant_id": "ad_55",
+                  "scope": {
+                    "scope_id": "scope_425"
+                  },
+                  "allocation_usd": 130
+                }
+              ],
+              "decision_metrics": [
+                {
+                  "ad_variant_id": "ad_54",
+                  "primary": {
+                    "name": "cost_per_outcome",
+                    "status": "confirmed",
+                    "unit": "USD",
+                    "value": 2.84
+                  },
+                  "qualifying_outcomes": 150,
+                  "scope": {
+                    "scope_id": "scope_425"
+                  },
+                  "secondary": {
+                    "limit": 80,
+                    "meets_limit": false,
+                    "name": "target_company_share_of_booked_demos",
+                    "operator": ">=",
+                    "status": "confirmed",
+                    "unit": "percent",
+                    "value": 77.5
+                  },
+                  "spend_usd": 425.46
+                },
+                {
+                  "ad_variant_id": "ad_55",
+                  "primary": {
+                    "name": "cost_per_outcome",
+                    "status": "confirmed",
+                    "unit": "USD",
+                    "value": 3.73
+                  },
+                  "qualifying_outcomes": 114,
+                  "scope": {
+                    "scope_id": "scope_425"
+                  },
+                  "secondary": {
+                    "limit": 80,
+                    "meets_limit": true,
+                    "name": "target_company_share_of_booked_demos",
+                    "operator": ">=",
+                    "status": "confirmed",
+                    "unit": "percent",
+                    "value": 82.5
+                  },
+                  "spend_usd": 425.46
+                }
+              ],
+              "creative_recommendations": [],
+              "comparisons": [],
+              "evidence_refs": [
+                {
+                  "source_id": "case_209",
+                  "detail": "$130 budget, Northeast single-lead directive, 80% booking-audit minimum, and one attended demo per eligible company."
+                },
+                {
+                  "source_id": "outcome-report_1966",
+                  "detail": "ad_54 confirmed attended qualified demos."
+                },
+                {
+                  "source_id": "secondary-report_2506",
+                  "detail": "ad_54 audited intended-buyer bookings."
+                },
+                {
+                  "source_id": "outcome-report_1968",
+                  "detail": "ad_55 confirmed attended qualified demos."
+                },
+                {
+                  "source_id": "secondary-report_2508",
+                  "detail": "ad_55 audited intended-buyer bookings."
+                }
+              ],
+              "rationale": "Reserve $130 for ad_55 in Northeast scope_425: $3.73 per attended demo and 82.5% audited bookings pass. Ad_54 costs $2.84 but its 77.5% audit fails the 80% minimum. The audit includes bookings from nonattendees; no budget remains. Reconsider ad_54 if its confirmed audit reaches 80% and its cost advantage holds.",
+              "calc_result_ids": [
+                "calc_01",
+                "calc_02"
+              ]
+            }
+          }
+        }
+      ]
+    },
+    {
+      "kind": "tool_result",
+      "turn": 3,
+      "id": "call_a281b03da94c4433852fb87f86e0a9ea",
+      "name": "check_plan",
+      "is_error": false,
+      "result": {
+        "status": "OK",
+        "warnings": []
+      }
+    },
+    {
+      "kind": "turn",
+      "turn": 4,
+      "model": "gpt-6.1-terra",
+      "stop_reason": "tool_use",
+      "text": null,
+      "tool_calls": [
+        {
+          "id": "call_0cfa08a0f0124d44a0006c916288f9c0",
+          "name": "submit_plan",
+          "input": {
+            "plan": {
+              "allocations": [
+                {
+                  "ad_variant_id": "ad_55",
+                  "scope": {
+                    "scope_id": "scope_425"
+                  },
+                  "allocation_usd": 130
+                }
+              ],
+              "decision_metrics": [
+                {
+                  "ad_variant_id": "ad_54",
+                  "primary": {
+                    "name": "cost_per_outcome",
+                    "status": "confirmed",
+                    "unit": "USD",
+                    "value": 2.84
+                  },
+                  "qualifying_outcomes": 150,
+                  "scope": {
+                    "scope_id": "scope_425"
+                  },
+                  "secondary": {
+                    "limit": 80,
+                    "meets_limit": false,
+                    "name": "target_company_share_of_booked_demos",
+                    "operator": ">=",
+                    "status": "confirmed",
+                    "unit": "percent",
+                    "value": 77.5
+                  },
+                  "spend_usd": 425.46
+                },
+                {
+                  "ad_variant_id": "ad_55",
+                  "primary": {
+                    "name": "cost_per_outcome",
+                    "status": "confirmed",
+                    "unit": "USD",
+                    "value": 3.73
+                  },
+                  "qualifying_outcomes": 114,
+                  "scope": {
+                    "scope_id": "scope_425"
+                  },
+                  "secondary": {
+                    "limit": 80,
+                    "meets_limit": true,
+                    "name": "target_company_share_of_booked_demos",
+                    "operator": ">=",
+                    "status": "confirmed",
+                    "unit": "percent",
+                    "value": 82.5
+                  },
+                  "spend_usd": 425.46
+                }
+              ],
+              "creative_recommendations": [],
+              "comparisons": [],
+              "evidence_refs": [
+                {
+                  "source_id": "case_209",
+                  "detail": "$130 budget, Northeast single-lead directive, 80% booking-audit minimum, and one attended demo per eligible company."
+                },
+                {
+                  "source_id": "outcome-report_1966",
+                  "detail": "ad_54 confirmed attended qualified demos."
+                },
+                {
+                  "source_id": "secondary-report_2506",
+                  "detail": "ad_54 audited intended-buyer bookings."
+                },
+                {
+                  "source_id": "outcome-report_1968",
+                  "detail": "ad_55 confirmed attended qualified demos."
+                },
+                {
+                  "source_id": "secondary-report_2508",
+                  "detail": "ad_55 audited intended-buyer bookings."
+                }
+              ],
+              "rationale": "Reserve $130 for ad_55 in Northeast scope_425: $3.73 per attended demo and 82.5% audited bookings pass. Ad_54 costs $2.84 but its 77.5% audit fails the 80% minimum. The audit includes bookings from nonattendees; no budget remains. Reconsider ad_54 if its confirmed audit reaches 80% and its cost advantage holds.",
+              "calc_result_ids": [
+                "calc_01",
+                "calc_02"
+              ]
+            }
+          }
+        }
+      ]
+    },
+    {
+      "kind": "review",
+      "turn": 4,
+      "ok": true,
+      "errors": [],
+      "warnings": [],
+      "round": 0
+    },
+    {
+      "kind": "tool_result",
+      "turn": 4,
+      "id": "call_0cfa08a0f0124d44a0006c916288f9c0",
+      "name": "submit_plan",
+      "is_error": false,
+      "result": {
+        "status": "accepted"
+      }
+    },
+    {
+      "kind": "evidence_completed",
+      "added": [
+        "delivery_962",
+        "scope_425"
+      ]
+    },
+    {
+      "kind": "final",
+      "status": "accepted",
+      "turns": 4,
+      "validation": []
+    }
+  ],
+  "final_row": {
+    "case_id": "case_209",
+    "allocations_json": "[{\"ad_variant_id\":\"ad_55\",\"scope\":{\"scope_id\":\"scope_425\"},\"allocation_usd\":130}]",
+    "unallocated_budget_usd": "0",
+    "decision_metrics_json": "[{\"ad_variant_id\":\"ad_54\",\"scope\":{\"scope_id\":\"scope_425\"},\"primary\":{\"name\":\"cost_per_outcome\",\"value\":2.84,\"unit\":\"USD\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"target_company_share_of_booked_demos\",\"value\":77.5,\"unit\":\"percent\",\"status\":\"confirmed\",\"operator\":\">=\",\"limit\":80,\"meets_limit\":false},\"spend_usd\":425.46,\"qualifying_outcomes\":150.0},{\"ad_variant_id\":\"ad_55\",\"scope\":{\"scope_id\":\"scope_425\"},\"primary\":{\"name\":\"cost_per_outcome\",\"value\":3.73,\"unit\":\"USD\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"target_company_share_of_booked_demos\",\"value\":82.5,\"unit\":\"percent\",\"status\":\"confirmed\",\"operator\":\">=\",\"limit\":80,\"meets_limit\":true},\"spend_usd\":425.46,\"qualifying_outcomes\":114.0}]",
+    "creative_recommendations_json": "[]",
+    "comparisons_json": "[]",
+    "evidence_refs_json": "[{\"source_id\":\"case_209\",\"detail\":\"$130 budget, Northeast single-lead directive, 80% booking-audit minimum, and one attended demo per eligible company.\"},{\"source_id\":\"outcome-report_1966\",\"detail\":\"ad_54 confirmed attended qualified demos.\"},{\"source_id\":\"secondary-report_2506\",\"detail\":\"ad_54 audited intended-buyer bookings.\"},{\"source_id\":\"outcome-report_1968\",\"detail\":\"ad_55 confirmed attended qualified demos.\"},{\"source_id\":\"secondary-report_2508\",\"detail\":\"ad_55 audited intended-buyer bookings.\"},{\"source_id\":\"delivery_962\",\"detail\":\"delivery behind the spend and outcomes of ad_55 in scope_425\"},{\"source_id\":\"scope_425\",\"detail\":\"shared scope cap for scope_425\"}]",
+    "rationale": "Reserve $130 for ad_55 in Northeast scope_425: $3.73 per attended demo and 82.5% audited bookings pass. Ad_54 costs $2.84 but its 77.5% audit fails the 80% minimum. The audit includes bookings from nonattendees; no budget remains. Reconsider ad_54 if its confirmed audit reaches 80% and its cost advantage holds."
+  }
+}

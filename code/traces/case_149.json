@@ -1,0 +1,609 @@
+{
+  "case_id": "case_149",
+  "run_id": "20261213T082651Z-d322f2",
+  "calls": [
+    {
+      "role": "understand",
+      "model": "gpt-6.1-terra",
+      "case_id": "case_149",
+      "input_tokens": 237,
+      "output_tokens": 152,
+      "cache_creation_input_tokens": 0,
+      "cache_read_input_tokens": 2027,
+      "batch": false,
+      "cache_hit": false,
+      "latency_ms": 3441,
+      "stop_reason": "end_turn",
+      "prompt_hash": "e5f8aa2a57f72c60623ce20bba6816976b5c29449ddebc9f781b70978b089785",
+      "run_id": "20261213T082651Z-d322f2"
+    },
+    {
+      "role": "agent",
+      "model": "gpt-6.1-terra",
+      "case_id": "case_149",
+      "input_tokens": 892,
+      "output_tokens": 101,
+      "cache_creation_input_tokens": 0,
+      "cache_read_input_tokens": 4642,
+      "batch": false,
+      "cache_hit": false,
+      "latency_ms": 2564,
+      "stop_reason": "tool_use",
+      "prompt_hash": "1492c5efce5ce3af670c048aaf9fedec940f1655189d05a563f08958f9a8e04a",
+      "run_id": "20261213T082651Z-d322f2"
+    },
+    {
+      "role": "agent",
+      "model": "gpt-6.1-terra",
+      "case_id": "case_149",
+      "input_tokens": 1028,
+      "output_tokens": 505,
+      "cache_creation_input_tokens": 0,
+      "cache_read_input_tokens": 5531,
+      "batch": false,
+      "cache_hit": false,
+      "latency_ms": 6796,
+      "stop_reason": "tool_use",
+      "prompt_hash": "8c578d92fbe4db50ebfd1387fca2961e2885595f0931c3b7eb99e95fa6deb400",
+      "run_id": "20261213T082651Z-d322f2"
+    },
+    {
+      "role": "agent",
+      "model": "gpt-6.1-terra",
+      "case_id": "case_149",
+      "input_tokens": 492,
+      "output_tokens": 470,
+      "cache_creation_input_tokens": 0,
+      "cache_read_input_tokens": 6556,
+      "batch": false,
+      "cache_hit": false,
+      "latency_ms": 6444,
+      "stop_reason": "tool_use",
+      "prompt_hash": "851c2adb7b483f9d4a8cb4b597c0fec7a3154886e7be2d2d28b2870b88f16319",
+      "run_id": "20261213T082651Z-d322f2"
+    }
+  ],
+  "notes": [],
+  "request": {
+    "case_id": "case_149",
+    "campaign_id": "campaign_28",
+    "question": "Can we commit the last $120 today? The client needs verified first sandbox campaigns published and wants a plan before the booking deadline. Require at least 8 confirmed outcomes before funding an unproven option. Count each eligible organization once when its first campaign is verified as published in the sandbox.",
+    "as_of": "2026-08-25",
+    "decision_deadline": "2026-08-28",
+    "budget_usd": 120.0,
+    "objective": "cost_per_outcome",
+    "success_event": "verified_first_sandbox_campaign_published",
+    "outcome_value_usd": null,
+    "incentive_cost_usd": null,
+    "secondary_metric": "first_sandbox_publish_failure_rate",
+    "secondary_operator": "<=",
+    "secondary_limit_pct": 10.0,
+    "request_set": "scored",
+    "source_id": "case_149"
+  },
+  "facts": {
+    "asks": [
+      {
+        "kind": "allocation",
+        "description": "Plan whether to commit the last $120 before the booking deadline."
+      }
+    ],
+    "value_terms": [],
+    "test_pricing": null,
+    "result_needed_by": null,
+    "directives": {
+      "single_lead": false,
+      "max_placements": null,
+      "named_markets": [],
+      "fill_to_cap": false,
+      "reserve_usd": null,
+      "single_block": false,
+      "other": [
+        "Require at least 8 confirmed outcomes before funding an unproven option."
+      ]
+    },
+    "block_quotes": [],
+    "projection_rule": null,
+    "counting_rule": "Count each eligible organization once when its first campaign is verified as published in the sandbox.",
+    "named_ads": [],
+    "named_scopes": [],
+    "stated_secondary_window_days": null
+  },
+  "overview": "# Campaign block\ncampaign_id: campaign_28\nbrand: LinkedIn\nheadline: Get B2B marketers to launch their first LinkedIn ad\nabout: Get B2B marketers at eligible organizations in Texas and New York to publish their first LinkedIn ad campaign in the exercise’s Campaign Manager sandbox.\nprimary metric: Cost per verified first campaign published.\nqualifying outcome: One first campaign per eligible organization reaches published status in the sandbox.\ntotal budget usd: 510 | testing allowance usd: 250\ndecision deadline: Within three days of the reporting cutoff and after publishing outcomes settle.\n\n## Campaign ads (ad_id | media | cta | copy)\n- ad_131 | image | Learn More | New to LinkedIn Campaign Manager? Use the sandbox exercise to take your first campaign from draft to published.\n- ad_132 | image | Try the campaign exercise | 3M+ views and no conversions? Smells a lot like bullspend. LinkedIn Ads\n- ad_133 | image | Learn More | Some things are designed to look good. Others are designed to work. Most marketing budgets confuse the two. Drive revenue with LinkedIn Ads.\n- ad_134 | image | Learn More | 3M+ views and no conversions? Smells a lot like bullspend. LinkedIn Ads\n- ad_184 | image | Learn More | Create a draft in the sandbox, then publish your first test campaign.\nNew to LinkedIn Campaign Manager? Use the sandbox exercise to take your first campaign from draft to published.\n\n## Peer ads, benchmarks only, never funded (ad_id | brand | media | cta | copy)\n- none\n\n# Case block\ncase_id: case_149 | as_of: 2026-08-25 | decision_deadline: 2026-08-28\nbudget_usd: 120 | objective: cost_per_outcome | success_event: verified_first_sandbox_campaign_published\noutcome_value_usd: - | incentive_cost_usd: -\nsecondary: first_sandbox_publish_failure_rate <= 10 percent\nquestion: Can we commit the last $120 today? The client needs verified first sandbox campaigns published and wants a plan before the booking deadline. Require at least 8 confirmed outcomes before funding an unproven option. Count each eligible organization once when its first campaign is verified as published in the sandbox.\n\n## Request facts (checked against the case)\n{\"asks\":[{\"kind\":\"allocation\",\"description\":\"Plan whether to commit the last $120 before the booking deadline.\"}],\"directives\":{\"other\":[\"Require at least 8 confirmed outcomes before funding an unproven option.\"]},\"counting_rule\":\"Count each eligible organization once when its first campaign is verified as published in the sandbox.\"}\n\n## Client scopes (scope_id | eligible | scope cap usd | country | region | audience | platform | channel | device | os | language | age band)\n- scope_393 | yes | 120 | US | Texas | Agency buyers with a first Campaign Manager draft | LinkedIn | linkedin_feed | desktop | web | en-US | 18+\n\n## Deliveries (delivery_id | ad | scope | date | spend usd | impressions | clicks | verified_first_sandbox_campaign_published: status count report | first_sandbox_publish_failure_rate: status numerator/denominator report)\n- delivery_912 | ad_131 | scope_393 | 2026-08-14 | 110.51 | 6752 | 186 | confirmed 19 outcome-report_1857 | confirmed 11/151 secondary-report_981\n- delivery_913 | ad_132 | scope_393 | 2026-08-14 | 110.51 | 9554 | 272 | confirmed 10 outcome-report_1855 | confirmed 7/86 secondary-report_982\n\n## Ad limits (limit_id | ad | scope | state | max spend usd | remaining capacity | effective | reason)\n- ad-limit_86 | ad_132 | scope_393 | current | 60 | - | 2026-08-24 | Current approved ceiling for this delivery line.\n\n## A/B tests touching this case (comparison_id: arm_id -> delivery_id; changed; held fixed)\n- none\n\n## Video segment reports available (delivery_id: rows)\n- none",
+  "events": [
+    {
+      "kind": "turn",
+      "turn": 1,
+      "model": "gpt-6.1-terra",
+      "stop_reason": "tool_use",
+      "text": null,
+      "tool_calls": [
+        {
+          "id": "call_0e2cab73c9d940ecbe4fe425fe9cd774",
+          "name": "compute_all_pairs",
+          "input": {}
+        },
+        {
+          "id": "call_d3d4ce8a1ddf437ab1a0bb4d62277bd5",
+          "name": "get_outcomes",
+          "input": {
+            "delivery_id": "delivery_912"
+          }
+        },
+        {
+          "id": "call_9fb74a0073a44ab190d2da28caadccd0",
+          "name": "get_outcomes",
+          "input": {
+            "delivery_id": "delivery_913"
+          }
+        },
+        {
+          "id": "call_98c7319bae474a5fafbd35b5f4ea6cd3",
+          "name": "get_ad_limits",
+          "input": {}
+        }
+      ]
+    },
+    {
+      "kind": "tool_result",
+      "turn": 1,
+      "id": "call_0e2cab73c9d940ecbe4fe425fe9cd774",
+      "name": "compute_all_pairs",
+      "is_error": false,
+      "result": {
+        "budget_usd": 120.0,
+        "how_to_read": "pair_cap_usd is the most new money this plan may give the pair. Past spend in decision_entry is history: do not subtract it from pair_cap_usd. To fill a pair to its cap, allocate pair_cap_usd (or less if scope_cap_usd, shared by every ad in the scope, or the budget runs out first).",
+        "objective": "cost_per_outcome",
+        "pairs": [
+          {
+            "ad_id": "ad_131",
+            "binding": "scope_cap",
+            "blockers": [],
+            "decision_entry": {
+              "ad_variant_id": "ad_131",
+              "primary": {
+                "name": "cost_per_outcome",
+                "status": "confirmed",
+                "unit": "USD",
+                "value": 5.82
+              },
+              "qualifying_outcomes": 19,
+              "scope": {
+                "scope_id": "scope_393"
+              },
+              "secondary": {
+                "limit": 10,
+                "meets_limit": true,
+                "name": "first_sandbox_publish_failure_rate",
+                "operator": "<=",
+                "status": "confirmed",
+                "unit": "percent",
+                "value": 7.28
+              },
+              "spend_usd": 110.51
+            },
+            "fundable": true,
+            "notes": [],
+            "pair_cap_usd": 120.0,
+            "rank_value": {
+              "exact": 5.816315789473684,
+              "order": "lower is better",
+              "status": "confirmed",
+              "value": 5.82
+            },
+            "result_id": "calc_01",
+            "scope_cap_usd": 120.0,
+            "scope_id": "scope_393",
+            "upcoming_limits": []
+          },
+          {
+            "ad_id": "ad_132",
+            "binding": "ad_limit",
+            "blockers": [],
+            "decision_entry": {
+              "ad_variant_id": "ad_132",
+              "primary": {
+                "name": "cost_per_outcome",
+                "status": "confirmed",
+                "unit": "USD",
+                "value": 11.05
+              },
+              "qualifying_outcomes": 10,
+              "scope": {
+                "scope_id": "scope_393"
+              },
+              "secondary": {
+                "limit": 10,
+                "meets_limit": true,
+                "name": "first_sandbox_publish_failure_rate",
+                "operator": "<=",
+                "status": "confirmed",
+                "unit": "percent",
+                "value": 8.14
+              },
+              "spend_usd": 110.51
+            },
+            "fundable": true,
+            "notes": [],
+            "pair_cap_usd": 60.0,
+            "rank_value": {
+              "exact": 11.051,
+              "order": "lower is better",
+              "status": "confirmed",
+              "value": 11.05
+            },
+            "result_id": "calc_02",
+            "scope_cap_usd": 120.0,
+            "scope_id": "scope_393",
+            "upcoming_limits": []
+          }
+        ]
+      }
+    },
+    {
+      "kind": "tool_result",
+      "turn": 1,
+      "id": "call_d3d4ce8a1ddf437ab1a0bb4d62277bd5",
+      "name": "get_outcomes",
+      "is_error": false,
+      "result": {
+        "as_of": "2026-08-25",
+        "delivery_id": "delivery_912",
+        "snapshots": [
+          {
+            "count": 151,
+            "delivery_id": "delivery_912",
+            "event": "sandbox_campaign_draft_created",
+            "measurement_definition": null,
+            "report_id": "outcome-report_1853",
+            "reported_on": "2026-08-15",
+            "settles_on": null,
+            "source_id": "outcome-report_1853",
+            "stage": "funnel",
+            "status": "confirmed"
+          },
+          {
+            "count": 19,
+            "delivery_id": "delivery_912",
+            "event": "verified_first_sandbox_campaign_published",
+            "measurement_definition": "Final unique qualifying outcomes after reconciliation.",
+            "report_id": "outcome-report_1857",
+            "reported_on": "2026-08-24",
+            "settles_on": null,
+            "source_id": "outcome-report_1857",
+            "stage": "outcome",
+            "status": "confirmed"
+          }
+        ]
+      }
+    },
+    {
+      "kind": "tool_result",
+      "turn": 1,
+      "id": "call_9fb74a0073a44ab190d2da28caadccd0",
+      "name": "get_outcomes",
+      "is_error": false,
+      "result": {
+        "as_of": "2026-08-25",
+        "delivery_id": "delivery_913",
+        "snapshots": [
+          {
+            "count": 86,
+            "delivery_id": "delivery_913",
+            "event": "sandbox_campaign_draft_created",
+            "measurement_definition": null,
+            "report_id": "outcome-report_1854",
+            "reported_on": "2026-08-16",
+            "settles_on": null,
+            "source_id": "outcome-report_1854",
+            "stage": "funnel",
+            "status": "confirmed"
+          },
+          {
+            "count": 10,
+            "delivery_id": "delivery_913",
+            "event": "verified_first_sandbox_campaign_published",
+            "measurement_definition": null,
+            "report_id": "outcome-report_1855",
+            "reported_on": "2026-08-18",
+            "settles_on": null,
+            "source_id": "outcome-report_1855",
+            "stage": "outcome",
+            "status": "confirmed"
+          }
+        ]
+      }
+    },
+    {
+      "kind": "tool_result",
+      "turn": 1,
+      "id": "call_98c7319bae474a5fafbd35b5f4ea6cd3",
+      "name": "get_ad_limits",
+      "is_error": false,
+      "result": {
+        "as_of": "2026-08-25",
+        "limits": [
+          {
+            "ad_id": "ad_132",
+            "effective_on": "2026-08-24",
+            "hard_stop": false,
+            "limit_id": "ad-limit_86",
+            "max_spend_usd": 60.0,
+            "reason": "Current approved ceiling for this delivery line.",
+            "remaining_capacity": null,
+            "reported_on": "2026-08-24",
+            "scope_id": "scope_393",
+            "source_id": "ad-limit_86",
+            "state": "current"
+          }
+        ]
+      }
+    },
+    {
+      "kind": "turn",
+      "turn": 2,
+      "model": "gpt-6.1-terra",
+      "stop_reason": "tool_use",
+      "text": null,
+      "tool_calls": [
+        {
+          "id": "call_f8840c72c5d74f82b371e2c1a3ab1aaf",
+          "name": "check_plan",
+          "input": {
+            "plan": {
+              "allocations": [
+                {
+                  "ad_variant_id": "ad_131",
+                  "scope": {
+                    "scope_id": "scope_393"
+                  },
+                  "allocation_usd": 120
+                }
+              ],
+              "decision_metrics": [
+                {
+                  "ad_variant_id": "ad_131",
+                  "primary": {
+                    "name": "cost_per_outcome",
+                    "status": "confirmed",
+                    "unit": "USD",
+                    "value": 5.82
+                  },
+                  "qualifying_outcomes": 19,
+                  "scope": {
+                    "scope_id": "scope_393"
+                  },
+                  "secondary": {
+                    "limit": 10,
+                    "meets_limit": true,
+                    "name": "first_sandbox_publish_failure_rate",
+                    "operator": "<=",
+                    "status": "confirmed",
+                    "unit": "percent",
+                    "value": 7.28
+                  },
+                  "spend_usd": 110.51
+                },
+                {
+                  "ad_variant_id": "ad_132",
+                  "primary": {
+                    "name": "cost_per_outcome",
+                    "status": "confirmed",
+                    "unit": "USD",
+                    "value": 11.05
+                  },
+                  "qualifying_outcomes": 10,
+                  "scope": {
+                    "scope_id": "scope_393"
+                  },
+                  "secondary": {
+                    "limit": 10,
+                    "meets_limit": true,
+                    "name": "first_sandbox_publish_failure_rate",
+                    "operator": "<=",
+                    "status": "confirmed",
+                    "unit": "percent",
+                    "value": 8.14
+                  },
+                  "spend_usd": 110.51
+                }
+              ],
+              "creative_recommendations": [],
+              "comparisons": [],
+              "evidence_refs": [
+                {
+                  "source_id": "case_149",
+                  "detail": "$120 case budget, 10% failure-rate limit, eight-outcome threshold, and unique first-publish counting rule."
+                },
+                {
+                  "source_id": "outcome-report_1857",
+                  "detail": "ad_131 confirmed unique qualifying outcomes."
+                },
+                {
+                  "source_id": "secondary-report_981",
+                  "detail": "ad_131 confirmed publish failures."
+                },
+                {
+                  "source_id": "outcome-report_1855",
+                  "detail": "ad_132 confirmed qualifying outcomes."
+                },
+                {
+                  "source_id": "secondary-report_982",
+                  "detail": "ad_132 confirmed publish failures."
+                },
+                {
+                  "source_id": "ad-limit_86",
+                  "detail": "Current $60 ad_132 ceiling."
+                }
+              ],
+              "rationale": "Commit $120 to ad_131 in Texas scope_393: it has the lower confirmed cost per outcome and passes the failure-rate limit. Both ads exceed the eight-outcome threshold; ad_132 costs more and has a $60 ceiling. Nothing remains unallocated; reconsider if settled performance or failure rates change.",
+              "calc_result_ids": [
+                "calc_01",
+                "calc_02"
+              ]
+            }
+          }
+        }
+      ]
+    },
+    {
+      "kind": "tool_result",
+      "turn": 2,
+      "id": "call_f8840c72c5d74f82b371e2c1a3ab1aaf",
+      "name": "check_plan",
+      "is_error": false,
+      "result": {
+        "status": "OK",
+        "warnings": []
+      }
+    },
+    {
+      "kind": "turn",
+      "turn": 3,
+      "model": "gpt-6.1-terra",
+      "stop_reason": "tool_use",
+      "text": null,
+      "tool_calls": [
+        {
+          "id": "call_719f58a6183c450eb86d3148f8417619",
+          "name": "submit_plan",
+          "input": {
+            "plan": {
+              "allocations": [
+                {
+                  "ad_variant_id": "ad_131",
+                  "scope": {
+                    "scope_id": "scope_393"
+                  },
+                  "allocation_usd": 120
+                }
+              ],
+              "decision_metrics": [
+                {
+                  "ad_variant_id": "ad_131",
+                  "primary": {
+                    "name": "cost_per_outcome",
+                    "status": "confirmed",
+                    "unit": "USD",
+                    "value": 5.82
+                  },
+                  "qualifying_outcomes": 19,
+                  "scope": {
+                    "scope_id": "scope_393"
+                  },
+                  "secondary": {
+                    "limit": 10,
+                    "meets_limit": true,
+                    "name": "first_sandbox_publish_failure_rate",
+                    "operator": "<=",
+                    "status": "confirmed",
+                    "unit": "percent",
+                    "value": 7.28
+                  },
+                  "spend_usd": 110.51
+                },
+                {
+                  "ad_variant_id": "ad_132",
+                  "primary": {
+                    "name": "cost_per_outcome",
+                    "status": "confirmed",
+                    "unit": "USD",
+                    "value": 11.05
+                  },
+                  "qualifying_outcomes": 10,
+                  "scope": {
+                    "scope_id": "scope_393"
+                  },
+                  "secondary": {
+                    "limit": 10,
+                    "meets_limit": true,
+                    "name": "first_sandbox_publish_failure_rate",
+                    "operator": "<=",
+                    "status": "confirmed",
+                    "unit": "percent",
+                    "value": 8.14
+                  },
+                  "spend_usd": 110.51
+                }
+              ],
+              "creative_recommendations": [],
+              "comparisons": [],
+              "evidence_refs": [
+                {
+                  "source_id": "case_149",
+                  "detail": "$120 case budget, 10% failure-rate limit, eight-outcome threshold, and unique first-publish counting rule."
+                },
+                {
+                  "source_id": "outcome-report_1857",
+                  "detail": "ad_131 confirmed unique qualifying outcomes."
+                },
+                {
+                  "source_id": "secondary-report_981",
+                  "detail": "ad_131 confirmed publish failures."
+                },
+                {
+                  "source_id": "outcome-report_1855",
+                  "detail": "ad_132 confirmed qualifying outcomes."
+                },
+                {
+                  "source_id": "secondary-report_982",
+                  "detail": "ad_132 confirmed publish failures."
+                },
+                {
+                  "source_id": "ad-limit_86",
+                  "detail": "Current $60 ad_132 ceiling."
+                }
+              ],
+              "rationale": "Commit $120 to ad_131 in Texas scope_393: it has the lower confirmed cost per outcome and passes the failure-rate limit. Both ads exceed the eight-outcome threshold; ad_132 costs more and has a $60 ceiling. Nothing remains unallocated; reconsider if settled performance or failure rates change.",
+              "calc_result_ids": [
+                "calc_01",
+                "calc_02"
+              ]
+            }
+          }
+        }
+      ]
+    },
+    {
+      "kind": "review",
+      "turn": 3,
+      "ok": true,
+      "errors": [],
+      "warnings": [],
+      "round": 0
+    },
+    {
+      "kind": "tool_result",
+      "turn": 3,
+      "id": "call_719f58a6183c450eb86d3148f8417619",
+      "name": "submit_plan",
+      "is_error": false,
+      "result": {
+        "status": "accepted"
+      }
+    },
+    {
+      "kind": "evidence_completed",
+      "added": [
+        "delivery_912",
+        "scope_393"
+      ]
+    },
+    {
+      "kind": "final",
+      "status": "accepted",
+      "turns": 3,
+      "validation": []
+    }
+  ],
+  "final_row": {
+    "case_id": "case_149",
+    "allocations_json": "[{\"ad_variant_id\":\"ad_131\",\"scope\":{\"scope_id\":\"scope_393\"},\"allocation_usd\":120}]",
+    "unallocated_budget_usd": "0",
+    "decision_metrics_json": "[{\"ad_variant_id\":\"ad_131\",\"scope\":{\"scope_id\":\"scope_393\"},\"primary\":{\"name\":\"cost_per_outcome\",\"value\":5.82,\"unit\":\"USD\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"first_sandbox_publish_failure_rate\",\"value\":7.28,\"unit\":\"percent\",\"status\":\"confirmed\",\"operator\":\"<=\",\"limit\":10,\"meets_limit\":true},\"spend_usd\":110.51,\"qualifying_outcomes\":19.0},{\"ad_variant_id\":\"ad_132\",\"scope\":{\"scope_id\":\"scope_393\"},\"primary\":{\"name\":\"cost_per_outcome\",\"value\":11.05,\"unit\":\"USD\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"first_sandbox_publish_failure_rate\",\"value\":8.14,\"unit\":\"percent\",\"status\":\"confirmed\",\"operator\":\"<=\",\"limit\":10,\"meets_limit\":true},\"spend_usd\":110.51,\"qualifying_outcomes\":10.0}]",
+    "creative_recommendations_json": "[]",
+    "comparisons_json": "[]",
+    "evidence_refs_json": "[{\"source_id\":\"case_149\",\"detail\":\"$120 case budget, 10% failure-rate limit, eight-outcome threshold, and unique first-publish counting rule.\"},{\"source_id\":\"outcome-report_1857\",\"detail\":\"ad_131 confirmed unique qualifying outcomes.\"},{\"source_id\":\"secondary-report_981\",\"detail\":\"ad_131 confirmed publish failures.\"},{\"source_id\":\"outcome-report_1855\",\"detail\":\"ad_132 confirmed qualifying outcomes.\"},{\"source_id\":\"secondary-report_982\",\"detail\":\"ad_132 confirmed publish failures.\"},{\"source_id\":\"ad-limit_86\",\"detail\":\"Current $60 ad_132 ceiling.\"},{\"source_id\":\"delivery_912\",\"detail\":\"delivery behind the spend and outcomes of ad_131 in scope_393\"},{\"source_id\":\"scope_393\",\"detail\":\"shared scope cap for scope_393\"}]",
+    "rationale": "Commit $120 to ad_131 in Texas scope_393: it has the lower confirmed cost per outcome and passes the failure-rate limit. Both ads exceed the eight-outcome threshold; ad_132 costs more and has a $60 ceiling. Nothing remains unallocated; reconsider if settled performance or failure rates change."
+  }
+}

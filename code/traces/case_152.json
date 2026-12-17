@@ -1,0 +1,682 @@
+{
+  "case_id": "case_152",
+  "run_id": "20261213T082651Z-d322f2",
+  "calls": [
+    {
+      "role": "understand",
+      "model": "gpt-6.1-terra",
+      "case_id": "case_152",
+      "input_tokens": 339,
+      "output_tokens": 281,
+      "cache_creation_input_tokens": 0,
+      "cache_read_input_tokens": 2027,
+      "batch": false,
+      "cache_hit": false,
+      "latency_ms": 4802,
+      "stop_reason": "end_turn",
+      "prompt_hash": "20ce7d0e6ef62f0c58b0447cb7e81cea5ab2127f9e6072d2c6d7abce97b16e55",
+      "run_id": "20261213T082651Z-d322f2"
+    },
+    {
+      "role": "agent",
+      "model": "gpt-6.1-terra",
+      "case_id": "case_152",
+      "input_tokens": 1067,
+      "output_tokens": 147,
+      "cache_creation_input_tokens": 0,
+      "cache_read_input_tokens": 4642,
+      "batch": false,
+      "cache_hit": false,
+      "latency_ms": 2831,
+      "stop_reason": "tool_use",
+      "prompt_hash": "048e89b20dbbabcb695ad3a8ca875859c2c43878fa165451195330a5ed5312f0",
+      "run_id": "20261213T082651Z-d322f2"
+    },
+    {
+      "role": "agent",
+      "model": "gpt-6.1-terra",
+      "case_id": "case_152",
+      "input_tokens": 1150,
+      "output_tokens": 606,
+      "cache_creation_input_tokens": 0,
+      "cache_read_input_tokens": 5706,
+      "batch": false,
+      "cache_hit": false,
+      "latency_ms": 8022,
+      "stop_reason": "tool_use",
+      "prompt_hash": "4b0332fc497997e0cccd2191f34d8b2a9ef9d035d4eabbe47fc0cf14339ece0f",
+      "run_id": "20261213T082651Z-d322f2"
+    },
+    {
+      "role": "agent",
+      "model": "gpt-6.1-terra",
+      "case_id": "case_152",
+      "input_tokens": 591,
+      "output_tokens": 569,
+      "cache_creation_input_tokens": 0,
+      "cache_read_input_tokens": 6853,
+      "batch": false,
+      "cache_hit": false,
+      "latency_ms": 7690,
+      "stop_reason": "tool_use",
+      "prompt_hash": "5106c83b9088b1df825454375882ee2a5457c346bc9925bec182ffa88524d7f7",
+      "run_id": "20261213T082651Z-d322f2"
+    }
+  ],
+  "notes": [],
+  "request": {
+    "case_id": "case_152",
+    "campaign_id": "campaign_07",
+    "question": "A past campaign report looks stronger. Does it give us a usable benchmark for this client, and where should we spend for retained eligible case orders? Use delivery_2043 as the reference extract for this review. Count eligible Stack Leatherette orders that were paid for, fulfilled, and kept after the return window.",
+    "as_of": "2026-05-17",
+    "decision_deadline": "2026-05-19",
+    "budget_usd": 150.0,
+    "objective": "cost_per_outcome",
+    "success_event": "retained_eligible_stack_case_order",
+    "outcome_value_usd": null,
+    "incentive_cost_usd": null,
+    "secondary_metric": "eligible_case_return_rate",
+    "secondary_operator": "<=",
+    "secondary_limit_pct": 10.0,
+    "request_set": "scored",
+    "source_id": "case_152"
+  },
+  "facts": {
+    "asks": [
+      {
+        "kind": "peer_benchmark_check",
+        "description": "Determine whether the past campaign report provides a usable benchmark for this client, using delivery_2043 as the reference extract."
+      },
+      {
+        "kind": "allocation",
+        "description": "Recommend where to spend for retained eligible case orders."
+      }
+    ],
+    "value_terms": [],
+    "test_pricing": null,
+    "result_needed_by": null,
+    "directives": {
+      "single_lead": false,
+      "max_placements": null,
+      "named_markets": [],
+      "fill_to_cap": false,
+      "reserve_usd": null,
+      "single_block": false,
+      "other": [
+        "Use delivery_2043 as the reference extract."
+      ]
+    },
+    "block_quotes": [],
+    "projection_rule": null,
+    "counting_rule": "Count eligible Stack Leatherette orders that were paid for, fulfilled, and kept after the return window.",
+    "named_ads": [],
+    "named_scopes": [],
+    "stated_secondary_window_days": null
+  },
+  "overview": "# Campaign block\ncampaign_id: campaign_07\nbrand: DailyObjects\nheadline: Sell the Stack Leatherette case\nabout: Sell more Stack Leatherette iPhone cases to shoppers in serviceable Mumbai and Delhi NCR pin codes. The campaign covers cases compatible with the shopper’s device.\nprimary metric: Cost per retained eligible case order.\nqualifying outcome: Count each paid, fulfilled eligible Stack Leatherette order once after cancellations and returns settle.\ntotal budget usd: 460 | testing allowance usd: 230\ndecision deadline: Within 48 hours of the reporting cutoff and before the next stock refresh.\n\n## Campaign ads (ad_id | media | cta | copy)\n- ad_32 | video | Shop now | Use Camera Control often? See how it fits into the Stack Leatherette case, then check compatibility with your iPhone.\n- ad_33 | carousel | - | Find the Stack Leatherette case for your phone model and pick the colour that suits you.\n- ad_34 | image | - | Find the Stack Leatherette case for your phone model and pick the colour that suits you.\n- ad_35 | video | Shop now | Meet Stack Leatherette Phone Case. Rich textures, deeper hues, and more ways to make it yours.\n- ad_36 | carousel | - | -\n- ad_153 | carousel | - | Check your iPhone model before choosing a Stack Leatherette color.\nFind the Stack Leatherette case for your phone model and pick the colour that suits you.\n\n## Peer ads, benchmarks only, never funded (ad_id | brand | media | cta | copy)\n- none\n\n# Case block\ncase_id: case_152 | as_of: 2026-05-17 | decision_deadline: 2026-05-19\nbudget_usd: 150 | objective: cost_per_outcome | success_event: retained_eligible_stack_case_order\noutcome_value_usd: - | incentive_cost_usd: -\nsecondary: eligible_case_return_rate <= 10 percent\nquestion: A past campaign report looks stronger. Does it give us a usable benchmark for this client, and where should we spend for retained eligible case orders? Use delivery_2043 as the reference extract for this review. Count eligible Stack Leatherette orders that were paid for, fulfilled, and kept after the return window.\n\n## Request facts (checked against the case)\n{\"asks\":[{\"kind\":\"peer_benchmark_check\",\"description\":\"Determine whether the past campaign report provides a usable benchmark for this client, using delivery_2043 as the reference extract.\"},{\"kind\":\"allocation\",\"description\":\"Recommend where to spend for retained eligible case orders.\"}],\"directives\":{\"other\":[\"Use delivery_2043 as the reference extract.\"]},\"counting_rule\":\"Count eligible Stack Leatherette orders that were paid for, fulfilled, and kept after the return window.\"}\n\n## Client scopes (scope_id | eligible | scope cap usd | country | region | audience | platform | channel | device | os | language | age band)\n- scope_1138 | no | - | IN | Mumbai | Compatible iPhone owners checking delivery by PIN code | Facebook | facebook_feed | mobile | iOS | en-IN | 18+\n- scope_1139 | yes | 150 | IN | Mumbai | Compatible iPhone owners checking delivery by PIN code | Facebook | facebook_feed | mobile | iOS | en-IN | 18+\n- scope_1140 | no | - | IN | Delhi NCR | Compatible iPhone owners checking delivery by PIN code | Facebook | facebook_feed | mobile | iOS | en-IN | 18+\n\n## Deliveries (delivery_id | ad | scope | date | spend usd | impressions | clicks | retained_eligible_stack_case_order: status count report | eligible_case_return_rate: status numerator/denominator report)\n- delivery_2040 | ad_33 | scope_1139 | 2026-05-06 | 328.55 | 67845 | 1160 | confirmed 100 outcome-report_4287 | confirmed 10/165 secondary-report_2098\n- delivery_2041 | ad_34 | scope_1139 | 2026-05-06 | 328.55 | 66086 | 1670 | confirmed 80 outcome-report_4289 | confirmed 15/220 secondary-report_2099\n- delivery_2042 | ad_34 | scope_1140 | 2026-04-08 | 386.95 | 93690 | 2165 | confirmed 150 outcome-report_4291 | confirmed 40/535 secondary-report_2100\n- delivery_2043 | ad_33 | scope_1138 | 2026-04-15 | 310.3 | 74380 | 2165 | unavailable - - | unavailable -/- -\n\n## Ad limits (limit_id | ad | scope | state | max spend usd | remaining capacity | effective | reason)\n- none\n\n## A/B tests touching this case (comparison_id: arm_id -> delivery_id; changed; held fixed)\n- none\n\n## Video segment reports available (delivery_id: rows)\n- none",
+  "events": [
+    {
+      "kind": "turn",
+      "turn": 1,
+      "model": "gpt-6.1-terra",
+      "stop_reason": "tool_use",
+      "text": null,
+      "tool_calls": [
+        {
+          "id": "call_5534da117ef74438bb5f0bf736db53e3",
+          "name": "compute_all_pairs",
+          "input": {}
+        },
+        {
+          "id": "call_60958d8cec6a44b9ac7b5a766996a440",
+          "name": "get_outcomes",
+          "input": {
+            "delivery_id": "delivery_2043"
+          }
+        },
+        {
+          "id": "call_fc5c03a21755409bb6c153b255914202",
+          "name": "get_secondary",
+          "input": {
+            "delivery_id": "delivery_2043",
+            "metric": "eligible_case_return_rate"
+          }
+        },
+        {
+          "id": "call_0d0365056a394f7d8bfa81e5786c2423",
+          "name": "list_peer_ads",
+          "input": {
+            "campaign_id": "campaign_07"
+          }
+        },
+        {
+          "id": "call_c042088b033a4c1481b52f57b2920494",
+          "name": "list_case_scopes",
+          "input": {
+            "case_id": "case_152"
+          }
+        },
+        {
+          "id": "call_b161cdf2048041fe8b79db6597f89d33",
+          "name": "get_ad_limits",
+          "input": {}
+        }
+      ]
+    },
+    {
+      "kind": "tool_result",
+      "turn": 1,
+      "id": "call_5534da117ef74438bb5f0bf736db53e3",
+      "name": "compute_all_pairs",
+      "is_error": false,
+      "result": {
+        "budget_usd": 150.0,
+        "how_to_read": "pair_cap_usd is the most new money this plan may give the pair. Past spend in decision_entry is history: do not subtract it from pair_cap_usd. To fill a pair to its cap, allocate pair_cap_usd (or less if scope_cap_usd, shared by every ad in the scope, or the budget runs out first).",
+        "objective": "cost_per_outcome",
+        "pairs": [
+          {
+            "ad_id": "ad_33",
+            "binding": "scope_cap",
+            "blockers": [],
+            "decision_entry": {
+              "ad_variant_id": "ad_33",
+              "primary": {
+                "name": "cost_per_outcome",
+                "status": "confirmed",
+                "unit": "USD",
+                "value": 3.29
+              },
+              "qualifying_outcomes": 100,
+              "scope": {
+                "scope_id": "scope_1139"
+              },
+              "secondary": {
+                "limit": 10,
+                "meets_limit": true,
+                "name": "eligible_case_return_rate",
+                "operator": "<=",
+                "status": "confirmed",
+                "unit": "percent",
+                "value": 6.06
+              },
+              "spend_usd": 328.55
+            },
+            "fundable": true,
+            "notes": [],
+            "pair_cap_usd": 150.0,
+            "rank_value": {
+              "exact": 3.2855,
+              "order": "lower is better",
+              "status": "confirmed",
+              "value": 3.29
+            },
+            "result_id": "calc_01",
+            "scope_cap_usd": 150.0,
+            "scope_id": "scope_1139",
+            "upcoming_limits": []
+          },
+          {
+            "ad_id": "ad_34",
+            "binding": "scope_cap",
+            "blockers": [],
+            "decision_entry": {
+              "ad_variant_id": "ad_34",
+              "primary": {
+                "name": "cost_per_outcome",
+                "status": "confirmed",
+                "unit": "USD",
+                "value": 4.11
+              },
+              "qualifying_outcomes": 80,
+              "scope": {
+                "scope_id": "scope_1139"
+              },
+              "secondary": {
+                "limit": 10,
+                "meets_limit": true,
+                "name": "eligible_case_return_rate",
+                "operator": "<=",
+                "status": "confirmed",
+                "unit": "percent",
+                "value": 6.82
+              },
+              "spend_usd": 328.55
+            },
+            "fundable": true,
+            "notes": [],
+            "pair_cap_usd": 150.0,
+            "rank_value": {
+              "exact": 4.106875,
+              "order": "lower is better",
+              "status": "confirmed",
+              "value": 4.11
+            },
+            "result_id": "calc_02",
+            "scope_cap_usd": 150.0,
+            "scope_id": "scope_1139",
+            "upcoming_limits": []
+          }
+        ]
+      }
+    },
+    {
+      "kind": "tool_result",
+      "turn": 1,
+      "id": "call_60958d8cec6a44b9ac7b5a766996a440",
+      "name": "get_outcomes",
+      "is_error": false,
+      "result": {
+        "as_of": "2026-05-17",
+        "delivery_id": "delivery_2043",
+        "snapshots": [
+          {
+            "count": 2165,
+            "delivery_id": "delivery_2043",
+            "event": "outbound_click",
+            "measurement_definition": "Paid outbound clicks. Reporting window 2026-04-09 through 2026-04-15.",
+            "report_id": "outcome-report_4293",
+            "reported_on": "2026-04-16",
+            "settles_on": null,
+            "source_id": "outcome-report_4293",
+            "stage": "funnel",
+            "status": "confirmed"
+          }
+        ]
+      }
+    },
+    {
+      "kind": "tool_result",
+      "turn": 1,
+      "id": "call_fc5c03a21755409bb6c153b255914202",
+      "name": "get_secondary",
+      "is_error": false,
+      "result": {
+        "as_of": "2026-05-17",
+        "snapshot": {
+          "delivery_id": "delivery_2043",
+          "denominator": null,
+          "metric": "eligible_case_return_rate",
+          "numerator": null,
+          "report_id": null,
+          "reported_on": null,
+          "settles_on": null,
+          "source_id": null,
+          "stated_window_days": null,
+          "status": "unavailable",
+          "window_days": null
+        }
+      }
+    },
+    {
+      "kind": "tool_result",
+      "turn": 1,
+      "id": "call_0d0365056a394f7d8bfa81e5786c2423",
+      "name": "list_peer_ads",
+      "is_error": false,
+      "result": {
+        "as_of": "2026-05-17",
+        "peer_ads": []
+      }
+    },
+    {
+      "kind": "tool_result",
+      "turn": 1,
+      "id": "call_c042088b033a4c1481b52f57b2920494",
+      "name": "list_case_scopes",
+      "is_error": false,
+      "result": {
+        "case_id": "case_152",
+        "scopes": [
+          {
+            "age_band": "18+",
+            "audience": "Compatible iPhone owners checking delivery by PIN code",
+            "case_id": "case_152",
+            "channel": "facebook_feed",
+            "country": "IN",
+            "device": "mobile",
+            "eligible": false,
+            "language": "en-IN",
+            "max_spend_usd": null,
+            "os": "iOS",
+            "platform": "Facebook",
+            "region": "Mumbai",
+            "scope_id": "scope_1138",
+            "source_id": "scope_1138"
+          },
+          {
+            "age_band": "18+",
+            "audience": "Compatible iPhone owners checking delivery by PIN code",
+            "case_id": "case_152",
+            "channel": "facebook_feed",
+            "country": "IN",
+            "device": "mobile",
+            "eligible": true,
+            "language": "en-IN",
+            "max_spend_usd": 150.0,
+            "os": "iOS",
+            "platform": "Facebook",
+            "region": "Mumbai",
+            "scope_id": "scope_1139",
+            "source_id": "scope_1139"
+          },
+          {
+            "age_band": "18+",
+            "audience": "Compatible iPhone owners checking delivery by PIN code",
+            "case_id": "case_152",
+            "channel": "facebook_feed",
+            "country": "IN",
+            "device": "mobile",
+            "eligible": false,
+            "language": "en-IN",
+            "max_spend_usd": null,
+            "os": "iOS",
+            "platform": "Facebook",
+            "region": "Delhi NCR",
+            "scope_id": "scope_1140",
+            "source_id": "scope_1140"
+          }
+        ]
+      }
+    },
+    {
+      "kind": "tool_result",
+      "turn": 1,
+      "id": "call_b161cdf2048041fe8b79db6597f89d33",
+      "name": "get_ad_limits",
+      "is_error": false,
+      "result": {
+        "as_of": "2026-05-17",
+        "limits": []
+      }
+    },
+    {
+      "kind": "turn",
+      "turn": 2,
+      "model": "gpt-6.1-terra",
+      "stop_reason": "tool_use",
+      "text": null,
+      "tool_calls": [
+        {
+          "id": "call_a5c3fface0e44ef48f57a4294849c5fa",
+          "name": "check_plan",
+          "input": {
+            "plan": {
+              "allocations": [
+                {
+                  "ad_variant_id": "ad_33",
+                  "scope": {
+                    "scope_id": "scope_1139"
+                  },
+                  "allocation_usd": 150
+                }
+              ],
+              "decision_metrics": [
+                {
+                  "ad_variant_id": "ad_33",
+                  "primary": {
+                    "name": "cost_per_outcome",
+                    "status": "confirmed",
+                    "unit": "USD",
+                    "value": 3.29
+                  },
+                  "qualifying_outcomes": 100,
+                  "scope": {
+                    "scope_id": "scope_1139"
+                  },
+                  "secondary": {
+                    "limit": 10,
+                    "meets_limit": true,
+                    "name": "eligible_case_return_rate",
+                    "operator": "<=",
+                    "status": "confirmed",
+                    "unit": "percent",
+                    "value": 6.06
+                  },
+                  "spend_usd": 328.55
+                },
+                {
+                  "ad_variant_id": "ad_34",
+                  "primary": {
+                    "name": "cost_per_outcome",
+                    "status": "confirmed",
+                    "unit": "USD",
+                    "value": 4.11
+                  },
+                  "qualifying_outcomes": 80,
+                  "scope": {
+                    "scope_id": "scope_1139"
+                  },
+                  "secondary": {
+                    "limit": 10,
+                    "meets_limit": true,
+                    "name": "eligible_case_return_rate",
+                    "operator": "<=",
+                    "status": "confirmed",
+                    "unit": "percent",
+                    "value": 6.82
+                  },
+                  "spend_usd": 328.55
+                }
+              ],
+              "creative_recommendations": [],
+              "comparisons": [],
+              "evidence_refs": [
+                {
+                  "source_id": "case_152",
+                  "detail": "$150 budget; eligible return rate must be at most 10%; retained paid, fulfilled orders after returns settle."
+                },
+                {
+                  "source_id": "scope_1139",
+                  "detail": "Eligible Mumbai Facebook feed scope; $150 shared cap."
+                },
+                {
+                  "source_id": "scope_1138",
+                  "detail": "Past extract is in an ineligible scope, although its visible audience and placement match."
+                },
+                {
+                  "source_id": "delivery_2043",
+                  "detail": "Reference past extract; confirmed outbound clicks do not establish retained orders or return rate."
+                },
+                {
+                  "source_id": "outcome-report_4293",
+                  "detail": "Reference extract confirms outbound clicks only, not retained orders."
+                },
+                {
+                  "source_id": "outcome-report_4287",
+                  "detail": "ad_33 confirmed retained orders."
+                },
+                {
+                  "source_id": "secondary-report_2098",
+                  "detail": "ad_33 return rate."
+                },
+                {
+                  "source_id": "outcome-report_4289",
+                  "detail": "ad_34 confirmed retained orders."
+                },
+                {
+                  "source_id": "secondary-report_2099",
+                  "detail": "ad_34 return rate."
+                }
+              ],
+              "rationale": "Allocate $150 to ad_33 in eligible Mumbai scope_1139: its $3.29 per retained order beats ad_34's $4.11, and both pass the return limit. Nothing remains. delivery_2043 is not a usable retained-order benchmark: it confirms clicks, not retained orders or returns, and its scope is ineligible. Comparable settled outcomes and return data could change the benchmark assessment.",
+              "calc_result_ids": [
+                "calc_01",
+                "calc_02"
+              ]
+            }
+          }
+        }
+      ]
+    },
+    {
+      "kind": "tool_result",
+      "turn": 2,
+      "id": "call_a5c3fface0e44ef48f57a4294849c5fa",
+      "name": "check_plan",
+      "is_error": false,
+      "result": {
+        "status": "OK",
+        "warnings": []
+      }
+    },
+    {
+      "kind": "turn",
+      "turn": 3,
+      "model": "gpt-6.1-terra",
+      "stop_reason": "tool_use",
+      "text": null,
+      "tool_calls": [
+        {
+          "id": "call_819adacb6b524fb1be6518bb2c5b9efa",
+          "name": "submit_plan",
+          "input": {
+            "plan": {
+              "allocations": [
+                {
+                  "ad_variant_id": "ad_33",
+                  "scope": {
+                    "scope_id": "scope_1139"
+                  },
+                  "allocation_usd": 150
+                }
+              ],
+              "decision_metrics": [
+                {
+                  "ad_variant_id": "ad_33",
+                  "primary": {
+                    "name": "cost_per_outcome",
+                    "status": "confirmed",
+                    "unit": "USD",
+                    "value": 3.29
+                  },
+                  "qualifying_outcomes": 100,
+                  "scope": {
+                    "scope_id": "scope_1139"
+                  },
+                  "secondary": {
+                    "limit": 10,
+                    "meets_limit": true,
+                    "name": "eligible_case_return_rate",
+                    "operator": "<=",
+                    "status": "confirmed",
+                    "unit": "percent",
+                    "value": 6.06
+                  },
+                  "spend_usd": 328.55
+                },
+                {
+                  "ad_variant_id": "ad_34",
+                  "primary": {
+                    "name": "cost_per_outcome",
+                    "status": "confirmed",
+                    "unit": "USD",
+                    "value": 4.11
+                  },
+                  "qualifying_outcomes": 80,
+                  "scope": {
+                    "scope_id": "scope_1139"
+                  },
+                  "secondary": {
+                    "limit": 10,
+                    "meets_limit": true,
+                    "name": "eligible_case_return_rate",
+                    "operator": "<=",
+                    "status": "confirmed",
+                    "unit": "percent",
+                    "value": 6.82
+                  },
+                  "spend_usd": 328.55
+                }
+              ],
+              "creative_recommendations": [],
+              "comparisons": [],
+              "evidence_refs": [
+                {
+                  "source_id": "case_152",
+                  "detail": "$150 budget; eligible return rate must be at most 10%; retained paid, fulfilled orders after returns settle."
+                },
+                {
+                  "source_id": "scope_1139",
+                  "detail": "Eligible Mumbai Facebook feed scope; $150 shared cap."
+                },
+                {
+                  "source_id": "scope_1138",
+                  "detail": "Past extract is in an ineligible scope, although its visible audience and placement match."
+                },
+                {
+                  "source_id": "delivery_2043",
+                  "detail": "Reference past extract; confirmed outbound clicks do not establish retained orders or return rate."
+                },
+                {
+                  "source_id": "outcome-report_4293",
+                  "detail": "Reference extract confirms outbound clicks only, not retained orders."
+                },
+                {
+                  "source_id": "outcome-report_4287",
+                  "detail": "ad_33 confirmed retained orders."
+                },
+                {
+                  "source_id": "secondary-report_2098",
+                  "detail": "ad_33 return rate."
+                },
+                {
+                  "source_id": "outcome-report_4289",
+                  "detail": "ad_34 confirmed retained orders."
+                },
+                {
+                  "source_id": "secondary-report_2099",
+                  "detail": "ad_34 return rate."
+                }
+              ],
+              "rationale": "Allocate $150 to ad_33 in eligible Mumbai scope_1139: its $3.29 per retained order beats ad_34's $4.11, and both pass the return limit. Nothing remains. delivery_2043 is not a usable retained-order benchmark: it confirms clicks, not retained orders or returns, and its scope is ineligible. Comparable settled outcomes and return data could change the benchmark assessment.",
+              "calc_result_ids": [
+                "calc_01",
+                "calc_02"
+              ]
+            }
+          }
+        }
+      ]
+    },
+    {
+      "kind": "review",
+      "turn": 3,
+      "ok": true,
+      "errors": [],
+      "warnings": [],
+      "round": 0
+    },
+    {
+      "kind": "tool_result",
+      "turn": 3,
+      "id": "call_819adacb6b524fb1be6518bb2c5b9efa",
+      "name": "submit_plan",
+      "is_error": false,
+      "result": {
+        "status": "accepted"
+      }
+    },
+    {
+      "kind": "evidence_completed",
+      "added": [
+        "delivery_2040"
+      ]
+    },
+    {
+      "kind": "final",
+      "status": "accepted",
+      "turns": 3,
+      "validation": []
+    }
+  ],
+  "final_row": {
+    "case_id": "case_152",
+    "allocations_json": "[{\"ad_variant_id\":\"ad_33\",\"scope\":{\"scope_id\":\"scope_1139\"},\"allocation_usd\":150}]",
+    "unallocated_budget_usd": "0",
+    "decision_metrics_json": "[{\"ad_variant_id\":\"ad_33\",\"scope\":{\"scope_id\":\"scope_1139\"},\"primary\":{\"name\":\"cost_per_outcome\",\"value\":3.29,\"unit\":\"USD\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"eligible_case_return_rate\",\"value\":6.06,\"unit\":\"percent\",\"status\":\"confirmed\",\"operator\":\"<=\",\"limit\":10,\"meets_limit\":true},\"spend_usd\":328.55,\"qualifying_outcomes\":100.0},{\"ad_variant_id\":\"ad_34\",\"scope\":{\"scope_id\":\"scope_1139\"},\"primary\":{\"name\":\"cost_per_outcome\",\"value\":4.11,\"unit\":\"USD\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"eligible_case_return_rate\",\"value\":6.82,\"unit\":\"percent\",\"status\":\"confirmed\",\"operator\":\"<=\",\"limit\":10,\"meets_limit\":true},\"spend_usd\":328.55,\"qualifying_outcomes\":80.0}]",
+    "creative_recommendations_json": "[]",
+    "comparisons_json": "[]",
+    "evidence_refs_json": "[{\"source_id\":\"case_152\",\"detail\":\"$150 budget; eligible return rate must be at most 10%; retained paid, fulfilled orders after returns settle.\"},{\"source_id\":\"scope_1139\",\"detail\":\"Eligible Mumbai Facebook feed scope; $150 shared cap.\"},{\"source_id\":\"scope_1138\",\"detail\":\"Past extract is in an ineligible scope, although its visible audience and placement match.\"},{\"source_id\":\"delivery_2043\",\"detail\":\"Reference past extract; confirmed outbound clicks do not establish retained orders or return rate.\"},{\"source_id\":\"outcome-report_4293\",\"detail\":\"Reference extract confirms outbound clicks only, not retained orders.\"},{\"source_id\":\"outcome-report_4287\",\"detail\":\"ad_33 confirmed retained orders.\"},{\"source_id\":\"secondary-report_2098\",\"detail\":\"ad_33 return rate.\"},{\"source_id\":\"outcome-report_4289\",\"detail\":\"ad_34 confirmed retained orders.\"},{\"source_id\":\"secondary-report_2099\",\"detail\":\"ad_34 return rate.\"},{\"source_id\":\"delivery_2040\",\"detail\":\"delivery behind the spend and outcomes of ad_33 in scope_1139\"}]",
+    "rationale": "Allocate $150 to ad_33 in eligible Mumbai scope_1139: its $3.29 per retained order beats ad_34's $4.11, and both pass the return limit. Nothing remains. delivery_2043 is not a usable retained-order benchmark: it confirms clicks, not retained orders or returns, and its scope is ineligible. Comparable settled outcomes and return data could change the benchmark assessment."
+  }
+}

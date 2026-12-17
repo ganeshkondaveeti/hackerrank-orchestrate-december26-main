@@ -1,0 +1,967 @@
+{
+  "case_id": "case_165",
+  "run_id": "20261213T082651Z-d322f2",
+  "calls": [
+    {
+      "role": "understand",
+      "model": "gpt-6.1-terra",
+      "case_id": "case_165",
+      "input_tokens": 394,
+      "output_tokens": 306,
+      "cache_creation_input_tokens": 0,
+      "cache_read_input_tokens": 2027,
+      "batch": false,
+      "cache_hit": false,
+      "latency_ms": 4908,
+      "stop_reason": "end_turn",
+      "prompt_hash": "7a130c5a7e6d3a9f479a9205c3895cb13151f80c6d648ac9a32ba5a40f4cd8c9",
+      "run_id": "20261213T082651Z-d322f2"
+    },
+    {
+      "role": "agent",
+      "model": "gpt-6.1-terra",
+      "case_id": "case_165",
+      "input_tokens": 1366,
+      "output_tokens": 212,
+      "cache_creation_input_tokens": 0,
+      "cache_read_input_tokens": 4642,
+      "batch": false,
+      "cache_hit": false,
+      "latency_ms": 3654,
+      "stop_reason": "tool_use",
+      "prompt_hash": "264f0f0c5d3d05cbc3d26d7426b695011e47add08ec952a9b0a6a38600f9ad75",
+      "run_id": "20261213T082651Z-d322f2"
+    },
+    {
+      "role": "agent",
+      "model": "gpt-6.1-terra",
+      "case_id": "case_165",
+      "input_tokens": 2838,
+      "output_tokens": 901,
+      "cache_creation_input_tokens": 0,
+      "cache_read_input_tokens": 6005,
+      "batch": false,
+      "cache_hit": false,
+      "latency_ms": 11198,
+      "stop_reason": "tool_use",
+      "prompt_hash": "bcc066262ab137540fe6488b786c83324d3799dd36e90c772bf9e5ded48ee907",
+      "run_id": "20261213T082651Z-d322f2"
+    },
+    {
+      "role": "agent",
+      "model": "gpt-6.1-terra",
+      "case_id": "case_165",
+      "input_tokens": 794,
+      "output_tokens": 772,
+      "cache_creation_input_tokens": 0,
+      "cache_read_input_tokens": 8840,
+      "batch": false,
+      "cache_hit": false,
+      "latency_ms": 9796,
+      "stop_reason": "tool_use",
+      "prompt_hash": "e582617904388ddb7972f03be3cbdc84ed15be4d0ee83ebb295e2561856e4e53",
+      "run_id": "20261213T082651Z-d322f2"
+    }
+  ],
+  "notes": [
+    "question states $133; budget_usd 125 is the budget that wins"
+  ],
+  "request": {
+    "case_id": "case_165",
+    "campaign_id": "campaign_29",
+    "question": "The client has $125 left. How many dollars can go into next week’s budget to support first submitted reviews of passing agent changes, and how would you test the second variant later? The shared cap covers ad_135 and ad_136 together. The shared cap published and effective on 2026-09-29 was $133. The shared cap published and effective on 2026-10-05 is $125. The draft creative question is ‘should the ad show a passing test result before the demo preview?’ The test is awaiting approval. Give the current rollout allocation and recommend a comparison if it addresses the question. Credit one review per eligible developer once the assigned change passes the tests and they submit the review.",
+    "as_of": "2026-10-06",
+    "decision_deadline": "2026-10-09",
+    "budget_usd": 125.0,
+    "objective": "cost_per_outcome",
+    "success_event": "first_submitted_review_of_passing_agent_change",
+    "outcome_value_usd": null,
+    "incentive_cost_usd": null,
+    "secondary_metric": "first_exercise_test_failure_rate",
+    "secondary_operator": "<=",
+    "secondary_limit_pct": 12.0,
+    "request_set": "scored",
+    "source_id": "case_165"
+  },
+  "facts": {
+    "asks": [
+      {
+        "kind": "allocation",
+        "description": "Allocate the $125 current rollout budget for next week to support first submitted reviews of passing agent changes."
+      },
+      {
+        "kind": "opening_test",
+        "description": "Recommend a later comparison of the second variant if it addresses whether the ad should show a passing test result before the demo preview; the test is awaiting approval."
+      }
+    ],
+    "value_terms": [],
+    "test_pricing": null,
+    "result_needed_by": null,
+    "directives": {
+      "single_lead": false,
+      "max_placements": null,
+      "named_markets": [],
+      "fill_to_cap": false,
+      "reserve_usd": null,
+      "single_block": false,
+      "other": [
+        "The shared cap covers ad_135 and ad_136 together.",
+        "The shared cap published and effective on 2026-09-29 was $133; the cap published and effective on 2026-10-05 is $125."
+      ]
+    },
+    "block_quotes": [],
+    "projection_rule": null,
+    "counting_rule": "Credit one review per eligible developer once the assigned change passes the tests and they submit the review.",
+    "named_ads": [
+      "ad_135",
+      "ad_136"
+    ],
+    "named_scopes": [],
+    "stated_secondary_window_days": null
+  },
+  "overview": "# Campaign block\ncampaign_id: campaign_29\nbrand: Cursor\nheadline: Get developers to review their first Cursor agent change\nabout: Get developers in the US Northeast and on the West Coast to review their first tested Cursor agent change in a supplied starter repository.\nprimary metric: Cost per first verified agent-change review.\nqualifying outcome: Count one review per eligible developer when the assigned change passes the exercise tests and the review is submitted.\ntotal budget usd: 660 | testing allowance usd: 330\ndecision deadline: Within three days of the reporting cutoff and after the verification window.\n\n## Campaign ads (ad_id | media | cta | copy)\n- ad_135 | video | Open the starter exercise | Run one prompt across multiple models. Pick the best output, then ship. Review your agent’s work, faster. Review demos, not diffs.\n- ad_136 | video | Sign Up | Try Cursor on the starter repository. Check that the assigned change passes the exercise tests before submitting your first review.\n- ad_137 | video | Sign Up | Run one prompt across multiple models. Pick the best output, then ship. Review demos, not diffs.\n- ad_138 | video | Sign Up | Run one prompt across multiple models. Pick the best output, then ship. Review your agent’s work, faster. Review demos, not diffs.\n- ad_185 | video | Open the starter exercise | Run the starter tests before submitting your first agent-change review.\nRun one prompt across multiple models. Pick the best output, then ship. Review your agent’s work, faster. Review demos, not diffs.\n- ad_186 | video | Learn More | Run the starter tests before submitting your first agent-change review.\nRun one prompt across multiple models. Pick the best output, then ship. Review your agent’s work, faster. Review demos, not diffs.\n- ad_206 | video | Open the starter exercise | Open the assigned starter repository, run the tests, then submit your first review.\n- ad_207 | video | Sign Up | Open the assigned starter repository, run the tests, then submit your first review.\n\n## Peer ads, benchmarks only, never funded (ad_id | brand | media | cta | copy)\n- none\n\n# Case block\ncase_id: case_165 | as_of: 2026-10-06 | decision_deadline: 2026-10-09\nbudget_usd: 125 | objective: cost_per_outcome | success_event: first_submitted_review_of_passing_agent_change\noutcome_value_usd: - | incentive_cost_usd: -\nsecondary: first_exercise_test_failure_rate <= 12 percent\nquestion: The client has $125 left. How many dollars can go into next week’s budget to support first submitted reviews of passing agent changes, and how would you test the second variant later? The shared cap covers ad_135 and ad_136 together. The shared cap published and effective on 2026-09-29 was $133. The shared cap published and effective on 2026-10-05 is $125. The draft creative question is ‘should the ad show a passing test result before the demo preview?’ The test is awaiting approval. Give the current rollout allocation and recommend a comparison if it addresses the question. Credit one review per eligible developer once the assigned change passes the tests and they submit the review.\n\n## Request facts (checked against the case)\n{\"asks\":[{\"kind\":\"allocation\",\"description\":\"Allocate the $125 current rollout budget for next week to support first submitted reviews of passing agent changes.\"},{\"kind\":\"opening_test\",\"description\":\"Recommend a later comparison of the second variant if it addresses whether the ad should show a passing test result before the demo preview; the test is awaiting approval.\"}],\"directives\":{\"other\":[\"The shared cap covers ad_135 and ad_136 together.\",\"The shared cap published and effective on 2026-09-29 was $133; the cap published and effective on 2026-10-05 is $125.\"]},\"counting_rule\":\"Credit one review per eligible developer once the assigned change passes the tests and they submit the review.\",\"named_ads\":[\"ad_135\",\"ad_136\"]}\n\n## Client scopes (scope_id | eligible | scope cap usd | country | region | audience | platform | channel | device | os | language | age band)\n- scope_1388 | yes | 125 | US | Northeast | Developers setting up the assigned Cursor starter repo | LinkedIn | linkedin_feed | desktop | macOS | en-US | 18+\n- scope_1389 | yes | 125 | US | West Coast | Developers setting up the assigned Cursor starter repo | LinkedIn | linkedin_feed | desktop | macOS | en-US | 18+\n\n## Deliveries (delivery_id | ad | scope | date | spend usd | impressions | clicks | first_submitted_review_of_passing_agent_change: status count report | first_exercise_test_failure_rate: status numerator/denominator report)\n- delivery_2385 | ad_135 | scope_1388 | 2026-08-26 | 438.06 | 43318 | 1123 | confirmed 96 outcome-report_5006 | confirmed 46/506 secondary-report_2396\n- delivery_2386 | ad_136 | scope_1389 | 2026-08-26 | 438.06 | 22282 | 622 | confirmed 60 outcome-report_5008 | confirmed 27/258 secondary-report_2397\n\n## Ad limits (limit_id | ad | scope | state | max spend usd | remaining capacity | effective | reason)\n- ad-limit_501 | ad_135 | scope_1388 | superseded | 84 | - | 2026-09-29 | Earlier provisional allocation limit.\n- ad-limit_502 | ad_135 | scope_1388 | current | 72 | - | 2026-10-05 | Current signed spend clearance for this placement.\n- ad-limit_504 | ad_135 | scope_1388 | upcoming | 125 | - | 2026-10-10 | Next allocation window after the current booking closes.\n- ad-limit_503 | ad_136 | scope_1389 | current | 53 | - | 2026-10-05 | Current signed spend clearance for this placement.\n\n## A/B tests touching this case (comparison_id: arm_id -> delivery_id; changed; held fixed)\n- none\n\n## Video segment reports available (delivery_id: rows)\n- none",
+  "events": [
+    {
+      "kind": "turn",
+      "turn": 1,
+      "model": "gpt-6.1-terra",
+      "stop_reason": "tool_use",
+      "text": null,
+      "tool_calls": [
+        {
+          "id": "call_c48719eaeab540948c0874f003e086d4",
+          "name": "compute_all_pairs",
+          "input": {}
+        },
+        {
+          "id": "call_35a95dc666ff4f3da8470e8171dfa973",
+          "name": "get_ad_limits",
+          "input": {}
+        },
+        {
+          "id": "call_cb835ec1cc4e4bbeb8c392cd47f2aba2",
+          "name": "get_creative",
+          "input": {
+            "ad_id": "ad_135"
+          }
+        },
+        {
+          "id": "call_1f116c60f4944bbdbc2b5c5f5ce1b1fd",
+          "name": "get_creative",
+          "input": {
+            "ad_id": "ad_136"
+          }
+        },
+        {
+          "id": "call_a4a6498b32e74aec8dd91bd3a644034d",
+          "name": "inspect_media",
+          "input": {
+            "ad_id": "ad_135",
+            "focus": "What appears at the opening and in what sequence do passing test results and demo preview appear? Assess suitability for a test of showing a passing test result before the demo preview."
+          }
+        },
+        {
+          "id": "call_cf623e53ee8f49bfaba2eb7aa83b6d69",
+          "name": "inspect_media",
+          "input": {
+            "ad_id": "ad_136",
+            "focus": "What appears at the opening and in what sequence do passing test results and demo preview appear? Assess suitability for a test of showing a passing test result before the demo preview."
+          }
+        }
+      ]
+    },
+    {
+      "kind": "tool_result",
+      "turn": 1,
+      "id": "call_c48719eaeab540948c0874f003e086d4",
+      "name": "compute_all_pairs",
+      "is_error": false,
+      "result": {
+        "budget_usd": 125.0,
+        "how_to_read": "pair_cap_usd is the most new money this plan may give the pair. Past spend in decision_entry is history: do not subtract it from pair_cap_usd. To fill a pair to its cap, allocate pair_cap_usd (or less if scope_cap_usd, shared by every ad in the scope, or the budget runs out first).",
+        "objective": "cost_per_outcome",
+        "pairs": [
+          {
+            "ad_id": "ad_135",
+            "binding": "ad_limit",
+            "blockers": [],
+            "decision_entry": {
+              "ad_variant_id": "ad_135",
+              "primary": {
+                "name": "cost_per_outcome",
+                "status": "confirmed",
+                "unit": "USD",
+                "value": 4.56
+              },
+              "qualifying_outcomes": 96,
+              "scope": {
+                "scope_id": "scope_1388"
+              },
+              "secondary": {
+                "limit": 12,
+                "meets_limit": true,
+                "name": "first_exercise_test_failure_rate",
+                "operator": "<=",
+                "status": "confirmed",
+                "unit": "percent",
+                "value": 9.09
+              },
+              "spend_usd": 438.06
+            },
+            "fundable": true,
+            "notes": [],
+            "pair_cap_usd": 72.0,
+            "rank_value": {
+              "exact": 4.563125,
+              "order": "lower is better",
+              "status": "confirmed",
+              "value": 4.56
+            },
+            "result_id": "calc_01",
+            "scope_cap_usd": 125.0,
+            "scope_id": "scope_1388",
+            "upcoming_limits": [
+              {
+                "effective_on": "2026-10-10",
+                "limit_id": "ad-limit_504",
+                "max_spend_usd": 125.0,
+                "reason": "Next allocation window after the current booking closes.",
+                "remaining_capacity": null
+              }
+            ]
+          },
+          {
+            "ad_id": "ad_136",
+            "binding": "ad_limit",
+            "blockers": [],
+            "decision_entry": {
+              "ad_variant_id": "ad_136",
+              "primary": {
+                "name": "cost_per_outcome",
+                "status": "confirmed",
+                "unit": "USD",
+                "value": 7.3
+              },
+              "qualifying_outcomes": 60,
+              "scope": {
+                "scope_id": "scope_1389"
+              },
+              "secondary": {
+                "limit": 12,
+                "meets_limit": true,
+                "name": "first_exercise_test_failure_rate",
+                "operator": "<=",
+                "status": "confirmed",
+                "unit": "percent",
+                "value": 10.47
+              },
+              "spend_usd": 438.06
+            },
+            "fundable": true,
+            "notes": [],
+            "pair_cap_usd": 53.0,
+            "rank_value": {
+              "exact": 7.301,
+              "order": "lower is better",
+              "status": "confirmed",
+              "value": 7.3
+            },
+            "result_id": "calc_02",
+            "scope_cap_usd": 125.0,
+            "scope_id": "scope_1389",
+            "upcoming_limits": []
+          }
+        ]
+      }
+    },
+    {
+      "kind": "tool_result",
+      "turn": 1,
+      "id": "call_35a95dc666ff4f3da8470e8171dfa973",
+      "name": "get_ad_limits",
+      "is_error": false,
+      "result": {
+        "as_of": "2026-10-06",
+        "limits": [
+          {
+            "ad_id": "ad_135",
+            "effective_on": "2026-09-29",
+            "hard_stop": false,
+            "limit_id": "ad-limit_501",
+            "max_spend_usd": 84.0,
+            "reason": "Earlier provisional allocation limit.",
+            "remaining_capacity": null,
+            "reported_on": "2026-09-29",
+            "scope_id": "scope_1388",
+            "source_id": "ad-limit_501",
+            "state": "superseded"
+          },
+          {
+            "ad_id": "ad_135",
+            "effective_on": "2026-10-05",
+            "hard_stop": false,
+            "limit_id": "ad-limit_502",
+            "max_spend_usd": 72.0,
+            "reason": "Current signed spend clearance for this placement.",
+            "remaining_capacity": null,
+            "reported_on": "2026-10-05",
+            "scope_id": "scope_1388",
+            "source_id": "ad-limit_502",
+            "state": "current"
+          },
+          {
+            "ad_id": "ad_135",
+            "effective_on": "2026-10-10",
+            "hard_stop": false,
+            "limit_id": "ad-limit_504",
+            "max_spend_usd": 125.0,
+            "reason": "Next allocation window after the current booking closes.",
+            "remaining_capacity": null,
+            "reported_on": "2026-10-06",
+            "scope_id": "scope_1388",
+            "source_id": "ad-limit_504",
+            "state": "upcoming"
+          },
+          {
+            "ad_id": "ad_136",
+            "effective_on": "2026-10-05",
+            "hard_stop": false,
+            "limit_id": "ad-limit_503",
+            "max_spend_usd": 53.0,
+            "reason": "Current signed spend clearance for this placement.",
+            "remaining_capacity": null,
+            "reported_on": "2026-10-05",
+            "scope_id": "scope_1389",
+            "source_id": "ad-limit_503",
+            "state": "current"
+          }
+        ]
+      }
+    },
+    {
+      "kind": "tool_result",
+      "turn": 1,
+      "id": "call_cb835ec1cc4e4bbeb8c392cd47f2aba2",
+      "name": "get_creative",
+      "is_error": false,
+      "result": {
+        "ad_copy": "Run one prompt across multiple models. Pick the best output, then ship. Review your agent’s work, faster. Review demos, not diffs.",
+        "ad_id": "ad_135",
+        "ad_source": "campaign",
+        "brand": "Cursor",
+        "campaign_id": "campaign_29",
+        "cta": "Open the starter exercise",
+        "duration": "00:27.86",
+        "file": "review-agent-work-faster-1594766782215046.mp4",
+        "media_type": "video",
+        "notes": []
+      }
+    },
+    {
+      "kind": "tool_result",
+      "turn": 1,
+      "id": "call_1f116c60f4944bbdbc2b5c5f5ce1b1fd",
+      "name": "get_creative",
+      "is_error": false,
+      "result": {
+        "ad_copy": "Try Cursor on the starter repository. Check that the assigned change passes the exercise tests before submitting your first review.",
+        "ad_id": "ad_136",
+        "ad_source": "campaign",
+        "brand": "Cursor",
+        "campaign_id": "campaign_29",
+        "cta": "Sign Up",
+        "duration": "00:26.35",
+        "file": "demo-first-review-1533986461599660.mp4",
+        "media_type": "video",
+        "notes": []
+      }
+    },
+    {
+      "kind": "tool_result",
+      "turn": 1,
+      "id": "call_a4a6498b32e74aec8dd91bd3a644034d",
+      "name": "inspect_media",
+      "is_error": false,
+      "result": {
+        "ad_copy": "Run one prompt across multiple models. Pick the best output, then ship. Review your agent’s work, faster. Review demos, not diffs.",
+        "ad_id": "ad_135",
+        "cta": "Open the starter exercise",
+        "duration": "00:27.86",
+        "focus": "What appears at the opening and in what sequence do passing test results and demo preview appear? Assess suitability for a test of showing a passing test result before the demo preview.",
+        "frames": [
+          "t=00:00.000",
+          "t=00:00.466",
+          "t=00:00.933",
+          "t=00:01.500",
+          "t=00:02.071",
+          "t=00:02.485",
+          "t=00:03.000",
+          "t=00:04.000",
+          "t=00:05.172",
+          "t=00:06.000",
+          "t=00:07.132",
+          "t=00:08.000",
+          "t=00:10.000",
+          "t=00:12.000",
+          "t=00:14.000",
+          "t=00:16.000",
+          "t=00:18.000",
+          "t=00:20.000",
+          "t=00:22.000",
+          "t=00:24.000",
+          "t=00:26.000",
+          "t=00:27.360"
+        ],
+        "media_type": "video",
+        "notes": [
+          "Audio is not analyzed: frames cannot show voice-over, music or sound."
+        ],
+        "reading": {
+          "elements": [
+            "Two men in interview-style shots",
+            "Wooden table and office-like background",
+            "Apple laptop",
+            "Cursor logo end card"
+          ],
+          "notable_details": [
+            "The laptop screen is not visible; an Apple logo is visible on its back.",
+            "The final frame shows the Cursor wordmark and geometric logo, with no visible CTA, price, or URL."
+          ],
+          "on_image_text": [
+            "CURSOR"
+          ],
+          "people": "Two adult men, one brown-haired in a dark green sweater and one dark-haired in a navy sweater.",
+          "product_visible": false,
+          "scene_timeline": [
+            {
+              "description": "A brown-haired man in a dark green sweater sits at a wooden table, with framed artwork and a dark board behind him.",
+              "end_ms": 4000,
+              "on_screen_text": null,
+              "range": "00:00–00:04",
+              "start_ms": 0
+            },
+            {
+              "description": "Close-up of a dark-haired man in a navy sweater against a plain background.",
+              "end_ms": 7132,
+              "on_screen_text": null,
+              "range": "00:04–00:07.132",
+              "start_ms": 4000
+            },
+            {
+              "description": "The dark-haired man sits behind an open Apple laptop at the table, gesturing; a dark board and framed art are in the background.",
+              "end_ms": 12000,
+              "on_screen_text": null,
+              "range": "00:07.132–00:12",
+              "start_ms": 7132
+            },
+            {
+              "description": "Close-up of the dark-haired man.",
+              "end_ms": 14000,
+              "on_screen_text": null,
+              "range": "00:12–00:14",
+              "start_ms": 12000
+            },
+            {
+              "description": "The dark-haired man is shown again behind the open laptop.",
+              "end_ms": 18000,
+              "on_screen_text": null,
+              "range": "00:14–00:18",
+              "start_ms": 14000
+            },
+            {
+              "description": "Close-up of the dark-haired man.",
+              "end_ms": 22000,
+              "on_screen_text": null,
+              "range": "00:18–00:22",
+              "start_ms": 18000
+            },
+            {
+              "description": "The dark-haired man sits behind the laptop, looking to the side and gesturing.",
+              "end_ms": 26000,
+              "on_screen_text": null,
+              "range": "00:22–00:26",
+              "start_ms": 22000
+            },
+            {
+              "description": "A black geometric logo appears centered on a white background, followed by the Cursor wordmark.",
+              "end_ms": 27360,
+              "on_screen_text": "CURSOR",
+              "range": "00:26–00:27.36",
+              "start_ms": 26000
+            }
+          ],
+          "store_or_market_named": null,
+          "summary": "A vertical video shows two men seated in an office-like setting, followed by a white end card with the Cursor logo. No on-screen call to action is shown.",
+          "text_language": "English"
+        }
+      }
+    },
+    {
+      "kind": "tool_result",
+      "turn": 1,
+      "id": "call_cf623e53ee8f49bfaba2eb7aa83b6d69",
+      "name": "inspect_media",
+      "is_error": false,
+      "result": {
+        "ad_copy": "Try Cursor on the starter repository. Check that the assigned change passes the exercise tests before submitting your first review.",
+        "ad_id": "ad_136",
+        "cta": "Sign Up",
+        "duration": "00:26.35",
+        "focus": "What appears at the opening and in what sequence do passing test results and demo preview appear? Assess suitability for a test of showing a passing test result before the demo preview.",
+        "frames": [
+          "t=00:00.000",
+          "t=00:00.480",
+          "t=00:00.960",
+          "t=00:01.500",
+          "t=00:01.856",
+          "t=00:02.131",
+          "t=00:02.565",
+          "t=00:03.000",
+          "t=00:03.712",
+          "t=00:04.000",
+          "t=00:06.000",
+          "t=00:06.986",
+          "t=00:08.000",
+          "t=00:10.000",
+          "t=00:10.260",
+          "t=00:12.000",
+          "t=00:14.000",
+          "t=00:16.000",
+          "t=00:18.000",
+          "t=00:20.000",
+          "t=00:22.000",
+          "t=00:24.000",
+          "t=00:25.850"
+        ],
+        "media_type": "video",
+        "notes": [
+          "Audio is not analyzed: frames cannot show voice-over, music or sound."
+        ],
+        "reading": {
+          "elements": [
+            "Man in a dark sweater seated at a wooden table",
+            "Apple laptop",
+            "Office-like background with chalkboard, framed pictures and plants",
+            "CURSOR logo end card"
+          ],
+          "notable_details": [
+            "The laptop bears an Apple logo; no Cursor interface is shown.",
+            "Chalkboard markings in the background are not legible.",
+            "No price, offer or call-to-action graphic is visible."
+          ],
+          "on_image_text": [
+            "CURSOR"
+          ],
+          "people": "One dark-haired man in a dark sweater.",
+          "product_visible": false,
+          "scene_timeline": [
+            {
+              "description": "Wide shot of a man seated behind an open laptop at a wooden table, with a chalkboard, framed pictures and plants behind him.",
+              "end_ms": 3712,
+              "on_screen_text": null,
+              "range": "00:00–00:03.712",
+              "start_ms": 0
+            },
+            {
+              "description": "Close-up of the same man as he changes expression and gestures.",
+              "end_ms": 10260,
+              "on_screen_text": null,
+              "range": "00:03.712–00:10.26",
+              "start_ms": 3712
+            },
+            {
+              "description": "Wide shot returns, showing the man gesturing behind the laptop.",
+              "end_ms": 16000,
+              "on_screen_text": null,
+              "range": "00:10.26–00:16",
+              "start_ms": 10260
+            },
+            {
+              "description": "Close-up of the man looking down and gesturing.",
+              "end_ms": 24000,
+              "on_screen_text": null,
+              "range": "00:16–00:24",
+              "start_ms": 16000
+            },
+            {
+              "description": "A black geometric shape appears on a white background, followed by the CURSOR logo.",
+              "end_ms": 25850,
+              "on_screen_text": "CURSOR",
+              "range": "00:24–00:25.85",
+              "start_ms": 24000
+            }
+          ],
+          "store_or_market_named": null,
+          "summary": "A man sits behind a laptop in an office-like setting, gesturing as the video alternates between wide and close-up shots. The video ends with the CURSOR logo; no explicit call to action is shown.",
+          "text_language": "English"
+        }
+      }
+    },
+    {
+      "kind": "turn",
+      "turn": 2,
+      "model": "gpt-6.1-terra",
+      "stop_reason": "tool_use",
+      "text": null,
+      "tool_calls": [
+        {
+          "id": "call_982bf83a7e9447b9adba0645ce44bcb7",
+          "name": "check_plan",
+          "input": {
+            "plan": {
+              "allocations": [
+                {
+                  "ad_variant_id": "ad_135",
+                  "scope": {
+                    "scope_id": "scope_1388"
+                  },
+                  "allocation_usd": 72
+                },
+                {
+                  "ad_variant_id": "ad_136",
+                  "scope": {
+                    "scope_id": "scope_1389"
+                  },
+                  "allocation_usd": 53
+                }
+              ],
+              "decision_metrics": [
+                {
+                  "ad_variant_id": "ad_135",
+                  "primary": {
+                    "name": "cost_per_outcome",
+                    "status": "confirmed",
+                    "unit": "USD",
+                    "value": 4.56
+                  },
+                  "qualifying_outcomes": 96,
+                  "scope": {
+                    "scope_id": "scope_1388"
+                  },
+                  "secondary": {
+                    "limit": 12,
+                    "meets_limit": true,
+                    "name": "first_exercise_test_failure_rate",
+                    "operator": "<=",
+                    "status": "confirmed",
+                    "unit": "percent",
+                    "value": 9.09
+                  },
+                  "spend_usd": 438.06
+                },
+                {
+                  "ad_variant_id": "ad_136",
+                  "primary": {
+                    "name": "cost_per_outcome",
+                    "status": "confirmed",
+                    "unit": "USD",
+                    "value": 7.3
+                  },
+                  "qualifying_outcomes": 60,
+                  "scope": {
+                    "scope_id": "scope_1389"
+                  },
+                  "secondary": {
+                    "limit": 12,
+                    "meets_limit": true,
+                    "name": "first_exercise_test_failure_rate",
+                    "operator": "<=",
+                    "status": "confirmed",
+                    "unit": "percent",
+                    "value": 10.47
+                  },
+                  "spend_usd": 438.06
+                }
+              ],
+              "creative_recommendations": [
+                {
+                  "ad_variant_id": "ad_136",
+                  "element": "video opening sequence",
+                  "proposed_change": "After approval, create two otherwise identical edits with a passing starter-test result and demo preview, reversing only their order.",
+                  "reference": "Opening footage",
+                  "reason": "The inspected frames show a person behind a laptop, not a visible Cursor interface or test result; both scenes must be added for this comparison.",
+                  "source_id": "ad_136"
+                }
+              ],
+              "comparisons": [
+                {
+                  "status": "proposed",
+                  "comparison_id": null,
+                  "arms": [
+                    "passing result first",
+                    "demo preview first"
+                  ],
+                  "varied": [
+                    "order of passing test result and demo preview"
+                  ],
+                  "held_fixed": [
+                    "ad_136 audience",
+                    "copy",
+                    "CTA",
+                    "offer",
+                    "placement",
+                    "test-result and demo-preview footage"
+                  ],
+                  "decision_rule": "Choose the lower cost per first submitted review of a passing agent change among arms with confirmed first exercise test failure rate at or below 12%; wait for confirmed results."
+                }
+              ],
+              "evidence_refs": [
+                {
+                  "source_id": "case_165",
+                  "detail": "Budget, current shared cap, 12% failure-rate limit, and test awaiting approval."
+                },
+                {
+                  "source_id": "outcome-report_5006",
+                  "detail": "Confirmed qualifying reviews for ad_135 in Northeast."
+                },
+                {
+                  "source_id": "secondary-report_2396",
+                  "detail": "Confirmed exercise-test failures for ad_135 in Northeast."
+                },
+                {
+                  "source_id": "outcome-report_5008",
+                  "detail": "Confirmed qualifying reviews for ad_136 in West Coast."
+                },
+                {
+                  "source_id": "secondary-report_2397",
+                  "detail": "Confirmed exercise-test failures for ad_136 in West Coast."
+                },
+                {
+                  "source_id": "ad-limit_502",
+                  "detail": "Current ad_135 Northeast clearance."
+                },
+                {
+                  "source_id": "ad-limit_503",
+                  "detail": "Current ad_136 West Coast clearance."
+                },
+                {
+                  "source_id": "ad-limit_504",
+                  "detail": "Upcoming ad_135 limit is not current for this booking."
+                },
+                {
+                  "source_id": "ad_136",
+                  "detail": "Creative copy, CTA and video inspection for proposed later sequence test."
+                }
+              ],
+              "rationale": "Fund ad_135 in Northeast at its $72 current ad limit and ad_136 on the West Coast at its $53 limit; both pass the guardrail, and ad_135 costs less per review. The current $125 shared cap and budget are fully allocated; the later ad_135 limit does not apply to this booking. Test ad_136's scene order later, subject to approval and confirmed results.",
+              "calc_result_ids": [
+                "calc_01",
+                "calc_02"
+              ]
+            }
+          }
+        }
+      ]
+    },
+    {
+      "kind": "tool_result",
+      "turn": 2,
+      "id": "call_982bf83a7e9447b9adba0645ce44bcb7",
+      "name": "check_plan",
+      "is_error": false,
+      "result": {
+        "status": "OK",
+        "warnings": []
+      }
+    },
+    {
+      "kind": "turn",
+      "turn": 3,
+      "model": "gpt-6.1-terra",
+      "stop_reason": "tool_use",
+      "text": null,
+      "tool_calls": [
+        {
+          "id": "call_ebe6e9258745463a984f5315ab42eafe",
+          "name": "submit_plan",
+          "input": {
+            "plan": {
+              "allocations": [
+                {
+                  "ad_variant_id": "ad_135",
+                  "scope": {
+                    "scope_id": "scope_1388"
+                  },
+                  "allocation_usd": 72
+                },
+                {
+                  "ad_variant_id": "ad_136",
+                  "scope": {
+                    "scope_id": "scope_1389"
+                  },
+                  "allocation_usd": 53
+                }
+              ],
+              "decision_metrics": [
+                {
+                  "ad_variant_id": "ad_135",
+                  "primary": {
+                    "name": "cost_per_outcome",
+                    "status": "confirmed",
+                    "unit": "USD",
+                    "value": 4.56
+                  },
+                  "qualifying_outcomes": 96,
+                  "scope": {
+                    "scope_id": "scope_1388"
+                  },
+                  "secondary": {
+                    "limit": 12,
+                    "meets_limit": true,
+                    "name": "first_exercise_test_failure_rate",
+                    "operator": "<=",
+                    "status": "confirmed",
+                    "unit": "percent",
+                    "value": 9.09
+                  },
+                  "spend_usd": 438.06
+                },
+                {
+                  "ad_variant_id": "ad_136",
+                  "primary": {
+                    "name": "cost_per_outcome",
+                    "status": "confirmed",
+                    "unit": "USD",
+                    "value": 7.3
+                  },
+                  "qualifying_outcomes": 60,
+                  "scope": {
+                    "scope_id": "scope_1389"
+                  },
+                  "secondary": {
+                    "limit": 12,
+                    "meets_limit": true,
+                    "name": "first_exercise_test_failure_rate",
+                    "operator": "<=",
+                    "status": "confirmed",
+                    "unit": "percent",
+                    "value": 10.47
+                  },
+                  "spend_usd": 438.06
+                }
+              ],
+              "creative_recommendations": [
+                {
+                  "ad_variant_id": "ad_136",
+                  "element": "video opening sequence",
+                  "proposed_change": "After approval, create two otherwise identical edits with a passing starter-test result and demo preview, reversing only their order.",
+                  "reference": "Opening footage",
+                  "reason": "The inspected frames show a person behind a laptop, not a visible Cursor interface or test result; both scenes must be added for this comparison.",
+                  "source_id": "ad_136"
+                }
+              ],
+              "comparisons": [
+                {
+                  "status": "proposed",
+                  "comparison_id": null,
+                  "arms": [
+                    "passing result first",
+                    "demo preview first"
+                  ],
+                  "varied": [
+                    "order of passing test result and demo preview"
+                  ],
+                  "held_fixed": [
+                    "ad_136 audience",
+                    "copy",
+                    "CTA",
+                    "offer",
+                    "placement",
+                    "test-result and demo-preview footage"
+                  ],
+                  "decision_rule": "Choose the lower cost per first submitted review of a passing agent change among arms with confirmed first exercise test failure rate at or below 12%; wait for confirmed results."
+                }
+              ],
+              "evidence_refs": [
+                {
+                  "source_id": "case_165",
+                  "detail": "Budget, current shared cap, 12% failure-rate limit, and test awaiting approval."
+                },
+                {
+                  "source_id": "outcome-report_5006",
+                  "detail": "Confirmed qualifying reviews for ad_135 in Northeast."
+                },
+                {
+                  "source_id": "secondary-report_2396",
+                  "detail": "Confirmed exercise-test failures for ad_135 in Northeast."
+                },
+                {
+                  "source_id": "outcome-report_5008",
+                  "detail": "Confirmed qualifying reviews for ad_136 in West Coast."
+                },
+                {
+                  "source_id": "secondary-report_2397",
+                  "detail": "Confirmed exercise-test failures for ad_136 in West Coast."
+                },
+                {
+                  "source_id": "ad-limit_502",
+                  "detail": "Current ad_135 Northeast clearance."
+                },
+                {
+                  "source_id": "ad-limit_503",
+                  "detail": "Current ad_136 West Coast clearance."
+                },
+                {
+                  "source_id": "ad-limit_504",
+                  "detail": "Upcoming ad_135 limit is not current for this booking."
+                },
+                {
+                  "source_id": "ad_136",
+                  "detail": "Creative copy, CTA and video inspection for proposed later sequence test."
+                }
+              ],
+              "rationale": "Fund ad_135 in Northeast at its $72 current ad limit and ad_136 on the West Coast at its $53 limit; both pass the guardrail, and ad_135 costs less per review. The current $125 shared cap and budget are fully allocated; the later ad_135 limit does not apply to this booking. Test ad_136's scene order later, subject to approval and confirmed results.",
+              "calc_result_ids": [
+                "calc_01",
+                "calc_02"
+              ]
+            }
+          }
+        }
+      ]
+    },
+    {
+      "kind": "review",
+      "turn": 3,
+      "ok": true,
+      "errors": [],
+      "warnings": [],
+      "round": 0
+    },
+    {
+      "kind": "tool_result",
+      "turn": 3,
+      "id": "call_ebe6e9258745463a984f5315ab42eafe",
+      "name": "submit_plan",
+      "is_error": false,
+      "result": {
+        "status": "accepted"
+      }
+    },
+    {
+      "kind": "evidence_completed",
+      "added": [
+        "delivery_2385",
+        "scope_1388",
+        "delivery_2386",
+        "scope_1389"
+      ]
+    },
+    {
+      "kind": "final",
+      "status": "accepted",
+      "turns": 3,
+      "validation": []
+    }
+  ],
+  "final_row": {
+    "case_id": "case_165",
+    "allocations_json": "[{\"ad_variant_id\":\"ad_135\",\"scope\":{\"scope_id\":\"scope_1388\"},\"allocation_usd\":72},{\"ad_variant_id\":\"ad_136\",\"scope\":{\"scope_id\":\"scope_1389\"},\"allocation_usd\":53}]",
+    "unallocated_budget_usd": "0",
+    "decision_metrics_json": "[{\"ad_variant_id\":\"ad_135\",\"scope\":{\"scope_id\":\"scope_1388\"},\"primary\":{\"name\":\"cost_per_outcome\",\"value\":4.56,\"unit\":\"USD\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"first_exercise_test_failure_rate\",\"value\":9.09,\"unit\":\"percent\",\"status\":\"confirmed\",\"operator\":\"<=\",\"limit\":12,\"meets_limit\":true},\"spend_usd\":438.06,\"qualifying_outcomes\":96.0},{\"ad_variant_id\":\"ad_136\",\"scope\":{\"scope_id\":\"scope_1389\"},\"primary\":{\"name\":\"cost_per_outcome\",\"value\":7.3,\"unit\":\"USD\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"first_exercise_test_failure_rate\",\"value\":10.47,\"unit\":\"percent\",\"status\":\"confirmed\",\"operator\":\"<=\",\"limit\":12,\"meets_limit\":true},\"spend_usd\":438.06,\"qualifying_outcomes\":60.0}]",
+    "creative_recommendations_json": "[{\"ad_variant_id\":\"ad_136\",\"element\":\"video opening sequence\",\"proposed_change\":\"After approval, create two otherwise identical edits with a passing starter-test result and demo preview, reversing only their order.\",\"reference\":\"Opening footage\",\"reason\":\"The inspected frames show a person behind a laptop, not a visible Cursor interface or test result; both scenes must be added for this comparison.\",\"source_id\":\"ad_136\"}]",
+    "comparisons_json": "[{\"status\":\"proposed\",\"comparison_id\":null,\"arms\":[\"passing result first\",\"demo preview first\"],\"varied\":[\"order of passing test result and demo preview\"],\"held_fixed\":[\"ad_136 audience\",\"copy\",\"CTA\",\"offer\",\"placement\",\"test-result and demo-preview footage\"],\"decision_rule\":\"Choose the lower cost per first submitted review of a passing agent change among arms with confirmed first exercise test failure rate at or below 12%; wait for confirmed results.\"}]",
+    "evidence_refs_json": "[{\"source_id\":\"case_165\",\"detail\":\"Budget, current shared cap, 12% failure-rate limit, and test awaiting approval.\"},{\"source_id\":\"outcome-report_5006\",\"detail\":\"Confirmed qualifying reviews for ad_135 in Northeast.\"},{\"source_id\":\"secondary-report_2396\",\"detail\":\"Confirmed exercise-test failures for ad_135 in Northeast.\"},{\"source_id\":\"outcome-report_5008\",\"detail\":\"Confirmed qualifying reviews for ad_136 in West Coast.\"},{\"source_id\":\"secondary-report_2397\",\"detail\":\"Confirmed exercise-test failures for ad_136 in West Coast.\"},{\"source_id\":\"ad-limit_502\",\"detail\":\"Current ad_135 Northeast clearance.\"},{\"source_id\":\"ad-limit_503\",\"detail\":\"Current ad_136 West Coast clearance.\"},{\"source_id\":\"ad-limit_504\",\"detail\":\"Upcoming ad_135 limit is not current for this booking.\"},{\"source_id\":\"ad_136\",\"detail\":\"Creative copy, CTA and video inspection for proposed later sequence test.\"},{\"source_id\":\"delivery_2385\",\"detail\":\"delivery behind the spend and outcomes of ad_135 in scope_1388\"},{\"source_id\":\"scope_1388\",\"detail\":\"shared scope cap for scope_1388\"},{\"source_id\":\"delivery_2386\",\"detail\":\"delivery behind the spend and outcomes of ad_136 in scope_1389\"},{\"source_id\":\"scope_1389\",\"detail\":\"shared scope cap for scope_1389\"}]",
+    "rationale": "Fund ad_135 in Northeast at its $72 current ad limit and ad_136 on the West Coast at its $53 limit; both pass the guardrail, and ad_135 costs less per review. The current $125 shared cap and budget are fully allocated; the later ad_135 limit does not apply to this booking. Test ad_136's scene order later, subject to approval and confirmed results."
+  }
+}

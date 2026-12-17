@@ -1,0 +1,741 @@
+{
+  "case_id": "case_173",
+  "run_id": "20261213T082651Z-d322f2",
+  "calls": [
+    {
+      "role": "understand",
+      "model": "gpt-6.1-terra",
+      "case_id": "case_173",
+      "input_tokens": 313,
+      "output_tokens": 182,
+      "cache_creation_input_tokens": 0,
+      "cache_read_input_tokens": 2027,
+      "batch": false,
+      "cache_hit": false,
+      "latency_ms": 3259,
+      "stop_reason": "end_turn",
+      "prompt_hash": "3979343dd1858c8e712cb4a70200992ffe3ab2a80b37e53855785402706dc598",
+      "run_id": "20261213T082651Z-d322f2"
+    },
+    {
+      "role": "agent",
+      "model": "gpt-6.1-terra",
+      "case_id": "case_173",
+      "input_tokens": 1136,
+      "output_tokens": 223,
+      "cache_creation_input_tokens": 0,
+      "cache_read_input_tokens": 4642,
+      "batch": false,
+      "cache_hit": false,
+      "latency_ms": 3614,
+      "stop_reason": "tool_use",
+      "prompt_hash": "19b29995561f4964a0ad7014ae333d4ac66119f56a2eff05201e7b0563b8fd6f",
+      "run_id": "20261213T082651Z-d322f2"
+    },
+    {
+      "role": "agent",
+      "model": "gpt-6.1-terra",
+      "case_id": "case_173",
+      "input_tokens": 1243,
+      "output_tokens": 611,
+      "cache_creation_input_tokens": 0,
+      "cache_read_input_tokens": 5775,
+      "batch": false,
+      "cache_hit": false,
+      "latency_ms": 8018,
+      "stop_reason": "tool_use",
+      "prompt_hash": "9f66cac44ca3a411cc92a153d438cc48f139a2a9524204f9d416993baa3e70c5",
+      "run_id": "20261213T082651Z-d322f2"
+    },
+    {
+      "role": "agent",
+      "model": "gpt-6.1-terra",
+      "case_id": "case_173",
+      "input_tokens": 552,
+      "output_tokens": 530,
+      "cache_creation_input_tokens": 0,
+      "cache_read_input_tokens": 7015,
+      "batch": false,
+      "cache_hit": false,
+      "latency_ms": 6879,
+      "stop_reason": "tool_use",
+      "prompt_hash": "7e319d937340b4a5bef8e28c41de334bd14593ff51d1d3506eefbcb01a3514c2",
+      "run_id": "20261213T082651Z-d322f2"
+    }
+  ],
+  "notes": [],
+  "request": {
+    "case_id": "case_173",
+    "campaign_id": "campaign_15",
+    "question": "Where would the next spend be backed by the most efficient qualified delivery for fulfilled featured multipack orders? Explain which breakdown matters. Count each paid order for the featured multipack once it is fulfilled.",
+    "as_of": "2026-12-19",
+    "decision_deadline": "2026-12-22",
+    "budget_usd": 145.0,
+    "objective": "cost_per_outcome",
+    "success_event": "fulfilled_featured_multipack_order",
+    "outcome_value_usd": null,
+    "incentive_cost_usd": null,
+    "secondary_metric": "stock_related_cancellation_rate",
+    "secondary_operator": "<=",
+    "secondary_limit_pct": 8.0,
+    "request_set": "scored",
+    "source_id": "case_173"
+  },
+  "facts": {
+    "asks": [
+      {
+        "kind": "allocation",
+        "description": "Identify where the next spend would be backed by the most efficient qualified delivery for fulfilled featured multipack orders."
+      },
+      {
+        "kind": "other",
+        "description": "Explain which breakdown matters."
+      }
+    ],
+    "value_terms": [],
+    "test_pricing": null,
+    "result_needed_by": null,
+    "directives": {
+      "single_lead": false,
+      "max_placements": null,
+      "named_markets": [],
+      "fill_to_cap": false,
+      "reserve_usd": null,
+      "single_block": false,
+      "other": []
+    },
+    "block_quotes": [],
+    "projection_rule": null,
+    "counting_rule": "Count each paid order for the featured multipack once it is fulfilled.",
+    "named_ads": [],
+    "named_scopes": [],
+    "stated_secondary_window_days": null
+  },
+  "overview": "# Campaign block\ncampaign_id: campaign_15\nbrand: Red Bull\nheadline: Get Red Bull into the festive shop\nabout: Sell the featured Red Bull multipack to adults shopping for festive gatherings in eligible retailer delivery areas in Greater London and the West Midlands.\nprimary metric: Cost per verified multipack order.\nqualifying outcome: Count a paid, fulfilled order for the featured pack once.\ntotal budget usd: 720 | testing allowance usd: 360\ndecision deadline: Within three days of the reporting cutoff and before the holiday fulfillment window closes.\n\n## Campaign ads (ad_id | media | cta | copy)\n- ad_67 | video | Learn more | Getting together over the holidays? Look for the featured Red Bull multipack at a participating retailer.\n- ad_68 | video | Learn more | Picking up drinks for the weekend? Check whether the featured Red Bull multipack is available from your retailer.\n- ad_69 | video | Learn more | A season full of plans? Red Bull gives you wiiings to do it all and make the most of every festive moment. Red Bull\n- ad_70 | video | Learn more | A season full of plans? Red Bull gives you wiiings to do it all and make the most of every festive moment. Red Bull\n- ad_166 | video | Learn more | Check participating retailers for the featured multipack before the holidays.\nGetting together over the holidays? Look for the featured Red Bull multipack at a participating retailer.\n\n## Peer ads, benchmarks only, never funded (ad_id | brand | media | cta | copy)\n- none\n\n# Case block\ncase_id: case_173 | as_of: 2026-12-19 | decision_deadline: 2026-12-22\nbudget_usd: 145 | objective: cost_per_outcome | success_event: fulfilled_featured_multipack_order\noutcome_value_usd: - | incentive_cost_usd: -\nsecondary: stock_related_cancellation_rate <= 8 percent\nquestion: Where would the next spend be backed by the most efficient qualified delivery for fulfilled featured multipack orders? Explain which breakdown matters. Count each paid order for the featured multipack once it is fulfilled.\n\n## Request facts (checked against the case)\n{\"asks\":[{\"kind\":\"allocation\",\"description\":\"Identify where the next spend would be backed by the most efficient qualified delivery for fulfilled featured multipack orders.\"},{\"kind\":\"other\",\"description\":\"Explain which breakdown matters.\"}],\"counting_rule\":\"Count each paid order for the featured multipack once it is fulfilled.\"}\n\n## Client scopes (scope_id | eligible | scope cap usd | country | region | audience | platform | channel | device | os | language | age band)\n- scope_735 | no | - | GB | Greater London | Holiday hosts checking Red Bull multipack availability | Facebook | facebook_feed | mobile | iOS | en-GB | 25-44\n- scope_736 | yes | 145 | GB | Greater London | Holiday hosts checking Red Bull multipack availability | Facebook | facebook_feed | desktop | web | en-GB | 25-44\n- scope_737 | no | - | GB | West Midlands | Holiday hosts checking Red Bull multipack availability | Facebook | facebook_feed | mobile | Android | en-GB | 25-44\n\n## Deliveries (delivery_id | ad | scope | date | spend usd | impressions | clicks | fulfilled_featured_multipack_order: status count report | stock_related_cancellation_rate: status numerator/denominator report)\n- delivery_1434 | ad_67 | scope_735 | 2026-12-03 | 929.6 | 102489 | 4091 | confirmed 170 outcome-report_3019 | confirmed 70/1309 secondary-report_1503\n- delivery_1435 | ad_68 | scope_735 | 2026-12-03 | 929.6 | 66632 | 2054 | confirmed 90 outcome-report_3021 | confirmed 40/750 secondary-report_1504\n- delivery_1436 | ad_67 | scope_736 | 2026-12-03 | 929.6 | 68799 | 1983 | confirmed 80 outcome-report_3023 | confirmed 34/612 secondary-report_1505\n- delivery_1437 | ad_68 | scope_736 | 2026-12-03 | 929.6 | 54163 | 2193 | confirmed 210 outcome-report_3025 | confirmed 40/744 secondary-report_1506\n- delivery_1438 | ad_67 | scope_737 | 2026-12-03 | 2479 | 221005 | 3922 | confirmed 200 outcome-report_3027 | confirmed 50/910 secondary-report_1507\n- delivery_1439 | ad_68 | scope_737 | 2026-12-03 | 1756 | 166591 | 4930 | confirmed 290 outcome-report_3029 | confirmed 80/1380 secondary-report_1508\n\n## Ad limits (limit_id | ad | scope | state | max spend usd | remaining capacity | effective | reason)\n- none\n\n## A/B tests touching this case (comparison_id: arm_id -> delivery_id; changed; held fixed)\n- none\n\n## Video segment reports available (delivery_id: rows)\n- none",
+  "events": [
+    {
+      "kind": "turn",
+      "turn": 1,
+      "model": "gpt-6.1-terra",
+      "stop_reason": "tool_use",
+      "text": null,
+      "tool_calls": [
+        {
+          "id": "call_a67e3000397f4f4e867307be9f565b1f",
+          "name": "compute_all_pairs",
+          "input": {}
+        },
+        {
+          "id": "call_67c5d029ae0d438c9f670824658dac6a",
+          "name": "get_ad_limits",
+          "input": {}
+        },
+        {
+          "id": "call_f17d0691f5eb4105a5dec3ef8a4041de",
+          "name": "compute_metrics",
+          "input": {
+            "delivery_ids": [
+              "delivery_1434"
+            ],
+            "metrics": [
+              "primary"
+            ]
+          }
+        },
+        {
+          "id": "call_2ee4acd54643400f847e5f32818045f5",
+          "name": "compute_metrics",
+          "input": {
+            "delivery_ids": [
+              "delivery_1435"
+            ],
+            "metrics": [
+              "primary"
+            ]
+          }
+        },
+        {
+          "id": "call_c186c18248e64212aad512a5e79cbc17",
+          "name": "compute_metrics",
+          "input": {
+            "delivery_ids": [
+              "delivery_1438"
+            ],
+            "metrics": [
+              "primary"
+            ]
+          }
+        },
+        {
+          "id": "call_8cdcddd1ddd04e93a7731bf5f3f64fee",
+          "name": "compute_metrics",
+          "input": {
+            "delivery_ids": [
+              "delivery_1439"
+            ],
+            "metrics": [
+              "primary"
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "kind": "tool_result",
+      "turn": 1,
+      "id": "call_a67e3000397f4f4e867307be9f565b1f",
+      "name": "compute_all_pairs",
+      "is_error": false,
+      "result": {
+        "budget_usd": 145.0,
+        "how_to_read": "pair_cap_usd is the most new money this plan may give the pair. Past spend in decision_entry is history: do not subtract it from pair_cap_usd. To fill a pair to its cap, allocate pair_cap_usd (or less if scope_cap_usd, shared by every ad in the scope, or the budget runs out first).",
+        "objective": "cost_per_outcome",
+        "pairs": [
+          {
+            "ad_id": "ad_67",
+            "binding": "scope_cap",
+            "blockers": [],
+            "decision_entry": {
+              "ad_variant_id": "ad_67",
+              "primary": {
+                "name": "cost_per_outcome",
+                "status": "confirmed",
+                "unit": "USD",
+                "value": 11.62
+              },
+              "qualifying_outcomes": 80,
+              "scope": {
+                "scope_id": "scope_736"
+              },
+              "secondary": {
+                "limit": 8,
+                "meets_limit": true,
+                "name": "stock_related_cancellation_rate",
+                "operator": "<=",
+                "status": "confirmed",
+                "unit": "percent",
+                "value": 5.56
+              },
+              "spend_usd": 929.6
+            },
+            "fundable": true,
+            "notes": [],
+            "pair_cap_usd": 145.0,
+            "rank_value": {
+              "exact": 11.62,
+              "order": "lower is better",
+              "status": "confirmed",
+              "value": 11.62
+            },
+            "result_id": "calc_01",
+            "scope_cap_usd": 145.0,
+            "scope_id": "scope_736",
+            "upcoming_limits": []
+          },
+          {
+            "ad_id": "ad_68",
+            "binding": "scope_cap",
+            "blockers": [],
+            "decision_entry": {
+              "ad_variant_id": "ad_68",
+              "primary": {
+                "name": "cost_per_outcome",
+                "status": "confirmed",
+                "unit": "USD",
+                "value": 4.43
+              },
+              "qualifying_outcomes": 210,
+              "scope": {
+                "scope_id": "scope_736"
+              },
+              "secondary": {
+                "limit": 8,
+                "meets_limit": true,
+                "name": "stock_related_cancellation_rate",
+                "operator": "<=",
+                "status": "confirmed",
+                "unit": "percent",
+                "value": 5.38
+              },
+              "spend_usd": 929.6
+            },
+            "fundable": true,
+            "notes": [],
+            "pair_cap_usd": 145.0,
+            "rank_value": {
+              "exact": 4.426666666666667,
+              "order": "lower is better",
+              "status": "confirmed",
+              "value": 4.43
+            },
+            "result_id": "calc_02",
+            "scope_cap_usd": 145.0,
+            "scope_id": "scope_736",
+            "upcoming_limits": []
+          }
+        ]
+      }
+    },
+    {
+      "kind": "tool_result",
+      "turn": 1,
+      "id": "call_67c5d029ae0d438c9f670824658dac6a",
+      "name": "get_ad_limits",
+      "is_error": false,
+      "result": {
+        "as_of": "2026-12-19",
+        "limits": []
+      }
+    },
+    {
+      "kind": "tool_result",
+      "turn": 1,
+      "id": "call_f17d0691f5eb4105a5dec3ef8a4041de",
+      "name": "compute_metrics",
+      "is_error": false,
+      "result": {
+        "cohort": {
+          "pooled": false,
+          "settled_delivery_ids": [
+            "delivery_1434"
+          ],
+          "settled_outcomes": 170,
+          "settled_spend_usd": 929.6,
+          "status": "confirmed",
+          "unsettled": []
+        },
+        "metrics": [
+          {
+            "exact": 5.468235294117647,
+            "name": "cost_per_outcome",
+            "role": "primary",
+            "sources": [
+              "delivery_1434",
+              "outcome-report_3019"
+            ],
+            "status": "confirmed",
+            "unit": "USD",
+            "value": 5.47
+          }
+        ],
+        "notes": [],
+        "objective": "cost_per_outcome",
+        "result_id": "calc_03",
+        "selection": {
+          "ad_id": null,
+          "delivery_ids": [
+            "delivery_1434"
+          ],
+          "scope_id": null
+        }
+      }
+    },
+    {
+      "kind": "tool_result",
+      "turn": 1,
+      "id": "call_2ee4acd54643400f847e5f32818045f5",
+      "name": "compute_metrics",
+      "is_error": false,
+      "result": {
+        "cohort": {
+          "pooled": false,
+          "settled_delivery_ids": [
+            "delivery_1435"
+          ],
+          "settled_outcomes": 90,
+          "settled_spend_usd": 929.6,
+          "status": "confirmed",
+          "unsettled": []
+        },
+        "metrics": [
+          {
+            "exact": 10.328888888888889,
+            "name": "cost_per_outcome",
+            "role": "primary",
+            "sources": [
+              "delivery_1435",
+              "outcome-report_3021"
+            ],
+            "status": "confirmed",
+            "unit": "USD",
+            "value": 10.33
+          }
+        ],
+        "notes": [],
+        "objective": "cost_per_outcome",
+        "result_id": "calc_04",
+        "selection": {
+          "ad_id": null,
+          "delivery_ids": [
+            "delivery_1435"
+          ],
+          "scope_id": null
+        }
+      }
+    },
+    {
+      "kind": "tool_result",
+      "turn": 1,
+      "id": "call_c186c18248e64212aad512a5e79cbc17",
+      "name": "compute_metrics",
+      "is_error": false,
+      "result": {
+        "cohort": {
+          "pooled": false,
+          "settled_delivery_ids": [
+            "delivery_1438"
+          ],
+          "settled_outcomes": 200,
+          "settled_spend_usd": 2479.0,
+          "status": "confirmed",
+          "unsettled": []
+        },
+        "metrics": [
+          {
+            "exact": 12.395,
+            "name": "cost_per_outcome",
+            "role": "primary",
+            "sources": [
+              "delivery_1438",
+              "outcome-report_3027"
+            ],
+            "status": "confirmed",
+            "unit": "USD",
+            "value": 12.39
+          }
+        ],
+        "notes": [],
+        "objective": "cost_per_outcome",
+        "result_id": "calc_05",
+        "selection": {
+          "ad_id": null,
+          "delivery_ids": [
+            "delivery_1438"
+          ],
+          "scope_id": null
+        }
+      }
+    },
+    {
+      "kind": "tool_result",
+      "turn": 1,
+      "id": "call_8cdcddd1ddd04e93a7731bf5f3f64fee",
+      "name": "compute_metrics",
+      "is_error": false,
+      "result": {
+        "cohort": {
+          "pooled": false,
+          "settled_delivery_ids": [
+            "delivery_1439"
+          ],
+          "settled_outcomes": 290,
+          "settled_spend_usd": 1756.0,
+          "status": "confirmed",
+          "unsettled": []
+        },
+        "metrics": [
+          {
+            "exact": 6.055172413793104,
+            "name": "cost_per_outcome",
+            "role": "primary",
+            "sources": [
+              "delivery_1439",
+              "outcome-report_3029"
+            ],
+            "status": "confirmed",
+            "unit": "USD",
+            "value": 6.06
+          }
+        ],
+        "notes": [],
+        "objective": "cost_per_outcome",
+        "result_id": "calc_06",
+        "selection": {
+          "ad_id": null,
+          "delivery_ids": [
+            "delivery_1439"
+          ],
+          "scope_id": null
+        }
+      }
+    },
+    {
+      "kind": "turn",
+      "turn": 2,
+      "model": "gpt-6.1-terra",
+      "stop_reason": "tool_use",
+      "text": null,
+      "tool_calls": [
+        {
+          "id": "call_d315fe094907479d8db4e2a7f67a98a5",
+          "name": "check_plan",
+          "input": {
+            "plan": {
+              "allocations": [
+                {
+                  "ad_variant_id": "ad_68",
+                  "scope": {
+                    "scope_id": "scope_736"
+                  },
+                  "allocation_usd": 145
+                }
+              ],
+              "decision_metrics": [
+                {
+                  "ad_variant_id": "ad_67",
+                  "primary": {
+                    "name": "cost_per_outcome",
+                    "status": "confirmed",
+                    "unit": "USD",
+                    "value": 11.62
+                  },
+                  "qualifying_outcomes": 80,
+                  "scope": {
+                    "scope_id": "scope_736"
+                  },
+                  "secondary": {
+                    "limit": 8,
+                    "meets_limit": true,
+                    "name": "stock_related_cancellation_rate",
+                    "operator": "<=",
+                    "status": "confirmed",
+                    "unit": "percent",
+                    "value": 5.56
+                  },
+                  "spend_usd": 929.6
+                },
+                {
+                  "ad_variant_id": "ad_68",
+                  "primary": {
+                    "name": "cost_per_outcome",
+                    "status": "confirmed",
+                    "unit": "USD",
+                    "value": 4.43
+                  },
+                  "qualifying_outcomes": 210,
+                  "scope": {
+                    "scope_id": "scope_736"
+                  },
+                  "secondary": {
+                    "limit": 8,
+                    "meets_limit": true,
+                    "name": "stock_related_cancellation_rate",
+                    "operator": "<=",
+                    "status": "confirmed",
+                    "unit": "percent",
+                    "value": 5.38
+                  },
+                  "spend_usd": 929.6
+                }
+              ],
+              "creative_recommendations": [],
+              "comparisons": [],
+              "evidence_refs": [
+                {
+                  "source_id": "case_173",
+                  "detail": "$145 budget, eligible desktop scope and cancellation rate at most 8%; London mobile is ineligible."
+                },
+                {
+                  "source_id": "outcome-report_3023",
+                  "detail": "ad_67 eligible desktop fulfilled orders."
+                },
+                {
+                  "source_id": "secondary-report_1505",
+                  "detail": "ad_67 eligible desktop stock-related cancellations."
+                },
+                {
+                  "source_id": "outcome-report_3025",
+                  "detail": "ad_68 eligible desktop fulfilled orders."
+                },
+                {
+                  "source_id": "secondary-report_1506",
+                  "detail": "ad_68 eligible desktop stock-related cancellations."
+                },
+                {
+                  "source_id": "outcome-report_3019",
+                  "detail": "ad_67 London mobile fulfilled orders for placement breakdown."
+                },
+                {
+                  "source_id": "outcome-report_3021",
+                  "detail": "ad_68 London mobile fulfilled orders for placement breakdown."
+                }
+              ],
+              "rationale": "Fund ad_68 $145 in eligible Greater London Facebook desktop: $4.43 per fulfilled order versus ad_67's $11.62; both pass the cancellation limit. The placement breakdown matters: in ineligible London mobile, ad_67 costs $5.47 versus ad_68's $10.33, reversing the ranking. Nothing remains unallocated; new settled results or eligibility changes could change the plan.",
+              "calc_result_ids": [
+                "calc_01",
+                "calc_02",
+                "calc_03",
+                "calc_04"
+              ]
+            }
+          }
+        }
+      ]
+    },
+    {
+      "kind": "tool_result",
+      "turn": 2,
+      "id": "call_d315fe094907479d8db4e2a7f67a98a5",
+      "name": "check_plan",
+      "is_error": false,
+      "result": {
+        "status": "OK",
+        "warnings": []
+      }
+    },
+    {
+      "kind": "turn",
+      "turn": 3,
+      "model": "gpt-6.1-terra",
+      "stop_reason": "tool_use",
+      "text": null,
+      "tool_calls": [
+        {
+          "id": "call_4028d21f1717477c86be9f129c03f385",
+          "name": "submit_plan",
+          "input": {
+            "plan": {
+              "allocations": [
+                {
+                  "ad_variant_id": "ad_68",
+                  "scope": {
+                    "scope_id": "scope_736"
+                  },
+                  "allocation_usd": 145
+                }
+              ],
+              "decision_metrics": [
+                {
+                  "ad_variant_id": "ad_67",
+                  "primary": {
+                    "name": "cost_per_outcome",
+                    "status": "confirmed",
+                    "unit": "USD",
+                    "value": 11.62
+                  },
+                  "qualifying_outcomes": 80,
+                  "scope": {
+                    "scope_id": "scope_736"
+                  },
+                  "secondary": {
+                    "limit": 8,
+                    "meets_limit": true,
+                    "name": "stock_related_cancellation_rate",
+                    "operator": "<=",
+                    "status": "confirmed",
+                    "unit": "percent",
+                    "value": 5.56
+                  },
+                  "spend_usd": 929.6
+                },
+                {
+                  "ad_variant_id": "ad_68",
+                  "primary": {
+                    "name": "cost_per_outcome",
+                    "status": "confirmed",
+                    "unit": "USD",
+                    "value": 4.43
+                  },
+                  "qualifying_outcomes": 210,
+                  "scope": {
+                    "scope_id": "scope_736"
+                  },
+                  "secondary": {
+                    "limit": 8,
+                    "meets_limit": true,
+                    "name": "stock_related_cancellation_rate",
+                    "operator": "<=",
+                    "status": "confirmed",
+                    "unit": "percent",
+                    "value": 5.38
+                  },
+                  "spend_usd": 929.6
+                }
+              ],
+              "creative_recommendations": [],
+              "comparisons": [],
+              "evidence_refs": [
+                {
+                  "source_id": "case_173",
+                  "detail": "$145 budget, eligible desktop scope and cancellation rate at most 8%; London mobile is ineligible."
+                },
+                {
+                  "source_id": "outcome-report_3023",
+                  "detail": "ad_67 eligible desktop fulfilled orders."
+                },
+                {
+                  "source_id": "secondary-report_1505",
+                  "detail": "ad_67 eligible desktop stock-related cancellations."
+                },
+                {
+                  "source_id": "outcome-report_3025",
+                  "detail": "ad_68 eligible desktop fulfilled orders."
+                },
+                {
+                  "source_id": "secondary-report_1506",
+                  "detail": "ad_68 eligible desktop stock-related cancellations."
+                },
+                {
+                  "source_id": "outcome-report_3019",
+                  "detail": "ad_67 London mobile fulfilled orders for placement breakdown."
+                },
+                {
+                  "source_id": "outcome-report_3021",
+                  "detail": "ad_68 London mobile fulfilled orders for placement breakdown."
+                }
+              ],
+              "rationale": "Fund ad_68 $145 in eligible Greater London Facebook desktop: $4.43 per fulfilled order versus ad_67's $11.62; both pass the cancellation limit. The placement breakdown matters: in ineligible London mobile, ad_67 costs $5.47 versus ad_68's $10.33, reversing the ranking. Nothing remains unallocated; new settled results or eligibility changes could change the plan.",
+              "calc_result_ids": [
+                "calc_01",
+                "calc_02",
+                "calc_03",
+                "calc_04"
+              ]
+            }
+          }
+        }
+      ]
+    },
+    {
+      "kind": "review",
+      "turn": 3,
+      "ok": true,
+      "errors": [],
+      "warnings": [],
+      "round": 0
+    },
+    {
+      "kind": "tool_result",
+      "turn": 3,
+      "id": "call_4028d21f1717477c86be9f129c03f385",
+      "name": "submit_plan",
+      "is_error": false,
+      "result": {
+        "status": "accepted"
+      }
+    },
+    {
+      "kind": "evidence_completed",
+      "added": [
+        "delivery_1437",
+        "scope_736"
+      ]
+    },
+    {
+      "kind": "final",
+      "status": "accepted",
+      "turns": 3,
+      "validation": []
+    }
+  ],
+  "final_row": {
+    "case_id": "case_173",
+    "allocations_json": "[{\"ad_variant_id\":\"ad_68\",\"scope\":{\"scope_id\":\"scope_736\"},\"allocation_usd\":145}]",
+    "unallocated_budget_usd": "0",
+    "decision_metrics_json": "[{\"ad_variant_id\":\"ad_67\",\"scope\":{\"scope_id\":\"scope_736\"},\"primary\":{\"name\":\"cost_per_outcome\",\"value\":11.62,\"unit\":\"USD\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"stock_related_cancellation_rate\",\"value\":5.56,\"unit\":\"percent\",\"status\":\"confirmed\",\"operator\":\"<=\",\"limit\":8,\"meets_limit\":true},\"spend_usd\":929.6,\"qualifying_outcomes\":80.0},{\"ad_variant_id\":\"ad_68\",\"scope\":{\"scope_id\":\"scope_736\"},\"primary\":{\"name\":\"cost_per_outcome\",\"value\":4.43,\"unit\":\"USD\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"stock_related_cancellation_rate\",\"value\":5.38,\"unit\":\"percent\",\"status\":\"confirmed\",\"operator\":\"<=\",\"limit\":8,\"meets_limit\":true},\"spend_usd\":929.6,\"qualifying_outcomes\":210.0}]",
+    "creative_recommendations_json": "[]",
+    "comparisons_json": "[]",
+    "evidence_refs_json": "[{\"source_id\":\"case_173\",\"detail\":\"$145 budget, eligible desktop scope and cancellation rate at most 8%; London mobile is ineligible.\"},{\"source_id\":\"outcome-report_3023\",\"detail\":\"ad_67 eligible desktop fulfilled orders.\"},{\"source_id\":\"secondary-report_1505\",\"detail\":\"ad_67 eligible desktop stock-related cancellations.\"},{\"source_id\":\"outcome-report_3025\",\"detail\":\"ad_68 eligible desktop fulfilled orders.\"},{\"source_id\":\"secondary-report_1506\",\"detail\":\"ad_68 eligible desktop stock-related cancellations.\"},{\"source_id\":\"outcome-report_3019\",\"detail\":\"ad_67 London mobile fulfilled orders for placement breakdown.\"},{\"source_id\":\"outcome-report_3021\",\"detail\":\"ad_68 London mobile fulfilled orders for placement breakdown.\"},{\"source_id\":\"delivery_1437\",\"detail\":\"delivery behind the spend and outcomes of ad_68 in scope_736\"},{\"source_id\":\"scope_736\",\"detail\":\"shared scope cap for scope_736\"}]",
+    "rationale": "Fund ad_68 $145 in eligible Greater London Facebook desktop: $4.43 per fulfilled order versus ad_67's $11.62; both pass the cancellation limit. The placement breakdown matters: in ineligible London mobile, ad_67 costs $5.47 versus ad_68's $10.33, reversing the ranking. Nothing remains unallocated; new settled results or eligibility changes could change the plan."
+  }
+}

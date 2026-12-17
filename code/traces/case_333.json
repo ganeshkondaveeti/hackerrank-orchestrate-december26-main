@@ -1,0 +1,987 @@
+{
+  "case_id": "case_333",
+  "run_id": "20261213T082651Z-d322f2",
+  "calls": [
+    {
+      "role": "understand",
+      "model": "gpt-6.1-terra",
+      "case_id": "case_333",
+      "input_tokens": 372,
+      "output_tokens": 361,
+      "cache_creation_input_tokens": 0,
+      "cache_read_input_tokens": 2027,
+      "batch": false,
+      "cache_hit": false,
+      "latency_ms": 5413,
+      "stop_reason": "end_turn",
+      "prompt_hash": "d026620431845fc4df41865044cf0ba0587af77abc8e09e134b909d401881d72",
+      "run_id": "20261213T082651Z-d322f2"
+    },
+    {
+      "role": "agent",
+      "model": "gpt-6.1-terra",
+      "case_id": "case_333",
+      "input_tokens": 1294,
+      "output_tokens": 321,
+      "cache_creation_input_tokens": 0,
+      "cache_read_input_tokens": 4642,
+      "batch": false,
+      "cache_hit": false,
+      "latency_ms": 4889,
+      "stop_reason": "tool_use",
+      "prompt_hash": "1dc26259fedc9c2691033e75c460b9b4bf0815a7e5455b0f2eb427e6357b6b8c",
+      "run_id": "20261213T082651Z-d322f2"
+    },
+    {
+      "role": "inspect_media",
+      "model": "gpt-6.1-terra",
+      "case_id": "case_333",
+      "input_tokens": 1355,
+      "output_tokens": 291,
+      "cache_creation_input_tokens": 0,
+      "cache_read_input_tokens": 0,
+      "batch": false,
+      "cache_hit": true,
+      "latency_ms": 7,
+      "stop_reason": "end_turn",
+      "prompt_hash": "ec8686d6baba68341fb5d954cae3e64ede02fe30ac2a7bb89e9a127a7bfdf8f6",
+      "run_id": "20261213T082651Z-d322f2"
+    },
+    {
+      "role": "agent",
+      "model": "gpt-6.1-terra",
+      "case_id": "case_333",
+      "input_tokens": 2650,
+      "output_tokens": 1222,
+      "cache_creation_input_tokens": 0,
+      "cache_read_input_tokens": 5933,
+      "batch": false,
+      "cache_hit": false,
+      "latency_ms": 14698,
+      "stop_reason": "tool_use",
+      "prompt_hash": "81d8019b9e939252facd671395350bc2132ac6630735572f700f965469c31671",
+      "run_id": "20261213T082651Z-d322f2"
+    },
+    {
+      "role": "agent",
+      "model": "gpt-6.1-terra",
+      "case_id": "case_333",
+      "input_tokens": 954,
+      "output_tokens": 932,
+      "cache_creation_input_tokens": 0,
+      "cache_read_input_tokens": 8580,
+      "batch": false,
+      "cache_hit": false,
+      "latency_ms": 11718,
+      "stop_reason": "tool_use",
+      "prompt_hash": "4e8eda4655bcafb5a0fca5bb532a4b68facc92cbaa63a9bd6862d09892946217",
+      "run_id": "20261213T082651Z-d322f2"
+    }
+  ],
+  "notes": [
+    "question states $158; budget_usd 150 is the budget that wins",
+    "question states $135; budget_usd 150 is the budget that wins"
+  ],
+  "request": {
+    "case_id": "case_333",
+    "campaign_id": "campaign_16",
+    "question": "The client has $150 left. How many dollars can go into next week’s budget to support receipt-verified eligible in-store purchases, and how would you test the second variant later? The shared cap covers ad_72 and ad_71 together. The shared cap published and effective on 2026-05-12 was $158. The shared cap published and effective on 2026-05-18 is $135. The draft creative question is ‘would showing the correct parlour name first reduce location errors?’ The test is awaiting approval. Give the current rollout allocation and recommend a comparison if it addresses the question. Count one eligible paid parlour purchase per campaign code, verified by the store receipt.",
+    "as_of": "2026-05-19",
+    "decision_deadline": "2026-05-21",
+    "budget_usd": 150.0,
+    "objective": "cost_per_outcome",
+    "success_event": "verified_eligible_in_store_purchase",
+    "outcome_value_usd": null,
+    "incentive_cost_usd": null,
+    "secondary_metric": "invalid_campaign_code_rate",
+    "secondary_operator": "<=",
+    "secondary_limit_pct": 10.0,
+    "request_set": "scored",
+    "source_id": "case_333"
+  },
+  "facts": {
+    "asks": [
+      {
+        "kind": "allocation",
+        "description": "Allocate the $150 left for next week's rollout to support receipt-verified eligible in-store purchases."
+      },
+      {
+        "kind": "opening_test",
+        "description": "Recommend a later comparison of the second variant if it addresses whether showing the correct parlour name first reduces location errors; the test is awaiting approval."
+      }
+    ],
+    "value_terms": [],
+    "test_pricing": null,
+    "result_needed_by": null,
+    "directives": {
+      "single_lead": false,
+      "max_placements": null,
+      "named_markets": [],
+      "fill_to_cap": false,
+      "reserve_usd": null,
+      "single_block": false,
+      "other": [
+        "The shared cap covers ad_72 and ad_71 together.",
+        "The shared cap published and effective 2026-05-12 was $158.",
+        "The shared cap published and effective 2026-05-18 is $135."
+      ]
+    },
+    "block_quotes": [],
+    "projection_rule": null,
+    "counting_rule": "One eligible paid parlour purchase per campaign code, verified by the store receipt.",
+    "named_ads": [
+      "ad_72",
+      "ad_71"
+    ],
+    "named_scopes": [],
+    "stated_secondary_window_days": null
+  },
+  "overview": "# Campaign block\ncampaign_id: campaign_16\nbrand: Amul\nheadline: Bring people to a new Amul parlour\nabout: Bring nearby shoppers into participating Amul parlours in Parbhani and Nashik, Maharashtra, and turn those visits into paid in-store purchases.\nprimary metric: Cost per verified in-store purchase.\nqualifying outcome: One eligible paid purchase per campaign code confirmed by a synthetic store receipt.\ntotal budget usd: 450 | testing allowance usd: 220\ndecision deadline: Within two days of the reporting cutoff and before the next weekend promotion.\n\n## Campaign ads (ad_id | media | cta | copy)\n- ad_71 | image | Learn more | In Panchvati, Nashik? Visit the Amul Scooping Parlour and pick a flavour at the counter.\n- ad_72 | image | Learn more | Near a participating Amul parlour in Parbhani? Drop in to see the scoops and treats available in store.\n- ad_73 | image | Learn more | Milky Goodness. Creamy Treats. Have it all at Amul Parlour near you. Visit us to add a wide range of Amul Products to your cart.\n- ad_74 | image | Learn more | A feast for all ice cream lovers at Panchvati, Nashik Scoop up your joys. Amul Scooping Parlour makes it's way to your next door.\n- ad_167 | image | Learn more | Visit the Panchvati parlour in Nashik for this campaign.\nIn Panchvati, Nashik? Visit the Amul Scooping Parlour and pick a flavour at the counter.\n- ad_188 | image | Learn more | पंचवटी, नाशिकमध्ये आहात? अमूल स्कूपिंग पार्लरला भेट द्या आणि काउंटरवर तुमच्या आवडीचा फ्लेवर निवडा.\n\n## Peer ads, benchmarks only, never funded (ad_id | brand | media | cta | copy)\n- none\n\n# Case block\ncase_id: case_333 | as_of: 2026-05-19 | decision_deadline: 2026-05-21\nbudget_usd: 150 | objective: cost_per_outcome | success_event: verified_eligible_in_store_purchase\noutcome_value_usd: - | incentive_cost_usd: -\nsecondary: invalid_campaign_code_rate <= 10 percent\nquestion: The client has $150 left. How many dollars can go into next week’s budget to support receipt-verified eligible in-store purchases, and how would you test the second variant later? The shared cap covers ad_72 and ad_71 together. The shared cap published and effective on 2026-05-12 was $158. The shared cap published and effective on 2026-05-18 is $135. The draft creative question is ‘would showing the correct parlour name first reduce location errors?’ The test is awaiting approval. Give the current rollout allocation and recommend a comparison if it addresses the question. Count one eligible paid parlour purchase per campaign code, verified by the store receipt.\n\n## Request facts (checked against the case)\n{\"asks\":[{\"kind\":\"allocation\",\"description\":\"Allocate the $150 left for next week's rollout to support receipt-verified eligible in-store purchases.\"},{\"kind\":\"opening_test\",\"description\":\"Recommend a later comparison of the second variant if it addresses whether showing the correct parlour name first reduces location errors; the test is awaiting approval.\"}],\"directives\":{\"other\":[\"The shared cap covers ad_72 and ad_71 together.\",\"The shared cap published and effective 2026-05-12 was $158.\",\"The shared cap published and effective 2026-05-18 is $135.\"]},\"counting_rule\":\"One eligible paid parlour purchase per campaign code, verified by the store receipt.\",\"named_ads\":[\"ad_72\",\"ad_71\"]}\n\n## Client scopes (scope_id | eligible | scope cap usd | country | region | audience | platform | channel | device | os | language | age band)\n- scope_1413 | yes | - | IN | Parbhani | People searching for directions to a participating parlour | Google Ads | google_display | mobile | iOS | en-IN | 18+\n- scope_1414 | yes | 150 | IN | Nashik | People searching for directions to a participating parlour | Google Ads | google_display | mobile | Android | en-IN | 18+\n\n## Deliveries (delivery_id | ad | scope | date | spend usd | impressions | clicks | verified_eligible_in_store_purchase: status count report | invalid_campaign_code_rate: status numerator/denominator report)\n- delivery_2418 | ad_72 | scope_1413 | 2026-05-05 | 677.65 | 108106 | 2529 | confirmed 130 outcome-report_5072 | confirmed 30/375 secondary-report_2429\n- delivery_2419 | ad_71 | scope_1414 | 2026-05-05 | 677.65 | 89571 | 1314 | confirmed 100 outcome-report_5074 | confirmed 15/165 secondary-report_2430\n\n## Ad limits (limit_id | ad | scope | state | max spend usd | remaining capacity | effective | reason)\n- ad-limit_549 | ad_72 | scope_1413 | superseded | 97 | - | 2026-05-12 | Earlier provisional allocation limit.\n- ad-limit_550 | ad_72 | scope_1413 | current | 85 | - | 2026-05-18 | Current signed spend clearance for this placement.\n- ad-limit_552 | ad_72 | scope_1413 | upcoming | 150 | - | 2026-05-22 | Next allocation window after the current booking closes.\n- ad-limit_551 | ad_71 | scope_1414 | current | 65 | - | 2026-05-18 | Current signed spend clearance for this placement.\n\n## A/B tests touching this case (comparison_id: arm_id -> delivery_id; changed; held fixed)\n- none\n\n## Video segment reports available (delivery_id: rows)\n- none",
+  "events": [
+    {
+      "kind": "turn",
+      "turn": 1,
+      "model": "gpt-6.1-terra",
+      "stop_reason": "tool_use",
+      "text": null,
+      "tool_calls": [
+        {
+          "id": "call_a9568b17cf74465ba8132d62615bbe20",
+          "name": "compute_all_pairs",
+          "input": {}
+        },
+        {
+          "id": "call_db2643cfb91a499aa534f4a77c54269c",
+          "name": "get_ad_limits",
+          "input": {}
+        },
+        {
+          "id": "call_3eafb15693f84d5997bd0b795cfdc111",
+          "name": "get_creative",
+          "input": {
+            "ad_id": "ad_71"
+          }
+        },
+        {
+          "id": "call_9d6c98373a594d329962e9249d22109b",
+          "name": "get_creative",
+          "input": {
+            "ad_id": "ad_167"
+          }
+        },
+        {
+          "id": "call_a7ec38b64f674dd58de206a492fd0ca3",
+          "name": "inspect_media",
+          "input": {
+            "ad_id": "ad_71",
+            "focus": "Does the image show the correct parlour name and what visual elements and location details appear?"
+          }
+        },
+        {
+          "id": "call_6451e0cf0db347e5b916516a71e8d21c",
+          "name": "inspect_media",
+          "input": {
+            "ad_id": "ad_167",
+            "focus": "Does the image show the correct parlour name and what visual elements and location details appear; how could this variant isolate opening copy?"
+          }
+        },
+        {
+          "id": "call_c923fa88c5dd48cabffa001a653bff7d",
+          "name": "get_creative",
+          "input": {
+            "ad_id": "ad_72"
+          }
+        },
+        {
+          "id": "call_3ccfd4839eb74fe781ebd09485456aa3",
+          "name": "inspect_media",
+          "input": {
+            "ad_id": "ad_72",
+            "focus": "What parlour name and location appear in this image, and can it be used to test showing the correct parlour name first?"
+          }
+        },
+        {
+          "id": "call_3f9668328c214d89a14e2558842e7746",
+          "name": "list_case_scopes",
+          "input": {
+            "case_id": "case_333"
+          }
+        }
+      ]
+    },
+    {
+      "kind": "tool_result",
+      "turn": 1,
+      "id": "call_a9568b17cf74465ba8132d62615bbe20",
+      "name": "compute_all_pairs",
+      "is_error": false,
+      "result": {
+        "budget_usd": 150.0,
+        "how_to_read": "pair_cap_usd is the most new money this plan may give the pair. Past spend in decision_entry is history: do not subtract it from pair_cap_usd. To fill a pair to its cap, allocate pair_cap_usd (or less if scope_cap_usd, shared by every ad in the scope, or the budget runs out first).",
+        "objective": "cost_per_outcome",
+        "pairs": [
+          {
+            "ad_id": "ad_72",
+            "binding": "ad_limit",
+            "blockers": [],
+            "decision_entry": {
+              "ad_variant_id": "ad_72",
+              "primary": {
+                "name": "cost_per_outcome",
+                "status": "confirmed",
+                "unit": "USD",
+                "value": 5.21
+              },
+              "qualifying_outcomes": 130,
+              "scope": {
+                "scope_id": "scope_1413"
+              },
+              "secondary": {
+                "limit": 10,
+                "meets_limit": true,
+                "name": "invalid_campaign_code_rate",
+                "operator": "<=",
+                "status": "confirmed",
+                "unit": "percent",
+                "value": 8.0
+              },
+              "spend_usd": 677.65
+            },
+            "fundable": true,
+            "notes": [],
+            "pair_cap_usd": 85.0,
+            "rank_value": {
+              "exact": 5.212692307692308,
+              "order": "lower is better",
+              "status": "confirmed",
+              "value": 5.21
+            },
+            "result_id": "calc_01",
+            "scope_cap_usd": null,
+            "scope_id": "scope_1413",
+            "upcoming_limits": [
+              {
+                "effective_on": "2026-05-22",
+                "limit_id": "ad-limit_552",
+                "max_spend_usd": 150.0,
+                "reason": "Next allocation window after the current booking closes.",
+                "remaining_capacity": null
+              }
+            ]
+          },
+          {
+            "ad_id": "ad_71",
+            "binding": "ad_limit",
+            "blockers": [],
+            "decision_entry": {
+              "ad_variant_id": "ad_71",
+              "primary": {
+                "name": "cost_per_outcome",
+                "status": "confirmed",
+                "unit": "USD",
+                "value": 6.78
+              },
+              "qualifying_outcomes": 100,
+              "scope": {
+                "scope_id": "scope_1414"
+              },
+              "secondary": {
+                "limit": 10,
+                "meets_limit": true,
+                "name": "invalid_campaign_code_rate",
+                "operator": "<=",
+                "status": "confirmed",
+                "unit": "percent",
+                "value": 9.09
+              },
+              "spend_usd": 677.65
+            },
+            "fundable": true,
+            "notes": [],
+            "pair_cap_usd": 65.0,
+            "rank_value": {
+              "exact": 6.7765,
+              "order": "lower is better",
+              "status": "confirmed",
+              "value": 6.78
+            },
+            "result_id": "calc_02",
+            "scope_cap_usd": 150.0,
+            "scope_id": "scope_1414",
+            "upcoming_limits": []
+          }
+        ]
+      }
+    },
+    {
+      "kind": "tool_result",
+      "turn": 1,
+      "id": "call_db2643cfb91a499aa534f4a77c54269c",
+      "name": "get_ad_limits",
+      "is_error": false,
+      "result": {
+        "as_of": "2026-05-19",
+        "limits": [
+          {
+            "ad_id": "ad_72",
+            "effective_on": "2026-05-12",
+            "hard_stop": false,
+            "limit_id": "ad-limit_549",
+            "max_spend_usd": 97.0,
+            "reason": "Earlier provisional allocation limit.",
+            "remaining_capacity": null,
+            "reported_on": "2026-05-12",
+            "scope_id": "scope_1413",
+            "source_id": "ad-limit_549",
+            "state": "superseded"
+          },
+          {
+            "ad_id": "ad_72",
+            "effective_on": "2026-05-18",
+            "hard_stop": false,
+            "limit_id": "ad-limit_550",
+            "max_spend_usd": 85.0,
+            "reason": "Current signed spend clearance for this placement.",
+            "remaining_capacity": null,
+            "reported_on": "2026-05-18",
+            "scope_id": "scope_1413",
+            "source_id": "ad-limit_550",
+            "state": "current"
+          },
+          {
+            "ad_id": "ad_72",
+            "effective_on": "2026-05-22",
+            "hard_stop": false,
+            "limit_id": "ad-limit_552",
+            "max_spend_usd": 150.0,
+            "reason": "Next allocation window after the current booking closes.",
+            "remaining_capacity": null,
+            "reported_on": "2026-05-19",
+            "scope_id": "scope_1413",
+            "source_id": "ad-limit_552",
+            "state": "upcoming"
+          },
+          {
+            "ad_id": "ad_71",
+            "effective_on": "2026-05-18",
+            "hard_stop": false,
+            "limit_id": "ad-limit_551",
+            "max_spend_usd": 65.0,
+            "reason": "Current signed spend clearance for this placement.",
+            "remaining_capacity": null,
+            "reported_on": "2026-05-18",
+            "scope_id": "scope_1414",
+            "source_id": "ad-limit_551",
+            "state": "current"
+          }
+        ]
+      }
+    },
+    {
+      "kind": "tool_result",
+      "turn": 1,
+      "id": "call_3eafb15693f84d5997bd0b795cfdc111",
+      "name": "get_creative",
+      "is_error": false,
+      "result": {
+        "ad_copy": "In Panchvati, Nashik? Visit the Amul Scooping Parlour and pick a flavour at the counter.",
+        "ad_id": "ad_71",
+        "ad_source": "campaign",
+        "brand": "Amul",
+        "campaign_id": "campaign_16",
+        "cta": "Learn more",
+        "file": "nashik-scooping-parlour-1931441694681199.jpg",
+        "media_type": "image",
+        "notes": []
+      }
+    },
+    {
+      "kind": "tool_result",
+      "turn": 1,
+      "id": "call_9d6c98373a594d329962e9249d22109b",
+      "name": "get_creative",
+      "is_error": false,
+      "result": {
+        "ad_copy": "Visit the Panchvati parlour in Nashik for this campaign.\nIn Panchvati, Nashik? Visit the Amul Scooping Parlour and pick a flavour at the counter.",
+        "ad_id": "ad_167",
+        "ad_source": "campaign",
+        "brand": "Amul",
+        "campaign_id": "campaign_16",
+        "cta": "Learn more",
+        "file": "nashik-scooping-parlour-1931441694681199.jpg",
+        "media_type": "image",
+        "notes": []
+      }
+    },
+    {
+      "kind": "tool_result",
+      "turn": 1,
+      "id": "call_a7ec38b64f674dd58de206a492fd0ca3",
+      "name": "inspect_media",
+      "is_error": false,
+      "result": {
+        "ad_copy": "In Panchvati, Nashik? Visit the Amul Scooping Parlour and pick a flavour at the counter.",
+        "ad_id": "ad_71",
+        "cta": "Learn more",
+        "focus": "Does the image show the correct parlour name and what visual elements and location details appear?",
+        "media_type": "image",
+        "notes": [],
+        "reading": {
+          "elements": [
+            "Amul logo on a light-blue background",
+            "Photograph of an Amul Ice-cream Parlour",
+            "Large headline on a dark-blue background",
+            "Address beneath the headline",
+            "Decorative ice-cream illustrations",
+            "Green vegetarian symbol"
+          ],
+          "notable_details": [
+            "Additional small text inside the parlour photograph is not fully legible.",
+            "No price or explicit call-to-action button is shown."
+          ],
+          "on_image_text": [
+            "Amul\nReal Milk. Real Ice Cream.",
+            "Amul",
+            "अमूल",
+            "Ice-cream\nParlour",
+            "The\nTaste\nof India",
+            "YOUR FAVOURITE\nFLAVOURS,\nNOW CLOSER TO YOU.",
+            "PLOT NO.-29,GUTTA NO-170,MAHAVEER NAGAR CIDCO\nWALUJ MAHANAGAR ,SAMBHAJINAGAR,MAHARASHTRA-431136"
+          ],
+          "people": null,
+          "product_visible": false,
+          "store_or_market_named": "Amul Ice-cream Parlour, Waluj Mahanagar, Sambhajinagar, Maharashtra",
+          "summary": "An Amul advertisement shows the exterior and seating area of an ice-cream parlour. It announces that favourite flavours are now closer and gives a Sambhajinagar address.",
+          "text_language": "English and Hindi"
+        }
+      }
+    },
+    {
+      "kind": "tool_result",
+      "turn": 1,
+      "id": "call_6451e0cf0db347e5b916516a71e8d21c",
+      "name": "inspect_media",
+      "is_error": false,
+      "result": {
+        "ad_copy": "Visit the Panchvati parlour in Nashik for this campaign.\nIn Panchvati, Nashik? Visit the Amul Scooping Parlour and pick a flavour at the counter.",
+        "ad_id": "ad_167",
+        "cta": "Learn more",
+        "focus": "Does the image show the correct parlour name and what visual elements and location details appear; how could this variant isolate opening copy?",
+        "media_type": "image",
+        "notes": [],
+        "reading": {
+          "elements": [
+            "Amul logo on a light-blue background",
+            "Photograph of an Amul Ice-cream Parlour",
+            "Large headline on a dark-blue background",
+            "Address beneath the headline",
+            "Decorative ice-cream illustrations",
+            "Green vegetarian symbol"
+          ],
+          "notable_details": [
+            "Additional small text inside the parlour photograph is not fully legible.",
+            "No price or explicit call-to-action button is shown."
+          ],
+          "on_image_text": [
+            "Amul\nReal Milk. Real Ice Cream.",
+            "Amul",
+            "अमूल",
+            "Ice-cream\nParlour",
+            "The\nTaste\nof India",
+            "YOUR FAVOURITE\nFLAVOURS,\nNOW CLOSER TO YOU.",
+            "PLOT NO.-29,GUTTA NO-170,MAHAVEER NAGAR CIDCO\nWALUJ MAHANAGAR ,SAMBHAJINAGAR,MAHARASHTRA-431136"
+          ],
+          "people": null,
+          "product_visible": false,
+          "store_or_market_named": "Amul Ice-cream Parlour, Waluj Mahanagar, Sambhajinagar, Maharashtra",
+          "summary": "An Amul advertisement shows the exterior and seating area of an ice-cream parlour. It announces that favourite flavours are now closer and gives a Sambhajinagar address.",
+          "text_language": "English and Hindi"
+        }
+      }
+    },
+    {
+      "kind": "tool_result",
+      "turn": 1,
+      "id": "call_c923fa88c5dd48cabffa001a653bff7d",
+      "name": "get_creative",
+      "is_error": false,
+      "result": {
+        "ad_copy": "Near a participating Amul parlour in Parbhani? Drop in to see the scoops and treats available in store.",
+        "ad_id": "ad_72",
+        "ad_source": "campaign",
+        "brand": "Amul",
+        "campaign_id": "campaign_16",
+        "cta": "Learn more",
+        "file": "parbhani-parlour-1705825387657865.jpg",
+        "media_type": "image",
+        "notes": []
+      }
+    },
+    {
+      "kind": "tool_result",
+      "turn": 1,
+      "id": "call_3ccfd4839eb74fe781ebd09485456aa3",
+      "name": "inspect_media",
+      "is_error": false,
+      "result": {
+        "ad_copy": "Near a participating Amul parlour in Parbhani? Drop in to see the scoops and treats available in store.",
+        "ad_id": "ad_72",
+        "cta": "Learn more",
+        "focus": "What parlour name and location appear in this image, and can it be used to test showing the correct parlour name first?",
+        "media_type": "image",
+        "notes": [],
+        "reading": {
+          "elements": [
+            "Red Amul parlour storefront with stocked shelves",
+            "Two staff members behind the counter",
+            "Amul logo and illustrated mascot",
+            "Location pin and opening announcement",
+            "Blue background with clouds and red polka-dot border"
+          ],
+          "notable_details": [
+            "The storefront contains packaged products, though individual product labels are mostly too small to read.",
+            "No price, QR code, or app store badge is visible."
+          ],
+          "on_image_text": [
+            "ALL OF AMUL.\nALL IN ONE PLACE.",
+            "Amul",
+            "Amul\nMilk",
+            "AMUL PARLOUR NOW OPEN AT",
+            "VIDYA NAGAR, NANDKHEDA ROAD, PARBHANI, MAHARASHTRA -431401"
+          ],
+          "people": "Two staff members in red uniforms; illustrated Amul mascot",
+          "product_visible": true,
+          "store_or_market_named": "Amul parlour, Vidya Nagar, Nandkheda Road, Parbhani, Maharashtra",
+          "summary": "A graphic announces the opening of an Amul parlour, showing the red storefront against a blue background. It gives the parlour’s address in Parbhani, Maharashtra.",
+          "text_language": "English"
+        }
+      }
+    },
+    {
+      "kind": "tool_result",
+      "turn": 1,
+      "id": "call_3f9668328c214d89a14e2558842e7746",
+      "name": "list_case_scopes",
+      "is_error": false,
+      "result": {
+        "case_id": "case_333",
+        "scopes": [
+          {
+            "age_band": "18+",
+            "audience": "People searching for directions to a participating parlour",
+            "case_id": "case_333",
+            "channel": "google_display",
+            "country": "IN",
+            "device": "mobile",
+            "eligible": true,
+            "language": "en-IN",
+            "max_spend_usd": null,
+            "os": "iOS",
+            "platform": "Google Ads",
+            "region": "Parbhani",
+            "scope_id": "scope_1413",
+            "source_id": "scope_1413"
+          },
+          {
+            "age_band": "18+",
+            "audience": "People searching for directions to a participating parlour",
+            "case_id": "case_333",
+            "channel": "google_display",
+            "country": "IN",
+            "device": "mobile",
+            "eligible": true,
+            "language": "en-IN",
+            "max_spend_usd": 150.0,
+            "os": "Android",
+            "platform": "Google Ads",
+            "region": "Nashik",
+            "scope_id": "scope_1414",
+            "source_id": "scope_1414"
+          }
+        ]
+      }
+    },
+    {
+      "kind": "turn",
+      "turn": 2,
+      "model": "gpt-6.1-terra",
+      "stop_reason": "tool_use",
+      "text": null,
+      "tool_calls": [
+        {
+          "id": "call_3f3e1305d4bb4b00a8cea66c28394026",
+          "name": "check_plan",
+          "input": {
+            "plan": {
+              "allocations": [
+                {
+                  "ad_variant_id": "ad_72",
+                  "scope": {
+                    "scope_id": "scope_1413"
+                  },
+                  "allocation_usd": 85
+                },
+                {
+                  "ad_variant_id": "ad_71",
+                  "scope": {
+                    "scope_id": "scope_1414"
+                  },
+                  "allocation_usd": 50
+                }
+              ],
+              "decision_metrics": [
+                {
+                  "ad_variant_id": "ad_72",
+                  "primary": {
+                    "name": "cost_per_outcome",
+                    "status": "confirmed",
+                    "unit": "USD",
+                    "value": 5.21
+                  },
+                  "qualifying_outcomes": 130,
+                  "scope": {
+                    "scope_id": "scope_1413"
+                  },
+                  "secondary": {
+                    "limit": 10,
+                    "meets_limit": true,
+                    "name": "invalid_campaign_code_rate",
+                    "operator": "<=",
+                    "status": "confirmed",
+                    "unit": "percent",
+                    "value": 8
+                  },
+                  "spend_usd": 677.65
+                },
+                {
+                  "ad_variant_id": "ad_71",
+                  "primary": {
+                    "name": "cost_per_outcome",
+                    "status": "confirmed",
+                    "unit": "USD",
+                    "value": 6.78
+                  },
+                  "qualifying_outcomes": 100,
+                  "scope": {
+                    "scope_id": "scope_1414"
+                  },
+                  "secondary": {
+                    "limit": 10,
+                    "meets_limit": true,
+                    "name": "invalid_campaign_code_rate",
+                    "operator": "<=",
+                    "status": "confirmed",
+                    "unit": "percent",
+                    "value": 9.09
+                  },
+                  "spend_usd": 677.65
+                }
+              ],
+              "creative_recommendations": [
+                {
+                  "ad_variant_id": "ad_71",
+                  "element": "location image",
+                  "proposed_change": "Before the later test, use the same verified Nashik parlour image and address in both arms.",
+                  "reference": "PLOT NO.-29,GUTTA NO-170,MAHAVEER NAGAR CIDCO\nWALUJ MAHANAGAR ,SAMBHAJINAGAR,MAHARASHTRA-431136",
+                  "reason": "The current image gives a Sambhajinagar address, whereas the ad targets Panchvati, Nashik; verify the replacement address before use.",
+                  "source_id": "ad_71"
+                },
+                {
+                  "ad_variant_id": "ad_167",
+                  "element": "opening copy",
+                  "proposed_change": "For the later test, revise the opening to name the Amul Scooping Parlour first, keeping the rest of ad_71's copy unchanged.",
+                  "reference": "Visit the Panchvati parlour in Nashik for this campaign.",
+                  "reason": "The draft opening names the location but does not give the full parlour name; as written it does not isolate showing that name first.",
+                  "source_id": "ad_167"
+                }
+              ],
+              "comparisons": [
+                {
+                  "status": "proposed",
+                  "comparison_id": null,
+                  "arms": [
+                    "ad_71 original opening",
+                    "ad_167 revised name-first opening"
+                  ],
+                  "varied": [
+                    "opening copy: parlour name first versus original opening"
+                  ],
+                  "held_fixed": [
+                    "Nashik audience",
+                    "verified Nashik image and address",
+                    "remaining copy",
+                    "Learn more CTA",
+                    "offer",
+                    "placement"
+                  ],
+                  "decision_rule": "After approval, randomize delivery and measure location errors with a defined, independently verified location-error measure; choose the lower cost per verified eligible purchase only among arms with confirmed invalid campaign code rate <= 10%. Do not treat invalid codes as a direct measure of location errors."
+                }
+              ],
+              "evidence_refs": [
+                {
+                  "source_id": "case_333",
+                  "detail": "$150 budget, current shared cap $135, prior cap $158, invalid-code limit and test awaiting approval."
+                },
+                {
+                  "source_id": "outcome-report_5072",
+                  "detail": "ad_72 confirmed receipt-verified eligible purchases."
+                },
+                {
+                  "source_id": "secondary-report_2429",
+                  "detail": "ad_72 confirmed invalid code rate."
+                },
+                {
+                  "source_id": "outcome-report_5074",
+                  "detail": "ad_71 confirmed receipt-verified eligible purchases."
+                },
+                {
+                  "source_id": "secondary-report_2430",
+                  "detail": "ad_71 confirmed invalid code rate."
+                },
+                {
+                  "source_id": "ad-limit_550",
+                  "detail": "Current ad_72 clearance."
+                },
+                {
+                  "source_id": "ad-limit_551",
+                  "detail": "Current ad_71 clearance."
+                },
+                {
+                  "source_id": "ad_71",
+                  "detail": "Original copy and inspected image show a Sambhajinagar address despite Nashik copy."
+                },
+                {
+                  "source_id": "ad_167",
+                  "detail": "Draft opening and matching image."
+                }
+              ],
+              "rationale": "Allocate $85 to ad_72 in Parbhani and $50 to ad_71 in Nashik; both pass, and ad_72 has the lower cost per purchase. Leave $15 unallocated because the current shared $135 cap binds. After approval, test a revised name-first opening, with a verified Nashik image in both arms and a separate location-error measure; increased current clearance or a changed shared cap could change allocation.",
+              "calc_result_ids": [
+                "calc_01",
+                "calc_02"
+              ]
+            }
+          }
+        }
+      ]
+    },
+    {
+      "kind": "tool_result",
+      "turn": 2,
+      "id": "call_3f3e1305d4bb4b00a8cea66c28394026",
+      "name": "check_plan",
+      "is_error": false,
+      "result": {
+        "status": "OK",
+        "warnings": []
+      }
+    },
+    {
+      "kind": "turn",
+      "turn": 3,
+      "model": "gpt-6.1-terra",
+      "stop_reason": "tool_use",
+      "text": null,
+      "tool_calls": [
+        {
+          "id": "call_0df54d06fe0d4fb3ac4783ada826a3f9",
+          "name": "submit_plan",
+          "input": {
+            "plan": {
+              "allocations": [
+                {
+                  "ad_variant_id": "ad_72",
+                  "scope": {
+                    "scope_id": "scope_1413"
+                  },
+                  "allocation_usd": 85
+                },
+                {
+                  "ad_variant_id": "ad_71",
+                  "scope": {
+                    "scope_id": "scope_1414"
+                  },
+                  "allocation_usd": 50
+                }
+              ],
+              "decision_metrics": [
+                {
+                  "ad_variant_id": "ad_72",
+                  "primary": {
+                    "name": "cost_per_outcome",
+                    "status": "confirmed",
+                    "unit": "USD",
+                    "value": 5.21
+                  },
+                  "qualifying_outcomes": 130,
+                  "scope": {
+                    "scope_id": "scope_1413"
+                  },
+                  "secondary": {
+                    "limit": 10,
+                    "meets_limit": true,
+                    "name": "invalid_campaign_code_rate",
+                    "operator": "<=",
+                    "status": "confirmed",
+                    "unit": "percent",
+                    "value": 8
+                  },
+                  "spend_usd": 677.65
+                },
+                {
+                  "ad_variant_id": "ad_71",
+                  "primary": {
+                    "name": "cost_per_outcome",
+                    "status": "confirmed",
+                    "unit": "USD",
+                    "value": 6.78
+                  },
+                  "qualifying_outcomes": 100,
+                  "scope": {
+                    "scope_id": "scope_1414"
+                  },
+                  "secondary": {
+                    "limit": 10,
+                    "meets_limit": true,
+                    "name": "invalid_campaign_code_rate",
+                    "operator": "<=",
+                    "status": "confirmed",
+                    "unit": "percent",
+                    "value": 9.09
+                  },
+                  "spend_usd": 677.65
+                }
+              ],
+              "creative_recommendations": [
+                {
+                  "ad_variant_id": "ad_71",
+                  "element": "location image",
+                  "proposed_change": "Before the later test, use the same verified Nashik parlour image and address in both arms.",
+                  "reference": "PLOT NO.-29,GUTTA NO-170,MAHAVEER NAGAR CIDCO\nWALUJ MAHANAGAR ,SAMBHAJINAGAR,MAHARASHTRA-431136",
+                  "reason": "The current image gives a Sambhajinagar address, whereas the ad targets Panchvati, Nashik; verify the replacement address before use.",
+                  "source_id": "ad_71"
+                },
+                {
+                  "ad_variant_id": "ad_167",
+                  "element": "opening copy",
+                  "proposed_change": "For the later test, revise the opening to name the Amul Scooping Parlour first, keeping the rest of ad_71's copy unchanged.",
+                  "reference": "Visit the Panchvati parlour in Nashik for this campaign.",
+                  "reason": "The draft opening names the location but does not give the full parlour name; as written it does not isolate showing that name first.",
+                  "source_id": "ad_167"
+                }
+              ],
+              "comparisons": [
+                {
+                  "status": "proposed",
+                  "comparison_id": null,
+                  "arms": [
+                    "ad_71 original opening",
+                    "ad_167 revised name-first opening"
+                  ],
+                  "varied": [
+                    "opening copy: parlour name first versus original opening"
+                  ],
+                  "held_fixed": [
+                    "Nashik audience",
+                    "verified Nashik image and address",
+                    "remaining copy",
+                    "Learn more CTA",
+                    "offer",
+                    "placement"
+                  ],
+                  "decision_rule": "After approval, randomize delivery and measure location errors with a defined, independently verified location-error measure; choose the lower cost per verified eligible purchase only among arms with confirmed invalid campaign code rate <= 10%. Do not treat invalid codes as a direct measure of location errors."
+                }
+              ],
+              "evidence_refs": [
+                {
+                  "source_id": "case_333",
+                  "detail": "$150 budget, current shared cap $135, prior cap $158, invalid-code limit and test awaiting approval."
+                },
+                {
+                  "source_id": "outcome-report_5072",
+                  "detail": "ad_72 confirmed receipt-verified eligible purchases."
+                },
+                {
+                  "source_id": "secondary-report_2429",
+                  "detail": "ad_72 confirmed invalid code rate."
+                },
+                {
+                  "source_id": "outcome-report_5074",
+                  "detail": "ad_71 confirmed receipt-verified eligible purchases."
+                },
+                {
+                  "source_id": "secondary-report_2430",
+                  "detail": "ad_71 confirmed invalid code rate."
+                },
+                {
+                  "source_id": "ad-limit_550",
+                  "detail": "Current ad_72 clearance."
+                },
+                {
+                  "source_id": "ad-limit_551",
+                  "detail": "Current ad_71 clearance."
+                },
+                {
+                  "source_id": "ad_71",
+                  "detail": "Original copy and inspected image show a Sambhajinagar address despite Nashik copy."
+                },
+                {
+                  "source_id": "ad_167",
+                  "detail": "Draft opening and matching image."
+                }
+              ],
+              "rationale": "Allocate $85 to ad_72 in Parbhani and $50 to ad_71 in Nashik; both pass, and ad_72 has the lower cost per purchase. Leave $15 unallocated because the current shared $135 cap binds. After approval, test a revised name-first opening, with a verified Nashik image in both arms and a separate location-error measure; increased current clearance or a changed shared cap could change allocation.",
+              "calc_result_ids": [
+                "calc_01",
+                "calc_02"
+              ]
+            }
+          }
+        }
+      ]
+    },
+    {
+      "kind": "review",
+      "turn": 3,
+      "ok": true,
+      "errors": [],
+      "warnings": [],
+      "round": 0
+    },
+    {
+      "kind": "tool_result",
+      "turn": 3,
+      "id": "call_0df54d06fe0d4fb3ac4783ada826a3f9",
+      "name": "submit_plan",
+      "is_error": false,
+      "result": {
+        "status": "accepted"
+      }
+    },
+    {
+      "kind": "evidence_completed",
+      "added": [
+        "delivery_2418",
+        "ad-limit_552",
+        "delivery_2419",
+        "scope_1414"
+      ]
+    },
+    {
+      "kind": "final",
+      "status": "accepted",
+      "turns": 3,
+      "validation": []
+    }
+  ],
+  "final_row": {
+    "case_id": "case_333",
+    "allocations_json": "[{\"ad_variant_id\":\"ad_72\",\"scope\":{\"scope_id\":\"scope_1413\"},\"allocation_usd\":85},{\"ad_variant_id\":\"ad_71\",\"scope\":{\"scope_id\":\"scope_1414\"},\"allocation_usd\":50}]",
+    "unallocated_budget_usd": "15",
+    "decision_metrics_json": "[{\"ad_variant_id\":\"ad_72\",\"scope\":{\"scope_id\":\"scope_1413\"},\"primary\":{\"name\":\"cost_per_outcome\",\"value\":5.21,\"unit\":\"USD\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"invalid_campaign_code_rate\",\"value\":8.0,\"unit\":\"percent\",\"status\":\"confirmed\",\"operator\":\"<=\",\"limit\":10,\"meets_limit\":true},\"spend_usd\":677.65,\"qualifying_outcomes\":130.0},{\"ad_variant_id\":\"ad_71\",\"scope\":{\"scope_id\":\"scope_1414\"},\"primary\":{\"name\":\"cost_per_outcome\",\"value\":6.78,\"unit\":\"USD\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"invalid_campaign_code_rate\",\"value\":9.09,\"unit\":\"percent\",\"status\":\"confirmed\",\"operator\":\"<=\",\"limit\":10,\"meets_limit\":true},\"spend_usd\":677.65,\"qualifying_outcomes\":100.0}]",
+    "creative_recommendations_json": "[{\"ad_variant_id\":\"ad_71\",\"element\":\"location image\",\"proposed_change\":\"Before the later test, use the same verified Nashik parlour image and address in both arms.\",\"reference\":\"PLOT NO.-29,GUTTA NO-170,MAHAVEER NAGAR CIDCO\\nWALUJ MAHANAGAR ,SAMBHAJINAGAR,MAHARASHTRA-431136\",\"reason\":\"The current image gives a Sambhajinagar address, whereas the ad targets Panchvati, Nashik; verify the replacement address before use.\",\"source_id\":\"ad_71\"},{\"ad_variant_id\":\"ad_167\",\"element\":\"opening copy\",\"proposed_change\":\"For the later test, revise the opening to name the Amul Scooping Parlour first, keeping the rest of ad_71's copy unchanged.\",\"reference\":\"Visit the Panchvati parlour in Nashik for this campaign.\",\"reason\":\"The draft opening names the location but does not give the full parlour name; as written it does not isolate showing that name first.\",\"source_id\":\"ad_167\"}]",
+    "comparisons_json": "[{\"status\":\"proposed\",\"comparison_id\":null,\"arms\":[\"ad_71 original opening\",\"ad_167 revised name-first opening\"],\"varied\":[\"opening copy: parlour name first versus original opening\"],\"held_fixed\":[\"Nashik audience\",\"verified Nashik image and address\",\"remaining copy\",\"Learn more CTA\",\"offer\",\"placement\"],\"decision_rule\":\"After approval, randomize delivery and measure location errors with a defined, independently verified location-error measure; choose the lower cost per verified eligible purchase only among arms with confirmed invalid campaign code rate <= 10%. Do not treat invalid codes as a direct measure of location errors.\"}]",
+    "evidence_refs_json": "[{\"source_id\":\"case_333\",\"detail\":\"$150 budget, current shared cap $135, prior cap $158, invalid-code limit and test awaiting approval.\"},{\"source_id\":\"outcome-report_5072\",\"detail\":\"ad_72 confirmed receipt-verified eligible purchases.\"},{\"source_id\":\"secondary-report_2429\",\"detail\":\"ad_72 confirmed invalid code rate.\"},{\"source_id\":\"outcome-report_5074\",\"detail\":\"ad_71 confirmed receipt-verified eligible purchases.\"},{\"source_id\":\"secondary-report_2430\",\"detail\":\"ad_71 confirmed invalid code rate.\"},{\"source_id\":\"ad-limit_550\",\"detail\":\"Current ad_72 clearance.\"},{\"source_id\":\"ad-limit_551\",\"detail\":\"Current ad_71 clearance.\"},{\"source_id\":\"ad_71\",\"detail\":\"Original copy and inspected image show a Sambhajinagar address despite Nashik copy.\"},{\"source_id\":\"ad_167\",\"detail\":\"Draft opening and matching image.\"},{\"source_id\":\"delivery_2418\",\"detail\":\"delivery behind the spend and outcomes of ad_72 in scope_1413\"},{\"source_id\":\"ad-limit_552\",\"detail\":\"next limit for ad_72 in scope_1413, effective 2026-05-22\"},{\"source_id\":\"delivery_2419\",\"detail\":\"delivery behind the spend and outcomes of ad_71 in scope_1414\"},{\"source_id\":\"scope_1414\",\"detail\":\"shared scope cap for scope_1414\"}]",
+    "rationale": "Allocate $85 to ad_72 in Parbhani and $50 to ad_71 in Nashik; both pass, and ad_72 has the lower cost per purchase. Leave $15 unallocated because the current shared $135 cap binds. After approval, test a revised name-first opening, with a verified Nashik image in both arms and a separate location-error measure; increased current clearance or a changed shared cap could change allocation."
+  }
+}

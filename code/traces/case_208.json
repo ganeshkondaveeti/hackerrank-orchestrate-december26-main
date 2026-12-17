@@ -1,0 +1,699 @@
+{
+  "case_id": "case_208",
+  "run_id": "20261213T082651Z-d322f2",
+  "calls": [
+    {
+      "role": "understand",
+      "model": "gpt-6.1-terra",
+      "case_id": "case_208",
+      "input_tokens": 381,
+      "output_tokens": 217,
+      "cache_creation_input_tokens": 0,
+      "cache_read_input_tokens": 2027,
+      "batch": false,
+      "cache_hit": false,
+      "latency_ms": 3990,
+      "stop_reason": "end_turn",
+      "prompt_hash": "590ff47afad235a994baa823e8086a9d45d0625a059d3727630a68772521be81",
+      "run_id": "20261213T082651Z-d322f2"
+    },
+    {
+      "role": "agent",
+      "model": "gpt-6.1-terra",
+      "case_id": "case_208",
+      "input_tokens": 1364,
+      "output_tokens": 65,
+      "cache_creation_input_tokens": 0,
+      "cache_read_input_tokens": 4642,
+      "batch": false,
+      "cache_hit": false,
+      "latency_ms": 2401,
+      "stop_reason": "tool_use",
+      "prompt_hash": "d69df35a617bd9360923f5a9f9de571298679489f742a1f526ce9d2aed3326e6",
+      "run_id": "20261213T082651Z-d322f2"
+    },
+    {
+      "role": "agent",
+      "model": "gpt-6.1-terra",
+      "case_id": "case_208",
+      "input_tokens": 884,
+      "output_tokens": 782,
+      "cache_creation_input_tokens": 0,
+      "cache_read_input_tokens": 6003,
+      "batch": false,
+      "cache_hit": false,
+      "latency_ms": 10013,
+      "stop_reason": "tool_use",
+      "prompt_hash": "707e9350844f9c2a039be5318d7e1f1a9f5bc42d1658436ae51b37c31abceff4",
+      "run_id": "20261213T082651Z-d322f2"
+    },
+    {
+      "role": "agent",
+      "model": "gpt-6.1-terra",
+      "case_id": "case_208",
+      "input_tokens": 772,
+      "output_tokens": 750,
+      "cache_creation_input_tokens": 0,
+      "cache_read_input_tokens": 6884,
+      "batch": false,
+      "cache_hit": false,
+      "latency_ms": 9622,
+      "stop_reason": "tool_use",
+      "prompt_hash": "f0c2645e99440787226752e2812ab0782ee1d395b9efddf111485e16b00bfd05",
+      "run_id": "20261213T082651Z-d322f2"
+    }
+  ],
+  "notes": [],
+  "request": {
+    "case_id": "case_208",
+    "campaign_id": "campaign_06",
+    "question": "Where would the next spend be backed by the most efficient qualified delivery for households with four active lines and completed ports? Explain which breakdown matters. Credit one eligible household when four distinct lines are active and the required transfers are complete within seven days of the ad click.",
+    "as_of": "2026-03-14",
+    "decision_deadline": "2026-03-18",
+    "budget_usd": 145.0,
+    "objective": "cost_per_outcome",
+    "success_event": "four_distinct_lines_active_and_ports_complete",
+    "outcome_value_usd": null,
+    "incentive_cost_usd": null,
+    "secondary_metric": "number_transfer_failure_rate",
+    "secondary_operator": "<=",
+    "secondary_limit_pct": 10.0,
+    "request_set": "scored",
+    "source_id": "case_208"
+  },
+  "facts": {
+    "asks": [
+      {
+        "kind": "allocation",
+        "description": "Identify where the next spend would be backed by the most efficient qualified delivery for households with 4 active lines and completed ports."
+      },
+      {
+        "kind": "other",
+        "description": "Explain which breakdown matters."
+      }
+    ],
+    "value_terms": [],
+    "test_pricing": null,
+    "result_needed_by": null,
+    "directives": {
+      "single_lead": false,
+      "max_placements": null,
+      "named_markets": [],
+      "fill_to_cap": false,
+      "reserve_usd": null,
+      "single_block": false,
+      "other": []
+    },
+    "block_quotes": [],
+    "projection_rule": null,
+    "counting_rule": "Credit 1 eligible household when 4 distinct lines are active and the required transfers are complete within 7 days of the ad click.",
+    "named_ads": [],
+    "named_scopes": [],
+    "stated_secondary_window_days": null
+  },
+  "overview": "# Campaign block\ncampaign_id: campaign_06\nbrand: AT&T\nheadline: Switch the whole household\nabout: Get households in Dallas–Fort Worth and Houston to switch to AT&T and activate four lines while keeping their existing phones. The promotion applies to households with four eligible, compatible, unlocked phones.\nprimary metric: Cost per household with all four lines active. Divide campaign spend for the tested delivery dates by the number of qualifying households from those dates. Use cohorts whose seven-day activation window has closed. For zero qualifying households, report spend and zero outcomes and leave the ratio blank.\nqualifying outcome: One eligible household activates four distinct lines on the promoted plan within seven days of an attributed ad click. Confirm that all four lines are active and that any required number transfers are complete. Count each household once.\ntotal budget usd: 700 | testing allowance usd: 350\ndecision deadline: Within four days of the reporting cutoff.\n\n## Campaign ads (ad_id | media | cta | copy)\n- ad_28 | image | Shop Now | Bring four eligible phones and see whether your household qualifies for the advertised AT&T unlimited plan. Review the terms before transferring your numbers.\n- ad_29 | video | Learn More | Moving four lines to AT&T? Check which of your household's unlocked phones work with the offer before you switch.\n- ad_30 | video | Learn More | Get a hold of this deal. Learn how to get AT&T unlimited starting at $25/mo per line for 4 lines when you bring your phone.\n- ad_31 | image | Shop Now | Get a hold of this deal. Learn how to get AT&T unlimited starting at $25/mo per line for 4 lines when you bring your phone.\n- ad_151 | image | Shop Now | Check all four devices before you start switching your household.\nBring four eligible phones and see whether your household qualifies for the advertised AT&T unlimited plan. Review the terms before transferring your numbers.\n- ad_152 | image | Learn More | Check all four devices before you start switching your household.\nBring four eligible phones and see whether your household qualifies for the advertised AT&T unlimited plan. Review the terms before transferring your numbers.\n- ad_196 | video | Learn More | Check which of your household’s unlocked phones qualify before transferring four lines.\n- ad_197 | video | Shop Now | Check which of your household’s unlocked phones qualify before transferring four lines.\n\n## Peer ads, benchmarks only, never funded (ad_id | brand | media | cta | copy)\n- none\n\n# Case block\ncase_id: case_208 | as_of: 2026-03-14 | decision_deadline: 2026-03-18\nbudget_usd: 145 | objective: cost_per_outcome | success_event: four_distinct_lines_active_and_ports_complete\noutcome_value_usd: - | incentive_cost_usd: -\nsecondary: number_transfer_failure_rate <= 10 percent\nquestion: Where would the next spend be backed by the most efficient qualified delivery for households with four active lines and completed ports? Explain which breakdown matters. Credit one eligible household when four distinct lines are active and the required transfers are complete within seven days of the ad click.\n\n## Request facts (checked against the case)\n{\"asks\":[{\"kind\":\"allocation\",\"description\":\"Identify where the next spend would be backed by the most efficient qualified delivery for households with 4 active lines and completed ports.\"},{\"kind\":\"other\",\"description\":\"Explain which breakdown matters.\"}],\"counting_rule\":\"Credit 1 eligible household when 4 distinct lines are active and the required transfers are complete within 7 days of the ad click.\"}\n\n## Client scopes (scope_id | eligible | scope cap usd | country | region | audience | platform | channel | device | os | language | age band)\n- scope_766 | yes | 145 | US | Dallas–Fort Worth | Households pricing a switch while keeping their four phones | Facebook | facebook_feed | mobile | iOS | en-US | 45-54\n- scope_767 | yes | 0 | US | Dallas–Fort Worth | Households pricing a switch while keeping their four phones | Facebook | facebook_feed | desktop | web | en-US | 45-54\n- scope_768 | no | - | US | Houston | Households pricing a switch while keeping their four phones | Facebook | facebook_feed | mobile | Android | en-US | 45-54\n\n## Deliveries (delivery_id | ad | scope | date | spend usd | impressions | clicks | four_distinct_lines_active_and_ports_complete: status count report | number_transfer_failure_rate: status numerator/denominator report)\n- delivery_1484 | ad_28 | scope_766 | 2025-10-04 | 737.16 | 33601 | 546 | confirmed 132 outcome-report_3123 | confirmed 10/175 secondary-report_1553\n- delivery_1485 | ad_29 | scope_766 | 2025-10-04 | 737.16 | 57677 | 1435 | confirmed 84 outcome-report_3125 | confirmed 25/345 secondary-report_1554\n- delivery_1486 | ad_28 | scope_767 | 2025-10-04 | 737.16 | 30672 | 590 | confirmed 78 outcome-report_3127 | confirmed 9/135 secondary-report_1555\n- delivery_1487 | ad_29 | scope_767 | 2025-10-04 | 737.16 | 60764 | 2231 | confirmed 156 outcome-report_3129 | confirmed 39/522 secondary-report_1556\n- delivery_1488 | ad_28 | scope_768 | 2025-10-04 | 1965.72 | 117392 | 1856 | confirmed 150 outcome-report_3131 | confirmed 28/392 secondary-report_1557\n- delivery_1489 | ad_29 | scope_768 | 2025-10-04 | 1392.36 | 97160 | 3653 | confirmed 204 outcome-report_3133 | confirmed 58/783 secondary-report_1558\n\n## Ad limits (limit_id | ad | scope | state | max spend usd | remaining capacity | effective | reason)\n- none\n\n## A/B tests touching this case (comparison_id: arm_id -> delivery_id; changed; held fixed)\n- none\n\n## Video segment reports available (delivery_id: rows)\n- none",
+  "events": [
+    {
+      "kind": "turn",
+      "turn": 1,
+      "model": "gpt-6.1-terra",
+      "stop_reason": "tool_use",
+      "text": null,
+      "tool_calls": [
+        {
+          "id": "call_990c83db96c74afc9c7884961e723b49",
+          "name": "compute_all_pairs",
+          "input": {}
+        }
+      ]
+    },
+    {
+      "kind": "tool_result",
+      "turn": 1,
+      "id": "call_990c83db96c74afc9c7884961e723b49",
+      "name": "compute_all_pairs",
+      "is_error": false,
+      "result": {
+        "budget_usd": 145.0,
+        "how_to_read": "pair_cap_usd is the most new money this plan may give the pair. Past spend in decision_entry is history: do not subtract it from pair_cap_usd. To fill a pair to its cap, allocate pair_cap_usd (or less if scope_cap_usd, shared by every ad in the scope, or the budget runs out first).",
+        "objective": "cost_per_outcome",
+        "pairs": [
+          {
+            "ad_id": "ad_28",
+            "binding": "scope_cap",
+            "blockers": [],
+            "decision_entry": {
+              "ad_variant_id": "ad_28",
+              "primary": {
+                "name": "cost_per_outcome",
+                "status": "confirmed",
+                "unit": "USD",
+                "value": 5.58
+              },
+              "qualifying_outcomes": 132,
+              "scope": {
+                "scope_id": "scope_766"
+              },
+              "secondary": {
+                "limit": 10,
+                "meets_limit": true,
+                "name": "number_transfer_failure_rate",
+                "operator": "<=",
+                "status": "confirmed",
+                "unit": "percent",
+                "value": 5.71
+              },
+              "spend_usd": 737.16
+            },
+            "fundable": true,
+            "notes": [],
+            "pair_cap_usd": 145.0,
+            "rank_value": {
+              "exact": 5.584545454545455,
+              "order": "lower is better",
+              "status": "confirmed",
+              "value": 5.58
+            },
+            "result_id": "calc_01",
+            "scope_cap_usd": 145.0,
+            "scope_id": "scope_766",
+            "upcoming_limits": []
+          },
+          {
+            "ad_id": "ad_29",
+            "binding": "scope_cap",
+            "blockers": [],
+            "decision_entry": {
+              "ad_variant_id": "ad_29",
+              "primary": {
+                "name": "cost_per_outcome",
+                "status": "confirmed",
+                "unit": "USD",
+                "value": 8.78
+              },
+              "qualifying_outcomes": 84,
+              "scope": {
+                "scope_id": "scope_766"
+              },
+              "secondary": {
+                "limit": 10,
+                "meets_limit": true,
+                "name": "number_transfer_failure_rate",
+                "operator": "<=",
+                "status": "confirmed",
+                "unit": "percent",
+                "value": 7.25
+              },
+              "spend_usd": 737.16
+            },
+            "fundable": true,
+            "notes": [],
+            "pair_cap_usd": 145.0,
+            "rank_value": {
+              "exact": 8.775714285714285,
+              "order": "lower is better",
+              "status": "confirmed",
+              "value": 8.78
+            },
+            "result_id": "calc_02",
+            "scope_cap_usd": 145.0,
+            "scope_id": "scope_766",
+            "upcoming_limits": []
+          },
+          {
+            "ad_id": "ad_28",
+            "binding": "scope_cap",
+            "blockers": [
+              "hard stop"
+            ],
+            "decision_entry": {
+              "ad_variant_id": "ad_28",
+              "primary": {
+                "name": "cost_per_outcome",
+                "status": "confirmed",
+                "unit": "USD",
+                "value": 9.45
+              },
+              "qualifying_outcomes": 78,
+              "scope": {
+                "scope_id": "scope_767"
+              },
+              "secondary": {
+                "limit": 10,
+                "meets_limit": true,
+                "name": "number_transfer_failure_rate",
+                "operator": "<=",
+                "status": "confirmed",
+                "unit": "percent",
+                "value": 6.67
+              },
+              "spend_usd": 737.16
+            },
+            "fundable": false,
+            "notes": [],
+            "pair_cap_usd": 0.0,
+            "rank_value": {
+              "exact": 9.45076923076923,
+              "order": "lower is better",
+              "status": "confirmed",
+              "value": 9.45
+            },
+            "result_id": "calc_03",
+            "scope_cap_usd": 0.0,
+            "scope_id": "scope_767",
+            "upcoming_limits": []
+          },
+          {
+            "ad_id": "ad_29",
+            "binding": "scope_cap",
+            "blockers": [
+              "hard stop"
+            ],
+            "decision_entry": {
+              "ad_variant_id": "ad_29",
+              "primary": {
+                "name": "cost_per_outcome",
+                "status": "confirmed",
+                "unit": "USD",
+                "value": 4.73
+              },
+              "qualifying_outcomes": 156,
+              "scope": {
+                "scope_id": "scope_767"
+              },
+              "secondary": {
+                "limit": 10,
+                "meets_limit": true,
+                "name": "number_transfer_failure_rate",
+                "operator": "<=",
+                "status": "confirmed",
+                "unit": "percent",
+                "value": 7.47
+              },
+              "spend_usd": 737.16
+            },
+            "fundable": false,
+            "notes": [],
+            "pair_cap_usd": 0.0,
+            "rank_value": {
+              "exact": 4.725384615384615,
+              "order": "lower is better",
+              "status": "confirmed",
+              "value": 4.73
+            },
+            "result_id": "calc_04",
+            "scope_cap_usd": 0.0,
+            "scope_id": "scope_767",
+            "upcoming_limits": []
+          }
+        ]
+      }
+    },
+    {
+      "kind": "turn",
+      "turn": 2,
+      "model": "gpt-6.1-terra",
+      "stop_reason": "tool_use",
+      "text": null,
+      "tool_calls": [
+        {
+          "id": "call_5855af68758c465c8bccdb7202477cf1",
+          "name": "check_plan",
+          "input": {
+            "plan": {
+              "allocations": [
+                {
+                  "ad_variant_id": "ad_28",
+                  "scope": {
+                    "scope_id": "scope_766"
+                  },
+                  "allocation_usd": 145
+                }
+              ],
+              "decision_metrics": [
+                {
+                  "ad_variant_id": "ad_28",
+                  "primary": {
+                    "name": "cost_per_outcome",
+                    "status": "confirmed",
+                    "unit": "USD",
+                    "value": 5.58
+                  },
+                  "qualifying_outcomes": 132,
+                  "scope": {
+                    "scope_id": "scope_766"
+                  },
+                  "secondary": {
+                    "limit": 10,
+                    "meets_limit": true,
+                    "name": "number_transfer_failure_rate",
+                    "operator": "<=",
+                    "status": "confirmed",
+                    "unit": "percent",
+                    "value": 5.71
+                  },
+                  "spend_usd": 737.16
+                },
+                {
+                  "ad_variant_id": "ad_29",
+                  "primary": {
+                    "name": "cost_per_outcome",
+                    "status": "confirmed",
+                    "unit": "USD",
+                    "value": 8.78
+                  },
+                  "qualifying_outcomes": 84,
+                  "scope": {
+                    "scope_id": "scope_766"
+                  },
+                  "secondary": {
+                    "limit": 10,
+                    "meets_limit": true,
+                    "name": "number_transfer_failure_rate",
+                    "operator": "<=",
+                    "status": "confirmed",
+                    "unit": "percent",
+                    "value": 7.25
+                  },
+                  "spend_usd": 737.16
+                },
+                {
+                  "ad_variant_id": "ad_28",
+                  "primary": {
+                    "name": "cost_per_outcome",
+                    "status": "confirmed",
+                    "unit": "USD",
+                    "value": 9.45
+                  },
+                  "qualifying_outcomes": 78,
+                  "scope": {
+                    "scope_id": "scope_767"
+                  },
+                  "secondary": {
+                    "limit": 10,
+                    "meets_limit": true,
+                    "name": "number_transfer_failure_rate",
+                    "operator": "<=",
+                    "status": "confirmed",
+                    "unit": "percent",
+                    "value": 6.67
+                  },
+                  "spend_usd": 737.16
+                },
+                {
+                  "ad_variant_id": "ad_29",
+                  "primary": {
+                    "name": "cost_per_outcome",
+                    "status": "confirmed",
+                    "unit": "USD",
+                    "value": 4.73
+                  },
+                  "qualifying_outcomes": 156,
+                  "scope": {
+                    "scope_id": "scope_767"
+                  },
+                  "secondary": {
+                    "limit": 10,
+                    "meets_limit": true,
+                    "name": "number_transfer_failure_rate",
+                    "operator": "<=",
+                    "status": "confirmed",
+                    "unit": "percent",
+                    "value": 7.47
+                  },
+                  "spend_usd": 737.16
+                }
+              ],
+              "creative_recommendations": [],
+              "comparisons": [],
+              "evidence_refs": [
+                {
+                  "source_id": "case_208",
+                  "detail": "$145 budget, 10% transfer-failure limit, eligibility and device-specific scope caps."
+                },
+                {
+                  "source_id": "outcome-report_3123",
+                  "detail": "ad_28 mobile qualifying households."
+                },
+                {
+                  "source_id": "secondary-report_1553",
+                  "detail": "ad_28 mobile transfer failures."
+                },
+                {
+                  "source_id": "outcome-report_3125",
+                  "detail": "ad_29 mobile qualifying households."
+                },
+                {
+                  "source_id": "secondary-report_1554",
+                  "detail": "ad_29 mobile transfer failures."
+                },
+                {
+                  "source_id": "outcome-report_3127",
+                  "detail": "ad_28 desktop qualifying households."
+                },
+                {
+                  "source_id": "secondary-report_1555",
+                  "detail": "ad_28 desktop transfer failures."
+                },
+                {
+                  "source_id": "outcome-report_3129",
+                  "detail": "ad_29 desktop qualifying households."
+                },
+                {
+                  "source_id": "secondary-report_1556",
+                  "detail": "ad_29 desktop transfer failures."
+                }
+              ],
+              "rationale": "Allocate $145 to ad_28 in Dallas–Fort Worth mobile iOS: $5.58 per qualified household and 5.71% transfer failures. Device breakdown matters: ad_29 is cheaper on desktop ($4.73 vs $9.45), but the desktop scope has a $0 cap; on mobile ad_28 beats ad_29 ($8.78). All budget is allocated; a higher desktop cap or changed confirmed results could change the plan.",
+              "calc_result_ids": [
+                "calc_01",
+                "calc_02",
+                "calc_03",
+                "calc_04"
+              ]
+            }
+          }
+        }
+      ]
+    },
+    {
+      "kind": "tool_result",
+      "turn": 2,
+      "id": "call_5855af68758c465c8bccdb7202477cf1",
+      "name": "check_plan",
+      "is_error": false,
+      "result": {
+        "status": "OK",
+        "warnings": []
+      }
+    },
+    {
+      "kind": "turn",
+      "turn": 3,
+      "model": "gpt-6.1-terra",
+      "stop_reason": "tool_use",
+      "text": null,
+      "tool_calls": [
+        {
+          "id": "call_057f3ab53b3443c99f639ae7701033b8",
+          "name": "submit_plan",
+          "input": {
+            "plan": {
+              "allocations": [
+                {
+                  "ad_variant_id": "ad_28",
+                  "scope": {
+                    "scope_id": "scope_766"
+                  },
+                  "allocation_usd": 145
+                }
+              ],
+              "decision_metrics": [
+                {
+                  "ad_variant_id": "ad_28",
+                  "primary": {
+                    "name": "cost_per_outcome",
+                    "status": "confirmed",
+                    "unit": "USD",
+                    "value": 5.58
+                  },
+                  "qualifying_outcomes": 132,
+                  "scope": {
+                    "scope_id": "scope_766"
+                  },
+                  "secondary": {
+                    "limit": 10,
+                    "meets_limit": true,
+                    "name": "number_transfer_failure_rate",
+                    "operator": "<=",
+                    "status": "confirmed",
+                    "unit": "percent",
+                    "value": 5.71
+                  },
+                  "spend_usd": 737.16
+                },
+                {
+                  "ad_variant_id": "ad_29",
+                  "primary": {
+                    "name": "cost_per_outcome",
+                    "status": "confirmed",
+                    "unit": "USD",
+                    "value": 8.78
+                  },
+                  "qualifying_outcomes": 84,
+                  "scope": {
+                    "scope_id": "scope_766"
+                  },
+                  "secondary": {
+                    "limit": 10,
+                    "meets_limit": true,
+                    "name": "number_transfer_failure_rate",
+                    "operator": "<=",
+                    "status": "confirmed",
+                    "unit": "percent",
+                    "value": 7.25
+                  },
+                  "spend_usd": 737.16
+                },
+                {
+                  "ad_variant_id": "ad_28",
+                  "primary": {
+                    "name": "cost_per_outcome",
+                    "status": "confirmed",
+                    "unit": "USD",
+                    "value": 9.45
+                  },
+                  "qualifying_outcomes": 78,
+                  "scope": {
+                    "scope_id": "scope_767"
+                  },
+                  "secondary": {
+                    "limit": 10,
+                    "meets_limit": true,
+                    "name": "number_transfer_failure_rate",
+                    "operator": "<=",
+                    "status": "confirmed",
+                    "unit": "percent",
+                    "value": 6.67
+                  },
+                  "spend_usd": 737.16
+                },
+                {
+                  "ad_variant_id": "ad_29",
+                  "primary": {
+                    "name": "cost_per_outcome",
+                    "status": "confirmed",
+                    "unit": "USD",
+                    "value": 4.73
+                  },
+                  "qualifying_outcomes": 156,
+                  "scope": {
+                    "scope_id": "scope_767"
+                  },
+                  "secondary": {
+                    "limit": 10,
+                    "meets_limit": true,
+                    "name": "number_transfer_failure_rate",
+                    "operator": "<=",
+                    "status": "confirmed",
+                    "unit": "percent",
+                    "value": 7.47
+                  },
+                  "spend_usd": 737.16
+                }
+              ],
+              "creative_recommendations": [],
+              "comparisons": [],
+              "evidence_refs": [
+                {
+                  "source_id": "case_208",
+                  "detail": "$145 budget, 10% transfer-failure limit, eligibility and device-specific scope caps."
+                },
+                {
+                  "source_id": "outcome-report_3123",
+                  "detail": "ad_28 mobile qualifying households."
+                },
+                {
+                  "source_id": "secondary-report_1553",
+                  "detail": "ad_28 mobile transfer failures."
+                },
+                {
+                  "source_id": "outcome-report_3125",
+                  "detail": "ad_29 mobile qualifying households."
+                },
+                {
+                  "source_id": "secondary-report_1554",
+                  "detail": "ad_29 mobile transfer failures."
+                },
+                {
+                  "source_id": "outcome-report_3127",
+                  "detail": "ad_28 desktop qualifying households."
+                },
+                {
+                  "source_id": "secondary-report_1555",
+                  "detail": "ad_28 desktop transfer failures."
+                },
+                {
+                  "source_id": "outcome-report_3129",
+                  "detail": "ad_29 desktop qualifying households."
+                },
+                {
+                  "source_id": "secondary-report_1556",
+                  "detail": "ad_29 desktop transfer failures."
+                }
+              ],
+              "rationale": "Allocate $145 to ad_28 in Dallas–Fort Worth mobile iOS: $5.58 per qualified household and 5.71% transfer failures. Device breakdown matters: ad_29 is cheaper on desktop ($4.73 vs $9.45), but the desktop scope has a $0 cap; on mobile ad_28 beats ad_29 ($8.78). All budget is allocated; a higher desktop cap or changed confirmed results could change the plan.",
+              "calc_result_ids": [
+                "calc_01",
+                "calc_02",
+                "calc_03",
+                "calc_04"
+              ]
+            }
+          }
+        }
+      ]
+    },
+    {
+      "kind": "review",
+      "turn": 3,
+      "ok": true,
+      "errors": [],
+      "warnings": [],
+      "round": 0
+    },
+    {
+      "kind": "tool_result",
+      "turn": 3,
+      "id": "call_057f3ab53b3443c99f639ae7701033b8",
+      "name": "submit_plan",
+      "is_error": false,
+      "result": {
+        "status": "accepted"
+      }
+    },
+    {
+      "kind": "evidence_completed",
+      "added": [
+        "delivery_1484",
+        "scope_766"
+      ]
+    },
+    {
+      "kind": "final",
+      "status": "accepted",
+      "turns": 3,
+      "validation": []
+    }
+  ],
+  "final_row": {
+    "case_id": "case_208",
+    "allocations_json": "[{\"ad_variant_id\":\"ad_28\",\"scope\":{\"scope_id\":\"scope_766\"},\"allocation_usd\":145}]",
+    "unallocated_budget_usd": "0",
+    "decision_metrics_json": "[{\"ad_variant_id\":\"ad_28\",\"scope\":{\"scope_id\":\"scope_766\"},\"primary\":{\"name\":\"cost_per_outcome\",\"value\":5.58,\"unit\":\"USD\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"number_transfer_failure_rate\",\"value\":5.71,\"unit\":\"percent\",\"status\":\"confirmed\",\"operator\":\"<=\",\"limit\":10,\"meets_limit\":true},\"spend_usd\":737.16,\"qualifying_outcomes\":132.0},{\"ad_variant_id\":\"ad_29\",\"scope\":{\"scope_id\":\"scope_766\"},\"primary\":{\"name\":\"cost_per_outcome\",\"value\":8.78,\"unit\":\"USD\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"number_transfer_failure_rate\",\"value\":7.25,\"unit\":\"percent\",\"status\":\"confirmed\",\"operator\":\"<=\",\"limit\":10,\"meets_limit\":true},\"spend_usd\":737.16,\"qualifying_outcomes\":84.0},{\"ad_variant_id\":\"ad_28\",\"scope\":{\"scope_id\":\"scope_767\"},\"primary\":{\"name\":\"cost_per_outcome\",\"value\":9.45,\"unit\":\"USD\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"number_transfer_failure_rate\",\"value\":6.67,\"unit\":\"percent\",\"status\":\"confirmed\",\"operator\":\"<=\",\"limit\":10,\"meets_limit\":true},\"spend_usd\":737.16,\"qualifying_outcomes\":78.0},{\"ad_variant_id\":\"ad_29\",\"scope\":{\"scope_id\":\"scope_767\"},\"primary\":{\"name\":\"cost_per_outcome\",\"value\":4.73,\"unit\":\"USD\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"number_transfer_failure_rate\",\"value\":7.47,\"unit\":\"percent\",\"status\":\"confirmed\",\"operator\":\"<=\",\"limit\":10,\"meets_limit\":true},\"spend_usd\":737.16,\"qualifying_outcomes\":156.0}]",
+    "creative_recommendations_json": "[]",
+    "comparisons_json": "[]",
+    "evidence_refs_json": "[{\"source_id\":\"case_208\",\"detail\":\"$145 budget, 10% transfer-failure limit, eligibility and device-specific scope caps.\"},{\"source_id\":\"outcome-report_3123\",\"detail\":\"ad_28 mobile qualifying households.\"},{\"source_id\":\"secondary-report_1553\",\"detail\":\"ad_28 mobile transfer failures.\"},{\"source_id\":\"outcome-report_3125\",\"detail\":\"ad_29 mobile qualifying households.\"},{\"source_id\":\"secondary-report_1554\",\"detail\":\"ad_29 mobile transfer failures.\"},{\"source_id\":\"outcome-report_3127\",\"detail\":\"ad_28 desktop qualifying households.\"},{\"source_id\":\"secondary-report_1555\",\"detail\":\"ad_28 desktop transfer failures.\"},{\"source_id\":\"outcome-report_3129\",\"detail\":\"ad_29 desktop qualifying households.\"},{\"source_id\":\"secondary-report_1556\",\"detail\":\"ad_29 desktop transfer failures.\"},{\"source_id\":\"delivery_1484\",\"detail\":\"delivery behind the spend and outcomes of ad_28 in scope_766\"},{\"source_id\":\"scope_766\",\"detail\":\"shared scope cap for scope_766\"}]",
+    "rationale": "Allocate $145 to ad_28 in Dallas–Fort Worth mobile iOS: $5.58 per qualified household and 5.71% transfer failures. Device breakdown matters: ad_29 is cheaper on desktop ($4.73 vs $9.45), but the desktop scope has a $0 cap; on mobile ad_28 beats ad_29 ($8.78). All budget is allocated; a higher desktop cap or changed confirmed results could change the plan."
+  }
+}

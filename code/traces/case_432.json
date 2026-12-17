@@ -1,0 +1,861 @@
+{
+  "case_id": "case_432",
+  "run_id": "20261213T082651Z-d322f2",
+  "calls": [
+    {
+      "role": "understand",
+      "model": "gpt-6.1-terra",
+      "case_id": "case_432",
+      "input_tokens": 336,
+      "output_tokens": 250,
+      "cache_creation_input_tokens": 0,
+      "cache_read_input_tokens": 2027,
+      "batch": false,
+      "cache_hit": false,
+      "latency_ms": 4031,
+      "stop_reason": "end_turn",
+      "prompt_hash": "1d751ba6651dafe3df1a7f9c5e2f3f849d3cf62c889f7ce419bd0693f10c8f41",
+      "run_id": "20261213T082651Z-d322f2"
+    },
+    {
+      "role": "agent",
+      "model": "gpt-6.1-terra",
+      "case_id": "case_432",
+      "input_tokens": 1277,
+      "output_tokens": 275,
+      "cache_creation_input_tokens": 0,
+      "cache_read_input_tokens": 4642,
+      "batch": false,
+      "cache_hit": false,
+      "latency_ms": 4253,
+      "stop_reason": "tool_use",
+      "prompt_hash": "fc512fdbe0633399c1d85438a9456e18655e4cd3053c64ad728bf6f9a1639b7b",
+      "run_id": "20261213T082651Z-d322f2"
+    },
+    {
+      "role": "agent",
+      "model": "gpt-6.1-terra",
+      "case_id": "case_432",
+      "input_tokens": 2602,
+      "output_tokens": 813,
+      "cache_creation_input_tokens": 0,
+      "cache_read_input_tokens": 5916,
+      "batch": false,
+      "cache_hit": false,
+      "latency_ms": 10443,
+      "stop_reason": "tool_use",
+      "prompt_hash": "8b323c839a4fa0b3cce5553f280a388927cea7d581c8c810d50307dcbaeb7649",
+      "run_id": "20261213T082651Z-d322f2"
+    },
+    {
+      "role": "agent",
+      "model": "gpt-6.1-terra",
+      "case_id": "case_432",
+      "input_tokens": 685,
+      "output_tokens": 663,
+      "cache_creation_input_tokens": 0,
+      "cache_read_input_tokens": 8515,
+      "batch": false,
+      "cache_hit": false,
+      "latency_ms": 8889,
+      "stop_reason": "tool_use",
+      "prompt_hash": "3e833ebaabcbfbfb092ad48b6ad2cf581efc737323f22ace808e414e8628278c",
+      "run_id": "20261213T082651Z-d322f2"
+    }
+  ],
+  "notes": [],
+  "request": {
+    "case_id": "case_432",
+    "campaign_id": "campaign_04",
+    "question": "The client asks whether to revise the next creative after a disappointing launch for confirmed free-gift claims. What can we commit now, and what should happen to the test? Account note: Recommend a follow-up creative test for ad_21 only if the current cohort has a settled count of zero. A gift claim counts once an eligible participant receives confirmation that their bar will be sent.",
+    "as_of": "2026-12-09",
+    "decision_deadline": "2026-12-11",
+    "budget_usd": 135.0,
+    "objective": "cost_per_outcome",
+    "success_event": "confirmed_eligible_gift_claim",
+    "outcome_value_usd": null,
+    "incentive_cost_usd": null,
+    "secondary_metric": "rejected_eligible_area_claim_rate",
+    "secondary_operator": "<=",
+    "secondary_limit_pct": 8.0,
+    "request_set": "scored",
+    "source_id": "case_432"
+  },
+  "facts": {
+    "asks": [
+      {
+        "kind": "creative_brief",
+        "description": "What can be committed now about revising the next creative after the disappointing launch?"
+      },
+      {
+        "kind": "opening_test",
+        "description": "What should happen to the follow-up creative test for ad_21, given the current cohort's settled count?"
+      }
+    ],
+    "value_terms": [],
+    "test_pricing": null,
+    "result_needed_by": null,
+    "directives": {
+      "single_lead": false,
+      "max_placements": null,
+      "named_markets": [],
+      "fill_to_cap": false,
+      "reserve_usd": null,
+      "single_block": false,
+      "other": [
+        "Recommend a follow-up creative test for ad_21 only if the current cohort has a settled count of zero."
+      ]
+    },
+    "block_quotes": [],
+    "projection_rule": null,
+    "counting_rule": "A gift claim counts once an eligible participant receives confirmation that their bar will be sent.",
+    "named_ads": [
+      "ad_21"
+    ],
+    "named_scopes": [],
+    "stated_secondary_window_days": null
+  },
+  "overview": "# Campaign block\ncampaign_id: campaign_04\nbrand: Cadbury\nheadline: Secret Santa Postal Service\nabout: Help eligible UK adults in Greater London and the West Midlands send a free Cadbury chocolate bar as an anonymous Christmas gift. Participants scan a QR code at a participating poster and complete a claim while bars are available. The promotion closes at 23:59 UK time on 20 December 2026.\nprimary metric: Cost per confirmed free-gift claim. Divide paid ad spend by confirmed free-gift claims in the same assigned poster areas and reporting dates. When a group has zero confirmed claims, report its spend and zero claims and leave the ratio blank.\nqualifying outcome: One eligible participant completes the free-gift flow and receives confirmation that their gift will be sent. Count each confirmed claim once.\ntotal budget usd: 640 | testing allowance usd: 320\ndecision deadline: Within 48 hours of the reporting cutoff and before the promotion closes on 20 December 2026.\n\n## Campaign ads (ad_id | media | cta | copy)\n- ad_18 | video | Learn More | Spot a Cadbury Secret Santa poster, scan the code, and check if you can send a free chocolate gift. Gifts are available while stocks last.\n- ad_19 | video | Learn More | Know someone who could use a little Christmas surprise? Send them a free Cadbury bar in secret through a participating poster, while gifts last.\n- ad_21 | video | Learn More | What if you could send a free gift, in secret, to someone special? Look out for a poster near you…\n- ad_22 | video | Learn More | What if you could send a free gift, in secret, to someone special? Look out for a poster near you…\n- ad_23 | video | Learn More | What if you could send a free gift, in secret, to someone special? Look out for a poster near you…\n- ad_147 | video | Learn More | Find a participating Secret Santa poster to start your gift claim.\nWhat if you could send a free gift, in secret, to someone special? Look out for a poster near you…\n- ad_148 | video | See Details | Find a participating Secret Santa poster to start your gift claim.\nWhat if you could send a free gift, in secret, to someone special? Look out for a poster near you…\n\n## Peer ads, benchmarks only, never funded (ad_id | brand | media | cta | copy)\n- ad_20 | Lindt | image | Shop Now | 🎁🍫 Find something they'll love this Christmas. Wrapped, ready and delivered straight to their door. Gifts they'll actually love Beautifully wrapped gifts\n\n# Case block\ncase_id: case_432 | as_of: 2026-12-09 | decision_deadline: 2026-12-11\nbudget_usd: 135 | objective: cost_per_outcome | success_event: confirmed_eligible_gift_claim\noutcome_value_usd: - | incentive_cost_usd: -\nsecondary: rejected_eligible_area_claim_rate <= 8 percent\nquestion: The client asks whether to revise the next creative after a disappointing launch for confirmed free-gift claims. What can we commit now, and what should happen to the test? Account note: Recommend a follow-up creative test for ad_21 only if the current cohort has a settled count of zero. A gift claim counts once an eligible participant receives confirmation that their bar will be sent.\n\n## Request facts (checked against the case)\n{\"asks\":[{\"kind\":\"creative_brief\",\"description\":\"What can be committed now about revising the next creative after the disappointing launch?\"},{\"kind\":\"opening_test\",\"description\":\"What should happen to the follow-up creative test for ad_21, given the current cohort's settled count?\"}],\"directives\":{\"other\":[\"Recommend a follow-up creative test for ad_21 only if the current cohort has a settled count of zero.\"]},\"counting_rule\":\"A gift claim counts once an eligible participant receives confirmation that their bar will be sent.\",\"named_ads\":[\"ad_21\"]}\n\n## Client scopes (scope_id | eligible | scope cap usd | country | region | audience | platform | channel | device | os | language | age band)\n- scope_552 | yes | - | GB | Greater London | Gift shoppers who opened the Secret Santa poster map | Facebook | facebook_feed | mobile | iOS | en-GB | 25-34\n- scope_553 | no | - | GB | West Midlands | Gift shoppers who opened the Secret Santa poster map | Facebook | facebook_feed | mobile | Android | en-GB | 25-34\n\n## Deliveries (delivery_id | ad | scope | date | spend usd | impressions | clicks | confirmed_eligible_gift_claim: status count report | rejected_eligible_area_claim_rate: status numerator/denominator report)\n- delivery_1154 | ad_21 | scope_552 | 2026-11-26 | 342.35 | 28731 | 1340 | pending - outcome-report_2411 | confirmed 40/670 secondary-report_1223\n- delivery_1155 | ad_23 | scope_552 | 2026-11-26 | 406.6 | 29012 | 995 | confirmed 50 outcome-report_2410 | confirmed 30/495 secondary-report_1224\n- delivery_1156 | ad_21 | scope_553 | 2026-11-17 | 171.2 | 16687 | 990 | confirmed 10 outcome-report_2414 | confirmed 15/305 secondary-report_1225\n\n## Ad limits (limit_id | ad | scope | state | max spend usd | remaining capacity | effective | reason)\n- ad-limit_112 | ad_23 | scope_552 | current | 67 | - | 2026-12-08 | Current approved ceiling for this delivery line.\n\n## A/B tests touching this case (comparison_id: arm_id -> delivery_id; changed; held fixed)\n- none\n\n## Video segment reports available (delivery_id: rows)\n- none",
+  "events": [
+    {
+      "kind": "turn",
+      "turn": 1,
+      "model": "gpt-6.1-terra",
+      "stop_reason": "tool_use",
+      "text": null,
+      "tool_calls": [
+        {
+          "id": "call_abf63a61d08844a892eff7a55ca36658",
+          "name": "compute_all_pairs",
+          "input": {}
+        },
+        {
+          "id": "call_a6959e9c0cb942fdadfd85557968d173",
+          "name": "get_outcomes",
+          "input": {
+            "delivery_id": "delivery_1154"
+          }
+        },
+        {
+          "id": "call_e03725251cc74edbae725e1a69261800",
+          "name": "get_ad_limits",
+          "input": {}
+        },
+        {
+          "id": "call_02e6f91d7f71483bbd87734d15db0436",
+          "name": "get_creative",
+          "input": {
+            "ad_id": "ad_21"
+          }
+        },
+        {
+          "id": "call_5e8c209606f648eb8e171bb757e9f412",
+          "name": "inspect_media",
+          "input": {
+            "ad_id": "ad_21",
+            "focus": "Describe the video's visible scenes, poster and claim instructions relevant to whether to revise the next creative."
+          }
+        },
+        {
+          "id": "call_82b1fd5cc4634801957975cbc9a525ac",
+          "name": "get_creative",
+          "input": {
+            "ad_id": "ad_23"
+          }
+        },
+        {
+          "id": "call_a73a32c4d9b54548aad26180f3d4ce97",
+          "name": "inspect_media",
+          "input": {
+            "ad_id": "ad_23",
+            "focus": "Describe the video's visible scenes, poster and claim instructions relevant to the creative decision."
+          }
+        }
+      ]
+    },
+    {
+      "kind": "tool_result",
+      "turn": 1,
+      "id": "call_abf63a61d08844a892eff7a55ca36658",
+      "name": "compute_all_pairs",
+      "is_error": false,
+      "result": {
+        "budget_usd": 135.0,
+        "how_to_read": "pair_cap_usd is the most new money this plan may give the pair. Past spend in decision_entry is history: do not subtract it from pair_cap_usd. To fill a pair to its cap, allocate pair_cap_usd (or less if scope_cap_usd, shared by every ad in the scope, or the budget runs out first).",
+        "objective": "cost_per_outcome",
+        "pairs": [
+          {
+            "ad_id": "ad_21",
+            "binding": null,
+            "blockers": [
+              "primary pending"
+            ],
+            "decision_entry": {
+              "ad_variant_id": "ad_21",
+              "primary": {
+                "name": "cost_per_outcome",
+                "status": "pending",
+                "unit": "USD",
+                "value": null
+              },
+              "scope": {
+                "scope_id": "scope_552"
+              },
+              "secondary": {
+                "limit": 8,
+                "meets_limit": true,
+                "name": "rejected_eligible_area_claim_rate",
+                "operator": "<=",
+                "status": "confirmed",
+                "unit": "percent",
+                "value": 5.97
+              }
+            },
+            "fundable": false,
+            "notes": [],
+            "pair_cap_usd": null,
+            "rank_value": {
+              "exact": null,
+              "order": "lower is better",
+              "status": "pending",
+              "value": null
+            },
+            "result_id": "calc_01",
+            "scope_cap_usd": null,
+            "scope_id": "scope_552",
+            "upcoming_limits": []
+          },
+          {
+            "ad_id": "ad_23",
+            "binding": "ad_limit",
+            "blockers": [],
+            "decision_entry": {
+              "ad_variant_id": "ad_23",
+              "primary": {
+                "name": "cost_per_outcome",
+                "status": "confirmed",
+                "unit": "USD",
+                "value": 8.13
+              },
+              "qualifying_outcomes": 50,
+              "scope": {
+                "scope_id": "scope_552"
+              },
+              "secondary": {
+                "limit": 8,
+                "meets_limit": true,
+                "name": "rejected_eligible_area_claim_rate",
+                "operator": "<=",
+                "status": "confirmed",
+                "unit": "percent",
+                "value": 6.06
+              },
+              "spend_usd": 406.6
+            },
+            "fundable": true,
+            "notes": [],
+            "pair_cap_usd": 67.0,
+            "rank_value": {
+              "exact": 8.132,
+              "order": "lower is better",
+              "status": "confirmed",
+              "value": 8.13
+            },
+            "result_id": "calc_02",
+            "scope_cap_usd": null,
+            "scope_id": "scope_552",
+            "upcoming_limits": []
+          }
+        ]
+      }
+    },
+    {
+      "kind": "tool_result",
+      "turn": 1,
+      "id": "call_a6959e9c0cb942fdadfd85557968d173",
+      "name": "get_outcomes",
+      "is_error": false,
+      "result": {
+        "as_of": "2026-12-09",
+        "delivery_id": "delivery_1154",
+        "snapshots": [
+          {
+            "count": 0,
+            "delivery_id": "delivery_1154",
+            "event": "dashboard_display_count",
+            "measurement_definition": "Dashboard placeholder. The signed qualifying outcome report controls the decision.",
+            "report_id": "outcome-report_2415",
+            "reported_on": "2026-12-09",
+            "settles_on": null,
+            "source_id": "outcome-report_2415",
+            "stage": "funnel",
+            "status": "confirmed"
+          },
+          {
+            "count": 670,
+            "delivery_id": "delivery_1154",
+            "event": "gift_claim_started",
+            "measurement_definition": null,
+            "report_id": "outcome-report_2408",
+            "reported_on": "2026-11-29",
+            "settles_on": null,
+            "source_id": "outcome-report_2408",
+            "stage": "funnel",
+            "status": "confirmed"
+          },
+          {
+            "count": null,
+            "delivery_id": "delivery_1154",
+            "event": "confirmed_eligible_gift_claim",
+            "measurement_definition": "Qualification review still open for this cohort.",
+            "report_id": "outcome-report_2411",
+            "reported_on": "2026-12-06",
+            "settles_on": "2026-12-12",
+            "source_id": "outcome-report_2411",
+            "stage": "outcome",
+            "status": "pending"
+          }
+        ]
+      }
+    },
+    {
+      "kind": "tool_result",
+      "turn": 1,
+      "id": "call_e03725251cc74edbae725e1a69261800",
+      "name": "get_ad_limits",
+      "is_error": false,
+      "result": {
+        "as_of": "2026-12-09",
+        "limits": [
+          {
+            "ad_id": "ad_23",
+            "effective_on": "2026-12-08",
+            "hard_stop": false,
+            "limit_id": "ad-limit_112",
+            "max_spend_usd": 67.0,
+            "reason": "Current approved ceiling for this delivery line.",
+            "remaining_capacity": null,
+            "reported_on": "2026-12-08",
+            "scope_id": "scope_552",
+            "source_id": "ad-limit_112",
+            "state": "current"
+          }
+        ]
+      }
+    },
+    {
+      "kind": "tool_result",
+      "turn": 1,
+      "id": "call_02e6f91d7f71483bbd87734d15db0436",
+      "name": "get_creative",
+      "is_error": false,
+      "result": {
+        "ad_copy": "What if you could send a free gift, in secret, to someone special? Look out for a poster near you…",
+        "ad_id": "ad_21",
+        "ad_source": "campaign",
+        "brand": "Cadbury",
+        "campaign_id": "campaign_04",
+        "cta": "Learn More",
+        "duration": "00:06.04",
+        "file": "secret-santa-jeff-6s-1654608049659933.mp4",
+        "media_type": "video",
+        "notes": []
+      }
+    },
+    {
+      "kind": "tool_result",
+      "turn": 1,
+      "id": "call_5e8c209606f648eb8e171bb757e9f412",
+      "name": "inspect_media",
+      "is_error": false,
+      "result": {
+        "ad_copy": "What if you could send a free gift, in secret, to someone special? Look out for a poster near you…",
+        "ad_id": "ad_21",
+        "cta": "Learn More",
+        "duration": "00:06.04",
+        "focus": "Describe the video's visible scenes, poster and claim instructions relevant to whether to revise the next creative.",
+        "frames": [
+          "t=00:00.000",
+          "t=00:00.275",
+          "t=00:00.550",
+          "t=00:01.500",
+          "t=00:02.000",
+          "t=00:02.625",
+          "t=00:03.000",
+          "t=00:03.300",
+          "t=00:04.050",
+          "t=00:04.700",
+          "t=00:05.540",
+          "t=00:06.000"
+        ],
+        "media_type": "video",
+        "notes": [
+          "Audio is not analyzed: frames cannot show voice-over, music or sound."
+        ],
+        "reading": {
+          "elements": [
+            "Cadbury Secret Santa Postal Service sign with Santa illustration",
+            "Purple postal-service window and branded shutter",
+            "Man holding a purple offer sign",
+            "Christmas lights, greenery and decorated tree",
+            "Shelves with boxes and parcels",
+            "Small-print terms at bottom"
+          ],
+          "notable_details": [
+            "Small-print promotional terms appear along the bottom throughout, but are too small to transcribe reliably.",
+            "No QR code or clickable button is visible."
+          ],
+          "on_image_text": [
+            "Cadbury Secret Santa\nPostal Service",
+            "Cadbury Secret Santa",
+            "Send a free\ngift secretly"
+          ],
+          "people": "One adult man in a purple uniform and grey vest",
+          "product_visible": false,
+          "scene_timeline": [
+            {
+              "description": "A purple branded shutter begins to rise beneath a postal service sign, revealing a person behind the window.",
+              "end_ms": 550,
+              "on_screen_text": "Cadbury Secret Santa\nPostal Service\nCadbury Secret Santa",
+              "range": "00:00–00:00.55",
+              "start_ms": 0
+            },
+            {
+              "description": "The shutter rises further, revealing a man in a festive postal-room setting.",
+              "end_ms": 1500,
+              "on_screen_text": "Cadbury Secret Santa\nPostal Service",
+              "range": "00:00.55–00:01.5",
+              "start_ms": 550
+            },
+            {
+              "description": "The man holds up a purple sign behind the counter, with lit greenery, a Christmas tree and shelves behind him.",
+              "end_ms": 4700,
+              "on_screen_text": "Cadbury Secret Santa\nPostal Service\nSend a free\ngift secretly",
+              "range": "00:01.5–00:04.7",
+              "start_ms": 1500
+            },
+            {
+              "description": "The shutter descends as the man ducks behind his sign.",
+              "end_ms": 5540,
+              "on_screen_text": "Cadbury Secret Santa\nPostal Service\nSend a free\ngift secretly",
+              "range": "00:04.7–00:05.54",
+              "start_ms": 4700
+            },
+            {
+              "description": "The closed purple shutter displays the large Cadbury Secret Santa logo beneath the postal-service sign.",
+              "end_ms": 6000,
+              "on_screen_text": "Cadbury Secret Santa\nPostal Service\nCadbury Secret Santa",
+              "range": "00:05.54–00:06",
+              "start_ms": 5540
+            }
+          ],
+          "store_or_market_named": "UK",
+          "summary": "A purple Cadbury Secret Santa Postal Service window opens to reveal a man holding a sign inviting viewers to send a free gift secretly. The window then closes to show the Cadbury Secret Santa logo.",
+          "text_language": "English"
+        }
+      }
+    },
+    {
+      "kind": "tool_result",
+      "turn": 1,
+      "id": "call_82b1fd5cc4634801957975cbc9a525ac",
+      "name": "get_creative",
+      "is_error": false,
+      "result": {
+        "ad_copy": "What if you could send a free gift, in secret, to someone special? Look out for a poster near you…",
+        "ad_id": "ad_23",
+        "ad_source": "campaign",
+        "brand": "Cadbury",
+        "campaign_id": "campaign_04",
+        "cta": "Learn More",
+        "duration": "00:10",
+        "file": "secret-santa-shushing-santa-10s-4489686971290814.mp4",
+        "media_type": "video",
+        "notes": []
+      }
+    },
+    {
+      "kind": "tool_result",
+      "turn": 1,
+      "id": "call_a73a32c4d9b54548aad26180f3d4ce97",
+      "name": "inspect_media",
+      "is_error": false,
+      "result": {
+        "ad_copy": "What if you could send a free gift, in secret, to someone special? Look out for a poster near you…",
+        "ad_id": "ad_23",
+        "cta": "Learn More",
+        "duration": "00:10",
+        "focus": "Describe the video's visible scenes, poster and claim instructions relevant to the creative decision.",
+        "frames": [
+          "t=00:00.000",
+          "t=00:00.584",
+          "t=00:01.168",
+          "t=00:01.500",
+          "t=00:02.000",
+          "t=00:02.704",
+          "t=00:03.000",
+          "t=00:04.240",
+          "t=00:06.000",
+          "t=00:07.002",
+          "t=00:08.000",
+          "t=00:09.500",
+          "t=00:09.960"
+        ],
+        "media_type": "video",
+        "notes": [
+          "Audio is not analyzed: frames cannot show voice-over, music or sound."
+        ],
+        "reading": {
+          "elements": [
+            "Purple background with white dots and a gold dashed border",
+            "White headline offering a free gift",
+            "Illustrated Santa making a shushing gesture",
+            "Cadbury Secret Santa logo",
+            "Search call to action",
+            "Small-print terms"
+          ],
+          "notable_details": [
+            "Fine-print terms appear beneath the search instruction but are too small to reliably transcribe.",
+            "No gift or chocolate product is shown."
+          ],
+          "on_image_text": [
+            "Send a free gift\nsecretly to\nsomeone special.",
+            "Cadbury\nSecret Santa",
+            "Search Cadbury Secret Santa"
+          ],
+          "people": "Illustrated Santa Claus; no real people shown.",
+          "product_visible": false,
+          "scene_timeline": [
+            {
+              "description": "Purple festive background with white dots and a dashed gold border. The Cadbury Secret Santa logo, search instruction and small print appear near the bottom.",
+              "end_ms": 584,
+              "on_screen_text": "Cadbury\nSecret Santa\n\nSearch Cadbury Secret Santa",
+              "range": "00:00–00:00.584",
+              "start_ms": 0
+            },
+            {
+              "description": "The free-gift headline appears at the top above the logo and search instruction.",
+              "end_ms": 1168,
+              "on_screen_text": "Send a free gift\nsecretly to\nsomeone special.\n\nCadbury\nSecret Santa\n\nSearch Cadbury Secret Santa",
+              "range": "00:00.584–00:01.168",
+              "start_ms": 584
+            },
+            {
+              "description": "An illustrated Santa enters from the right and peeks into the frame; the headline, logo and search instruction remain visible.",
+              "end_ms": 6000,
+              "on_screen_text": "Send a free gift\nsecretly to\nsomeone special.\n\nCadbury\nSecret Santa\n\nSearch Cadbury Secret Santa",
+              "range": "00:01.168–00:06",
+              "start_ms": 1168
+            },
+            {
+              "description": "Santa is centered beneath the headline, holding a red-gloved finger to his lips. The logo, search instruction and small print remain below.",
+              "end_ms": 9960,
+              "on_screen_text": "Send a free gift\nsecretly to\nsomeone special.\n\nCadbury\nSecret Santa\n\nSearch Cadbury Secret Santa",
+              "range": "00:06–00:09.96",
+              "start_ms": 6000
+            }
+          ],
+          "store_or_market_named": "UK",
+          "summary": "A purple Cadbury Secret Santa graphic shows an illustrated Santa making a shushing gesture. It offers a free gift to send secretly and asks viewers to search for Cadbury Secret Santa.",
+          "text_language": "English"
+        }
+      }
+    },
+    {
+      "kind": "turn",
+      "turn": 2,
+      "model": "gpt-6.1-terra",
+      "stop_reason": "tool_use",
+      "text": null,
+      "tool_calls": [
+        {
+          "id": "call_02c7d9457c7842f69ee9eff959f31681",
+          "name": "check_plan",
+          "input": {
+            "plan": {
+              "allocations": [
+                {
+                  "ad_variant_id": "ad_23",
+                  "scope": {
+                    "scope_id": "scope_552"
+                  },
+                  "allocation_usd": 67
+                }
+              ],
+              "decision_metrics": [
+                {
+                  "ad_variant_id": "ad_21",
+                  "primary": {
+                    "name": "cost_per_outcome",
+                    "status": "pending",
+                    "unit": "USD",
+                    "value": null
+                  },
+                  "scope": {
+                    "scope_id": "scope_552"
+                  },
+                  "secondary": {
+                    "limit": 8,
+                    "meets_limit": true,
+                    "name": "rejected_eligible_area_claim_rate",
+                    "operator": "<=",
+                    "status": "confirmed",
+                    "unit": "percent",
+                    "value": 5.97
+                  }
+                },
+                {
+                  "ad_variant_id": "ad_23",
+                  "primary": {
+                    "name": "cost_per_outcome",
+                    "status": "confirmed",
+                    "unit": "USD",
+                    "value": 8.13
+                  },
+                  "qualifying_outcomes": 50,
+                  "scope": {
+                    "scope_id": "scope_552"
+                  },
+                  "secondary": {
+                    "limit": 8,
+                    "meets_limit": true,
+                    "name": "rejected_eligible_area_claim_rate",
+                    "operator": "<=",
+                    "status": "confirmed",
+                    "unit": "percent",
+                    "value": 6.06
+                  },
+                  "spend_usd": 406.6
+                }
+              ],
+              "creative_recommendations": [
+                {
+                  "ad_variant_id": "ad_21",
+                  "element": "next creative",
+                  "proposed_change": "Do not commit to a revision yet. As an exploratory brief, consider showing how to find a participating poster, scan its code and complete the claim; revisit once the cohort settles.",
+                  "reference": "What if you could send a free gift, in secret, to someone special? Look out for a poster near you…",
+                  "reason": "The copy mentions a poster but not the scan or claim steps; the visible video shows no QR code. Pending claims do not establish a creative failure.",
+                  "source_id": "ad_21"
+                }
+              ],
+              "comparisons": [],
+              "evidence_refs": [
+                {
+                  "source_id": "case_432",
+                  "detail": "Budget, eligible placement, 8% rejection limit, claim definition and conditional test directive."
+                },
+                {
+                  "source_id": "outcome-report_2411",
+                  "detail": "ad_21 eligible cohort claim count pending; qualification review open, scheduled to settle December 12."
+                },
+                {
+                  "source_id": "outcome-report_2415",
+                  "detail": "Dashboard zero is a placeholder, not the signed qualifying outcome."
+                },
+                {
+                  "source_id": "secondary-report_1223",
+                  "detail": "ad_21 eligible placement rejection rate."
+                },
+                {
+                  "source_id": "outcome-report_2410",
+                  "detail": "ad_23 eligible placement confirmed claims."
+                },
+                {
+                  "source_id": "secondary-report_1224",
+                  "detail": "ad_23 eligible placement rejection rate."
+                },
+                {
+                  "source_id": "ad-limit_112",
+                  "detail": "Current $67 ad_23 limit."
+                },
+                {
+                  "source_id": "ad_21",
+                  "detail": "Exact copy, CTA and inspected video."
+                }
+              ],
+              "rationale": "Fund ad_23 in scope_552: its confirmed cost per claim is $8.13 and rejection rate is 6.06%. Leave $68 unallocated because its $67 ad limit binds and ad_21's claims are pending; the dashboard zero is only a placeholder. Defer both a creative commitment and the ad_21 follow-up test: review the signed count, scheduled for December 12 after the decision deadline, and consider the test only if it settles at zero.",
+              "calc_result_ids": [
+                "calc_01",
+                "calc_02"
+              ]
+            }
+          }
+        }
+      ]
+    },
+    {
+      "kind": "tool_result",
+      "turn": 2,
+      "id": "call_02c7d9457c7842f69ee9eff959f31681",
+      "name": "check_plan",
+      "is_error": false,
+      "result": {
+        "status": "OK",
+        "warnings": []
+      }
+    },
+    {
+      "kind": "turn",
+      "turn": 3,
+      "model": "gpt-6.1-terra",
+      "stop_reason": "tool_use",
+      "text": null,
+      "tool_calls": [
+        {
+          "id": "call_399545501d1147d2b141c72dffa9d976",
+          "name": "submit_plan",
+          "input": {
+            "plan": {
+              "allocations": [
+                {
+                  "ad_variant_id": "ad_23",
+                  "scope": {
+                    "scope_id": "scope_552"
+                  },
+                  "allocation_usd": 67
+                }
+              ],
+              "decision_metrics": [
+                {
+                  "ad_variant_id": "ad_21",
+                  "primary": {
+                    "name": "cost_per_outcome",
+                    "status": "pending",
+                    "unit": "USD",
+                    "value": null
+                  },
+                  "scope": {
+                    "scope_id": "scope_552"
+                  },
+                  "secondary": {
+                    "limit": 8,
+                    "meets_limit": true,
+                    "name": "rejected_eligible_area_claim_rate",
+                    "operator": "<=",
+                    "status": "confirmed",
+                    "unit": "percent",
+                    "value": 5.97
+                  }
+                },
+                {
+                  "ad_variant_id": "ad_23",
+                  "primary": {
+                    "name": "cost_per_outcome",
+                    "status": "confirmed",
+                    "unit": "USD",
+                    "value": 8.13
+                  },
+                  "qualifying_outcomes": 50,
+                  "scope": {
+                    "scope_id": "scope_552"
+                  },
+                  "secondary": {
+                    "limit": 8,
+                    "meets_limit": true,
+                    "name": "rejected_eligible_area_claim_rate",
+                    "operator": "<=",
+                    "status": "confirmed",
+                    "unit": "percent",
+                    "value": 6.06
+                  },
+                  "spend_usd": 406.6
+                }
+              ],
+              "creative_recommendations": [
+                {
+                  "ad_variant_id": "ad_21",
+                  "element": "next creative",
+                  "proposed_change": "Do not commit to a revision yet. As an exploratory brief, consider showing how to find a participating poster, scan its code and complete the claim; revisit once the cohort settles.",
+                  "reference": "What if you could send a free gift, in secret, to someone special? Look out for a poster near you…",
+                  "reason": "The copy mentions a poster but not the scan or claim steps; the visible video shows no QR code. Pending claims do not establish a creative failure.",
+                  "source_id": "ad_21"
+                }
+              ],
+              "comparisons": [],
+              "evidence_refs": [
+                {
+                  "source_id": "case_432",
+                  "detail": "Budget, eligible placement, 8% rejection limit, claim definition and conditional test directive."
+                },
+                {
+                  "source_id": "outcome-report_2411",
+                  "detail": "ad_21 eligible cohort claim count pending; qualification review open, scheduled to settle December 12."
+                },
+                {
+                  "source_id": "outcome-report_2415",
+                  "detail": "Dashboard zero is a placeholder, not the signed qualifying outcome."
+                },
+                {
+                  "source_id": "secondary-report_1223",
+                  "detail": "ad_21 eligible placement rejection rate."
+                },
+                {
+                  "source_id": "outcome-report_2410",
+                  "detail": "ad_23 eligible placement confirmed claims."
+                },
+                {
+                  "source_id": "secondary-report_1224",
+                  "detail": "ad_23 eligible placement rejection rate."
+                },
+                {
+                  "source_id": "ad-limit_112",
+                  "detail": "Current $67 ad_23 limit."
+                },
+                {
+                  "source_id": "ad_21",
+                  "detail": "Exact copy, CTA and inspected video."
+                }
+              ],
+              "rationale": "Fund ad_23 in scope_552: its confirmed cost per claim is $8.13 and rejection rate is 6.06%. Leave $68 unallocated because its $67 ad limit binds and ad_21's claims are pending; the dashboard zero is only a placeholder. Defer both a creative commitment and the ad_21 follow-up test: review the signed count, scheduled for December 12 after the decision deadline, and consider the test only if it settles at zero.",
+              "calc_result_ids": [
+                "calc_01",
+                "calc_02"
+              ]
+            }
+          }
+        }
+      ]
+    },
+    {
+      "kind": "review",
+      "turn": 3,
+      "ok": true,
+      "errors": [],
+      "warnings": [],
+      "round": 0
+    },
+    {
+      "kind": "tool_result",
+      "turn": 3,
+      "id": "call_399545501d1147d2b141c72dffa9d976",
+      "name": "submit_plan",
+      "is_error": false,
+      "result": {
+        "status": "accepted"
+      }
+    },
+    {
+      "kind": "evidence_completed",
+      "added": [
+        "delivery_1154",
+        "delivery_1155"
+      ]
+    },
+    {
+      "kind": "final",
+      "status": "accepted",
+      "turns": 3,
+      "validation": []
+    }
+  ],
+  "final_row": {
+    "case_id": "case_432",
+    "allocations_json": "[{\"ad_variant_id\":\"ad_23\",\"scope\":{\"scope_id\":\"scope_552\"},\"allocation_usd\":67}]",
+    "unallocated_budget_usd": "68",
+    "decision_metrics_json": "[{\"ad_variant_id\":\"ad_21\",\"scope\":{\"scope_id\":\"scope_552\"},\"primary\":{\"name\":\"cost_per_outcome\",\"value\":null,\"unit\":\"USD\",\"status\":\"pending\"},\"secondary\":{\"name\":\"rejected_eligible_area_claim_rate\",\"value\":5.97,\"unit\":\"percent\",\"status\":\"confirmed\",\"operator\":\"<=\",\"limit\":8,\"meets_limit\":true}},{\"ad_variant_id\":\"ad_23\",\"scope\":{\"scope_id\":\"scope_552\"},\"primary\":{\"name\":\"cost_per_outcome\",\"value\":8.13,\"unit\":\"USD\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"rejected_eligible_area_claim_rate\",\"value\":6.06,\"unit\":\"percent\",\"status\":\"confirmed\",\"operator\":\"<=\",\"limit\":8,\"meets_limit\":true},\"spend_usd\":406.6,\"qualifying_outcomes\":50.0}]",
+    "creative_recommendations_json": "[{\"ad_variant_id\":\"ad_21\",\"element\":\"next creative\",\"proposed_change\":\"Do not commit to a revision yet. As an exploratory brief, consider showing how to find a participating poster, scan its code and complete the claim; revisit once the cohort settles.\",\"reference\":\"What if you could send a free gift, in secret, to someone special? Look out for a poster near you…\",\"reason\":\"The copy mentions a poster but not the scan or claim steps; the visible video shows no QR code. Pending claims do not establish a creative failure.\",\"source_id\":\"ad_21\"}]",
+    "comparisons_json": "[]",
+    "evidence_refs_json": "[{\"source_id\":\"case_432\",\"detail\":\"Budget, eligible placement, 8% rejection limit, claim definition and conditional test directive.\"},{\"source_id\":\"outcome-report_2411\",\"detail\":\"ad_21 eligible cohort claim count pending; qualification review open, scheduled to settle December 12.\"},{\"source_id\":\"outcome-report_2415\",\"detail\":\"Dashboard zero is a placeholder, not the signed qualifying outcome.\"},{\"source_id\":\"secondary-report_1223\",\"detail\":\"ad_21 eligible placement rejection rate.\"},{\"source_id\":\"outcome-report_2410\",\"detail\":\"ad_23 eligible placement confirmed claims.\"},{\"source_id\":\"secondary-report_1224\",\"detail\":\"ad_23 eligible placement rejection rate.\"},{\"source_id\":\"ad-limit_112\",\"detail\":\"Current $67 ad_23 limit.\"},{\"source_id\":\"ad_21\",\"detail\":\"Exact copy, CTA and inspected video.\"},{\"source_id\":\"delivery_1154\",\"detail\":\"ad_21 in scope_552: confirmed_eligible_gift_claim pending on this delivery\"},{\"source_id\":\"delivery_1155\",\"detail\":\"delivery behind the spend and outcomes of ad_23 in scope_552\"}]",
+    "rationale": "Fund ad_23 in scope_552: its confirmed cost per claim is $8.13 and rejection rate is 6.06%. Leave $68 unallocated because its $67 ad limit binds and ad_21's claims are pending; the dashboard zero is only a placeholder. Defer both a creative commitment and the ad_21 follow-up test: review the signed count, scheduled for December 12 after the decision deadline, and consider the test only if it settles at zero."
+  }
+}

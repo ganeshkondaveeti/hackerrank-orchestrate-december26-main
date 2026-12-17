@@ -1,0 +1,964 @@
+{
+  "case_id": "case_631",
+  "run_id": "20261213T082651Z-d322f2",
+  "calls": [
+    {
+      "role": "understand",
+      "model": "gpt-6.1-terra",
+      "case_id": "case_631",
+      "input_tokens": 314,
+      "output_tokens": 271,
+      "cache_creation_input_tokens": 0,
+      "cache_read_input_tokens": 2027,
+      "batch": false,
+      "cache_hit": false,
+      "latency_ms": 4870,
+      "stop_reason": "end_turn",
+      "prompt_hash": "750e7b5a7c526dcb664cff4406664110fa322560726d3b671a98855cefb82d8d",
+      "run_id": "20261213T082651Z-d322f2"
+    },
+    {
+      "role": "agent",
+      "model": "gpt-6.1-terra",
+      "case_id": "case_631",
+      "input_tokens": 1220,
+      "output_tokens": 273,
+      "cache_creation_input_tokens": 0,
+      "cache_read_input_tokens": 4642,
+      "batch": false,
+      "cache_hit": false,
+      "latency_ms": 4376,
+      "stop_reason": "tool_use",
+      "prompt_hash": "84f993c234f78fa5fc770e08c2124b4ef8d8c9527d9780505d5e10f49d7b3d27",
+      "run_id": "20261213T082651Z-d322f2"
+    },
+    {
+      "role": "agent",
+      "model": "gpt-6.1-terra",
+      "case_id": "case_631",
+      "input_tokens": 1927,
+      "output_tokens": 1270,
+      "cache_creation_input_tokens": 0,
+      "cache_read_input_tokens": 5859,
+      "batch": false,
+      "cache_hit": false,
+      "latency_ms": 15153,
+      "stop_reason": "tool_use",
+      "prompt_hash": "e62d011a79067f156c340f67bbff72dcf805af5a675ae3dca035e04418dbb35b",
+      "run_id": "20261213T082651Z-d322f2"
+    },
+    {
+      "role": "agent",
+      "model": "gpt-6.1-terra",
+      "case_id": "case_631",
+      "input_tokens": 1065,
+      "output_tokens": 1043,
+      "cache_creation_input_tokens": 0,
+      "cache_read_input_tokens": 7783,
+      "batch": false,
+      "cache_hit": false,
+      "latency_ms": 12899,
+      "stop_reason": "tool_use",
+      "prompt_hash": "c4f7f6bc1d0163e8b564a9a656f3123278bebf6cdce2304ca89a2697d690046f",
+      "run_id": "20261213T082651Z-d322f2"
+    }
+  ],
+  "notes": [],
+  "request": {
+    "case_id": "case_631",
+    "campaign_id": "campaign_21",
+    "question": "How should we split $130 across the two approved markets for fulfilled first app orders? Say whether the proposed creative comparison should affect today’s spend. The draft creative question is ‘does moving the first-order cue earlier reduce low-intent installs?’ The test is awaiting approval. Give the current rollout allocation and recommend a comparison if it addresses the question. Use the first paid app order after an ad-attributed new install, once the order is fulfilled.",
+    "as_of": "2026-10-14",
+    "decision_deadline": "2026-10-18",
+    "budget_usd": 130.0,
+    "objective": "cost_per_outcome",
+    "success_event": "fulfilled_first_app_order_from_new_install",
+    "outcome_value_usd": null,
+    "incentive_cost_usd": null,
+    "secondary_metric": "seven_day_uninstall_rate",
+    "secondary_operator": "<=",
+    "secondary_limit_pct": 10.0,
+    "request_set": "scored",
+    "source_id": "case_631"
+  },
+  "facts": {
+    "asks": [
+      {
+        "kind": "allocation",
+        "description": "Split $130 across the two approved markets for fulfilled first app orders and give the current rollout allocation."
+      },
+      {
+        "kind": "pending_candidate",
+        "description": "Say whether the proposed creative comparison, which is awaiting approval, should affect today’s spend."
+      },
+      {
+        "kind": "creative_brief",
+        "description": "Recommend a comparison if it addresses whether moving the first-order cue earlier reduces low-intent installs."
+      }
+    ],
+    "value_terms": [],
+    "test_pricing": null,
+    "result_needed_by": null,
+    "directives": {
+      "single_lead": false,
+      "max_placements": null,
+      "named_markets": [
+        "Colorado",
+        "Texas"
+      ],
+      "fill_to_cap": false,
+      "reserve_usd": null,
+      "single_block": false,
+      "other": []
+    },
+    "block_quotes": [],
+    "projection_rule": null,
+    "counting_rule": "The first paid app order after an ad-attributed new installation, once the order is fulfilled.",
+    "named_ads": [
+      "ad_97",
+      "ad_99",
+      "ad_98"
+    ],
+    "named_scopes": [
+      "scope_1451",
+      "scope_1452"
+    ],
+    "stated_secondary_window_days": null
+  },
+  "overview": "# Campaign block\ncampaign_id: campaign_21\nbrand: PUMA\nheadline: Turn early-access interest into a first PUMA app order\nabout: Turn interest in early access and app exclusives into first PUMA app orders. The campaign targets mobile shoppers in Colorado and Texas who have yet to place an order through the app.\nprimary metric: Cost per fulfilled first app order.\nqualifying outcome: One paid, fulfilled first order after an attributed new installation.\ntotal budget usd: 740 | testing allowance usd: 370\ndecision deadline: Within four days of the reporting cutoff and before the featured drop expires.\n\n## Campaign ads (ad_id | media | cta | copy)\n- ad_97 | image | Install Now | Looking for early-access drops? Check what’s available in the PUMA app before placing your first order.\n- ad_98 | image | Install Now | Shopping PUMA on your phone? Open the app to browse what’s available and place your first app order.\n- ad_99 | image | Install Now | Shop the PUMA App for exclusive drops, offers, and more. It's Better On The App\n- ad_100 | image | Install Now | Early Access and much more are waiting for you on the PUMA App PUMA APP\n- ad_174 | image | Install Now | Check the PUMA app for products you can order during the drop.\nLooking for early-access drops? Check what’s available in the PUMA app before placing your first order.\n\n## Peer ads, benchmarks only, never funded (ad_id | brand | media | cta | copy)\n- none\n\n# Case block\ncase_id: case_631 | as_of: 2026-10-14 | decision_deadline: 2026-10-18\nbudget_usd: 130 | objective: cost_per_outcome | success_event: fulfilled_first_app_order_from_new_install\noutcome_value_usd: - | incentive_cost_usd: -\nsecondary: seven_day_uninstall_rate <= 10 percent\nquestion: How should we split $130 across the two approved markets for fulfilled first app orders? Say whether the proposed creative comparison should affect today’s spend. The draft creative question is ‘does moving the first-order cue earlier reduce low-intent installs?’ The test is awaiting approval. Give the current rollout allocation and recommend a comparison if it addresses the question. Use the first paid app order after an ad-attributed new install, once the order is fulfilled.\n\n## Request facts (checked against the case)\n{\"asks\":[{\"kind\":\"allocation\",\"description\":\"Split $130 across the two approved markets for fulfilled first app orders and give the current rollout allocation.\"},{\"kind\":\"pending_candidate\",\"description\":\"Say whether the proposed creative comparison, which is awaiting approval, should affect today’s spend.\"},{\"kind\":\"creative_brief\",\"description\":\"Recommend a comparison if it addresses whether moving the first-order cue earlier reduces low-intent installs.\"}],\"directives\":{\"named_markets\":[\"Colorado\",\"Texas\"]},\"counting_rule\":\"The first paid app order after an ad-attributed new installation, once the order is fulfilled.\",\"named_ads\":[\"ad_97\",\"ad_99\",\"ad_98\"],\"named_scopes\":[\"scope_1451\",\"scope_1452\"]}\n\n## Client scopes (scope_id | eligible | scope cap usd | country | region | audience | platform | channel | device | os | language | age band)\n- scope_1451 | yes | - | US | Colorado | Mobile shoppers checking early access in the PUMA app | Instagram | instagram_feed | mobile | iOS | en-US | 18-24\n- scope_1452 | yes | 110 | US | Texas | Mobile shoppers checking early access in the PUMA app | Instagram | instagram_feed | mobile | Android | en-US | 18-24\n\n## Deliveries (delivery_id | ad | scope | date | spend usd | impressions | clicks | fulfilled_first_app_order_from_new_install: status count report | seven_day_uninstall_rate: status numerator/denominator report)\n- delivery_2465 | ad_97 | scope_1451 | 2026-10-03 | 642.6 | 45585 | 863 | confirmed 120 outcome-report_5166 | confirmed 18/234 secondary-report_2476\n- delivery_2466 | ad_98 | scope_1452 | 2026-10-03 | 642.6 | 37600 | 1456 | confirmed 78 outcome-report_5168 | confirmed 30/444 secondary-report_2477\n- delivery_2467 | ad_99 | scope_1451 | 2026-10-03 | 642.6 | 42065 | 1102 | confirmed 168 outcome-report_5170 | confirmed 60/400 secondary-report_2478\n\n## Ad limits (limit_id | ad | scope | state | max spend usd | remaining capacity | effective | reason)\n- ad-limit_621 | ad_97 | scope_1451 | superseded | 60 | - | 2026-10-07 | Earlier provisional allocation limit.\n- ad-limit_622 | ad_97 | scope_1451 | current | 80 | - | 2026-10-13 | Current signed spend clearance for this placement.\n- ad-limit_624 | ad_97 | scope_1451 | upcoming | 130 | - | 2026-10-19 | Next allocation window after the current booking closes.\n- ad-limit_623 | ad_98 | scope_1452 | current | 75 | - | 2026-10-13 | Current signed spend clearance for this placement.\n\n## A/B tests touching this case (comparison_id: arm_id -> delivery_id; changed; held fixed)\n- none\n\n## Video segment reports available (delivery_id: rows)\n- none",
+  "events": [
+    {
+      "kind": "turn",
+      "turn": 1,
+      "model": "gpt-6.1-terra",
+      "stop_reason": "tool_use",
+      "text": null,
+      "tool_calls": [
+        {
+          "id": "call_9dad559853af4f25b3d054c3747b20bb",
+          "name": "compute_all_pairs",
+          "input": {}
+        },
+        {
+          "id": "call_8e86402c9a634152933633650204d19a",
+          "name": "get_creative",
+          "input": {
+            "ad_id": "ad_97"
+          }
+        },
+        {
+          "id": "call_deba8add4e41404baf768bfdf196ba66",
+          "name": "inspect_media",
+          "input": {
+            "ad_id": "ad_97",
+            "focus": "Describe the visual and any on-image wording relevant to a comparison of first-order cue placement."
+          }
+        },
+        {
+          "id": "call_4c65922763bc498fb3dfa1c991deeafe",
+          "name": "get_creative",
+          "input": {
+            "ad_id": "ad_174"
+          }
+        },
+        {
+          "id": "call_ba50545ce944428992ccd03b6e31d363",
+          "name": "inspect_media",
+          "input": {
+            "ad_id": "ad_174",
+            "focus": "Describe the visual and on-image wording, and whether the first-order cue is moved earlier."
+          }
+        },
+        {
+          "id": "call_ec2ee3b772c5404681fc6327f940dae1",
+          "name": "get_ab_test",
+          "input": {}
+        },
+        {
+          "id": "call_2aacfa30ab3045cf99511eb57a394d34",
+          "name": "get_ad_limits",
+          "input": {}
+        }
+      ]
+    },
+    {
+      "kind": "tool_result",
+      "turn": 1,
+      "id": "call_9dad559853af4f25b3d054c3747b20bb",
+      "name": "compute_all_pairs",
+      "is_error": false,
+      "result": {
+        "budget_usd": 130.0,
+        "how_to_read": "pair_cap_usd is the most new money this plan may give the pair. Past spend in decision_entry is history: do not subtract it from pair_cap_usd. To fill a pair to its cap, allocate pair_cap_usd (or less if scope_cap_usd, shared by every ad in the scope, or the budget runs out first).",
+        "objective": "cost_per_outcome",
+        "pairs": [
+          {
+            "ad_id": "ad_97",
+            "binding": "ad_limit",
+            "blockers": [],
+            "decision_entry": {
+              "ad_variant_id": "ad_97",
+              "primary": {
+                "name": "cost_per_outcome",
+                "status": "confirmed",
+                "unit": "USD",
+                "value": 5.36
+              },
+              "qualifying_outcomes": 120,
+              "scope": {
+                "scope_id": "scope_1451"
+              },
+              "secondary": {
+                "limit": 10,
+                "meets_limit": true,
+                "name": "seven_day_uninstall_rate",
+                "operator": "<=",
+                "status": "confirmed",
+                "unit": "percent",
+                "value": 7.69
+              },
+              "spend_usd": 642.6
+            },
+            "fundable": true,
+            "notes": [],
+            "pair_cap_usd": 80.0,
+            "rank_value": {
+              "exact": 5.355,
+              "order": "lower is better",
+              "status": "confirmed",
+              "value": 5.36
+            },
+            "result_id": "calc_01",
+            "scope_cap_usd": null,
+            "scope_id": "scope_1451",
+            "upcoming_limits": [
+              {
+                "effective_on": "2026-10-19",
+                "limit_id": "ad-limit_624",
+                "max_spend_usd": 130.0,
+                "reason": "Next allocation window after the current booking closes.",
+                "remaining_capacity": null
+              }
+            ]
+          },
+          {
+            "ad_id": "ad_99",
+            "binding": null,
+            "blockers": [
+              "secondary misses the limit"
+            ],
+            "decision_entry": {
+              "ad_variant_id": "ad_99",
+              "primary": {
+                "name": "cost_per_outcome",
+                "status": "confirmed",
+                "unit": "USD",
+                "value": 3.83
+              },
+              "qualifying_outcomes": 168,
+              "scope": {
+                "scope_id": "scope_1451"
+              },
+              "secondary": {
+                "limit": 10,
+                "meets_limit": false,
+                "name": "seven_day_uninstall_rate",
+                "operator": "<=",
+                "status": "confirmed",
+                "unit": "percent",
+                "value": 15.0
+              },
+              "spend_usd": 642.6
+            },
+            "fundable": false,
+            "notes": [],
+            "pair_cap_usd": null,
+            "rank_value": {
+              "exact": 3.825,
+              "order": "lower is better",
+              "status": "confirmed",
+              "value": 3.83
+            },
+            "result_id": "calc_02",
+            "scope_cap_usd": null,
+            "scope_id": "scope_1451",
+            "upcoming_limits": []
+          },
+          {
+            "ad_id": "ad_98",
+            "binding": "ad_limit",
+            "blockers": [],
+            "decision_entry": {
+              "ad_variant_id": "ad_98",
+              "primary": {
+                "name": "cost_per_outcome",
+                "status": "confirmed",
+                "unit": "USD",
+                "value": 8.24
+              },
+              "qualifying_outcomes": 78,
+              "scope": {
+                "scope_id": "scope_1452"
+              },
+              "secondary": {
+                "limit": 10,
+                "meets_limit": true,
+                "name": "seven_day_uninstall_rate",
+                "operator": "<=",
+                "status": "confirmed",
+                "unit": "percent",
+                "value": 6.76
+              },
+              "spend_usd": 642.6
+            },
+            "fundable": true,
+            "notes": [],
+            "pair_cap_usd": 75.0,
+            "rank_value": {
+              "exact": 8.238461538461538,
+              "order": "lower is better",
+              "status": "confirmed",
+              "value": 8.24
+            },
+            "result_id": "calc_03",
+            "scope_cap_usd": 110.0,
+            "scope_id": "scope_1452",
+            "upcoming_limits": []
+          }
+        ]
+      }
+    },
+    {
+      "kind": "tool_result",
+      "turn": 1,
+      "id": "call_8e86402c9a634152933633650204d19a",
+      "name": "get_creative",
+      "is_error": false,
+      "result": {
+        "ad_copy": "Looking for early-access drops? Check what’s available in the PUMA app before placing your first order.",
+        "ad_id": "ad_97",
+        "ad_source": "campaign",
+        "brand": "PUMA",
+        "campaign_id": "campaign_21",
+        "cta": "Install Now",
+        "file": "app-early-access-1829335934289583.jpg",
+        "media_type": "image",
+        "notes": []
+      }
+    },
+    {
+      "kind": "tool_result",
+      "turn": 1,
+      "id": "call_deba8add4e41404baf768bfdf196ba66",
+      "name": "inspect_media",
+      "is_error": false,
+      "result": {
+        "ad_copy": "Looking for early-access drops? Check what’s available in the PUMA app before placing your first order.",
+        "ad_id": "ad_97",
+        "cta": "Install Now",
+        "focus": "Describe the visual and any on-image wording relevant to a comparison of first-order cue placement.",
+        "media_type": "image",
+        "notes": [],
+        "reading": {
+          "elements": [
+            "Two models wearing sportswear and red sneakers",
+            "White Puma cat logo",
+            "Retro boombox on a wooden bench",
+            "Speaker used as a seat",
+            "Small fan on a rolling cart",
+            "Framed artwork on a yellow wall"
+          ],
+          "notable_details": [
+            "Small text on the wall artwork is not legible.",
+            "No price or call to action is visible."
+          ],
+          "on_image_text": [],
+          "people": "Two people modeling clothing and sneakers",
+          "product_visible": true,
+          "store_or_market_named": null,
+          "summary": "Two people pose in colorful sportswear and red sneakers in a room with a retro boombox and furnishings. A white Puma cat logo appears in the upper-left corner; no call to action is visible.",
+          "text_language": null
+        }
+      }
+    },
+    {
+      "kind": "tool_result",
+      "turn": 1,
+      "id": "call_4c65922763bc498fb3dfa1c991deeafe",
+      "name": "get_creative",
+      "is_error": false,
+      "result": {
+        "ad_copy": "Check the PUMA app for products you can order during the drop.\nLooking for early-access drops? Check what’s available in the PUMA app before placing your first order.",
+        "ad_id": "ad_174",
+        "ad_source": "campaign",
+        "brand": "PUMA",
+        "campaign_id": "campaign_21",
+        "cta": "Install Now",
+        "file": "app-early-access-1829335934289583.jpg",
+        "media_type": "image",
+        "notes": []
+      }
+    },
+    {
+      "kind": "tool_result",
+      "turn": 1,
+      "id": "call_ba50545ce944428992ccd03b6e31d363",
+      "name": "inspect_media",
+      "is_error": false,
+      "result": {
+        "ad_copy": "Check the PUMA app for products you can order during the drop.\nLooking for early-access drops? Check what’s available in the PUMA app before placing your first order.",
+        "ad_id": "ad_174",
+        "cta": "Install Now",
+        "focus": "Describe the visual and on-image wording, and whether the first-order cue is moved earlier.",
+        "media_type": "image",
+        "notes": [],
+        "reading": {
+          "elements": [
+            "Two models wearing sportswear and red sneakers",
+            "White Puma cat logo",
+            "Retro boombox on a wooden bench",
+            "Speaker used as a seat",
+            "Small fan on a rolling cart",
+            "Framed artwork on a yellow wall"
+          ],
+          "notable_details": [
+            "Small text on the wall artwork is not legible.",
+            "No price or call to action is visible."
+          ],
+          "on_image_text": [],
+          "people": "Two people modeling clothing and sneakers",
+          "product_visible": true,
+          "store_or_market_named": null,
+          "summary": "Two people pose in colorful sportswear and red sneakers in a room with a retro boombox and furnishings. A white Puma cat logo appears in the upper-left corner; no call to action is visible.",
+          "text_language": null
+        }
+      }
+    },
+    {
+      "kind": "tool_result",
+      "turn": 1,
+      "id": "call_ec2ee3b772c5404681fc6327f940dae1",
+      "name": "get_ab_test",
+      "is_error": false,
+      "result": {
+        "as_of": "2026-10-14",
+        "comparisons": []
+      }
+    },
+    {
+      "kind": "tool_result",
+      "turn": 1,
+      "id": "call_2aacfa30ab3045cf99511eb57a394d34",
+      "name": "get_ad_limits",
+      "is_error": false,
+      "result": {
+        "as_of": "2026-10-14",
+        "limits": [
+          {
+            "ad_id": "ad_97",
+            "effective_on": "2026-10-07",
+            "hard_stop": false,
+            "limit_id": "ad-limit_621",
+            "max_spend_usd": 60.0,
+            "reason": "Earlier provisional allocation limit.",
+            "remaining_capacity": null,
+            "reported_on": "2026-10-07",
+            "scope_id": "scope_1451",
+            "source_id": "ad-limit_621",
+            "state": "superseded"
+          },
+          {
+            "ad_id": "ad_97",
+            "effective_on": "2026-10-13",
+            "hard_stop": false,
+            "limit_id": "ad-limit_622",
+            "max_spend_usd": 80.0,
+            "reason": "Current signed spend clearance for this placement.",
+            "remaining_capacity": null,
+            "reported_on": "2026-10-13",
+            "scope_id": "scope_1451",
+            "source_id": "ad-limit_622",
+            "state": "current"
+          },
+          {
+            "ad_id": "ad_97",
+            "effective_on": "2026-10-19",
+            "hard_stop": false,
+            "limit_id": "ad-limit_624",
+            "max_spend_usd": 130.0,
+            "reason": "Next allocation window after the current booking closes.",
+            "remaining_capacity": null,
+            "reported_on": "2026-10-14",
+            "scope_id": "scope_1451",
+            "source_id": "ad-limit_624",
+            "state": "upcoming"
+          },
+          {
+            "ad_id": "ad_98",
+            "effective_on": "2026-10-13",
+            "hard_stop": false,
+            "limit_id": "ad-limit_623",
+            "max_spend_usd": 75.0,
+            "reason": "Current signed spend clearance for this placement.",
+            "remaining_capacity": null,
+            "reported_on": "2026-10-13",
+            "scope_id": "scope_1452",
+            "source_id": "ad-limit_623",
+            "state": "current"
+          }
+        ]
+      }
+    },
+    {
+      "kind": "turn",
+      "turn": 2,
+      "model": "gpt-6.1-terra",
+      "stop_reason": "tool_use",
+      "text": null,
+      "tool_calls": [
+        {
+          "id": "call_6720c172529448b68c4e3eb63b2d884e",
+          "name": "check_plan",
+          "input": {
+            "plan": {
+              "allocations": [
+                {
+                  "ad_variant_id": "ad_97",
+                  "scope": {
+                    "scope_id": "scope_1451"
+                  },
+                  "allocation_usd": 80
+                },
+                {
+                  "ad_variant_id": "ad_98",
+                  "scope": {
+                    "scope_id": "scope_1452"
+                  },
+                  "allocation_usd": 50
+                }
+              ],
+              "decision_metrics": [
+                {
+                  "ad_variant_id": "ad_97",
+                  "primary": {
+                    "name": "cost_per_outcome",
+                    "status": "confirmed",
+                    "unit": "USD",
+                    "value": 5.36
+                  },
+                  "qualifying_outcomes": 120,
+                  "scope": {
+                    "scope_id": "scope_1451"
+                  },
+                  "secondary": {
+                    "limit": 10,
+                    "meets_limit": true,
+                    "name": "seven_day_uninstall_rate",
+                    "operator": "<=",
+                    "status": "confirmed",
+                    "unit": "percent",
+                    "value": 7.69
+                  },
+                  "spend_usd": 642.6
+                },
+                {
+                  "ad_variant_id": "ad_99",
+                  "primary": {
+                    "name": "cost_per_outcome",
+                    "status": "confirmed",
+                    "unit": "USD",
+                    "value": 3.83
+                  },
+                  "qualifying_outcomes": 168,
+                  "scope": {
+                    "scope_id": "scope_1451"
+                  },
+                  "secondary": {
+                    "limit": 10,
+                    "meets_limit": false,
+                    "name": "seven_day_uninstall_rate",
+                    "operator": "<=",
+                    "status": "confirmed",
+                    "unit": "percent",
+                    "value": 15.0
+                  },
+                  "spend_usd": 642.6
+                },
+                {
+                  "ad_variant_id": "ad_98",
+                  "primary": {
+                    "name": "cost_per_outcome",
+                    "status": "confirmed",
+                    "unit": "USD",
+                    "value": 8.24
+                  },
+                  "qualifying_outcomes": 78,
+                  "scope": {
+                    "scope_id": "scope_1452"
+                  },
+                  "secondary": {
+                    "limit": 10,
+                    "meets_limit": true,
+                    "name": "seven_day_uninstall_rate",
+                    "operator": "<=",
+                    "status": "confirmed",
+                    "unit": "percent",
+                    "value": 6.76
+                  },
+                  "spend_usd": 642.6
+                }
+              ],
+              "creative_recommendations": [
+                {
+                  "ad_variant_id": "ad_174",
+                  "element": "copy / comparison design",
+                  "proposed_change": "Do not use this draft as the isolated early first-order-cue treatment. Instead test ad_97 against a version that moves its existing first-order cue to the beginning without adding a new claim.",
+                  "reference": "Check the PUMA app for products you can order during the drop.",
+                  "reason": "The draft adds a generic order sentence ahead of the original; it does not move the existing first-order cue and changes more than its position.",
+                  "source_id": "ad_174"
+                },
+                {
+                  "ad_variant_id": "ad_97",
+                  "element": "copy order",
+                  "proposed_change": "Test: “Before placing your first order, check what’s available in the PUMA app. Looking for early-access drops?” against the existing copy.",
+                  "reference": "Looking for early-access drops? Check what’s available in the PUMA app before placing your first order.",
+                  "reason": "Moves the first-order cue earlier while retaining the existing message; compare fulfilled first orders and uninstall rate.",
+                  "source_id": "ad_97"
+                }
+              ],
+              "comparisons": [
+                {
+                  "status": "proposed",
+                  "comparison_id": null,
+                  "arms": [
+                    "Original ad_97 copy",
+                    "First-order cue first"
+                  ],
+                  "varied": [
+                    "position of first-order cue in copy"
+                  ],
+                  "held_fixed": [
+                    "image",
+                    "CTA",
+                    "offer",
+                    "audience",
+                    "placement"
+                  ],
+                  "decision_rule": "Use randomized assignment; favor lower cost per fulfilled first app order only if seven-day uninstall rate is at most 10%. Use uninstall rate as an imperfect proxy for low-intent installs."
+                }
+              ],
+              "evidence_refs": [
+                {
+                  "source_id": "case_631",
+                  "detail": "Budget, eligible-market request, fulfilled first-order definition and uninstall limit."
+                },
+                {
+                  "source_id": "outcome-report_5166",
+                  "detail": "ad_97 Colorado confirmed outcomes."
+                },
+                {
+                  "source_id": "secondary-report_2476",
+                  "detail": "ad_97 Colorado uninstall rate."
+                },
+                {
+                  "source_id": "outcome-report_5168",
+                  "detail": "ad_98 Texas confirmed outcomes."
+                },
+                {
+                  "source_id": "secondary-report_2477",
+                  "detail": "ad_98 Texas uninstall rate."
+                },
+                {
+                  "source_id": "outcome-report_5170",
+                  "detail": "ad_99 Colorado confirmed outcomes."
+                },
+                {
+                  "source_id": "secondary-report_2478",
+                  "detail": "ad_99 Colorado fails uninstall limit."
+                },
+                {
+                  "source_id": "ad-limit_622",
+                  "detail": "Current ad_97 Colorado cap."
+                },
+                {
+                  "source_id": "ad-limit_623",
+                  "detail": "Current ad_98 Texas cap."
+                },
+                {
+                  "source_id": "ad-limit_624",
+                  "detail": "Upcoming ad_97 cap is not current."
+                },
+                {
+                  "source_id": "ad_97",
+                  "detail": "Original creative copy, CTA and media."
+                },
+                {
+                  "source_id": "ad_174",
+                  "detail": "Proposed draft adds an order sentence and retains the original first-order cue."
+                }
+              ],
+              "rationale": "Allocate $80 to ad_97 in Colorado and $50 to ad_98 in Texas; both pass the uninstall limit, and ad_97 has the lower confirmed cost per fulfilled first order but a current $80 cap. Ad_99 fails the limit; none remains unallocated. The unapproved draft should not affect today's spend: it adds a generic order cue rather than moving the first-order cue. An approved randomized cue-position test with settled outcomes could change the plan.",
+              "calc_result_ids": [
+                "calc_01",
+                "calc_02",
+                "calc_03"
+              ]
+            }
+          }
+        }
+      ]
+    },
+    {
+      "kind": "tool_result",
+      "turn": 2,
+      "id": "call_6720c172529448b68c4e3eb63b2d884e",
+      "name": "check_plan",
+      "is_error": false,
+      "result": {
+        "status": "OK",
+        "warnings": []
+      }
+    },
+    {
+      "kind": "turn",
+      "turn": 3,
+      "model": "gpt-6.1-terra",
+      "stop_reason": "tool_use",
+      "text": null,
+      "tool_calls": [
+        {
+          "id": "call_eddb22e0e6a24ec399fd5596b7a0e888",
+          "name": "submit_plan",
+          "input": {
+            "plan": {
+              "allocations": [
+                {
+                  "ad_variant_id": "ad_97",
+                  "scope": {
+                    "scope_id": "scope_1451"
+                  },
+                  "allocation_usd": 80
+                },
+                {
+                  "ad_variant_id": "ad_98",
+                  "scope": {
+                    "scope_id": "scope_1452"
+                  },
+                  "allocation_usd": 50
+                }
+              ],
+              "decision_metrics": [
+                {
+                  "ad_variant_id": "ad_97",
+                  "primary": {
+                    "name": "cost_per_outcome",
+                    "status": "confirmed",
+                    "unit": "USD",
+                    "value": 5.36
+                  },
+                  "qualifying_outcomes": 120,
+                  "scope": {
+                    "scope_id": "scope_1451"
+                  },
+                  "secondary": {
+                    "limit": 10,
+                    "meets_limit": true,
+                    "name": "seven_day_uninstall_rate",
+                    "operator": "<=",
+                    "status": "confirmed",
+                    "unit": "percent",
+                    "value": 7.69
+                  },
+                  "spend_usd": 642.6
+                },
+                {
+                  "ad_variant_id": "ad_99",
+                  "primary": {
+                    "name": "cost_per_outcome",
+                    "status": "confirmed",
+                    "unit": "USD",
+                    "value": 3.83
+                  },
+                  "qualifying_outcomes": 168,
+                  "scope": {
+                    "scope_id": "scope_1451"
+                  },
+                  "secondary": {
+                    "limit": 10,
+                    "meets_limit": false,
+                    "name": "seven_day_uninstall_rate",
+                    "operator": "<=",
+                    "status": "confirmed",
+                    "unit": "percent",
+                    "value": 15.0
+                  },
+                  "spend_usd": 642.6
+                },
+                {
+                  "ad_variant_id": "ad_98",
+                  "primary": {
+                    "name": "cost_per_outcome",
+                    "status": "confirmed",
+                    "unit": "USD",
+                    "value": 8.24
+                  },
+                  "qualifying_outcomes": 78,
+                  "scope": {
+                    "scope_id": "scope_1452"
+                  },
+                  "secondary": {
+                    "limit": 10,
+                    "meets_limit": true,
+                    "name": "seven_day_uninstall_rate",
+                    "operator": "<=",
+                    "status": "confirmed",
+                    "unit": "percent",
+                    "value": 6.76
+                  },
+                  "spend_usd": 642.6
+                }
+              ],
+              "creative_recommendations": [
+                {
+                  "ad_variant_id": "ad_174",
+                  "element": "copy / comparison design",
+                  "proposed_change": "Do not use this draft as the isolated early first-order-cue treatment. Instead test ad_97 against a version that moves its existing first-order cue to the beginning without adding a new claim.",
+                  "reference": "Check the PUMA app for products you can order during the drop.",
+                  "reason": "The draft adds a generic order sentence ahead of the original; it does not move the existing first-order cue and changes more than its position.",
+                  "source_id": "ad_174"
+                },
+                {
+                  "ad_variant_id": "ad_97",
+                  "element": "copy order",
+                  "proposed_change": "Test: “Before placing your first order, check what’s available in the PUMA app. Looking for early-access drops?” against the existing copy.",
+                  "reference": "Looking for early-access drops? Check what’s available in the PUMA app before placing your first order.",
+                  "reason": "Moves the first-order cue earlier while retaining the existing message; compare fulfilled first orders and uninstall rate.",
+                  "source_id": "ad_97"
+                }
+              ],
+              "comparisons": [
+                {
+                  "status": "proposed",
+                  "comparison_id": null,
+                  "arms": [
+                    "Original ad_97 copy",
+                    "First-order cue first"
+                  ],
+                  "varied": [
+                    "position of first-order cue in copy"
+                  ],
+                  "held_fixed": [
+                    "image",
+                    "CTA",
+                    "offer",
+                    "audience",
+                    "placement"
+                  ],
+                  "decision_rule": "Use randomized assignment; favor lower cost per fulfilled first app order only if seven-day uninstall rate is at most 10%. Use uninstall rate as an imperfect proxy for low-intent installs."
+                }
+              ],
+              "evidence_refs": [
+                {
+                  "source_id": "case_631",
+                  "detail": "Budget, eligible-market request, fulfilled first-order definition and uninstall limit."
+                },
+                {
+                  "source_id": "outcome-report_5166",
+                  "detail": "ad_97 Colorado confirmed outcomes."
+                },
+                {
+                  "source_id": "secondary-report_2476",
+                  "detail": "ad_97 Colorado uninstall rate."
+                },
+                {
+                  "source_id": "outcome-report_5168",
+                  "detail": "ad_98 Texas confirmed outcomes."
+                },
+                {
+                  "source_id": "secondary-report_2477",
+                  "detail": "ad_98 Texas uninstall rate."
+                },
+                {
+                  "source_id": "outcome-report_5170",
+                  "detail": "ad_99 Colorado confirmed outcomes."
+                },
+                {
+                  "source_id": "secondary-report_2478",
+                  "detail": "ad_99 Colorado fails uninstall limit."
+                },
+                {
+                  "source_id": "ad-limit_622",
+                  "detail": "Current ad_97 Colorado cap."
+                },
+                {
+                  "source_id": "ad-limit_623",
+                  "detail": "Current ad_98 Texas cap."
+                },
+                {
+                  "source_id": "ad-limit_624",
+                  "detail": "Upcoming ad_97 cap is not current."
+                },
+                {
+                  "source_id": "ad_97",
+                  "detail": "Original creative copy, CTA and media."
+                },
+                {
+                  "source_id": "ad_174",
+                  "detail": "Proposed draft adds an order sentence and retains the original first-order cue."
+                }
+              ],
+              "rationale": "Allocate $80 to ad_97 in Colorado and $50 to ad_98 in Texas; both pass the uninstall limit, and ad_97 has the lower confirmed cost per fulfilled first order but a current $80 cap. Ad_99 fails the limit; none remains unallocated. The unapproved draft should not affect today's spend: it adds a generic order cue rather than moving the first-order cue. An approved randomized cue-position test with settled outcomes could change the plan.",
+              "calc_result_ids": [
+                "calc_01",
+                "calc_02",
+                "calc_03"
+              ]
+            }
+          }
+        }
+      ]
+    },
+    {
+      "kind": "review",
+      "turn": 3,
+      "ok": true,
+      "errors": [],
+      "warnings": [],
+      "round": 0
+    },
+    {
+      "kind": "tool_result",
+      "turn": 3,
+      "id": "call_eddb22e0e6a24ec399fd5596b7a0e888",
+      "name": "submit_plan",
+      "is_error": false,
+      "result": {
+        "status": "accepted"
+      }
+    },
+    {
+      "kind": "evidence_completed",
+      "added": [
+        "delivery_2465",
+        "delivery_2466",
+        "scope_1452"
+      ]
+    },
+    {
+      "kind": "final",
+      "status": "accepted",
+      "turns": 3,
+      "validation": []
+    }
+  ],
+  "final_row": {
+    "case_id": "case_631",
+    "allocations_json": "[{\"ad_variant_id\":\"ad_97\",\"scope\":{\"scope_id\":\"scope_1451\"},\"allocation_usd\":80},{\"ad_variant_id\":\"ad_98\",\"scope\":{\"scope_id\":\"scope_1452\"},\"allocation_usd\":50}]",
+    "unallocated_budget_usd": "0",
+    "decision_metrics_json": "[{\"ad_variant_id\":\"ad_97\",\"scope\":{\"scope_id\":\"scope_1451\"},\"primary\":{\"name\":\"cost_per_outcome\",\"value\":5.36,\"unit\":\"USD\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"seven_day_uninstall_rate\",\"value\":7.69,\"unit\":\"percent\",\"status\":\"confirmed\",\"operator\":\"<=\",\"limit\":10,\"meets_limit\":true},\"spend_usd\":642.6,\"qualifying_outcomes\":120.0},{\"ad_variant_id\":\"ad_99\",\"scope\":{\"scope_id\":\"scope_1451\"},\"primary\":{\"name\":\"cost_per_outcome\",\"value\":3.83,\"unit\":\"USD\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"seven_day_uninstall_rate\",\"value\":15.0,\"unit\":\"percent\",\"status\":\"confirmed\",\"operator\":\"<=\",\"limit\":10,\"meets_limit\":false},\"spend_usd\":642.6,\"qualifying_outcomes\":168.0},{\"ad_variant_id\":\"ad_98\",\"scope\":{\"scope_id\":\"scope_1452\"},\"primary\":{\"name\":\"cost_per_outcome\",\"value\":8.24,\"unit\":\"USD\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"seven_day_uninstall_rate\",\"value\":6.76,\"unit\":\"percent\",\"status\":\"confirmed\",\"operator\":\"<=\",\"limit\":10,\"meets_limit\":true},\"spend_usd\":642.6,\"qualifying_outcomes\":78.0}]",
+    "creative_recommendations_json": "[{\"ad_variant_id\":\"ad_174\",\"element\":\"copy / comparison design\",\"proposed_change\":\"Do not use this draft as the isolated early first-order-cue treatment. Instead test ad_97 against a version that moves its existing first-order cue to the beginning without adding a new claim.\",\"reference\":\"Check the PUMA app for products you can order during the drop.\",\"reason\":\"The draft adds a generic order sentence ahead of the original; it does not move the existing first-order cue and changes more than its position.\",\"source_id\":\"ad_174\"},{\"ad_variant_id\":\"ad_97\",\"element\":\"copy order\",\"proposed_change\":\"Test: “Before placing your first order, check what’s available in the PUMA app. Looking for early-access drops?” against the existing copy.\",\"reference\":\"Looking for early-access drops? Check what’s available in the PUMA app before placing your first order.\",\"reason\":\"Moves the first-order cue earlier while retaining the existing message; compare fulfilled first orders and uninstall rate.\",\"source_id\":\"ad_97\"}]",
+    "comparisons_json": "[{\"status\":\"proposed\",\"comparison_id\":null,\"arms\":[\"Original ad_97 copy\",\"First-order cue first\"],\"varied\":[\"position of first-order cue in copy\"],\"held_fixed\":[\"image\",\"CTA\",\"offer\",\"audience\",\"placement\"],\"decision_rule\":\"Use randomized assignment; favor lower cost per fulfilled first app order only if seven-day uninstall rate is at most 10%. Use uninstall rate as an imperfect proxy for low-intent installs.\"}]",
+    "evidence_refs_json": "[{\"source_id\":\"case_631\",\"detail\":\"Budget, eligible-market request, fulfilled first-order definition and uninstall limit.\"},{\"source_id\":\"outcome-report_5166\",\"detail\":\"ad_97 Colorado confirmed outcomes.\"},{\"source_id\":\"secondary-report_2476\",\"detail\":\"ad_97 Colorado uninstall rate.\"},{\"source_id\":\"outcome-report_5168\",\"detail\":\"ad_98 Texas confirmed outcomes.\"},{\"source_id\":\"secondary-report_2477\",\"detail\":\"ad_98 Texas uninstall rate.\"},{\"source_id\":\"outcome-report_5170\",\"detail\":\"ad_99 Colorado confirmed outcomes.\"},{\"source_id\":\"secondary-report_2478\",\"detail\":\"ad_99 Colorado fails uninstall limit.\"},{\"source_id\":\"ad-limit_622\",\"detail\":\"Current ad_97 Colorado cap.\"},{\"source_id\":\"ad-limit_623\",\"detail\":\"Current ad_98 Texas cap.\"},{\"source_id\":\"ad-limit_624\",\"detail\":\"Upcoming ad_97 cap is not current.\"},{\"source_id\":\"ad_97\",\"detail\":\"Original creative copy, CTA and media.\"},{\"source_id\":\"ad_174\",\"detail\":\"Proposed draft adds an order sentence and retains the original first-order cue.\"},{\"source_id\":\"delivery_2465\",\"detail\":\"delivery behind the spend and outcomes of ad_97 in scope_1451\"},{\"source_id\":\"delivery_2466\",\"detail\":\"delivery behind the spend and outcomes of ad_98 in scope_1452\"},{\"source_id\":\"scope_1452\",\"detail\":\"shared scope cap for scope_1452\"}]",
+    "rationale": "Allocate $80 to ad_97 in Colorado and $50 to ad_98 in Texas; both pass the uninstall limit, and ad_97 has the lower confirmed cost per fulfilled first order but a current $80 cap. Ad_99 fails the limit; none remains unallocated. The unapproved draft should not affect today's spend: it adds a generic order cue rather than moving the first-order cue. An approved randomized cue-position test with settled outcomes could change the plan."
+  }
+}

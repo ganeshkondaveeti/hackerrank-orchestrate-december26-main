@@ -1,0 +1,650 @@
+{
+  "case_id": "case_360",
+  "run_id": "20261213T082651Z-d322f2",
+  "calls": [
+    {
+      "role": "understand",
+      "model": "gpt-6.1-terra",
+      "case_id": "case_360",
+      "input_tokens": 273,
+      "output_tokens": 177,
+      "cache_creation_input_tokens": 0,
+      "cache_read_input_tokens": 2027,
+      "batch": false,
+      "cache_hit": false,
+      "latency_ms": 3240,
+      "stop_reason": "end_turn",
+      "prompt_hash": "9f251e0becbc6d95a2485ef962913eb5697cd674fb9a14383aea862176f8d78e",
+      "run_id": "20261213T082651Z-d322f2"
+    },
+    {
+      "role": "agent",
+      "model": "gpt-6.1-terra",
+      "case_id": "case_360",
+      "input_tokens": 945,
+      "output_tokens": 135,
+      "cache_creation_input_tokens": 0,
+      "cache_read_input_tokens": 4642,
+      "batch": false,
+      "cache_hit": false,
+      "latency_ms": 2823,
+      "stop_reason": "tool_use",
+      "prompt_hash": "cdd9a58304c440c2ab9010afc7e4bc717da8dd937d0392a45b311e62c7a388b6",
+      "run_id": "20261213T082651Z-d322f2"
+    },
+    {
+      "role": "agent",
+      "model": "gpt-6.1-terra",
+      "case_id": "case_360",
+      "input_tokens": 1388,
+      "output_tokens": 601,
+      "cache_creation_input_tokens": 0,
+      "cache_read_input_tokens": 5584,
+      "batch": false,
+      "cache_hit": false,
+      "latency_ms": 7893,
+      "stop_reason": "tool_use",
+      "prompt_hash": "9eaf9f188fcde7991c26d1533145765898e6d229f79be3fb5274426fb5dd3c97",
+      "run_id": "20261213T082651Z-d322f2"
+    },
+    {
+      "role": "agent",
+      "model": "gpt-6.1-terra",
+      "case_id": "case_360",
+      "input_tokens": 556,
+      "output_tokens": 534,
+      "cache_creation_input_tokens": 0,
+      "cache_read_input_tokens": 6969,
+      "batch": false,
+      "cache_hit": false,
+      "latency_ms": 7051,
+      "stop_reason": "tool_use",
+      "prompt_hash": "04f3ff0238ad2a780ead136343a2f01f59701cc65711ed1e36330b1c0eb71df8",
+      "run_id": "20261213T082651Z-d322f2"
+    }
+  ],
+  "notes": [],
+  "request": {
+    "case_id": "case_360",
+    "campaign_id": "campaign_15",
+    "question": "Which creative earns the next $145 when the client is optimizing for fulfilled featured multipack orders and caps the stock-related cancellation rate at 8%? Count each paid order for the featured multipack once it is fulfilled.",
+    "as_of": "2026-12-20",
+    "decision_deadline": "2026-12-23",
+    "budget_usd": 145.0,
+    "objective": "cost_per_outcome",
+    "success_event": "fulfilled_featured_multipack_order",
+    "outcome_value_usd": null,
+    "incentive_cost_usd": null,
+    "secondary_metric": "stock_related_cancellation_rate",
+    "secondary_operator": "<=",
+    "secondary_limit_pct": 8.0,
+    "request_set": "scored",
+    "source_id": "case_360"
+  },
+  "facts": {
+    "asks": [
+      {
+        "kind": "allocation",
+        "description": "Choose the creative to earn the next $145, optimizing for fulfilled featured multipack orders with a stock-related cancellation rate cap of 8%."
+      }
+    ],
+    "value_terms": [],
+    "test_pricing": null,
+    "result_needed_by": null,
+    "directives": {
+      "single_lead": true,
+      "max_placements": null,
+      "named_markets": [],
+      "fill_to_cap": false,
+      "reserve_usd": null,
+      "single_block": false,
+      "other": []
+    },
+    "block_quotes": [],
+    "projection_rule": null,
+    "counting_rule": "Count each paid order for the featured multipack once it is fulfilled.",
+    "named_ads": [],
+    "named_scopes": [],
+    "stated_secondary_window_days": null
+  },
+  "overview": "# Campaign block\ncampaign_id: campaign_15\nbrand: Red Bull\nheadline: Get Red Bull into the festive shop\nabout: Sell the featured Red Bull multipack to adults shopping for festive gatherings in eligible retailer delivery areas in Greater London and the West Midlands.\nprimary metric: Cost per verified multipack order.\nqualifying outcome: Count a paid, fulfilled order for the featured pack once.\ntotal budget usd: 720 | testing allowance usd: 360\ndecision deadline: Within three days of the reporting cutoff and before the holiday fulfillment window closes.\n\n## Campaign ads (ad_id | media | cta | copy)\n- ad_67 | video | Learn more | Getting together over the holidays? Look for the featured Red Bull multipack at a participating retailer.\n- ad_68 | video | Learn more | Picking up drinks for the weekend? Check whether the featured Red Bull multipack is available from your retailer.\n- ad_69 | video | Learn more | A season full of plans? Red Bull gives you wiiings to do it all and make the most of every festive moment. Red Bull\n- ad_70 | video | Learn more | A season full of plans? Red Bull gives you wiiings to do it all and make the most of every festive moment. Red Bull\n- ad_166 | video | Learn more | Check participating retailers for the featured multipack before the holidays.\nGetting together over the holidays? Look for the featured Red Bull multipack at a participating retailer.\n\n## Peer ads, benchmarks only, never funded (ad_id | brand | media | cta | copy)\n- none\n\n# Case block\ncase_id: case_360 | as_of: 2026-12-20 | decision_deadline: 2026-12-23\nbudget_usd: 145 | objective: cost_per_outcome | success_event: fulfilled_featured_multipack_order\noutcome_value_usd: - | incentive_cost_usd: -\nsecondary: stock_related_cancellation_rate <= 8 percent\nquestion: Which creative earns the next $145 when the client is optimizing for fulfilled featured multipack orders and caps the stock-related cancellation rate at 8%? Count each paid order for the featured multipack once it is fulfilled.\n\n## Request facts (checked against the case)\n{\"asks\":[{\"kind\":\"allocation\",\"description\":\"Choose the creative to earn the next $145, optimizing for fulfilled featured multipack orders with a stock-related cancellation rate cap of 8%.\"}],\"directives\":{\"single_lead\":true},\"counting_rule\":\"Count each paid order for the featured multipack once it is fulfilled.\"}\n\n## Client scopes (scope_id | eligible | scope cap usd | country | region | audience | platform | channel | device | os | language | age band)\n- scope_511 | yes | - | GB | Greater London | Shoppers adding drinks to a festive grocery order | YouTube | youtube_in_feed | mobile | iOS | en-GB | 18-24\n- scope_512 | no | - | GB | West Midlands | Shoppers adding drinks to a festive grocery order | YouTube | youtube_in_feed | mobile | Android | en-GB | 18-24\n\n## Deliveries (delivery_id | ad | scope | date | spend usd | impressions | clicks | fulfilled_featured_multipack_order: status count report | stock_related_cancellation_rate: status numerator/denominator report)\n- delivery_1092 | ad_67 | scope_511 | 2026-12-02 | 786.76 | 75279 | 3019 | confirmed 312 outcome-report_2270 | confirmed 72/800 secondary-report_1161\n- delivery_1093 | ad_68 | scope_511 | 2026-12-02 | 786.76 | 59545 | 2346 | confirmed 247 outcome-report_2272 | confirmed 39/650 secondary-report_1162\n- delivery_1094 | ad_67 | scope_512 | 2026-11-20 | 983.45 | 60134 | 1768 | confirmed 390 outcome-report_2274 | confirmed 35/500 secondary-report_1163\n\n## Ad limits (limit_id | ad | scope | state | max spend usd | remaining capacity | effective | reason)\n- none\n\n## A/B tests touching this case (comparison_id: arm_id -> delivery_id; changed; held fixed)\n- none\n\n## Video segment reports available (delivery_id: rows)\n- none",
+  "events": [
+    {
+      "kind": "turn",
+      "turn": 1,
+      "model": "gpt-6.1-terra",
+      "stop_reason": "tool_use",
+      "text": null,
+      "tool_calls": [
+        {
+          "id": "call_69757eb370cd4563815071a76b9e0f0d",
+          "name": "compute_all_pairs",
+          "input": {}
+        },
+        {
+          "id": "call_52c9e9500e9f48d3a7dd32d3509b5689",
+          "name": "get_creative",
+          "input": {
+            "ad_id": "ad_68"
+          }
+        },
+        {
+          "id": "call_71402c977f8b4ce4a7983ca9bc45ddf6",
+          "name": "inspect_media",
+          "input": {
+            "ad_id": "ad_68",
+            "focus": "Describe the visuals and on-screen text to inform whether this creative should be retained."
+          }
+        },
+        {
+          "id": "call_71d51a9d895b4e59b72c87523b130838",
+          "name": "get_ad_limits",
+          "input": {}
+        }
+      ]
+    },
+    {
+      "kind": "tool_result",
+      "turn": 1,
+      "id": "call_69757eb370cd4563815071a76b9e0f0d",
+      "name": "compute_all_pairs",
+      "is_error": false,
+      "result": {
+        "budget_usd": 145.0,
+        "how_to_read": "pair_cap_usd is the most new money this plan may give the pair. Past spend in decision_entry is history: do not subtract it from pair_cap_usd. To fill a pair to its cap, allocate pair_cap_usd (or less if scope_cap_usd, shared by every ad in the scope, or the budget runs out first).",
+        "objective": "cost_per_outcome",
+        "pairs": [
+          {
+            "ad_id": "ad_67",
+            "binding": null,
+            "blockers": [
+              "secondary misses the limit"
+            ],
+            "decision_entry": {
+              "ad_variant_id": "ad_67",
+              "primary": {
+                "name": "cost_per_outcome",
+                "status": "confirmed",
+                "unit": "USD",
+                "value": 2.52
+              },
+              "qualifying_outcomes": 312,
+              "scope": {
+                "scope_id": "scope_511"
+              },
+              "secondary": {
+                "limit": 8,
+                "meets_limit": false,
+                "name": "stock_related_cancellation_rate",
+                "operator": "<=",
+                "status": "confirmed",
+                "unit": "percent",
+                "value": 9.0
+              },
+              "spend_usd": 786.76
+            },
+            "fundable": false,
+            "notes": [],
+            "pair_cap_usd": null,
+            "rank_value": {
+              "exact": 2.5216666666666665,
+              "order": "lower is better",
+              "status": "confirmed",
+              "value": 2.52
+            },
+            "result_id": "calc_01",
+            "scope_cap_usd": null,
+            "scope_id": "scope_511",
+            "upcoming_limits": []
+          },
+          {
+            "ad_id": "ad_68",
+            "binding": null,
+            "blockers": [],
+            "decision_entry": {
+              "ad_variant_id": "ad_68",
+              "primary": {
+                "name": "cost_per_outcome",
+                "status": "confirmed",
+                "unit": "USD",
+                "value": 3.19
+              },
+              "qualifying_outcomes": 247,
+              "scope": {
+                "scope_id": "scope_511"
+              },
+              "secondary": {
+                "limit": 8,
+                "meets_limit": true,
+                "name": "stock_related_cancellation_rate",
+                "operator": "<=",
+                "status": "confirmed",
+                "unit": "percent",
+                "value": 6.0
+              },
+              "spend_usd": 786.76
+            },
+            "fundable": true,
+            "notes": [],
+            "pair_cap_usd": null,
+            "rank_value": {
+              "exact": 3.185263157894737,
+              "order": "lower is better",
+              "status": "confirmed",
+              "value": 3.19
+            },
+            "result_id": "calc_02",
+            "scope_cap_usd": null,
+            "scope_id": "scope_511",
+            "upcoming_limits": []
+          }
+        ]
+      }
+    },
+    {
+      "kind": "tool_result",
+      "turn": 1,
+      "id": "call_52c9e9500e9f48d3a7dd32d3509b5689",
+      "name": "get_creative",
+      "is_error": false,
+      "result": {
+        "ad_copy": "Picking up drinks for the weekend? Check whether the featured Red Bull multipack is available from your retailer.",
+        "ad_id": "ad_68",
+        "ad_source": "campaign",
+        "brand": "Red Bull",
+        "campaign_id": "campaign_15",
+        "cta": "Learn more",
+        "duration": "00:06",
+        "file": "festive-plans-2-4732549503647523.mp4",
+        "media_type": "video",
+        "notes": []
+      }
+    },
+    {
+      "kind": "tool_result",
+      "turn": 1,
+      "id": "call_71402c977f8b4ce4a7983ca9bc45ddf6",
+      "name": "inspect_media",
+      "is_error": false,
+      "result": {
+        "ad_copy": "Picking up drinks for the weekend? Check whether the featured Red Bull multipack is available from your retailer.",
+        "ad_id": "ad_68",
+        "cta": "Learn more",
+        "duration": "00:06",
+        "focus": "Describe the visuals and on-screen text to inform whether this creative should be retained.",
+        "frames": [
+          "t=00:00.000",
+          "t=00:01.500",
+          "t=00:02.000",
+          "t=00:02.680",
+          "t=00:03.000",
+          "t=00:03.470",
+          "t=00:04.000",
+          "t=00:04.260",
+          "t=00:05.500"
+        ],
+        "media_type": "video",
+        "notes": [
+          "Audio is not analyzed: frames cannot show voice-over, music or sound."
+        ],
+        "reading": {
+          "elements": [
+            "Illustrated people and reindeer dancing",
+            "Holiday lights and musical notes",
+            "Red Bull cans",
+            "Close-up of a scarf-wearing reindeer",
+            "Two product cans in a pink sleigh",
+            "Red Bull slogan"
+          ],
+          "notable_details": [
+            "The end card features Red Bull Zero and a pink sugar-free edition.",
+            "The animation has a white background and a hand-drawn style.",
+            "Some small text on the cans is not fully legible."
+          ],
+          "on_image_text": [
+            "Red Bull",
+            "ZERO CALORIES",
+            "ZERO",
+            "THE\nPINK\nEDITION SUGARFREE",
+            "Forest Fruits",
+            "Red Bull gives you wiiings."
+          ],
+          "people": "Two illustrated people dancing",
+          "product_visible": true,
+          "scene_timeline": [
+            {
+              "description": "Two illustrated people and two reindeer dance beneath festive lights, with musical notes around them. The people hold cans.",
+              "end_ms": 2000,
+              "on_screen_text": null,
+              "range": "00:00–00:02",
+              "start_ms": 0
+            },
+            {
+              "description": "A large reindeer moves into the foreground holding a Red Bull can as the dancing scene fades behind it.",
+              "end_ms": 3000,
+              "on_screen_text": "Red Bull",
+              "range": "00:02–00:03",
+              "start_ms": 2000
+            },
+            {
+              "description": "Close-up from behind of a dancing reindeer wearing a red-and-white scarf and holding a can. Black slogan text begins to appear at the bottom but is partly obscured.",
+              "end_ms": 4260,
+              "on_screen_text": "Red Bull",
+              "range": "00:03–00:04.26",
+              "start_ms": 3000
+            },
+            {
+              "description": "The reindeer moves aside as a pink can and decorated sleigh enter from the left; the slogan remains partly obscured.",
+              "end_ms": 5500,
+              "on_screen_text": "Red Bull",
+              "range": "00:04.26–00:05.5",
+              "start_ms": 4260
+            },
+            {
+              "description": "End card shows silver and pink Red Bull cans in a pink sleigh against a white background, with the slogan below.",
+              "end_ms": 5500,
+              "on_screen_text": "ZERO CALORIES\nRed Bull\nZERO\nTHE\nPINK\nEDITION SUGARFREE\nForest Fruits\nRed Bull gives you wiiings.",
+              "range": "00:05.5–00:05.5",
+              "start_ms": 5500
+            }
+          ],
+          "store_or_market_named": null,
+          "summary": "A festive animation shows two people and reindeer dancing with Red Bull cans. It ends with two cans in a pink sleigh above the Red Bull slogan; no explicit call to action is shown.",
+          "text_language": "English"
+        }
+      }
+    },
+    {
+      "kind": "tool_result",
+      "turn": 1,
+      "id": "call_71d51a9d895b4e59b72c87523b130838",
+      "name": "get_ad_limits",
+      "is_error": false,
+      "result": {
+        "as_of": "2026-12-20",
+        "limits": []
+      }
+    },
+    {
+      "kind": "turn",
+      "turn": 2,
+      "model": "gpt-6.1-terra",
+      "stop_reason": "tool_use",
+      "text": null,
+      "tool_calls": [
+        {
+          "id": "call_c3260247b7634352b62f20feac11df5b",
+          "name": "check_plan",
+          "input": {
+            "plan": {
+              "allocations": [
+                {
+                  "ad_variant_id": "ad_68",
+                  "scope": {
+                    "scope_id": "scope_511"
+                  },
+                  "allocation_usd": 145
+                }
+              ],
+              "decision_metrics": [
+                {
+                  "ad_variant_id": "ad_67",
+                  "primary": {
+                    "name": "cost_per_outcome",
+                    "status": "confirmed",
+                    "unit": "USD",
+                    "value": 2.52
+                  },
+                  "qualifying_outcomes": 312,
+                  "scope": {
+                    "scope_id": "scope_511"
+                  },
+                  "secondary": {
+                    "limit": 8,
+                    "meets_limit": false,
+                    "name": "stock_related_cancellation_rate",
+                    "operator": "<=",
+                    "status": "confirmed",
+                    "unit": "percent",
+                    "value": 9
+                  },
+                  "spend_usd": 786.76
+                },
+                {
+                  "ad_variant_id": "ad_68",
+                  "primary": {
+                    "name": "cost_per_outcome",
+                    "status": "confirmed",
+                    "unit": "USD",
+                    "value": 3.19
+                  },
+                  "qualifying_outcomes": 247,
+                  "scope": {
+                    "scope_id": "scope_511"
+                  },
+                  "secondary": {
+                    "limit": 8,
+                    "meets_limit": true,
+                    "name": "stock_related_cancellation_rate",
+                    "operator": "<=",
+                    "status": "confirmed",
+                    "unit": "percent",
+                    "value": 6
+                  },
+                  "spend_usd": 786.76
+                }
+              ],
+              "creative_recommendations": [
+                {
+                  "ad_variant_id": "ad_68",
+                  "element": "creative",
+                  "proposed_change": "Keep the existing video and Learn more CTA for the funded placement.",
+                  "reason": "It is the eligible creative meeting the cancellation limit.",
+                  "source_id": "ad_68"
+                }
+              ],
+              "comparisons": [],
+              "evidence_refs": [
+                {
+                  "source_id": "case_360",
+                  "detail": "$145 budget, eligible scope, fulfilled-order objective and 8% cancellation limit."
+                },
+                {
+                  "source_id": "outcome-report_2270",
+                  "detail": "ad_67 fulfilled orders in scope_511."
+                },
+                {
+                  "source_id": "secondary-report_1161",
+                  "detail": "ad_67 cancellation rate in scope_511."
+                },
+                {
+                  "source_id": "outcome-report_2272",
+                  "detail": "ad_68 fulfilled orders in scope_511."
+                },
+                {
+                  "source_id": "secondary-report_1162",
+                  "detail": "ad_68 cancellation rate in scope_511."
+                },
+                {
+                  "source_id": "ad_68",
+                  "detail": "Existing video and CTA."
+                }
+              ],
+              "rationale": "Allocate $145 to ad_68 in eligible scope_511: its $3.19 per fulfilled order and 6% cancellation rate pass the 8% cap. Ad_67 costs $2.52 per order but fails at 9%; scope_512 is ineligible. Nothing remains unallocated. Reconsider ad_67 if confirmed cancellations fall to 8% or less and its cost remains lower.",
+              "calc_result_ids": [
+                "calc_01",
+                "calc_02"
+              ]
+            }
+          }
+        }
+      ]
+    },
+    {
+      "kind": "tool_result",
+      "turn": 2,
+      "id": "call_c3260247b7634352b62f20feac11df5b",
+      "name": "check_plan",
+      "is_error": false,
+      "result": {
+        "status": "OK",
+        "warnings": []
+      }
+    },
+    {
+      "kind": "turn",
+      "turn": 3,
+      "model": "gpt-6.1-terra",
+      "stop_reason": "tool_use",
+      "text": null,
+      "tool_calls": [
+        {
+          "id": "call_7d69db35792d4d509b21fbf328272f0f",
+          "name": "submit_plan",
+          "input": {
+            "plan": {
+              "allocations": [
+                {
+                  "ad_variant_id": "ad_68",
+                  "scope": {
+                    "scope_id": "scope_511"
+                  },
+                  "allocation_usd": 145
+                }
+              ],
+              "decision_metrics": [
+                {
+                  "ad_variant_id": "ad_67",
+                  "primary": {
+                    "name": "cost_per_outcome",
+                    "status": "confirmed",
+                    "unit": "USD",
+                    "value": 2.52
+                  },
+                  "qualifying_outcomes": 312,
+                  "scope": {
+                    "scope_id": "scope_511"
+                  },
+                  "secondary": {
+                    "limit": 8,
+                    "meets_limit": false,
+                    "name": "stock_related_cancellation_rate",
+                    "operator": "<=",
+                    "status": "confirmed",
+                    "unit": "percent",
+                    "value": 9
+                  },
+                  "spend_usd": 786.76
+                },
+                {
+                  "ad_variant_id": "ad_68",
+                  "primary": {
+                    "name": "cost_per_outcome",
+                    "status": "confirmed",
+                    "unit": "USD",
+                    "value": 3.19
+                  },
+                  "qualifying_outcomes": 247,
+                  "scope": {
+                    "scope_id": "scope_511"
+                  },
+                  "secondary": {
+                    "limit": 8,
+                    "meets_limit": true,
+                    "name": "stock_related_cancellation_rate",
+                    "operator": "<=",
+                    "status": "confirmed",
+                    "unit": "percent",
+                    "value": 6
+                  },
+                  "spend_usd": 786.76
+                }
+              ],
+              "creative_recommendations": [
+                {
+                  "ad_variant_id": "ad_68",
+                  "element": "creative",
+                  "proposed_change": "Keep the existing video and Learn more CTA for the funded placement.",
+                  "reason": "It is the eligible creative meeting the cancellation limit.",
+                  "source_id": "ad_68"
+                }
+              ],
+              "comparisons": [],
+              "evidence_refs": [
+                {
+                  "source_id": "case_360",
+                  "detail": "$145 budget, eligible scope, fulfilled-order objective and 8% cancellation limit."
+                },
+                {
+                  "source_id": "outcome-report_2270",
+                  "detail": "ad_67 fulfilled orders in scope_511."
+                },
+                {
+                  "source_id": "secondary-report_1161",
+                  "detail": "ad_67 cancellation rate in scope_511."
+                },
+                {
+                  "source_id": "outcome-report_2272",
+                  "detail": "ad_68 fulfilled orders in scope_511."
+                },
+                {
+                  "source_id": "secondary-report_1162",
+                  "detail": "ad_68 cancellation rate in scope_511."
+                },
+                {
+                  "source_id": "ad_68",
+                  "detail": "Existing video and CTA."
+                }
+              ],
+              "rationale": "Allocate $145 to ad_68 in eligible scope_511: its $3.19 per fulfilled order and 6% cancellation rate pass the 8% cap. Ad_67 costs $2.52 per order but fails at 9%; scope_512 is ineligible. Nothing remains unallocated. Reconsider ad_67 if confirmed cancellations fall to 8% or less and its cost remains lower.",
+              "calc_result_ids": [
+                "calc_01",
+                "calc_02"
+              ]
+            }
+          }
+        }
+      ]
+    },
+    {
+      "kind": "review",
+      "turn": 3,
+      "ok": true,
+      "errors": [],
+      "warnings": [],
+      "round": 0
+    },
+    {
+      "kind": "tool_result",
+      "turn": 3,
+      "id": "call_7d69db35792d4d509b21fbf328272f0f",
+      "name": "submit_plan",
+      "is_error": false,
+      "result": {
+        "status": "accepted"
+      }
+    },
+    {
+      "kind": "evidence_completed",
+      "added": [
+        "delivery_1093"
+      ]
+    },
+    {
+      "kind": "final",
+      "status": "accepted",
+      "turns": 3,
+      "validation": []
+    }
+  ],
+  "final_row": {
+    "case_id": "case_360",
+    "allocations_json": "[{\"ad_variant_id\":\"ad_68\",\"scope\":{\"scope_id\":\"scope_511\"},\"allocation_usd\":145}]",
+    "unallocated_budget_usd": "0",
+    "decision_metrics_json": "[{\"ad_variant_id\":\"ad_67\",\"scope\":{\"scope_id\":\"scope_511\"},\"primary\":{\"name\":\"cost_per_outcome\",\"value\":2.52,\"unit\":\"USD\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"stock_related_cancellation_rate\",\"value\":9.0,\"unit\":\"percent\",\"status\":\"confirmed\",\"operator\":\"<=\",\"limit\":8,\"meets_limit\":false},\"spend_usd\":786.76,\"qualifying_outcomes\":312.0},{\"ad_variant_id\":\"ad_68\",\"scope\":{\"scope_id\":\"scope_511\"},\"primary\":{\"name\":\"cost_per_outcome\",\"value\":3.19,\"unit\":\"USD\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"stock_related_cancellation_rate\",\"value\":6.0,\"unit\":\"percent\",\"status\":\"confirmed\",\"operator\":\"<=\",\"limit\":8,\"meets_limit\":true},\"spend_usd\":786.76,\"qualifying_outcomes\":247.0}]",
+    "creative_recommendations_json": "[{\"ad_variant_id\":\"ad_68\",\"element\":\"creative\",\"proposed_change\":\"Keep the existing video and Learn more CTA for the funded placement.\",\"reason\":\"It is the eligible creative meeting the cancellation limit.\",\"source_id\":\"ad_68\"}]",
+    "comparisons_json": "[]",
+    "evidence_refs_json": "[{\"source_id\":\"case_360\",\"detail\":\"$145 budget, eligible scope, fulfilled-order objective and 8% cancellation limit.\"},{\"source_id\":\"outcome-report_2270\",\"detail\":\"ad_67 fulfilled orders in scope_511.\"},{\"source_id\":\"secondary-report_1161\",\"detail\":\"ad_67 cancellation rate in scope_511.\"},{\"source_id\":\"outcome-report_2272\",\"detail\":\"ad_68 fulfilled orders in scope_511.\"},{\"source_id\":\"secondary-report_1162\",\"detail\":\"ad_68 cancellation rate in scope_511.\"},{\"source_id\":\"ad_68\",\"detail\":\"Existing video and CTA.\"},{\"source_id\":\"delivery_1093\",\"detail\":\"delivery behind the spend and outcomes of ad_68 in scope_511\"}]",
+    "rationale": "Allocate $145 to ad_68 in eligible scope_511: its $3.19 per fulfilled order and 6% cancellation rate pass the 8% cap. Ad_67 costs $2.52 per order but fails at 9%; scope_512 is ineligible. Nothing remains unallocated. Reconsider ad_67 if confirmed cancellations fall to 8% or less and its cost remains lower."
+  }
+}

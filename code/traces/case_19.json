@@ -1,0 +1,1477 @@
+{
+  "case_id": "case_19",
+  "run_id": "20261213T080612Z-1cd521",
+  "calls": [
+    {
+      "role": "understand",
+      "model": "gpt-6.1-terra",
+      "case_id": "case_19",
+      "input_tokens": 409,
+      "output_tokens": 251,
+      "cache_creation_input_tokens": 0,
+      "cache_read_input_tokens": 2027,
+      "batch": false,
+      "cache_hit": false,
+      "latency_ms": 4103,
+      "stop_reason": "end_turn",
+      "prompt_hash": "47b1eaa30beef991acde73c786bdb211fd79a1128a1a3aaa4ddb005490ef48b2",
+      "run_id": "20261213T080612Z-1cd521"
+    },
+    {
+      "role": "agent",
+      "model": "gpt-6.1-terra",
+      "case_id": "case_19",
+      "input_tokens": 1876,
+      "output_tokens": 265,
+      "cache_creation_input_tokens": 0,
+      "cache_read_input_tokens": 4642,
+      "batch": false,
+      "cache_hit": false,
+      "latency_ms": 4943,
+      "stop_reason": "tool_use",
+      "prompt_hash": "516ac5b13d435f774aec32362f982c301a96d917f95b613c977a273bab11bc6a",
+      "run_id": "20261213T080612Z-1cd521"
+    },
+    {
+      "role": "inspect_media",
+      "model": "gpt-6.1-terra",
+      "case_id": "case_19",
+      "input_tokens": 4845,
+      "output_tokens": 504,
+      "cache_creation_input_tokens": 0,
+      "cache_read_input_tokens": 0,
+      "batch": false,
+      "cache_hit": false,
+      "latency_ms": 7273,
+      "stop_reason": "end_turn",
+      "prompt_hash": "7faba851d59c87184c5bc54eb296aed30907956d82b9256df4920e7e56288062",
+      "run_id": "20261213T080612Z-1cd521"
+    },
+    {
+      "role": "agent",
+      "model": "gpt-6.1-terra",
+      "case_id": "case_19",
+      "input_tokens": 3025,
+      "output_tokens": 1516,
+      "cache_creation_input_tokens": 0,
+      "cache_read_input_tokens": 6515,
+      "batch": false,
+      "cache_hit": false,
+      "latency_ms": 17589,
+      "stop_reason": "tool_use",
+      "prompt_hash": "1ffc0a8a776a54cc831c17816056ccf751a4aa7abb43565b8bcdf6d6673ce7eb",
+      "run_id": "20261213T080612Z-1cd521"
+    },
+    {
+      "role": "agent",
+      "model": "gpt-6.1-terra",
+      "case_id": "case_19",
+      "input_tokens": 1427,
+      "output_tokens": 1405,
+      "cache_creation_input_tokens": 0,
+      "cache_read_input_tokens": 9537,
+      "batch": false,
+      "cache_hit": false,
+      "latency_ms": 16465,
+      "stop_reason": "tool_use",
+      "prompt_hash": "5c8e4de495bafb60129a381733e64e657e9b175212a8bc06cc5bc1eea0ae918e",
+      "run_id": "20261213T080612Z-1cd521"
+    }
+  ],
+  "notes": [],
+  "request": {
+    "case_id": "case_19",
+    "campaign_id": "campaign_18",
+    "question": "Amazon Grocery is out of Chicago delivery slots. Atlanta has one candidate with a cheaper fulfilled basket and an unfinished substitution review. Commit the dollars that can be backed now, then explain whether that pending candidate would be worth revisiting if its rate cleared. Count one paid and fulfilled first grocery order per eligible customer.",
+    "as_of": "2026-07-07",
+    "decision_deadline": "2026-07-10",
+    "budget_usd": 182.0,
+    "objective": "cost_per_outcome",
+    "success_event": "fulfilled_eligible_first_grocery_order",
+    "outcome_value_usd": null,
+    "incentive_cost_usd": null,
+    "secondary_metric": "substitution_rate",
+    "secondary_operator": "<=",
+    "secondary_limit_pct": 7.0,
+    "request_set": "sample",
+    "source_id": "case_19"
+  },
+  "facts": {
+    "asks": [
+      {
+        "kind": "allocation",
+        "description": "Commit the dollars that can be backed now."
+      },
+      {
+        "kind": "pending_candidate",
+        "description": "Explain whether Atlanta's cheaper fulfilled-basket candidate would be worth revisiting if its unfinished substitution review cleared."
+      }
+    ],
+    "value_terms": [],
+    "test_pricing": null,
+    "result_needed_by": null,
+    "directives": {
+      "single_lead": false,
+      "max_placements": null,
+      "named_markets": [
+        "Chicago",
+        "Atlanta"
+      ],
+      "fill_to_cap": false,
+      "reserve_usd": null,
+      "single_block": false,
+      "other": [
+        "Chicago is out of delivery slots."
+      ]
+    },
+    "block_quotes": [],
+    "projection_rule": null,
+    "counting_rule": "One paid and fulfilled first grocery order per eligible customer.",
+    "named_ads": [
+      "ad_81",
+      "ad_82",
+      "ad_84",
+      "ad_83"
+    ],
+    "named_scopes": [
+      "scope_28",
+      "scope_43",
+      "scope_72",
+      "scope_74"
+    ],
+    "stated_secondary_window_days": null
+  },
+  "overview": "# Campaign block\ncampaign_id: campaign_18\nbrand: Amazon\nheadline: Win the first Amazon Grocery basket\nabout: Get shoppers who are new to Amazon Grocery to place and receive their first grocery order in eligible delivery ZIP codes in Atlanta and Chicago.\nprimary metric: Cost per fulfilled first grocery order.\nqualifying outcome: One paid, fulfilled first grocery order per eligible customer.\ntotal budget usd: 640 | testing allowance usd: 320\ndecision deadline: Within four days of the reporting cutoff and after orders from the comparison window settle.\n\n## Campaign ads (ad_id | media | cta | copy)\n- ad_81 | video | Shop Now | Planning dinners for the week? Build your first Amazon Grocery basket and check delivery for your ZIP code.\n- ad_82 | video | Shop Now | Restock the pantry with your first Amazon Grocery order. See which grocery staples are available for delivery where you live.\n- ad_83 | video | Shop Now | Spend less on the many, many, many mouths you feed on Amazon Grocery. 🥪🥪🥪 Spend Less. Amazon Grocery. Shop 1000+ items under $5\n- ad_84 | video | Shop Now | Fibermaxxing leading to walletmaxxing? Spend less on your latest health trends on Amazon Grocery. 🥬🍎🥕 Spend Less. Amazon Grocery. Shop 1000+ items under $5\n- ad_170 | video | Shop Now | Check grocery delivery for your ZIP code before building a basket.\nPlanning dinners for the week? Build your first Amazon Grocery basket and check delivery for your ZIP code.\n- ad_220 | video | Shop Now | Check delivery for your ZIP code before building your first Amazon Grocery basket.\n- ad_221 | video | Shop Now | Check delivery for your ZIP code before building your first Amazon Grocery basket.\n\n## Peer ads, benchmarks only, never funded (ad_id | brand | media | cta | copy)\n- none\n\n# Case block\ncase_id: case_19 | as_of: 2026-07-07 | decision_deadline: 2026-07-10\nbudget_usd: 182 | objective: cost_per_outcome | success_event: fulfilled_eligible_first_grocery_order\noutcome_value_usd: - | incentive_cost_usd: -\nsecondary: substitution_rate <= 7 percent\nquestion: Amazon Grocery is out of Chicago delivery slots. Atlanta has one candidate with a cheaper fulfilled basket and an unfinished substitution review. Commit the dollars that can be backed now, then explain whether that pending candidate would be worth revisiting if its rate cleared. Count one paid and fulfilled first grocery order per eligible customer.\n\n## Request facts (checked against the case)\n{\"asks\":[{\"kind\":\"allocation\",\"description\":\"Commit the dollars that can be backed now.\"},{\"kind\":\"pending_candidate\",\"description\":\"Explain whether Atlanta's cheaper fulfilled-basket candidate would be worth revisiting if its unfinished substitution review cleared.\"}],\"directives\":{\"named_markets\":[\"Chicago\",\"Atlanta\"],\"other\":[\"Chicago is out of delivery slots.\"]},\"counting_rule\":\"One paid and fulfilled first grocery order per eligible customer.\",\"named_ads\":[\"ad_81\",\"ad_82\",\"ad_84\",\"ad_83\"],\"named_scopes\":[\"scope_28\",\"scope_43\",\"scope_72\",\"scope_74\"]}\n\n## Client scopes (scope_id | eligible | scope cap usd | country | region | audience | platform | channel | device | os | language | age band)\n- scope_28 | yes | 0 | US | Chicago | eligible first-time Amazon Grocery shoppers | Facebook | facebook_feed | mobile | Android | en-US | 18+\n- scope_43 | no | - | US | Atlanta | existing online grocery customers shopping for a repeat order | Facebook | facebook_feed | mobile | iOS | en-US | 18+\n- scope_72 | no | - | US | Chicago | existing grocery subscribers building a weekly basket | Facebook | facebook_feed | mobile | Android | en-US | 18+\n- scope_74 | yes | 81 | US | Atlanta | eligible first-time Amazon Grocery shoppers | Facebook | facebook_feed | mobile | iOS | en-US | 18+\n\n## Deliveries (delivery_id | ad | scope | date | spend usd | impressions | clicks | fulfilled_eligible_first_grocery_order: status count report | substitution_rate: status numerator/denominator report)\n- delivery_301 | ad_81 | scope_74 | 2026-06-25 | 80 | 4799 | 73 | confirmed 22 outcome-report_602 | confirmed 5/27 secondary-report_336\n- delivery_302 | ad_82 | scope_74 | 2026-06-25 | 69 | 3188 | 84 | confirmed 20 outcome-report_604 | confirmed 1/21 secondary-report_337\n- delivery_303 | ad_84 | scope_74 | 2026-06-26 | 54 | 3315 | 75 | confirmed 17 outcome-report_606 | pending -/18 secondary-report_338\n- delivery_304 | ad_83 | scope_74 | 2026-06-24 | 73 | 3629 | 130 | confirmed 15 outcome-report_608 | confirmed 1/16 secondary-report_340\n- delivery_305 | ad_83 | scope_43 | 2026-06-24 | 72 | 4613 | 100 | confirmed 34 outcome-report_610 | confirmed 8/42 secondary-report_341\n- delivery_306 | ad_81 | scope_43 | 2026-06-25 | 60 | 4832 | 183 | confirmed 30 outcome-report_612 | confirmed 1/31 secondary-report_342\n- delivery_307 | ad_84 | scope_43 | 2026-06-25 | 62 | 6226 | 150 | confirmed 26 outcome-report_614 | confirmed 1/27 secondary-report_343\n- delivery_308 | ad_82 | scope_43 | 2026-06-25 | 54 | 3547 | 118 | confirmed 25 outcome-report_616 | confirmed 1/26 secondary-report_344\n- delivery_309 | ad_81 | scope_28 | 2026-06-24 | 58 | 3916 | 78 | confirmed 22 outcome-report_618 | confirmed 5/27 secondary-report_345\n- delivery_310 | ad_82 | scope_28 | 2026-06-26 | 63 | 3523 | 88 | confirmed 20 outcome-report_620 | confirmed 1/21 secondary-report_346\n- delivery_311 | ad_84 | scope_28 | 2026-06-25 | 56 | 6843 | 151 | confirmed 16 outcome-report_622 | pending -/17 secondary-report_347\n- delivery_312 | ad_83 | scope_28 | 2026-06-25 | 78 | 4562 | 124 | confirmed 14 outcome-report_624 | confirmed 1/15 secondary-report_349\n- delivery_313 | ad_83 | scope_72 | 2026-06-24 | 80 | 6053 | 113 | confirmed 34 outcome-report_626 | confirmed 8/42 secondary-report_350\n- delivery_314 | ad_84 | scope_72 | 2026-06-24 | 74 | 4604 | 121 | confirmed 29 outcome-report_628 | confirmed 1/30 secondary-report_351\n- delivery_315 | ad_81 | scope_72 | 2026-06-25 | 74 | 5218 | 106 | confirmed 28 outcome-report_630 | confirmed 1/29 secondary-report_352\n- delivery_316 | ad_82 | scope_72 | 2026-06-25 | 78 | 7429 | 169 | confirmed 24 outcome-report_632 | confirmed 1/25 secondary-report_353\n\n## Ad limits (limit_id | ad | scope | state | max spend usd | remaining capacity | effective | reason)\n- none\n\n## A/B tests touching this case (comparison_id: arm_id -> delivery_id; changed; held fixed)\n- none\n\n## Video segment reports available (delivery_id: rows)\n- delivery_301: 2, delivery_302: 2, delivery_303: 2, delivery_304: 2, delivery_305: 2, delivery_306: 2, delivery_307: 2, delivery_308: 2, delivery_309: 2, delivery_310: 2, delivery_311: 2, delivery_312: 2, delivery_313: 2, delivery_314: 2, delivery_315: 2, delivery_316: 2",
+  "events": [
+    {
+      "kind": "turn",
+      "turn": 1,
+      "model": "gpt-6.1-terra",
+      "stop_reason": "tool_use",
+      "text": null,
+      "tool_calls": [
+        {
+          "id": "call_848fbc3ece7c4a19924efa23c6b02c2c",
+          "name": "compute_all_pairs",
+          "input": {}
+        },
+        {
+          "id": "call_e5c7cb8506ad4b88bb26b8907ec3ac29",
+          "name": "get_ad_limits",
+          "input": {}
+        },
+        {
+          "id": "call_a6d4cf0a0344413bb6c95b223e55dd3e",
+          "name": "get_secondary",
+          "input": {
+            "delivery_id": "delivery_303",
+            "metric": "substitution_rate"
+          }
+        },
+        {
+          "id": "call_fddf5decfb414a0bbdc2268958302b62",
+          "name": "get_video_segments",
+          "input": {
+            "delivery_id": "delivery_302"
+          }
+        },
+        {
+          "id": "call_130f3ab99e8243db9846ba6ffc96ae04",
+          "name": "get_creative",
+          "input": {
+            "ad_id": "ad_82"
+          }
+        },
+        {
+          "id": "call_17ccf344b2d8466488540f75ceb7b74c",
+          "name": "inspect_media",
+          "input": {
+            "ad_id": "ad_82",
+            "focus": "Identify scenes corresponding to retention and CTA opportunities."
+          }
+        }
+      ]
+    },
+    {
+      "kind": "tool_result",
+      "turn": 1,
+      "id": "call_848fbc3ece7c4a19924efa23c6b02c2c",
+      "name": "compute_all_pairs",
+      "is_error": false,
+      "result": {
+        "budget_usd": 182.0,
+        "how_to_read": "pair_cap_usd is the most new money this plan may give the pair. Past spend in decision_entry is history: do not subtract it from pair_cap_usd. To fill a pair to its cap, allocate pair_cap_usd (or less if scope_cap_usd, shared by every ad in the scope, or the budget runs out first).",
+        "objective": "cost_per_outcome",
+        "pairs": [
+          {
+            "ad_id": "ad_81",
+            "binding": "scope_cap",
+            "blockers": [
+              "hard stop",
+              "secondary misses the limit"
+            ],
+            "decision_entry": {
+              "ad_variant_id": "ad_81",
+              "primary": {
+                "name": "cost_per_outcome",
+                "status": "confirmed",
+                "unit": "USD",
+                "value": 2.64
+              },
+              "qualifying_outcomes": 22,
+              "scope": {
+                "scope_id": "scope_28"
+              },
+              "secondary": {
+                "limit": 7,
+                "meets_limit": false,
+                "name": "substitution_rate",
+                "operator": "<=",
+                "status": "confirmed",
+                "unit": "percent",
+                "value": 18.52
+              },
+              "spend_usd": 58.0
+            },
+            "fundable": false,
+            "notes": [],
+            "pair_cap_usd": 0.0,
+            "rank_value": {
+              "exact": 2.6363636363636362,
+              "order": "lower is better",
+              "status": "confirmed",
+              "value": 2.64
+            },
+            "result_id": "calc_01",
+            "scope_cap_usd": 0.0,
+            "scope_id": "scope_28",
+            "upcoming_limits": []
+          },
+          {
+            "ad_id": "ad_82",
+            "binding": "scope_cap",
+            "blockers": [
+              "hard stop"
+            ],
+            "decision_entry": {
+              "ad_variant_id": "ad_82",
+              "primary": {
+                "name": "cost_per_outcome",
+                "status": "confirmed",
+                "unit": "USD",
+                "value": 3.15
+              },
+              "qualifying_outcomes": 20,
+              "scope": {
+                "scope_id": "scope_28"
+              },
+              "secondary": {
+                "limit": 7,
+                "meets_limit": true,
+                "name": "substitution_rate",
+                "operator": "<=",
+                "status": "confirmed",
+                "unit": "percent",
+                "value": 4.76
+              },
+              "spend_usd": 63.0
+            },
+            "fundable": false,
+            "notes": [],
+            "pair_cap_usd": 0.0,
+            "rank_value": {
+              "exact": 3.15,
+              "order": "lower is better",
+              "status": "confirmed",
+              "value": 3.15
+            },
+            "result_id": "calc_02",
+            "scope_cap_usd": 0.0,
+            "scope_id": "scope_28",
+            "upcoming_limits": []
+          },
+          {
+            "ad_id": "ad_83",
+            "binding": "scope_cap",
+            "blockers": [
+              "hard stop"
+            ],
+            "decision_entry": {
+              "ad_variant_id": "ad_83",
+              "primary": {
+                "name": "cost_per_outcome",
+                "status": "confirmed",
+                "unit": "USD",
+                "value": 5.57
+              },
+              "qualifying_outcomes": 14,
+              "scope": {
+                "scope_id": "scope_28"
+              },
+              "secondary": {
+                "limit": 7,
+                "meets_limit": true,
+                "name": "substitution_rate",
+                "operator": "<=",
+                "status": "confirmed",
+                "unit": "percent",
+                "value": 6.67
+              },
+              "spend_usd": 78.0
+            },
+            "fundable": false,
+            "notes": [],
+            "pair_cap_usd": 0.0,
+            "rank_value": {
+              "exact": 5.571428571428571,
+              "order": "lower is better",
+              "status": "confirmed",
+              "value": 5.57
+            },
+            "result_id": "calc_03",
+            "scope_cap_usd": 0.0,
+            "scope_id": "scope_28",
+            "upcoming_limits": []
+          },
+          {
+            "ad_id": "ad_84",
+            "binding": "scope_cap",
+            "blockers": [
+              "hard stop",
+              "secondary pending"
+            ],
+            "decision_entry": {
+              "ad_variant_id": "ad_84",
+              "primary": {
+                "name": "cost_per_outcome",
+                "status": "confirmed",
+                "unit": "USD",
+                "value": 3.5
+              },
+              "qualifying_outcomes": 16,
+              "scope": {
+                "scope_id": "scope_28"
+              },
+              "secondary": {
+                "limit": 7,
+                "meets_limit": null,
+                "name": "substitution_rate",
+                "operator": "<=",
+                "status": "pending",
+                "unit": "percent",
+                "value": null
+              },
+              "spend_usd": 56.0
+            },
+            "fundable": false,
+            "notes": [],
+            "pair_cap_usd": 0.0,
+            "rank_value": {
+              "exact": 3.5,
+              "order": "lower is better",
+              "status": "confirmed",
+              "value": 3.5
+            },
+            "result_id": "calc_04",
+            "scope_cap_usd": 0.0,
+            "scope_id": "scope_28",
+            "upcoming_limits": []
+          },
+          {
+            "ad_id": "ad_81",
+            "binding": "scope_cap",
+            "blockers": [
+              "secondary misses the limit"
+            ],
+            "decision_entry": {
+              "ad_variant_id": "ad_81",
+              "primary": {
+                "name": "cost_per_outcome",
+                "status": "confirmed",
+                "unit": "USD",
+                "value": 3.64
+              },
+              "qualifying_outcomes": 22,
+              "scope": {
+                "scope_id": "scope_74"
+              },
+              "secondary": {
+                "limit": 7,
+                "meets_limit": false,
+                "name": "substitution_rate",
+                "operator": "<=",
+                "status": "confirmed",
+                "unit": "percent",
+                "value": 18.52
+              },
+              "spend_usd": 80.0
+            },
+            "fundable": false,
+            "notes": [],
+            "pair_cap_usd": 81.0,
+            "rank_value": {
+              "exact": 3.6363636363636362,
+              "order": "lower is better",
+              "status": "confirmed",
+              "value": 3.64
+            },
+            "result_id": "calc_05",
+            "scope_cap_usd": 81.0,
+            "scope_id": "scope_74",
+            "upcoming_limits": []
+          },
+          {
+            "ad_id": "ad_82",
+            "binding": "scope_cap",
+            "blockers": [],
+            "decision_entry": {
+              "ad_variant_id": "ad_82",
+              "primary": {
+                "name": "cost_per_outcome",
+                "status": "confirmed",
+                "unit": "USD",
+                "value": 3.45
+              },
+              "qualifying_outcomes": 20,
+              "scope": {
+                "scope_id": "scope_74"
+              },
+              "secondary": {
+                "limit": 7,
+                "meets_limit": true,
+                "name": "substitution_rate",
+                "operator": "<=",
+                "status": "confirmed",
+                "unit": "percent",
+                "value": 4.76
+              },
+              "spend_usd": 69.0
+            },
+            "fundable": true,
+            "notes": [],
+            "pair_cap_usd": 81.0,
+            "rank_value": {
+              "exact": 3.45,
+              "order": "lower is better",
+              "status": "confirmed",
+              "value": 3.45
+            },
+            "result_id": "calc_06",
+            "scope_cap_usd": 81.0,
+            "scope_id": "scope_74",
+            "upcoming_limits": []
+          },
+          {
+            "ad_id": "ad_83",
+            "binding": "scope_cap",
+            "blockers": [],
+            "decision_entry": {
+              "ad_variant_id": "ad_83",
+              "primary": {
+                "name": "cost_per_outcome",
+                "status": "confirmed",
+                "unit": "USD",
+                "value": 4.87
+              },
+              "qualifying_outcomes": 15,
+              "scope": {
+                "scope_id": "scope_74"
+              },
+              "secondary": {
+                "limit": 7,
+                "meets_limit": true,
+                "name": "substitution_rate",
+                "operator": "<=",
+                "status": "confirmed",
+                "unit": "percent",
+                "value": 6.25
+              },
+              "spend_usd": 73.0
+            },
+            "fundable": true,
+            "notes": [],
+            "pair_cap_usd": 81.0,
+            "rank_value": {
+              "exact": 4.866666666666666,
+              "order": "lower is better",
+              "status": "confirmed",
+              "value": 4.87
+            },
+            "result_id": "calc_07",
+            "scope_cap_usd": 81.0,
+            "scope_id": "scope_74",
+            "upcoming_limits": []
+          },
+          {
+            "ad_id": "ad_84",
+            "binding": "scope_cap",
+            "blockers": [
+              "secondary pending"
+            ],
+            "decision_entry": {
+              "ad_variant_id": "ad_84",
+              "primary": {
+                "name": "cost_per_outcome",
+                "status": "confirmed",
+                "unit": "USD",
+                "value": 3.18
+              },
+              "qualifying_outcomes": 17,
+              "scope": {
+                "scope_id": "scope_74"
+              },
+              "secondary": {
+                "limit": 7,
+                "meets_limit": null,
+                "name": "substitution_rate",
+                "operator": "<=",
+                "status": "pending",
+                "unit": "percent",
+                "value": null
+              },
+              "spend_usd": 54.0
+            },
+            "fundable": false,
+            "notes": [],
+            "pair_cap_usd": 81.0,
+            "rank_value": {
+              "exact": 3.176470588235294,
+              "order": "lower is better",
+              "status": "confirmed",
+              "value": 3.18
+            },
+            "result_id": "calc_08",
+            "scope_cap_usd": 81.0,
+            "scope_id": "scope_74",
+            "upcoming_limits": []
+          }
+        ]
+      }
+    },
+    {
+      "kind": "tool_result",
+      "turn": 1,
+      "id": "call_e5c7cb8506ad4b88bb26b8907ec3ac29",
+      "name": "get_ad_limits",
+      "is_error": false,
+      "result": {
+        "as_of": "2026-07-07",
+        "limits": []
+      }
+    },
+    {
+      "kind": "tool_result",
+      "turn": 1,
+      "id": "call_a6d4cf0a0344413bb6c95b223e55dd3e",
+      "name": "get_secondary",
+      "is_error": false,
+      "result": {
+        "as_of": "2026-07-07",
+        "snapshot": {
+          "delivery_id": "delivery_303",
+          "denominator": 18,
+          "metric": "substitution_rate",
+          "numerator": null,
+          "report_id": "secondary-report_338",
+          "reported_on": "2026-07-07",
+          "settles_on": "2026-07-08",
+          "source_id": "secondary-report_338",
+          "stated_window_days": null,
+          "status": "pending",
+          "window_days": 3
+        }
+      }
+    },
+    {
+      "kind": "tool_result",
+      "turn": 1,
+      "id": "call_fddf5decfb414a0bbdc2268958302b62",
+      "name": "get_video_segments",
+      "is_error": false,
+      "result": {
+        "ad_id": "ad_82",
+        "as_of": "2026-07-07",
+        "delivery_id": "delivery_302",
+        "notes": [
+          "Ranges are offsets from the start of the original video. Engagement picks what to test; funding follows qualifying outcomes only."
+        ],
+        "segments": [
+          {
+            "cta_clicks": 5,
+            "cta_clicks_per_100_playbacks": 0.97,
+            "end_ms": 2669,
+            "playbacks_at_end": 313,
+            "playbacks_at_start": 516,
+            "range": "00:00–00:02.669",
+            "reported_on": "2026-06-29",
+            "retention_pct": 60.66,
+            "segment_report_id": "video-segment_205",
+            "start_ms": 0
+          },
+          {
+            "cta_clicks": 1,
+            "cta_clicks_per_100_playbacks": 0.32,
+            "end_ms": 4838,
+            "playbacks_at_end": 266,
+            "playbacks_at_start": 313,
+            "range": "00:02.669–00:04.838",
+            "reported_on": "2026-06-29",
+            "retention_pct": 84.98,
+            "segment_report_id": "video-segment_206",
+            "start_ms": 2669
+          }
+        ]
+      }
+    },
+    {
+      "kind": "tool_result",
+      "turn": 1,
+      "id": "call_130f3ab99e8243db9846ba6ffc96ae04",
+      "name": "get_creative",
+      "is_error": false,
+      "result": {
+        "ad_copy": "Restock the pantry with your first Amazon Grocery order. See which grocery staples are available for delivery where you live.",
+        "ad_id": "ad_82",
+        "ad_source": "campaign",
+        "brand": "Amazon",
+        "campaign_id": "campaign_18",
+        "cta": "Shop Now",
+        "duration": "00:15.01",
+        "file": "grocery-fiber-staples-1651592216504856.mp4",
+        "media_type": "video",
+        "notes": []
+      }
+    },
+    {
+      "kind": "tool_result",
+      "turn": 1,
+      "id": "call_17ccf344b2d8466488540f75ceb7b74c",
+      "name": "inspect_media",
+      "is_error": false,
+      "result": {
+        "ad_copy": "Restock the pantry with your first Amazon Grocery order. See which grocery staples are available for delivery where you live.",
+        "ad_id": "ad_82",
+        "cta": "Shop Now",
+        "duration": "00:15.01",
+        "focus": "Identify scenes corresponding to retention and CTA opportunities.",
+        "frames": [
+          "t=00:00.000",
+          "t=00:01.500",
+          "t=00:02.000",
+          "t=00:02.669",
+          "t=00:03.000",
+          "t=00:03.753",
+          "t=00:04.838",
+          "t=00:05.800",
+          "t=00:06.700",
+          "t=00:07.797",
+          "t=00:08.895",
+          "t=00:09.697",
+          "t=00:10.000",
+          "t=00:10.500",
+          "t=00:12.000",
+          "t=00:14.000",
+          "t=00:14.510"
+        ],
+        "media_type": "video",
+        "notes": [
+          "Audio is not analyzed: frames cannot show voice-over, music or sound."
+        ],
+        "reading": {
+          "elements": [
+            "Amazon Grocery paper delivery bags",
+            "Woman at a front door and kitchen table",
+            "Phone displaying an Amazon grocery promotion",
+            "Man drinking a green beverage in a kitchen",
+            "Produce and bread in a branded grocery bag",
+            "Closing slogan"
+          ],
+          "notable_details": [
+            "The closing shot features a branded grocery bag and slogan.",
+            "No numerical price, QR code or app store badge is visible."
+          ],
+          "on_image_text": [
+            "amazon\ngrocery",
+            "amazon",
+            "Low prices,\nevery day.",
+            "Spend less.\nSmile more."
+          ],
+          "people": "A dark-haired woman and a dark-haired, bearded man.",
+          "product_visible": true,
+          "scene_timeline": [
+            {
+              "description": "A woman walks out of a house toward several Amazon Grocery bags on the doorstep.",
+              "end_ms": 1500,
+              "on_screen_text": "amazon\ngrocery",
+              "range": "00:00–00:01.5",
+              "start_ms": 0
+            },
+            {
+              "description": "Close-up of the woman facing the camera at the doorway.",
+              "end_ms": 2669,
+              "on_screen_text": null,
+              "range": "00:01.5–00:02.669",
+              "start_ms": 1500
+            },
+            {
+              "description": "A hand holds a phone showing an Amazon screen with a green grocery promotion and a bag filled with groceries.",
+              "end_ms": 4838,
+              "on_screen_text": "amazon\nLow prices,\nevery day.\namazon\ngrocery",
+              "range": "00:02.669–00:04.838",
+              "start_ms": 2669
+            },
+            {
+              "description": "The woman sits at a kitchen table with a white mug, facing the camera and lifting the mug.",
+              "end_ms": 7797,
+              "on_screen_text": null,
+              "range": "00:04.838–00:07.797",
+              "start_ms": 4838
+            },
+            {
+              "description": "A man in a gray sweatshirt stands in the kitchen and drinks a green beverage; food is visible on the counter.",
+              "end_ms": 9697,
+              "on_screen_text": null,
+              "range": "00:07.797–00:09.697",
+              "start_ms": 7797
+            },
+            {
+              "description": "The woman holds and raises her white mug at the kitchen table.",
+              "end_ms": 12000,
+              "on_screen_text": null,
+              "range": "00:09.697–00:12",
+              "start_ms": 9697
+            },
+            {
+              "description": "Closing shot of an Amazon Grocery bag filled with vegetables, herbs, tomatoes and bread on a table, with a slogan above it.",
+              "end_ms": 14510,
+              "on_screen_text": "Spend less.\nSmile more.\namazon\ngrocery",
+              "range": "00:12–00:14.51",
+              "start_ms": 12000
+            }
+          ],
+          "store_or_market_named": "Amazon Grocery",
+          "summary": "A woman finds Amazon Grocery bags at her doorstep, followed by a phone screen promoting low prices and scenes of a woman and man in a kitchen. The video ends with a grocery bag full of produce and bread beneath the message “Spend less. Smile more.”",
+          "text_language": "English"
+        }
+      }
+    },
+    {
+      "kind": "turn",
+      "turn": 2,
+      "model": "gpt-6.1-terra",
+      "stop_reason": "tool_use",
+      "text": null,
+      "tool_calls": [
+        {
+          "id": "call_9817d1ca191f495b9f1fb65f9234b928",
+          "name": "check_plan",
+          "input": {
+            "plan": {
+              "allocations": [
+                {
+                  "ad_variant_id": "ad_82",
+                  "scope": {
+                    "scope_id": "scope_74"
+                  },
+                  "allocation_usd": 81
+                }
+              ],
+              "decision_metrics": [
+                {
+                  "ad_variant_id": "ad_81",
+                  "primary": {
+                    "name": "cost_per_outcome",
+                    "status": "confirmed",
+                    "unit": "USD",
+                    "value": 2.64
+                  },
+                  "qualifying_outcomes": 22,
+                  "scope": {
+                    "scope_id": "scope_28"
+                  },
+                  "secondary": {
+                    "limit": 7,
+                    "meets_limit": false,
+                    "name": "substitution_rate",
+                    "operator": "<=",
+                    "status": "confirmed",
+                    "unit": "percent",
+                    "value": 18.52
+                  },
+                  "spend_usd": 58
+                },
+                {
+                  "ad_variant_id": "ad_82",
+                  "primary": {
+                    "name": "cost_per_outcome",
+                    "status": "confirmed",
+                    "unit": "USD",
+                    "value": 3.15
+                  },
+                  "qualifying_outcomes": 20,
+                  "scope": {
+                    "scope_id": "scope_28"
+                  },
+                  "secondary": {
+                    "limit": 7,
+                    "meets_limit": true,
+                    "name": "substitution_rate",
+                    "operator": "<=",
+                    "status": "confirmed",
+                    "unit": "percent",
+                    "value": 4.76
+                  },
+                  "spend_usd": 63
+                },
+                {
+                  "ad_variant_id": "ad_83",
+                  "primary": {
+                    "name": "cost_per_outcome",
+                    "status": "confirmed",
+                    "unit": "USD",
+                    "value": 5.57
+                  },
+                  "qualifying_outcomes": 14,
+                  "scope": {
+                    "scope_id": "scope_28"
+                  },
+                  "secondary": {
+                    "limit": 7,
+                    "meets_limit": true,
+                    "name": "substitution_rate",
+                    "operator": "<=",
+                    "status": "confirmed",
+                    "unit": "percent",
+                    "value": 6.67
+                  },
+                  "spend_usd": 78
+                },
+                {
+                  "ad_variant_id": "ad_84",
+                  "primary": {
+                    "name": "cost_per_outcome",
+                    "status": "confirmed",
+                    "unit": "USD",
+                    "value": 3.5
+                  },
+                  "qualifying_outcomes": 16,
+                  "scope": {
+                    "scope_id": "scope_28"
+                  },
+                  "secondary": {
+                    "limit": 7,
+                    "meets_limit": null,
+                    "name": "substitution_rate",
+                    "operator": "<=",
+                    "status": "pending",
+                    "unit": "percent",
+                    "value": null
+                  },
+                  "spend_usd": 56
+                },
+                {
+                  "ad_variant_id": "ad_81",
+                  "primary": {
+                    "name": "cost_per_outcome",
+                    "status": "confirmed",
+                    "unit": "USD",
+                    "value": 3.64
+                  },
+                  "qualifying_outcomes": 22,
+                  "scope": {
+                    "scope_id": "scope_74"
+                  },
+                  "secondary": {
+                    "limit": 7,
+                    "meets_limit": false,
+                    "name": "substitution_rate",
+                    "operator": "<=",
+                    "status": "confirmed",
+                    "unit": "percent",
+                    "value": 18.52
+                  },
+                  "spend_usd": 80
+                },
+                {
+                  "ad_variant_id": "ad_82",
+                  "primary": {
+                    "name": "cost_per_outcome",
+                    "status": "confirmed",
+                    "unit": "USD",
+                    "value": 3.45
+                  },
+                  "qualifying_outcomes": 20,
+                  "scope": {
+                    "scope_id": "scope_74"
+                  },
+                  "secondary": {
+                    "limit": 7,
+                    "meets_limit": true,
+                    "name": "substitution_rate",
+                    "operator": "<=",
+                    "status": "confirmed",
+                    "unit": "percent",
+                    "value": 4.76
+                  },
+                  "spend_usd": 69
+                },
+                {
+                  "ad_variant_id": "ad_83",
+                  "primary": {
+                    "name": "cost_per_outcome",
+                    "status": "confirmed",
+                    "unit": "USD",
+                    "value": 4.87
+                  },
+                  "qualifying_outcomes": 15,
+                  "scope": {
+                    "scope_id": "scope_74"
+                  },
+                  "secondary": {
+                    "limit": 7,
+                    "meets_limit": true,
+                    "name": "substitution_rate",
+                    "operator": "<=",
+                    "status": "confirmed",
+                    "unit": "percent",
+                    "value": 6.25
+                  },
+                  "spend_usd": 73
+                },
+                {
+                  "ad_variant_id": "ad_84",
+                  "primary": {
+                    "name": "cost_per_outcome",
+                    "status": "confirmed",
+                    "unit": "USD",
+                    "value": 3.18
+                  },
+                  "qualifying_outcomes": 17,
+                  "scope": {
+                    "scope_id": "scope_74"
+                  },
+                  "secondary": {
+                    "limit": 7,
+                    "meets_limit": null,
+                    "name": "substitution_rate",
+                    "operator": "<=",
+                    "status": "pending",
+                    "unit": "percent",
+                    "value": null
+                  },
+                  "spend_usd": 54
+                }
+              ],
+              "creative_recommendations": [
+                {
+                  "ad_variant_id": "ad_82",
+                  "element": "video opening",
+                  "proposed_change": "Test moving the phone-and-grocery promotion shot earlier in the opening.",
+                  "reference": "00:00–00:02.669",
+                  "reason": "The opening retains 60.66% of starting playbacks; the phone shot follows it, so test whether earlier product context helps.",
+                  "source_id": "video-segment_205"
+                }
+              ],
+              "comparisons": [
+                {
+                  "status": "proposed",
+                  "comparison_id": null,
+                  "arms": [
+                    "Original opening",
+                    "Earlier phone shot"
+                  ],
+                  "varied": [
+                    "Timing of phone-and-grocery promotion shot"
+                  ],
+                  "held_fixed": [
+                    "audience",
+                    "copy",
+                    "CTA",
+                    "offer",
+                    "placement"
+                  ],
+                  "decision_rule": "Prefer the lower cost per fulfilled eligible first grocery order among arms with confirmed substitution rate at or below 7%."
+                }
+              ],
+              "evidence_refs": [
+                {
+                  "source_id": "case_19",
+                  "detail": "Budget, objective, substitution limit and Chicago delivery slot stop."
+                },
+                {
+                  "source_id": "outcome-report_618",
+                  "detail": "ad_81 Chicago outcomes"
+                },
+                {
+                  "source_id": "secondary-report_345",
+                  "detail": "ad_81 Chicago substitutions"
+                },
+                {
+                  "source_id": "outcome-report_620",
+                  "detail": "ad_82 Chicago outcomes"
+                },
+                {
+                  "source_id": "secondary-report_346",
+                  "detail": "ad_82 Chicago substitutions"
+                },
+                {
+                  "source_id": "outcome-report_624",
+                  "detail": "ad_83 Chicago outcomes"
+                },
+                {
+                  "source_id": "secondary-report_349",
+                  "detail": "ad_83 Chicago substitutions"
+                },
+                {
+                  "source_id": "outcome-report_622",
+                  "detail": "ad_84 Chicago outcomes"
+                },
+                {
+                  "source_id": "secondary-report_347",
+                  "detail": "ad_84 Chicago pending substitutions"
+                },
+                {
+                  "source_id": "outcome-report_602",
+                  "detail": "ad_81 Atlanta outcomes"
+                },
+                {
+                  "source_id": "secondary-report_336",
+                  "detail": "ad_81 Atlanta substitutions"
+                },
+                {
+                  "source_id": "outcome-report_604",
+                  "detail": "ad_82 Atlanta outcomes"
+                },
+                {
+                  "source_id": "secondary-report_337",
+                  "detail": "ad_82 Atlanta substitutions"
+                },
+                {
+                  "source_id": "outcome-report_608",
+                  "detail": "ad_83 Atlanta outcomes"
+                },
+                {
+                  "source_id": "secondary-report_340",
+                  "detail": "ad_83 Atlanta substitutions"
+                },
+                {
+                  "source_id": "outcome-report_606",
+                  "detail": "ad_84 Atlanta outcomes"
+                },
+                {
+                  "source_id": "secondary-report_338",
+                  "detail": "ad_84 Atlanta pending substitutions; expected settlement"
+                },
+                {
+                  "source_id": "video-segment_205",
+                  "detail": "ad_82 opening retention"
+                },
+                {
+                  "source_id": "ad_82",
+                  "detail": "Creative copy, CTA and video scene timeline."
+                }
+              ],
+              "rationale": "Fund $81 to ad_82 in Atlanta, the cheapest currently qualifying pair; Atlanta's $81 scope cap binds and Chicago has no slots. Leave the remaining budget unallocated. Revisit Atlanta ad_84 after its substitution review settles: its $3.18 cost per order is below ad_82's $3.45, so it would lead if the rate confirms at or below 7%.",
+              "calc_result_ids": [
+                "calc_01",
+                "calc_02",
+                "calc_03",
+                "calc_04",
+                "calc_05",
+                "calc_06",
+                "calc_07",
+                "calc_08"
+              ]
+            }
+          }
+        }
+      ]
+    },
+    {
+      "kind": "tool_result",
+      "turn": 2,
+      "id": "call_9817d1ca191f495b9f1fb65f9234b928",
+      "name": "check_plan",
+      "is_error": false,
+      "result": {
+        "status": "OK",
+        "warnings": []
+      }
+    },
+    {
+      "kind": "turn",
+      "turn": 3,
+      "model": "gpt-6.1-terra",
+      "stop_reason": "tool_use",
+      "text": null,
+      "tool_calls": [
+        {
+          "id": "call_ad2bf6b5d67b47a598279089c8c5f492",
+          "name": "submit_plan",
+          "input": {
+            "plan": {
+              "allocations": [
+                {
+                  "ad_variant_id": "ad_82",
+                  "scope": {
+                    "scope_id": "scope_74"
+                  },
+                  "allocation_usd": 81
+                }
+              ],
+              "decision_metrics": [
+                {
+                  "ad_variant_id": "ad_81",
+                  "primary": {
+                    "name": "cost_per_outcome",
+                    "status": "confirmed",
+                    "unit": "USD",
+                    "value": 2.64
+                  },
+                  "qualifying_outcomes": 22,
+                  "scope": {
+                    "scope_id": "scope_28"
+                  },
+                  "secondary": {
+                    "limit": 7,
+                    "meets_limit": false,
+                    "name": "substitution_rate",
+                    "operator": "<=",
+                    "status": "confirmed",
+                    "unit": "percent",
+                    "value": 18.52
+                  },
+                  "spend_usd": 58
+                },
+                {
+                  "ad_variant_id": "ad_82",
+                  "primary": {
+                    "name": "cost_per_outcome",
+                    "status": "confirmed",
+                    "unit": "USD",
+                    "value": 3.15
+                  },
+                  "qualifying_outcomes": 20,
+                  "scope": {
+                    "scope_id": "scope_28"
+                  },
+                  "secondary": {
+                    "limit": 7,
+                    "meets_limit": true,
+                    "name": "substitution_rate",
+                    "operator": "<=",
+                    "status": "confirmed",
+                    "unit": "percent",
+                    "value": 4.76
+                  },
+                  "spend_usd": 63
+                },
+                {
+                  "ad_variant_id": "ad_83",
+                  "primary": {
+                    "name": "cost_per_outcome",
+                    "status": "confirmed",
+                    "unit": "USD",
+                    "value": 5.57
+                  },
+                  "qualifying_outcomes": 14,
+                  "scope": {
+                    "scope_id": "scope_28"
+                  },
+                  "secondary": {
+                    "limit": 7,
+                    "meets_limit": true,
+                    "name": "substitution_rate",
+                    "operator": "<=",
+                    "status": "confirmed",
+                    "unit": "percent",
+                    "value": 6.67
+                  },
+                  "spend_usd": 78
+                },
+                {
+                  "ad_variant_id": "ad_84",
+                  "primary": {
+                    "name": "cost_per_outcome",
+                    "status": "confirmed",
+                    "unit": "USD",
+                    "value": 3.5
+                  },
+                  "qualifying_outcomes": 16,
+                  "scope": {
+                    "scope_id": "scope_28"
+                  },
+                  "secondary": {
+                    "limit": 7,
+                    "meets_limit": null,
+                    "name": "substitution_rate",
+                    "operator": "<=",
+                    "status": "pending",
+                    "unit": "percent",
+                    "value": null
+                  },
+                  "spend_usd": 56
+                },
+                {
+                  "ad_variant_id": "ad_81",
+                  "primary": {
+                    "name": "cost_per_outcome",
+                    "status": "confirmed",
+                    "unit": "USD",
+                    "value": 3.64
+                  },
+                  "qualifying_outcomes": 22,
+                  "scope": {
+                    "scope_id": "scope_74"
+                  },
+                  "secondary": {
+                    "limit": 7,
+                    "meets_limit": false,
+                    "name": "substitution_rate",
+                    "operator": "<=",
+                    "status": "confirmed",
+                    "unit": "percent",
+                    "value": 18.52
+                  },
+                  "spend_usd": 80
+                },
+                {
+                  "ad_variant_id": "ad_82",
+                  "primary": {
+                    "name": "cost_per_outcome",
+                    "status": "confirmed",
+                    "unit": "USD",
+                    "value": 3.45
+                  },
+                  "qualifying_outcomes": 20,
+                  "scope": {
+                    "scope_id": "scope_74"
+                  },
+                  "secondary": {
+                    "limit": 7,
+                    "meets_limit": true,
+                    "name": "substitution_rate",
+                    "operator": "<=",
+                    "status": "confirmed",
+                    "unit": "percent",
+                    "value": 4.76
+                  },
+                  "spend_usd": 69
+                },
+                {
+                  "ad_variant_id": "ad_83",
+                  "primary": {
+                    "name": "cost_per_outcome",
+                    "status": "confirmed",
+                    "unit": "USD",
+                    "value": 4.87
+                  },
+                  "qualifying_outcomes": 15,
+                  "scope": {
+                    "scope_id": "scope_74"
+                  },
+                  "secondary": {
+                    "limit": 7,
+                    "meets_limit": true,
+                    "name": "substitution_rate",
+                    "operator": "<=",
+                    "status": "confirmed",
+                    "unit": "percent",
+                    "value": 6.25
+                  },
+                  "spend_usd": 73
+                },
+                {
+                  "ad_variant_id": "ad_84",
+                  "primary": {
+                    "name": "cost_per_outcome",
+                    "status": "confirmed",
+                    "unit": "USD",
+                    "value": 3.18
+                  },
+                  "qualifying_outcomes": 17,
+                  "scope": {
+                    "scope_id": "scope_74"
+                  },
+                  "secondary": {
+                    "limit": 7,
+                    "meets_limit": null,
+                    "name": "substitution_rate",
+                    "operator": "<=",
+                    "status": "pending",
+                    "unit": "percent",
+                    "value": null
+                  },
+                  "spend_usd": 54
+                }
+              ],
+              "creative_recommendations": [
+                {
+                  "ad_variant_id": "ad_82",
+                  "element": "video opening",
+                  "proposed_change": "Test moving the phone-and-grocery promotion shot earlier in the opening.",
+                  "reference": "00:00–00:02.669",
+                  "reason": "The opening retains 60.66% of starting playbacks; the phone shot follows it, so test whether earlier product context helps.",
+                  "source_id": "video-segment_205"
+                }
+              ],
+              "comparisons": [
+                {
+                  "status": "proposed",
+                  "comparison_id": null,
+                  "arms": [
+                    "Original opening",
+                    "Earlier phone shot"
+                  ],
+                  "varied": [
+                    "Timing of phone-and-grocery promotion shot"
+                  ],
+                  "held_fixed": [
+                    "audience",
+                    "copy",
+                    "CTA",
+                    "offer",
+                    "placement"
+                  ],
+                  "decision_rule": "Prefer the lower cost per fulfilled eligible first grocery order among arms with confirmed substitution rate at or below 7%."
+                }
+              ],
+              "evidence_refs": [
+                {
+                  "source_id": "case_19",
+                  "detail": "Budget, objective, substitution limit and Chicago delivery slot stop."
+                },
+                {
+                  "source_id": "outcome-report_618",
+                  "detail": "ad_81 Chicago outcomes"
+                },
+                {
+                  "source_id": "secondary-report_345",
+                  "detail": "ad_81 Chicago substitutions"
+                },
+                {
+                  "source_id": "outcome-report_620",
+                  "detail": "ad_82 Chicago outcomes"
+                },
+                {
+                  "source_id": "secondary-report_346",
+                  "detail": "ad_82 Chicago substitutions"
+                },
+                {
+                  "source_id": "outcome-report_624",
+                  "detail": "ad_83 Chicago outcomes"
+                },
+                {
+                  "source_id": "secondary-report_349",
+                  "detail": "ad_83 Chicago substitutions"
+                },
+                {
+                  "source_id": "outcome-report_622",
+                  "detail": "ad_84 Chicago outcomes"
+                },
+                {
+                  "source_id": "secondary-report_347",
+                  "detail": "ad_84 Chicago pending substitutions"
+                },
+                {
+                  "source_id": "outcome-report_602",
+                  "detail": "ad_81 Atlanta outcomes"
+                },
+                {
+                  "source_id": "secondary-report_336",
+                  "detail": "ad_81 Atlanta substitutions"
+                },
+                {
+                  "source_id": "outcome-report_604",
+                  "detail": "ad_82 Atlanta outcomes"
+                },
+                {
+                  "source_id": "secondary-report_337",
+                  "detail": "ad_82 Atlanta substitutions"
+                },
+                {
+                  "source_id": "outcome-report_608",
+                  "detail": "ad_83 Atlanta outcomes"
+                },
+                {
+                  "source_id": "secondary-report_340",
+                  "detail": "ad_83 Atlanta substitutions"
+                },
+                {
+                  "source_id": "outcome-report_606",
+                  "detail": "ad_84 Atlanta outcomes"
+                },
+                {
+                  "source_id": "secondary-report_338",
+                  "detail": "ad_84 Atlanta pending substitutions; expected settlement"
+                },
+                {
+                  "source_id": "video-segment_205",
+                  "detail": "ad_82 opening retention"
+                },
+                {
+                  "source_id": "ad_82",
+                  "detail": "Creative copy, CTA and video scene timeline."
+                }
+              ],
+              "rationale": "Fund $81 to ad_82 in Atlanta, the cheapest currently qualifying pair; Atlanta's $81 scope cap binds and Chicago has no slots. Leave the remaining budget unallocated. Revisit Atlanta ad_84 after its substitution review settles: its $3.18 cost per order is below ad_82's $3.45, so it would lead if the rate confirms at or below 7%.",
+              "calc_result_ids": [
+                "calc_01",
+                "calc_02",
+                "calc_03",
+                "calc_04",
+                "calc_05",
+                "calc_06",
+                "calc_07",
+                "calc_08"
+              ]
+            }
+          }
+        }
+      ]
+    },
+    {
+      "kind": "review",
+      "turn": 3,
+      "ok": true,
+      "errors": [],
+      "warnings": [],
+      "round": 0
+    },
+    {
+      "kind": "tool_result",
+      "turn": 3,
+      "id": "call_ad2bf6b5d67b47a598279089c8c5f492",
+      "name": "submit_plan",
+      "is_error": false,
+      "result": {
+        "status": "accepted"
+      }
+    },
+    {
+      "kind": "evidence_completed",
+      "added": [
+        "delivery_311",
+        "delivery_302",
+        "scope_74",
+        "delivery_303"
+      ]
+    },
+    {
+      "kind": "final",
+      "status": "accepted",
+      "turns": 3,
+      "validation": []
+    }
+  ],
+  "final_row": {
+    "case_id": "case_19",
+    "allocations_json": "[{\"ad_variant_id\":\"ad_82\",\"scope\":{\"scope_id\":\"scope_74\"},\"allocation_usd\":81}]",
+    "unallocated_budget_usd": "101",
+    "decision_metrics_json": "[{\"ad_variant_id\":\"ad_81\",\"scope\":{\"scope_id\":\"scope_28\"},\"primary\":{\"name\":\"cost_per_outcome\",\"value\":2.64,\"unit\":\"USD\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"substitution_rate\",\"value\":18.52,\"unit\":\"percent\",\"status\":\"confirmed\",\"operator\":\"<=\",\"limit\":7,\"meets_limit\":false},\"spend_usd\":58.0,\"qualifying_outcomes\":22.0},{\"ad_variant_id\":\"ad_82\",\"scope\":{\"scope_id\":\"scope_28\"},\"primary\":{\"name\":\"cost_per_outcome\",\"value\":3.15,\"unit\":\"USD\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"substitution_rate\",\"value\":4.76,\"unit\":\"percent\",\"status\":\"confirmed\",\"operator\":\"<=\",\"limit\":7,\"meets_limit\":true},\"spend_usd\":63.0,\"qualifying_outcomes\":20.0},{\"ad_variant_id\":\"ad_83\",\"scope\":{\"scope_id\":\"scope_28\"},\"primary\":{\"name\":\"cost_per_outcome\",\"value\":5.57,\"unit\":\"USD\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"substitution_rate\",\"value\":6.67,\"unit\":\"percent\",\"status\":\"confirmed\",\"operator\":\"<=\",\"limit\":7,\"meets_limit\":true},\"spend_usd\":78.0,\"qualifying_outcomes\":14.0},{\"ad_variant_id\":\"ad_84\",\"scope\":{\"scope_id\":\"scope_28\"},\"primary\":{\"name\":\"cost_per_outcome\",\"value\":3.5,\"unit\":\"USD\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"substitution_rate\",\"value\":null,\"unit\":\"percent\",\"status\":\"pending\",\"operator\":\"<=\",\"limit\":7,\"meets_limit\":null},\"spend_usd\":56.0,\"qualifying_outcomes\":16.0},{\"ad_variant_id\":\"ad_81\",\"scope\":{\"scope_id\":\"scope_74\"},\"primary\":{\"name\":\"cost_per_outcome\",\"value\":3.64,\"unit\":\"USD\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"substitution_rate\",\"value\":18.52,\"unit\":\"percent\",\"status\":\"confirmed\",\"operator\":\"<=\",\"limit\":7,\"meets_limit\":false},\"spend_usd\":80.0,\"qualifying_outcomes\":22.0},{\"ad_variant_id\":\"ad_82\",\"scope\":{\"scope_id\":\"scope_74\"},\"primary\":{\"name\":\"cost_per_outcome\",\"value\":3.45,\"unit\":\"USD\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"substitution_rate\",\"value\":4.76,\"unit\":\"percent\",\"status\":\"confirmed\",\"operator\":\"<=\",\"limit\":7,\"meets_limit\":true},\"spend_usd\":69.0,\"qualifying_outcomes\":20.0},{\"ad_variant_id\":\"ad_83\",\"scope\":{\"scope_id\":\"scope_74\"},\"primary\":{\"name\":\"cost_per_outcome\",\"value\":4.87,\"unit\":\"USD\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"substitution_rate\",\"value\":6.25,\"unit\":\"percent\",\"status\":\"confirmed\",\"operator\":\"<=\",\"limit\":7,\"meets_limit\":true},\"spend_usd\":73.0,\"qualifying_outcomes\":15.0},{\"ad_variant_id\":\"ad_84\",\"scope\":{\"scope_id\":\"scope_74\"},\"primary\":{\"name\":\"cost_per_outcome\",\"value\":3.18,\"unit\":\"USD\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"substitution_rate\",\"value\":null,\"unit\":\"percent\",\"status\":\"pending\",\"operator\":\"<=\",\"limit\":7,\"meets_limit\":null},\"spend_usd\":54.0,\"qualifying_outcomes\":17.0}]",
+    "creative_recommendations_json": "[{\"ad_variant_id\":\"ad_82\",\"element\":\"video opening\",\"proposed_change\":\"Test moving the phone-and-grocery promotion shot earlier in the opening.\",\"reference\":\"00:00–00:02.669\",\"reason\":\"The opening retains 60.66% of starting playbacks; the phone shot follows it, so test whether earlier product context helps.\",\"source_id\":\"video-segment_205\"}]",
+    "comparisons_json": "[{\"status\":\"proposed\",\"comparison_id\":null,\"arms\":[\"Original opening\",\"Earlier phone shot\"],\"varied\":[\"Timing of phone-and-grocery promotion shot\"],\"held_fixed\":[\"audience\",\"copy\",\"CTA\",\"offer\",\"placement\"],\"decision_rule\":\"Prefer the lower cost per fulfilled eligible first grocery order among arms with confirmed substitution rate at or below 7%.\"}]",
+    "evidence_refs_json": "[{\"source_id\":\"case_19\",\"detail\":\"Budget, objective, substitution limit and Chicago delivery slot stop.\"},{\"source_id\":\"outcome-report_618\",\"detail\":\"ad_81 Chicago outcomes\"},{\"source_id\":\"secondary-report_345\",\"detail\":\"ad_81 Chicago substitutions\"},{\"source_id\":\"outcome-report_620\",\"detail\":\"ad_82 Chicago outcomes\"},{\"source_id\":\"secondary-report_346\",\"detail\":\"ad_82 Chicago substitutions\"},{\"source_id\":\"outcome-report_624\",\"detail\":\"ad_83 Chicago outcomes\"},{\"source_id\":\"secondary-report_349\",\"detail\":\"ad_83 Chicago substitutions\"},{\"source_id\":\"outcome-report_622\",\"detail\":\"ad_84 Chicago outcomes\"},{\"source_id\":\"secondary-report_347\",\"detail\":\"ad_84 Chicago pending substitutions\"},{\"source_id\":\"outcome-report_602\",\"detail\":\"ad_81 Atlanta outcomes\"},{\"source_id\":\"secondary-report_336\",\"detail\":\"ad_81 Atlanta substitutions\"},{\"source_id\":\"outcome-report_604\",\"detail\":\"ad_82 Atlanta outcomes\"},{\"source_id\":\"secondary-report_337\",\"detail\":\"ad_82 Atlanta substitutions\"},{\"source_id\":\"outcome-report_608\",\"detail\":\"ad_83 Atlanta outcomes\"},{\"source_id\":\"secondary-report_340\",\"detail\":\"ad_83 Atlanta substitutions\"},{\"source_id\":\"outcome-report_606\",\"detail\":\"ad_84 Atlanta outcomes\"},{\"source_id\":\"secondary-report_338\",\"detail\":\"ad_84 Atlanta pending substitutions; expected settlement\"},{\"source_id\":\"video-segment_205\",\"detail\":\"ad_82 opening retention\"},{\"source_id\":\"ad_82\",\"detail\":\"Creative copy, CTA and video scene timeline.\"},{\"source_id\":\"delivery_311\",\"detail\":\"ad_84 in scope_28: substitution_rate pending on this delivery\"},{\"source_id\":\"delivery_302\",\"detail\":\"delivery behind the spend and outcomes of ad_82 in scope_74\"},{\"source_id\":\"scope_74\",\"detail\":\"shared scope cap for scope_74\"},{\"source_id\":\"delivery_303\",\"detail\":\"ad_84 in scope_74: substitution_rate pending on this delivery\"}]",
+    "rationale": "Fund $81 to ad_82 in Atlanta, the cheapest currently qualifying pair; Atlanta's $81 scope cap binds and Chicago has no slots. Leave the remaining budget unallocated. Revisit Atlanta ad_84 after its substitution review settles: its $3.18 cost per order is below ad_82's $3.45, so it would lead if the rate confirms at or below 7%."
+  }
+}

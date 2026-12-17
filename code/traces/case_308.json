@@ -1,0 +1,697 @@
+{
+  "case_id": "case_308",
+  "run_id": "20261213T082651Z-d322f2",
+  "calls": [
+    {
+      "role": "understand",
+      "model": "gpt-6.1-terra",
+      "case_id": "case_308",
+      "input_tokens": 332,
+      "output_tokens": 306,
+      "cache_creation_input_tokens": 0,
+      "cache_read_input_tokens": 2027,
+      "batch": false,
+      "cache_hit": false,
+      "latency_ms": 4746,
+      "stop_reason": "end_turn",
+      "prompt_hash": "e5f4b789e70d72c7b43cf02c585bb9cba478ea93561c3b093c83b414e55fb425",
+      "run_id": "20261213T082651Z-d322f2"
+    },
+    {
+      "role": "agent",
+      "model": "gpt-6.1-terra",
+      "case_id": "case_308",
+      "input_tokens": 1298,
+      "output_tokens": 130,
+      "cache_creation_input_tokens": 0,
+      "cache_read_input_tokens": 4642,
+      "batch": false,
+      "cache_hit": false,
+      "latency_ms": 2703,
+      "stop_reason": "tool_use",
+      "prompt_hash": "a43ebd6593feb1435d25b5fac26f0b69d0c5414bc5b2cc0a7e86e1f30cf5acf7",
+      "run_id": "20261213T082651Z-d322f2"
+    },
+    {
+      "role": "agent",
+      "model": "gpt-6.1-terra",
+      "case_id": "case_308",
+      "input_tokens": 1325,
+      "output_tokens": 610,
+      "cache_creation_input_tokens": 0,
+      "cache_read_input_tokens": 5937,
+      "batch": false,
+      "cache_hit": false,
+      "latency_ms": 7942,
+      "stop_reason": "tool_use",
+      "prompt_hash": "5dec0993b4bef7eef50fa950b50c810d7ca0e0e5949a3e66ea4964328f4bbd3b",
+      "run_id": "20261213T082651Z-d322f2"
+    },
+    {
+      "role": "agent",
+      "model": "gpt-6.1-terra",
+      "case_id": "case_308",
+      "input_tokens": 575,
+      "output_tokens": 553,
+      "cache_creation_input_tokens": 0,
+      "cache_read_input_tokens": 7259,
+      "batch": false,
+      "cache_hit": false,
+      "latency_ms": 7383,
+      "stop_reason": "tool_use",
+      "prompt_hash": "d8968d2c74621a4d777da4375e2f4f7015736bb979de017c4ba2f977185eb7fa",
+      "run_id": "20261213T082651Z-d322f2"
+    }
+  ],
+  "notes": [],
+  "request": {
+    "case_id": "case_308",
+    "campaign_id": "campaign_28",
+    "question": "For the upcoming Texas sandbox enrollment, the account team wants the highest total verified first publications from one of the offered LinkedIn blocks. Check the failure ceiling and compare the whole bookings. Credit the first verified sandbox campaign publication once per eligible organization. Book at most one complete block at its signed amount. No partial blocks. For each block, divide its quoted budget by the historical spend on that ad and multiply by the qualifying outcomes from that same delivery. Round the projected count down to a whole outcome. Use the settled historical secondary rate to check eligibility.",
+    "as_of": "2026-08-27",
+    "decision_deadline": "2026-08-30",
+    "budget_usd": 120.0,
+    "objective": "max_confirmed_outcomes",
+    "success_event": "verified_first_sandbox_campaign_published",
+    "outcome_value_usd": null,
+    "incentive_cost_usd": null,
+    "secondary_metric": "first_sandbox_publish_failure_rate",
+    "secondary_operator": "<=",
+    "secondary_limit_pct": 10.0,
+    "request_set": "scored",
+    "source_id": "case_308"
+  },
+  "facts": {
+    "asks": [
+      {
+        "kind": "allocation",
+        "description": "Choose the complete Texas LinkedIn block with the highest projected total of verified first publications, comparing whole bookings at their signed amounts."
+      },
+      {
+        "kind": "projection",
+        "description": "Project qualifying outcomes for each offered block, rounded down to a whole outcome."
+      },
+      {
+        "kind": "other",
+        "description": "Check each block against the failure ceiling using its settled historical secondary rate."
+      }
+    ],
+    "value_terms": [],
+    "test_pricing": null,
+    "result_needed_by": null,
+    "directives": {
+      "single_lead": false,
+      "max_placements": null,
+      "named_markets": [
+        "Texas"
+      ],
+      "fill_to_cap": false,
+      "reserve_usd": null,
+      "single_block": true,
+      "other": []
+    },
+    "block_quotes": [],
+    "projection_rule": "For each block, divide its quoted budget by the historical spend on that ad and multiply by the qualifying outcomes from that same delivery. Round the projected count down to a whole outcome.",
+    "counting_rule": "Credit the first verified sandbox campaign publication once per eligible organization.",
+    "named_ads": [
+      "ad_131",
+      "ad_132"
+    ],
+    "named_scopes": [
+      "scope_482"
+    ],
+    "stated_secondary_window_days": null
+  },
+  "overview": "# Campaign block\ncampaign_id: campaign_28\nbrand: LinkedIn\nheadline: Get B2B marketers to launch their first LinkedIn ad\nabout: Get B2B marketers at eligible organizations in Texas and New York to publish their first LinkedIn ad campaign in the exercise’s Campaign Manager sandbox.\nprimary metric: Cost per verified first campaign published.\nqualifying outcome: One first campaign per eligible organization reaches published status in the sandbox.\ntotal budget usd: 510 | testing allowance usd: 250\ndecision deadline: Within three days of the reporting cutoff and after publishing outcomes settle.\n\n## Campaign ads (ad_id | media | cta | copy)\n- ad_131 | image | Learn More | New to LinkedIn Campaign Manager? Use the sandbox exercise to take your first campaign from draft to published.\n- ad_132 | image | Try the campaign exercise | 3M+ views and no conversions? Smells a lot like bullspend. LinkedIn Ads\n- ad_133 | image | Learn More | Some things are designed to look good. Others are designed to work. Most marketing budgets confuse the two. Drive revenue with LinkedIn Ads.\n- ad_134 | image | Learn More | 3M+ views and no conversions? Smells a lot like bullspend. LinkedIn Ads\n- ad_184 | image | Learn More | Create a draft in the sandbox, then publish your first test campaign.\nNew to LinkedIn Campaign Manager? Use the sandbox exercise to take your first campaign from draft to published.\n\n## Peer ads, benchmarks only, never funded (ad_id | brand | media | cta | copy)\n- none\n\n# Case block\ncase_id: case_308 | as_of: 2026-08-27 | decision_deadline: 2026-08-30\nbudget_usd: 120 | objective: max_confirmed_outcomes | success_event: verified_first_sandbox_campaign_published\noutcome_value_usd: - | incentive_cost_usd: -\nsecondary: first_sandbox_publish_failure_rate <= 10 percent\nquestion: For the upcoming Texas sandbox enrollment, the account team wants the highest total verified first publications from one of the offered LinkedIn blocks. Check the failure ceiling and compare the whole bookings. Credit the first verified sandbox campaign publication once per eligible organization. Book at most one complete block at its signed amount. No partial blocks. For each block, divide its quoted budget by the historical spend on that ad and multiply by the qualifying outcomes from that same delivery. Round the projected count down to a whole outcome. Use the settled historical secondary rate to check eligibility.\n\n## Request facts (checked against the case)\n{\"asks\":[{\"kind\":\"allocation\",\"description\":\"Choose the complete Texas LinkedIn block with the highest projected total of verified first publications, comparing whole bookings at their signed amounts.\"},{\"kind\":\"projection\",\"description\":\"Project qualifying outcomes for each offered block, rounded down to a whole outcome.\"},{\"kind\":\"other\",\"description\":\"Check each block against the failure ceiling using its settled historical secondary rate.\"}],\"directives\":{\"named_markets\":[\"Texas\"],\"single_block\":true},\"projection_rule\":\"For each block, divide its quoted budget by the historical spend on that ad and multiply by the qualifying outcomes from that same delivery. Round the projected count down to a whole outcome.\",\"counting_rule\":\"Credit the first verified sandbox campaign publication once per eligible organization.\",\"named_ads\":[\"ad_131\",\"ad_132\"],\"named_scopes\":[\"scope_482\"]}\n\n## Client scopes (scope_id | eligible | scope cap usd | country | region | audience | platform | channel | device | os | language | age band)\n- scope_482 | yes | 120 | US | Texas | New advertiser teams who opened the setup checklist | LinkedIn | linkedin_feed | desktop | Windows | en-US | 35-44\n- scope_483 | no | - | AU | Sydney | New advertiser teams who opened the setup checklist | LinkedIn | linkedin_feed | desktop | Windows | en-US | 35-44\n\n## Deliveries (delivery_id | ad | scope | date | spend usd | impressions | clicks | verified_first_sandbox_campaign_published: status count report | first_sandbox_publish_failure_rate: status numerator/denominator report)\n- delivery_1048 | ad_131 | scope_482 | 2026-07-23 | 617.33 | 31385 | 709 | confirmed 70 outcome-report_2171 | confirmed 16/202 secondary-report_1117\n- delivery_1049 | ad_132 | scope_482 | 2026-07-23 | 617.33 | 41111 | 1209 | confirmed 98 outcome-report_2170 | confirmed 30/426 secondary-report_1118\n- delivery_1050 | ad_131 | scope_483 | 2026-07-23 | 617.33 | 31308 | 981 | confirmed 175 outcome-report_2173 | confirmed 24/336 secondary-report_1119\n\n## Ad limits (limit_id | ad | scope | state | max spend usd | remaining capacity | effective | reason)\n- ad-limit_735 | ad_131 | scope_482 | superseded | 118 | - | 2026-08-24 | Earlier provisional booking quote. The signed quote supersedes it.\n- ad-limit_734 | ad_131 | scope_482 | current | 112 | - | 2026-08-26 | Signed indivisible booking for the next flight: $112 total, one market and ad. This is the full block price, not a per-arm test fee. Capacity is already included in the quote. No partial placement.\n- ad-limit_736 | ad_132 | scope_482 | current | 55 | - | 2026-08-26 | Signed indivisible booking for the next flight: $55 total, one market and ad. This is the full block price, not a per-arm test fee. Capacity is already included in the quote. No partial placement.\n\n## A/B tests touching this case (comparison_id: arm_id -> delivery_id; changed; held fixed)\n- none\n\n## Video segment reports available (delivery_id: rows)\n- none",
+  "events": [
+    {
+      "kind": "turn",
+      "turn": 1,
+      "model": "gpt-6.1-terra",
+      "stop_reason": "tool_use",
+      "text": null,
+      "tool_calls": [
+        {
+          "id": "call_6deb88b3ed644a5d95ddd08428a8e702",
+          "name": "compute_all_pairs",
+          "input": {}
+        },
+        {
+          "id": "call_e16606618ea745e2b719eddcc75b789b",
+          "name": "project_block",
+          "input": {
+            "ad_id": "ad_131",
+            "scope_id": "scope_482",
+            "block_usd": 112
+          }
+        },
+        {
+          "id": "call_6a1600362d2646d780fa9b0ab1ae0170",
+          "name": "project_block",
+          "input": {
+            "ad_id": "ad_132",
+            "scope_id": "scope_482",
+            "block_usd": 55
+          }
+        },
+        {
+          "id": "call_f9ba38d574a44a7fa321609a7ba74541",
+          "name": "get_ad_limits",
+          "input": {
+            "scope_id": "scope_482"
+          }
+        }
+      ]
+    },
+    {
+      "kind": "tool_result",
+      "turn": 1,
+      "id": "call_6deb88b3ed644a5d95ddd08428a8e702",
+      "name": "compute_all_pairs",
+      "is_error": false,
+      "result": {
+        "budget_usd": 120.0,
+        "how_to_read": "pair_cap_usd is the most new money this plan may give the pair. Past spend in decision_entry is history: do not subtract it from pair_cap_usd. To fill a pair to its cap, allocate pair_cap_usd (or less if scope_cap_usd, shared by every ad in the scope, or the budget runs out first).",
+        "objective": "max_confirmed_outcomes",
+        "pairs": [
+          {
+            "ad_id": "ad_131",
+            "binding": "ad_limit",
+            "blockers": [],
+            "decision_entry": {
+              "ad_variant_id": "ad_131",
+              "primary": {
+                "name": "max_confirmed_outcomes",
+                "status": "confirmed",
+                "unit": "count",
+                "value": 70.0
+              },
+              "qualifying_outcomes": 70,
+              "scope": {
+                "scope_id": "scope_482"
+              },
+              "secondary": {
+                "limit": 10,
+                "meets_limit": true,
+                "name": "first_sandbox_publish_failure_rate",
+                "operator": "<=",
+                "status": "confirmed",
+                "unit": "percent",
+                "value": 7.92
+              },
+              "spend_usd": 617.33
+            },
+            "fundable": true,
+            "notes": [],
+            "pair_cap_usd": 112.0,
+            "rank_value": {
+              "exact": 0.11339154099104207,
+              "order": "higher is better",
+              "status": "confirmed",
+              "value": 0.11
+            },
+            "result_id": "calc_01",
+            "scope_cap_usd": 120.0,
+            "scope_id": "scope_482",
+            "upcoming_limits": []
+          },
+          {
+            "ad_id": "ad_132",
+            "binding": "ad_limit",
+            "blockers": [],
+            "decision_entry": {
+              "ad_variant_id": "ad_132",
+              "primary": {
+                "name": "max_confirmed_outcomes",
+                "status": "confirmed",
+                "unit": "count",
+                "value": 98.0
+              },
+              "qualifying_outcomes": 98,
+              "scope": {
+                "scope_id": "scope_482"
+              },
+              "secondary": {
+                "limit": 10,
+                "meets_limit": true,
+                "name": "first_sandbox_publish_failure_rate",
+                "operator": "<=",
+                "status": "confirmed",
+                "unit": "percent",
+                "value": 7.04
+              },
+              "spend_usd": 617.33
+            },
+            "fundable": true,
+            "notes": [],
+            "pair_cap_usd": 55.0,
+            "rank_value": {
+              "exact": 0.1587481573874589,
+              "order": "higher is better",
+              "status": "confirmed",
+              "value": 0.16
+            },
+            "result_id": "calc_02",
+            "scope_cap_usd": 120.0,
+            "scope_id": "scope_482",
+            "upcoming_limits": []
+          }
+        ]
+      }
+    },
+    {
+      "kind": "tool_result",
+      "turn": 1,
+      "id": "call_e16606618ea745e2b719eddcc75b789b",
+      "name": "project_block",
+      "is_error": false,
+      "result": {
+        "projection": {
+          "block_usd": 112,
+          "exact": 12.0,
+          "historical_outcomes": 70,
+          "historical_spend_usd": 617.33,
+          "name": "projected_outcomes",
+          "sources": [
+            "delivery_1048",
+            "outcome-report_2171"
+          ],
+          "status": "projected",
+          "unit": "count",
+          "value": 12.0
+        },
+        "result_id": "calc_03",
+        "secondary": {
+          "cushion_pp": 2.08,
+          "denominator": 202,
+          "exact": 7.920792079207921,
+          "limit": 10,
+          "meets_limit": true,
+          "name": "first_sandbox_publish_failure_rate",
+          "numerator": 16,
+          "operator": "<=",
+          "sources": [
+            "delivery_1048",
+            "secondary-report_1117"
+          ],
+          "status": "confirmed",
+          "tolerance_numerator": 20,
+          "unit": "percent",
+          "value": 7.92,
+          "window_days": [
+            3
+          ]
+        }
+      }
+    },
+    {
+      "kind": "tool_result",
+      "turn": 1,
+      "id": "call_6a1600362d2646d780fa9b0ab1ae0170",
+      "name": "project_block",
+      "is_error": false,
+      "result": {
+        "projection": {
+          "block_usd": 55,
+          "exact": 8.0,
+          "historical_outcomes": 98,
+          "historical_spend_usd": 617.33,
+          "name": "projected_outcomes",
+          "sources": [
+            "delivery_1049",
+            "outcome-report_2170"
+          ],
+          "status": "projected",
+          "unit": "count",
+          "value": 8.0
+        },
+        "result_id": "calc_04",
+        "secondary": {
+          "cushion_pp": 2.96,
+          "denominator": 426,
+          "exact": 7.042253521126761,
+          "limit": 10,
+          "meets_limit": true,
+          "name": "first_sandbox_publish_failure_rate",
+          "numerator": 30,
+          "operator": "<=",
+          "sources": [
+            "delivery_1049",
+            "secondary-report_1118"
+          ],
+          "status": "confirmed",
+          "tolerance_numerator": 42,
+          "unit": "percent",
+          "value": 7.04,
+          "window_days": [
+            3
+          ]
+        }
+      }
+    },
+    {
+      "kind": "tool_result",
+      "turn": 1,
+      "id": "call_f9ba38d574a44a7fa321609a7ba74541",
+      "name": "get_ad_limits",
+      "is_error": false,
+      "result": {
+        "as_of": "2026-08-27",
+        "limits": [
+          {
+            "ad_id": "ad_131",
+            "effective_on": "2026-08-24",
+            "hard_stop": false,
+            "limit_id": "ad-limit_735",
+            "max_spend_usd": 118.0,
+            "reason": "Earlier provisional booking quote. The signed quote supersedes it.",
+            "remaining_capacity": null,
+            "reported_on": "2026-08-24",
+            "scope_id": "scope_482",
+            "source_id": "ad-limit_735",
+            "state": "superseded"
+          },
+          {
+            "ad_id": "ad_131",
+            "effective_on": "2026-08-26",
+            "hard_stop": false,
+            "limit_id": "ad-limit_734",
+            "max_spend_usd": 112.0,
+            "reason": "Signed indivisible booking for the next flight: $112 total, one market and ad. This is the full block price, not a per-arm test fee. Capacity is already included in the quote. No partial placement.",
+            "remaining_capacity": null,
+            "reported_on": "2026-08-26",
+            "scope_id": "scope_482",
+            "source_id": "ad-limit_734",
+            "state": "current"
+          },
+          {
+            "ad_id": "ad_132",
+            "effective_on": "2026-08-26",
+            "hard_stop": false,
+            "limit_id": "ad-limit_736",
+            "max_spend_usd": 55.0,
+            "reason": "Signed indivisible booking for the next flight: $55 total, one market and ad. This is the full block price, not a per-arm test fee. Capacity is already included in the quote. No partial placement.",
+            "remaining_capacity": null,
+            "reported_on": "2026-08-26",
+            "scope_id": "scope_482",
+            "source_id": "ad-limit_736",
+            "state": "current"
+          }
+        ]
+      }
+    },
+    {
+      "kind": "turn",
+      "turn": 2,
+      "model": "gpt-6.1-terra",
+      "stop_reason": "tool_use",
+      "text": null,
+      "tool_calls": [
+        {
+          "id": "call_48df237d11794b0a81d39fb556764c51",
+          "name": "check_plan",
+          "input": {
+            "plan": {
+              "allocations": [
+                {
+                  "ad_variant_id": "ad_131",
+                  "scope": {
+                    "scope_id": "scope_482"
+                  },
+                  "allocation_usd": 112
+                }
+              ],
+              "decision_metrics": [
+                {
+                  "ad_variant_id": "ad_131",
+                  "primary": {
+                    "name": "max_confirmed_outcomes",
+                    "status": "confirmed",
+                    "unit": "count",
+                    "value": 70
+                  },
+                  "qualifying_outcomes": 70,
+                  "scope": {
+                    "scope_id": "scope_482"
+                  },
+                  "secondary": {
+                    "limit": 10,
+                    "meets_limit": true,
+                    "name": "first_sandbox_publish_failure_rate",
+                    "operator": "<=",
+                    "status": "confirmed",
+                    "unit": "percent",
+                    "value": 7.92
+                  },
+                  "spend_usd": 617.33
+                },
+                {
+                  "ad_variant_id": "ad_132",
+                  "primary": {
+                    "name": "max_confirmed_outcomes",
+                    "status": "confirmed",
+                    "unit": "count",
+                    "value": 98
+                  },
+                  "qualifying_outcomes": 98,
+                  "scope": {
+                    "scope_id": "scope_482"
+                  },
+                  "secondary": {
+                    "limit": 10,
+                    "meets_limit": true,
+                    "name": "first_sandbox_publish_failure_rate",
+                    "operator": "<=",
+                    "status": "confirmed",
+                    "unit": "percent",
+                    "value": 7.04
+                  },
+                  "spend_usd": 617.33
+                }
+              ],
+              "creative_recommendations": [],
+              "comparisons": [],
+              "evidence_refs": [
+                {
+                  "source_id": "case_308",
+                  "detail": "$120 budget, Texas scope, one complete signed block, 10% failure ceiling and projection rule."
+                },
+                {
+                  "source_id": "delivery_1048",
+                  "detail": "Texas historical delivery for ad_131."
+                },
+                {
+                  "source_id": "outcome-report_2171",
+                  "detail": "Confirmed first publications for ad_131."
+                },
+                {
+                  "source_id": "secondary-report_1117",
+                  "detail": "Settled failure rate for ad_131."
+                },
+                {
+                  "source_id": "delivery_1049",
+                  "detail": "Texas historical delivery for ad_132."
+                },
+                {
+                  "source_id": "outcome-report_2170",
+                  "detail": "Confirmed first publications for ad_132."
+                },
+                {
+                  "source_id": "secondary-report_1118",
+                  "detail": "Settled failure rate for ad_132."
+                },
+                {
+                  "source_id": "ad-limit_734",
+                  "detail": "Current $112 indivisible ad_131 booking."
+                },
+                {
+                  "source_id": "ad-limit_736",
+                  "detail": "Current $55 indivisible ad_132 booking."
+                }
+              ],
+              "rationale": "Book ad_131 in Texas for $112: its projected 12 publications exceed ad_132's 8 for $55. Their settled failure rates are 7.92% and 7.04%, respectively, both below 10%. Leave $8 unallocated under the one-complete-block rule; revised settled outcomes, failure rates or signed quotes could change the choice.",
+              "calc_result_ids": [
+                "calc_01",
+                "calc_02",
+                "calc_03",
+                "calc_04"
+              ]
+            }
+          }
+        }
+      ]
+    },
+    {
+      "kind": "tool_result",
+      "turn": 2,
+      "id": "call_48df237d11794b0a81d39fb556764c51",
+      "name": "check_plan",
+      "is_error": false,
+      "result": {
+        "status": "OK",
+        "warnings": []
+      }
+    },
+    {
+      "kind": "turn",
+      "turn": 3,
+      "model": "gpt-6.1-terra",
+      "stop_reason": "tool_use",
+      "text": null,
+      "tool_calls": [
+        {
+          "id": "call_fe4574dbfbf34375a1b29ac3344bca99",
+          "name": "submit_plan",
+          "input": {
+            "plan": {
+              "allocations": [
+                {
+                  "ad_variant_id": "ad_131",
+                  "scope": {
+                    "scope_id": "scope_482"
+                  },
+                  "allocation_usd": 112
+                }
+              ],
+              "decision_metrics": [
+                {
+                  "ad_variant_id": "ad_131",
+                  "primary": {
+                    "name": "max_confirmed_outcomes",
+                    "status": "confirmed",
+                    "unit": "count",
+                    "value": 70
+                  },
+                  "qualifying_outcomes": 70,
+                  "scope": {
+                    "scope_id": "scope_482"
+                  },
+                  "secondary": {
+                    "limit": 10,
+                    "meets_limit": true,
+                    "name": "first_sandbox_publish_failure_rate",
+                    "operator": "<=",
+                    "status": "confirmed",
+                    "unit": "percent",
+                    "value": 7.92
+                  },
+                  "spend_usd": 617.33
+                },
+                {
+                  "ad_variant_id": "ad_132",
+                  "primary": {
+                    "name": "max_confirmed_outcomes",
+                    "status": "confirmed",
+                    "unit": "count",
+                    "value": 98
+                  },
+                  "qualifying_outcomes": 98,
+                  "scope": {
+                    "scope_id": "scope_482"
+                  },
+                  "secondary": {
+                    "limit": 10,
+                    "meets_limit": true,
+                    "name": "first_sandbox_publish_failure_rate",
+                    "operator": "<=",
+                    "status": "confirmed",
+                    "unit": "percent",
+                    "value": 7.04
+                  },
+                  "spend_usd": 617.33
+                }
+              ],
+              "creative_recommendations": [],
+              "comparisons": [],
+              "evidence_refs": [
+                {
+                  "source_id": "case_308",
+                  "detail": "$120 budget, Texas scope, one complete signed block, 10% failure ceiling and projection rule."
+                },
+                {
+                  "source_id": "delivery_1048",
+                  "detail": "Texas historical delivery for ad_131."
+                },
+                {
+                  "source_id": "outcome-report_2171",
+                  "detail": "Confirmed first publications for ad_131."
+                },
+                {
+                  "source_id": "secondary-report_1117",
+                  "detail": "Settled failure rate for ad_131."
+                },
+                {
+                  "source_id": "delivery_1049",
+                  "detail": "Texas historical delivery for ad_132."
+                },
+                {
+                  "source_id": "outcome-report_2170",
+                  "detail": "Confirmed first publications for ad_132."
+                },
+                {
+                  "source_id": "secondary-report_1118",
+                  "detail": "Settled failure rate for ad_132."
+                },
+                {
+                  "source_id": "ad-limit_734",
+                  "detail": "Current $112 indivisible ad_131 booking."
+                },
+                {
+                  "source_id": "ad-limit_736",
+                  "detail": "Current $55 indivisible ad_132 booking."
+                }
+              ],
+              "rationale": "Book ad_131 in Texas for $112: its projected 12 publications exceed ad_132's 8 for $55. Their settled failure rates are 7.92% and 7.04%, respectively, both below 10%. Leave $8 unallocated under the one-complete-block rule; revised settled outcomes, failure rates or signed quotes could change the choice.",
+              "calc_result_ids": [
+                "calc_01",
+                "calc_02",
+                "calc_03",
+                "calc_04"
+              ]
+            }
+          }
+        }
+      ]
+    },
+    {
+      "kind": "review",
+      "turn": 3,
+      "ok": true,
+      "errors": [],
+      "warnings": [],
+      "round": 0
+    },
+    {
+      "kind": "tool_result",
+      "turn": 3,
+      "id": "call_fe4574dbfbf34375a1b29ac3344bca99",
+      "name": "submit_plan",
+      "is_error": false,
+      "result": {
+        "status": "accepted"
+      }
+    },
+    {
+      "kind": "evidence_completed",
+      "added": [
+        "scope_482"
+      ]
+    },
+    {
+      "kind": "final",
+      "status": "accepted",
+      "turns": 3,
+      "validation": []
+    }
+  ],
+  "final_row": {
+    "case_id": "case_308",
+    "allocations_json": "[{\"ad_variant_id\":\"ad_131\",\"scope\":{\"scope_id\":\"scope_482\"},\"allocation_usd\":112}]",
+    "unallocated_budget_usd": "8",
+    "decision_metrics_json": "[{\"ad_variant_id\":\"ad_131\",\"scope\":{\"scope_id\":\"scope_482\"},\"primary\":{\"name\":\"max_confirmed_outcomes\",\"value\":70.0,\"unit\":\"count\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"first_sandbox_publish_failure_rate\",\"value\":7.92,\"unit\":\"percent\",\"status\":\"confirmed\",\"operator\":\"<=\",\"limit\":10,\"meets_limit\":true},\"spend_usd\":617.33,\"qualifying_outcomes\":70.0},{\"ad_variant_id\":\"ad_132\",\"scope\":{\"scope_id\":\"scope_482\"},\"primary\":{\"name\":\"max_confirmed_outcomes\",\"value\":98.0,\"unit\":\"count\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"first_sandbox_publish_failure_rate\",\"value\":7.04,\"unit\":\"percent\",\"status\":\"confirmed\",\"operator\":\"<=\",\"limit\":10,\"meets_limit\":true},\"spend_usd\":617.33,\"qualifying_outcomes\":98.0}]",
+    "creative_recommendations_json": "[]",
+    "comparisons_json": "[]",
+    "evidence_refs_json": "[{\"source_id\":\"case_308\",\"detail\":\"$120 budget, Texas scope, one complete signed block, 10% failure ceiling and projection rule.\"},{\"source_id\":\"delivery_1048\",\"detail\":\"Texas historical delivery for ad_131.\"},{\"source_id\":\"outcome-report_2171\",\"detail\":\"Confirmed first publications for ad_131.\"},{\"source_id\":\"secondary-report_1117\",\"detail\":\"Settled failure rate for ad_131.\"},{\"source_id\":\"delivery_1049\",\"detail\":\"Texas historical delivery for ad_132.\"},{\"source_id\":\"outcome-report_2170\",\"detail\":\"Confirmed first publications for ad_132.\"},{\"source_id\":\"secondary-report_1118\",\"detail\":\"Settled failure rate for ad_132.\"},{\"source_id\":\"ad-limit_734\",\"detail\":\"Current $112 indivisible ad_131 booking.\"},{\"source_id\":\"ad-limit_736\",\"detail\":\"Current $55 indivisible ad_132 booking.\"},{\"source_id\":\"scope_482\",\"detail\":\"shared scope cap for scope_482\"}]",
+    "rationale": "Book ad_131 in Texas for $112: its projected 12 publications exceed ad_132's 8 for $55. Their settled failure rates are 7.92% and 7.04%, respectively, both below 10%. Leave $8 unallocated under the one-complete-block rule; revised settled outcomes, failure rates or signed quotes could change the choice."
+  }
+}

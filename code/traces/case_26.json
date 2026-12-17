@@ -1,0 +1,2719 @@
+{
+  "case_id": "case_26",
+  "run_id": "20261213T072718Z-d7c131",
+  "calls": [
+    {
+      "role": "understand",
+      "model": "gpt-6.1-terra",
+      "case_id": "case_26",
+      "input_tokens": 438,
+      "output_tokens": 247,
+      "cache_creation_input_tokens": 0,
+      "cache_read_input_tokens": 2027,
+      "batch": false,
+      "cache_hit": true,
+      "latency_ms": 6,
+      "stop_reason": "end_turn",
+      "prompt_hash": "89f9337938c6d2c51e4790edfab1a7f9d4c7ec23259ca42b80d4283a22f40ffd",
+      "run_id": "20261213T072718Z-d7c131"
+    },
+    {
+      "role": "agent",
+      "model": "gpt-6.1-terra",
+      "case_id": "case_26",
+      "input_tokens": 2013,
+      "output_tokens": 510,
+      "cache_creation_input_tokens": 0,
+      "cache_read_input_tokens": 4642,
+      "batch": false,
+      "cache_hit": false,
+      "latency_ms": 7350,
+      "stop_reason": "tool_use",
+      "prompt_hash": "b69efd59edba937f7808309c782a6bf690b02d8aae2fe2b9d68c2b9d06b99c2f",
+      "run_id": "20261213T072718Z-d7c131"
+    },
+    {
+      "role": "inspect_media",
+      "model": "gpt-6.1-terra",
+      "case_id": "case_26",
+      "input_tokens": 10584,
+      "output_tokens": 818,
+      "cache_creation_input_tokens": 0,
+      "cache_read_input_tokens": 0,
+      "batch": false,
+      "cache_hit": true,
+      "latency_ms": 8,
+      "stop_reason": "end_turn",
+      "prompt_hash": "d90c405baa3988b432c7449a3b91f837790e9cf06deba842400e100f1c0bcc79",
+      "run_id": "20261213T072718Z-d7c131"
+    },
+    {
+      "role": "inspect_media",
+      "model": "gpt-6.1-terra",
+      "case_id": "case_26",
+      "input_tokens": 9681,
+      "output_tokens": 1266,
+      "cache_creation_input_tokens": 0,
+      "cache_read_input_tokens": 0,
+      "batch": false,
+      "cache_hit": true,
+      "latency_ms": 9,
+      "stop_reason": "end_turn",
+      "prompt_hash": "72c9d20efdf565858a358c7ffaf2eced0a65367ec3f2a3a6cc8bb1786491939e",
+      "run_id": "20261213T072718Z-d7c131"
+    },
+    {
+      "role": "agent",
+      "model": "gpt-6.1-terra",
+      "case_id": "case_26",
+      "input_tokens": 10755,
+      "output_tokens": 1611,
+      "cache_creation_input_tokens": 0,
+      "cache_read_input_tokens": 6652,
+      "batch": false,
+      "cache_hit": false,
+      "latency_ms": 19385,
+      "stop_reason": "tool_use",
+      "prompt_hash": "7decb07a371cd5da455578723bf91dfee03e02637096d17c4ecc4db0a3f2435e",
+      "run_id": "20261213T072718Z-d7c131"
+    },
+    {
+      "role": "agent",
+      "model": "gpt-6.1-terra",
+      "case_id": "case_26",
+      "input_tokens": 1533,
+      "output_tokens": 1511,
+      "cache_creation_input_tokens": 0,
+      "cache_read_input_tokens": 17404,
+      "batch": false,
+      "cache_hit": false,
+      "latency_ms": 17947,
+      "stop_reason": "tool_use",
+      "prompt_hash": "67ca882598cc21a208a935c399219e72e1acd0f2db30e01d48a0ed085fcf405f",
+      "run_id": "20261213T072718Z-d7c131"
+    }
+  ],
+  "notes": [],
+  "request": {
+    "case_id": "case_26",
+    "campaign_id": "campaign_25",
+    "question": "JBL's Florida stock note limits one Clips variant, and another buyer wants to move all the money to California. Show a spending order that uses the Florida ad cap once, fills the best California slot, then identifies the remaining Florida delivery that can actually take the balance. Count paid, fulfilled Soundgear Clips orders that customers keep through the return window.",
+    "as_of": "2026-07-23",
+    "decision_deadline": "2026-07-25",
+    "budget_usd": 162.0,
+    "objective": "cost_per_outcome",
+    "success_event": "retained_eligible_soundgear_clips_order",
+    "outcome_value_usd": null,
+    "incentive_cost_usd": null,
+    "secondary_metric": "soundgear_clips_return_rate",
+    "secondary_operator": "<=",
+    "secondary_limit_pct": 12.0,
+    "request_set": "sample",
+    "source_id": "case_26"
+  },
+  "facts": {
+    "asks": [
+      {
+        "kind": "allocation",
+        "description": "Show a spending order that uses the Florida ad cap once, fills the best California slot, then identifies the remaining Florida delivery that can take the balance."
+      }
+    ],
+    "value_terms": [],
+    "test_pricing": null,
+    "result_needed_by": null,
+    "directives": {
+      "single_lead": false,
+      "max_placements": null,
+      "named_markets": [
+        "Florida",
+        "California"
+      ],
+      "fill_to_cap": true,
+      "reserve_usd": null,
+      "single_block": false,
+      "other": [
+        "Use the Florida ad cap once before filling the best California slot."
+      ]
+    },
+    "block_quotes": [],
+    "projection_rule": null,
+    "counting_rule": "Paid, fulfilled Soundgear Clips orders that customers keep through the return window.",
+    "named_ads": [
+      "ad_121",
+      "ad_120",
+      "ad_118",
+      "ad_117"
+    ],
+    "named_scopes": [
+      "scope_70",
+      "scope_113"
+    ],
+    "stated_secondary_window_days": null
+  },
+  "overview": "# Campaign block\ncampaign_id: campaign_25\nbrand: JBL\nheadline: Sell Soundgear Clips for everyday plans\nabout: Sell JBL Soundgear Clips to adults shopping for open-ear earbuds in eligible delivery areas in California and Florida.\nprimary metric: Cost per retained Soundgear Clips order.\nqualifying outcome: One paid, fulfilled order for JBL Soundgear Clips after the exercise return window.\ntotal budget usd: 570 | testing allowance usd: 280\ndecision deadline: Within three days of the reporting cutoff and before the featured stock refresh.\n\n## Campaign ads (ad_id | media | cta | copy)\n- ad_117 | video | Shop now | Curious what open-ear clips look like on? Take a closer look at the fit of JBL Soundgear Clips.\n- ad_118 | video | Shop now | Heading out for a walk or a workout? See how JBL Soundgear Clips sit on the ear in an everyday setting.\n- ad_120 | video | Shop now | Somehow this turned into sister training camp 😭 @jblaudio Soundgear Clips keeping the vibes up #JBLPartner Kyra Megan Green\n- ad_121 | video | Shop now | Long distance sisters = saying yes to any excuse to be together 🥹 Grateful she’s always down for the adventure!!\n- ad_181 | video | Shop now | See how the clip sits around your ear before choosing a pair.\nCurious what open-ear clips look like on? Take a closer look at the fit of JBL Soundgear Clips.\n- ad_200 | video | Shop now | See how JBL Soundgear Clips sit on the ear during an everyday workout.\n- ad_201 | video | Shop now | See how JBL Soundgear Clips sit on the ear during an everyday workout.\n\n## Peer ads, benchmarks only, never funded (ad_id | brand | media | cta | copy)\n- ad_119 | Anker soundcore | image | Shop now | 🎨Open-ear and on-trend. AeroClip 2 pairs the clearest calls with a look for every outfit. Calls Clear, Looks Fire Style meets clarity.\n- ad_122 | Anker soundcore | image | Shop now | The world's clearest open-ear clip-on earbuds for calls, Mrwhosetheboss Tested. Anker soundcore AeroClip 2 Clear calls, open ears.\n\n# Case block\ncase_id: case_26 | as_of: 2026-07-23 | decision_deadline: 2026-07-25\nbudget_usd: 162 | objective: cost_per_outcome | success_event: retained_eligible_soundgear_clips_order\noutcome_value_usd: - | incentive_cost_usd: -\nsecondary: soundgear_clips_return_rate <= 12 percent\nquestion: JBL's Florida stock note limits one Clips variant, and another buyer wants to move all the money to California. Show a spending order that uses the Florida ad cap once, fills the best California slot, then identifies the remaining Florida delivery that can actually take the balance. Count paid, fulfilled Soundgear Clips orders that customers keep through the return window.\n\n## Request facts (checked against the case)\n{\"asks\":[{\"kind\":\"allocation\",\"description\":\"Show a spending order that uses the Florida ad cap once, fills the best California slot, then identifies the remaining Florida delivery that can take the balance.\"}],\"directives\":{\"named_markets\":[\"Florida\",\"California\"],\"fill_to_cap\":true,\"other\":[\"Use the Florida ad cap once before filling the best California slot.\"]},\"counting_rule\":\"Paid, fulfilled Soundgear Clips orders that customers keep through the return window.\",\"named_ads\":[\"ad_121\",\"ad_120\",\"ad_118\",\"ad_117\"],\"named_scopes\":[\"scope_70\",\"scope_113\"]}\n\n## Client scopes (scope_id | eligible | scope cap usd | country | region | audience | platform | channel | device | os | language | age band)\n- scope_56 | no | - | ZA | Cape Town | shoppers comparing earbuds for outdoor exercise | Facebook | facebook_feed | desktop | web | en-ZA | 25–44\n- scope_70 | yes | 105 | US | Florida | eligible Soundgear Clips shoppers | Facebook | facebook_feed | mobile | Android | en-US | 18+\n- scope_107 | no | - | JP | Osaka | commuters comparing open-ear headphones | Facebook | facebook_feed | desktop | web | ja-JP | 20–49\n- scope_113 | yes | 87 | US | California | eligible Soundgear Clips shoppers | Facebook | facebook_feed | mobile | iOS | en-US | 18+\n\n## Deliveries (delivery_id | ad | scope | date | spend usd | impressions | clicks | retained_eligible_soundgear_clips_order: status count report | soundgear_clips_return_rate: status numerator/denominator report)\n- delivery_421 | ad_121 | scope_113 | 2026-07-11 | 57 | 8897 | 111 | confirmed 18 outcome-report_842 | confirmed 4/22 secondary-report_470\n- delivery_422 | ad_120 | scope_113 | 2026-07-11 | 82 | 2970 | 130 | confirmed 17 outcome-report_844 | confirmed 1/18 secondary-report_471\n- delivery_423 | ad_117 | scope_113 | 2026-07-10 | 82 | 4640 | 101 | confirmed 14 outcome-report_846 | pending -/15 secondary-report_472\n- delivery_424 | ad_118 | scope_113 | 2026-07-10 | 56 | 3785 | 154 | confirmed 11 outcome-report_848 | confirmed 1/12 secondary-report_474\n- delivery_425 | ad_121 | scope_107 | 2026-07-12 | 66 | 6263 | 120 | confirmed 28 outcome-report_850 | confirmed 7/35 secondary-report_475\n- delivery_426 | ad_118 | scope_107 | 2026-07-12 | 76 | 3721 | 182 | confirmed 25 outcome-report_852 | confirmed 1/26 secondary-report_476\n- delivery_427 | ad_117 | scope_107 | 2026-07-11 | 67 | 6959 | 133 | confirmed 22 outcome-report_854 | confirmed 1/23 secondary-report_477\n- delivery_428 | ad_120 | scope_107 | 2026-07-12 | 52 | 5789 | 145 | confirmed 21 outcome-report_856 | confirmed 1/22 secondary-report_478\n- delivery_429 | ad_121 | scope_70 | 2026-07-11 | 52 | 4331 | 117 | confirmed 19 outcome-report_858 | confirmed 4/23 secondary-report_479\n- delivery_430 | ad_120 | scope_70 | 2026-07-12 | 72 | 3701 | 83 | confirmed 16 outcome-report_860 | confirmed 1/17 secondary-report_480\n- delivery_431 | ad_118 | scope_70 | 2026-07-11 | 60 | 5717 | 76 | confirmed 14 outcome-report_862 | pending -/15 secondary-report_481\n- delivery_432 | ad_117 | scope_70 | 2026-07-10 | 64 | 7241 | 115 | confirmed 9 outcome-report_864 | confirmed 1/10 secondary-report_483\n- delivery_433 | ad_117 | scope_56 | 2026-07-12 | 76 | 9028 | 195 | confirmed 28 outcome-report_866 | confirmed 7/35 secondary-report_484\n- delivery_434 | ad_121 | scope_56 | 2026-07-11 | 52 | 5238 | 101 | confirmed 26 outcome-report_868 | confirmed 1/27 secondary-report_485\n- delivery_435 | ad_120 | scope_56 | 2026-07-10 | 75 | 3774 | 143 | confirmed 22 outcome-report_870 | confirmed 1/23 secondary-report_486\n- delivery_436 | ad_118 | scope_56 | 2026-07-10 | 68 | 9010 | 104 | confirmed 21 outcome-report_872 | confirmed 1/22 secondary-report_487\n\n## Ad limits (limit_id | ad | scope | state | max spend usd | remaining capacity | effective | reason)\n- ad-limit_06 | ad_120 | scope_70 | current | 25 | - | 2026-07-23 | The available stock supports only $25 of additional spend for this version in the scope.\n\n## A/B tests touching this case (comparison_id: arm_id -> delivery_id; changed; held fixed)\n- none\n\n## Video segment reports available (delivery_id: rows)\n- delivery_421: 2, delivery_422: 2, delivery_423: 2, delivery_424: 2, delivery_425: 2, delivery_426: 2, delivery_427: 2, delivery_428: 2, delivery_429: 2, delivery_430: 2, delivery_431: 2, delivery_432: 2, delivery_433: 2, delivery_434: 2, delivery_435: 2, delivery_436: 2",
+  "events": [
+    {
+      "kind": "turn",
+      "turn": 1,
+      "model": "gpt-6.1-terra",
+      "stop_reason": "tool_use",
+      "text": null,
+      "tool_calls": [
+        {
+          "id": "call_79e1689b3381412db8931a921c20d72c",
+          "name": "compute_all_pairs",
+          "input": {}
+        },
+        {
+          "id": "call_d55bb31b104f431d934a550f270c99af",
+          "name": "get_ad_limits",
+          "input": {}
+        },
+        {
+          "id": "call_1b514d0a83814897bf6be4211ed0c369",
+          "name": "get_video_segments",
+          "input": {
+            "delivery_id": "delivery_421"
+          }
+        },
+        {
+          "id": "call_1fc2f0f82df14f15a39befd44d69078c",
+          "name": "get_video_segments",
+          "input": {
+            "delivery_id": "delivery_422"
+          }
+        },
+        {
+          "id": "call_377cdd98e8094f1a923114d7bb7fb1f9",
+          "name": "get_video_segments",
+          "input": {
+            "delivery_id": "delivery_423"
+          }
+        },
+        {
+          "id": "call_a3917e297b3848d0b0df045aa0beeef7",
+          "name": "get_video_segments",
+          "input": {
+            "delivery_id": "delivery_424"
+          }
+        },
+        {
+          "id": "call_8017e7ac23144c4b879d5d28154fbcd2",
+          "name": "get_video_segments",
+          "input": {
+            "delivery_id": "delivery_429"
+          }
+        },
+        {
+          "id": "call_77e429da16fe4c08ab57b43d17851ba1",
+          "name": "get_video_segments",
+          "input": {
+            "delivery_id": "delivery_430"
+          }
+        },
+        {
+          "id": "call_aab915a2001d4f9f9c41baeb71dcaaa3",
+          "name": "get_video_segments",
+          "input": {
+            "delivery_id": "delivery_431"
+          }
+        },
+        {
+          "id": "call_14e2068a047245579e5aef225d6877a6",
+          "name": "get_video_segments",
+          "input": {
+            "delivery_id": "delivery_432"
+          }
+        },
+        {
+          "id": "call_75005149959041bd94130a6b4e814ee6",
+          "name": "get_creative",
+          "input": {
+            "ad_id": "ad_120"
+          }
+        },
+        {
+          "id": "call_fe3d177286d6411e81c67c3df605ec9b",
+          "name": "inspect_media",
+          "input": {
+            "ad_id": "ad_120",
+            "focus": "Identify scenes and on-screen text corresponding to the video segments and opportunities to improve the creative."
+          }
+        },
+        {
+          "id": "call_97ef8c53020b45909c6265e91d3a735f",
+          "name": "get_creative",
+          "input": {
+            "ad_id": "ad_118"
+          }
+        },
+        {
+          "id": "call_76a8a518709f4c289f70376932a1aeb7",
+          "name": "inspect_media",
+          "input": {
+            "ad_id": "ad_118",
+            "focus": "Identify scenes and on-screen text corresponding to the video segments and opportunities to improve the creative."
+          }
+        },
+        {
+          "id": "call_959ae0dc93404782b37dfb3d93492377",
+          "name": "get_creative",
+          "input": {
+            "ad_id": "ad_117"
+          }
+        },
+        {
+          "id": "call_030f677a014647e2b0f13b9bff48de98",
+          "name": "inspect_media",
+          "input": {
+            "ad_id": "ad_117",
+            "focus": "Identify scenes and on-screen text corresponding to the video segments and opportunities to improve the creative."
+          }
+        },
+        {
+          "id": "call_b67cdce7cf654afeb7ce7156b9479c2d",
+          "name": "get_creative",
+          "input": {
+            "ad_id": "ad_121"
+          }
+        },
+        {
+          "id": "call_f7ad8e2f0dde4020a958ddc8ccd433fa",
+          "name": "inspect_media",
+          "input": {
+            "ad_id": "ad_121",
+            "focus": "Identify scenes and on-screen text corresponding to the video segments and opportunities to improve the creative."
+          }
+        }
+      ]
+    },
+    {
+      "kind": "tool_result",
+      "turn": 1,
+      "id": "call_79e1689b3381412db8931a921c20d72c",
+      "name": "compute_all_pairs",
+      "is_error": false,
+      "result": {
+        "budget_usd": 162.0,
+        "how_to_read": "pair_cap_usd is the most new money this plan may give the pair. Past spend in decision_entry is history: do not subtract it from pair_cap_usd. To fill a pair to its cap, allocate pair_cap_usd (or less if scope_cap_usd, shared by every ad in the scope, or the budget runs out first).",
+        "objective": "cost_per_outcome",
+        "pairs": [
+          {
+            "ad_id": "ad_117",
+            "binding": "scope_cap",
+            "blockers": [
+              "secondary pending"
+            ],
+            "decision_entry": {
+              "ad_variant_id": "ad_117",
+              "primary": {
+                "name": "cost_per_outcome",
+                "status": "confirmed",
+                "unit": "USD",
+                "value": 5.86
+              },
+              "qualifying_outcomes": 14,
+              "scope": {
+                "scope_id": "scope_113"
+              },
+              "secondary": {
+                "limit": 12,
+                "meets_limit": null,
+                "name": "soundgear_clips_return_rate",
+                "operator": "<=",
+                "status": "pending",
+                "unit": "percent",
+                "value": null
+              },
+              "spend_usd": 82.0
+            },
+            "fundable": false,
+            "notes": [],
+            "pair_cap_usd": 87.0,
+            "rank_value": {
+              "exact": 5.857142857142857,
+              "order": "lower is better",
+              "status": "confirmed",
+              "value": 5.86
+            },
+            "result_id": "calc_01",
+            "scope_cap_usd": 87.0,
+            "scope_id": "scope_113",
+            "upcoming_limits": []
+          },
+          {
+            "ad_id": "ad_118",
+            "binding": "scope_cap",
+            "blockers": [],
+            "decision_entry": {
+              "ad_variant_id": "ad_118",
+              "primary": {
+                "name": "cost_per_outcome",
+                "status": "confirmed",
+                "unit": "USD",
+                "value": 5.09
+              },
+              "qualifying_outcomes": 11,
+              "scope": {
+                "scope_id": "scope_113"
+              },
+              "secondary": {
+                "limit": 12,
+                "meets_limit": true,
+                "name": "soundgear_clips_return_rate",
+                "operator": "<=",
+                "status": "confirmed",
+                "unit": "percent",
+                "value": 8.33
+              },
+              "spend_usd": 56.0
+            },
+            "fundable": true,
+            "notes": [],
+            "pair_cap_usd": 87.0,
+            "rank_value": {
+              "exact": 5.090909090909091,
+              "order": "lower is better",
+              "status": "confirmed",
+              "value": 5.09
+            },
+            "result_id": "calc_02",
+            "scope_cap_usd": 87.0,
+            "scope_id": "scope_113",
+            "upcoming_limits": []
+          },
+          {
+            "ad_id": "ad_120",
+            "binding": "scope_cap",
+            "blockers": [],
+            "decision_entry": {
+              "ad_variant_id": "ad_120",
+              "primary": {
+                "name": "cost_per_outcome",
+                "status": "confirmed",
+                "unit": "USD",
+                "value": 4.82
+              },
+              "qualifying_outcomes": 17,
+              "scope": {
+                "scope_id": "scope_113"
+              },
+              "secondary": {
+                "limit": 12,
+                "meets_limit": true,
+                "name": "soundgear_clips_return_rate",
+                "operator": "<=",
+                "status": "confirmed",
+                "unit": "percent",
+                "value": 5.56
+              },
+              "spend_usd": 82.0
+            },
+            "fundable": true,
+            "notes": [],
+            "pair_cap_usd": 87.0,
+            "rank_value": {
+              "exact": 4.823529411764706,
+              "order": "lower is better",
+              "status": "confirmed",
+              "value": 4.82
+            },
+            "result_id": "calc_03",
+            "scope_cap_usd": 87.0,
+            "scope_id": "scope_113",
+            "upcoming_limits": []
+          },
+          {
+            "ad_id": "ad_121",
+            "binding": "scope_cap",
+            "blockers": [
+              "secondary misses the limit"
+            ],
+            "decision_entry": {
+              "ad_variant_id": "ad_121",
+              "primary": {
+                "name": "cost_per_outcome",
+                "status": "confirmed",
+                "unit": "USD",
+                "value": 3.17
+              },
+              "qualifying_outcomes": 18,
+              "scope": {
+                "scope_id": "scope_113"
+              },
+              "secondary": {
+                "limit": 12,
+                "meets_limit": false,
+                "name": "soundgear_clips_return_rate",
+                "operator": "<=",
+                "status": "confirmed",
+                "unit": "percent",
+                "value": 18.18
+              },
+              "spend_usd": 57.0
+            },
+            "fundable": false,
+            "notes": [],
+            "pair_cap_usd": 87.0,
+            "rank_value": {
+              "exact": 3.1666666666666665,
+              "order": "lower is better",
+              "status": "confirmed",
+              "value": 3.17
+            },
+            "result_id": "calc_04",
+            "scope_cap_usd": 87.0,
+            "scope_id": "scope_113",
+            "upcoming_limits": []
+          },
+          {
+            "ad_id": "ad_117",
+            "binding": "scope_cap",
+            "blockers": [],
+            "decision_entry": {
+              "ad_variant_id": "ad_117",
+              "primary": {
+                "name": "cost_per_outcome",
+                "status": "confirmed",
+                "unit": "USD",
+                "value": 7.11
+              },
+              "qualifying_outcomes": 9,
+              "scope": {
+                "scope_id": "scope_70"
+              },
+              "secondary": {
+                "limit": 12,
+                "meets_limit": true,
+                "name": "soundgear_clips_return_rate",
+                "operator": "<=",
+                "status": "confirmed",
+                "unit": "percent",
+                "value": 10.0
+              },
+              "spend_usd": 64.0
+            },
+            "fundable": true,
+            "notes": [],
+            "pair_cap_usd": 105.0,
+            "rank_value": {
+              "exact": 7.111111111111111,
+              "order": "lower is better",
+              "status": "confirmed",
+              "value": 7.11
+            },
+            "result_id": "calc_05",
+            "scope_cap_usd": 105.0,
+            "scope_id": "scope_70",
+            "upcoming_limits": []
+          },
+          {
+            "ad_id": "ad_118",
+            "binding": "scope_cap",
+            "blockers": [
+              "secondary pending"
+            ],
+            "decision_entry": {
+              "ad_variant_id": "ad_118",
+              "primary": {
+                "name": "cost_per_outcome",
+                "status": "confirmed",
+                "unit": "USD",
+                "value": 4.29
+              },
+              "qualifying_outcomes": 14,
+              "scope": {
+                "scope_id": "scope_70"
+              },
+              "secondary": {
+                "limit": 12,
+                "meets_limit": null,
+                "name": "soundgear_clips_return_rate",
+                "operator": "<=",
+                "status": "pending",
+                "unit": "percent",
+                "value": null
+              },
+              "spend_usd": 60.0
+            },
+            "fundable": false,
+            "notes": [],
+            "pair_cap_usd": 105.0,
+            "rank_value": {
+              "exact": 4.285714285714286,
+              "order": "lower is better",
+              "status": "confirmed",
+              "value": 4.29
+            },
+            "result_id": "calc_06",
+            "scope_cap_usd": 105.0,
+            "scope_id": "scope_70",
+            "upcoming_limits": []
+          },
+          {
+            "ad_id": "ad_120",
+            "binding": "ad_limit",
+            "blockers": [],
+            "decision_entry": {
+              "ad_variant_id": "ad_120",
+              "primary": {
+                "name": "cost_per_outcome",
+                "status": "confirmed",
+                "unit": "USD",
+                "value": 4.5
+              },
+              "qualifying_outcomes": 16,
+              "scope": {
+                "scope_id": "scope_70"
+              },
+              "secondary": {
+                "limit": 12,
+                "meets_limit": true,
+                "name": "soundgear_clips_return_rate",
+                "operator": "<=",
+                "status": "confirmed",
+                "unit": "percent",
+                "value": 5.88
+              },
+              "spend_usd": 72.0
+            },
+            "fundable": true,
+            "notes": [],
+            "pair_cap_usd": 25.0,
+            "rank_value": {
+              "exact": 4.5,
+              "order": "lower is better",
+              "status": "confirmed",
+              "value": 4.5
+            },
+            "result_id": "calc_07",
+            "scope_cap_usd": 105.0,
+            "scope_id": "scope_70",
+            "upcoming_limits": []
+          },
+          {
+            "ad_id": "ad_121",
+            "binding": "scope_cap",
+            "blockers": [
+              "secondary misses the limit"
+            ],
+            "decision_entry": {
+              "ad_variant_id": "ad_121",
+              "primary": {
+                "name": "cost_per_outcome",
+                "status": "confirmed",
+                "unit": "USD",
+                "value": 2.74
+              },
+              "qualifying_outcomes": 19,
+              "scope": {
+                "scope_id": "scope_70"
+              },
+              "secondary": {
+                "limit": 12,
+                "meets_limit": false,
+                "name": "soundgear_clips_return_rate",
+                "operator": "<=",
+                "status": "confirmed",
+                "unit": "percent",
+                "value": 17.39
+              },
+              "spend_usd": 52.0
+            },
+            "fundable": false,
+            "notes": [],
+            "pair_cap_usd": 105.0,
+            "rank_value": {
+              "exact": 2.736842105263158,
+              "order": "lower is better",
+              "status": "confirmed",
+              "value": 2.74
+            },
+            "result_id": "calc_08",
+            "scope_cap_usd": 105.0,
+            "scope_id": "scope_70",
+            "upcoming_limits": []
+          }
+        ]
+      }
+    },
+    {
+      "kind": "tool_result",
+      "turn": 1,
+      "id": "call_d55bb31b104f431d934a550f270c99af",
+      "name": "get_ad_limits",
+      "is_error": false,
+      "result": {
+        "as_of": "2026-07-23",
+        "limits": [
+          {
+            "ad_id": "ad_120",
+            "effective_on": "2026-07-23",
+            "hard_stop": false,
+            "limit_id": "ad-limit_06",
+            "max_spend_usd": 25.0,
+            "reason": "The available stock supports only $25 of additional spend for this version in the scope.",
+            "remaining_capacity": null,
+            "reported_on": "2026-07-23",
+            "scope_id": "scope_70",
+            "source_id": "ad-limit_06",
+            "state": "current"
+          }
+        ]
+      }
+    },
+    {
+      "kind": "tool_result",
+      "turn": 1,
+      "id": "call_1b514d0a83814897bf6be4211ed0c369",
+      "name": "get_video_segments",
+      "is_error": false,
+      "result": {
+        "ad_id": "ad_121",
+        "as_of": "2026-07-23",
+        "delivery_id": "delivery_421",
+        "notes": [
+          "Ranges are offsets from the start of the original video. Engagement picks what to test; funding follows qualifying outcomes only."
+        ],
+        "segments": [
+          {
+            "cta_clicks": 0,
+            "cta_clicks_per_100_playbacks": 0.0,
+            "end_ms": 2433,
+            "playbacks_at_end": 804,
+            "playbacks_at_start": 1006,
+            "range": "00:00–00:02.433",
+            "reported_on": "2026-07-18",
+            "retention_pct": 79.92,
+            "segment_report_id": "video-segment_299",
+            "start_ms": 0
+          },
+          {
+            "cta_clicks": 1,
+            "cta_clicks_per_100_playbacks": 0.12,
+            "end_ms": 4367,
+            "playbacks_at_end": 696,
+            "playbacks_at_start": 804,
+            "range": "00:02.433–00:04.367",
+            "reported_on": "2026-07-18",
+            "retention_pct": 86.57,
+            "segment_report_id": "video-segment_300",
+            "start_ms": 2433
+          }
+        ]
+      }
+    },
+    {
+      "kind": "tool_result",
+      "turn": 1,
+      "id": "call_1fc2f0f82df14f15a39befd44d69078c",
+      "name": "get_video_segments",
+      "is_error": false,
+      "result": {
+        "ad_id": "ad_120",
+        "as_of": "2026-07-23",
+        "delivery_id": "delivery_422",
+        "notes": [
+          "Ranges are offsets from the start of the original video. Engagement picks what to test; funding follows qualifying outcomes only."
+        ],
+        "segments": [
+          {
+            "cta_clicks": 3,
+            "cta_clicks_per_100_playbacks": 0.53,
+            "end_ms": 4400,
+            "playbacks_at_end": 350,
+            "playbacks_at_start": 563,
+            "range": "00:00–00:04.4",
+            "reported_on": "2026-07-18",
+            "retention_pct": 62.17,
+            "segment_report_id": "video-segment_301",
+            "start_ms": 0
+          },
+          {
+            "cta_clicks": 0,
+            "cta_clicks_per_100_playbacks": 0.0,
+            "end_ms": 10200,
+            "playbacks_at_end": 216,
+            "playbacks_at_start": 350,
+            "range": "00:04.4–00:10.2",
+            "reported_on": "2026-07-18",
+            "retention_pct": 61.71,
+            "segment_report_id": "video-segment_302",
+            "start_ms": 4400
+          }
+        ]
+      }
+    },
+    {
+      "kind": "tool_result",
+      "turn": 1,
+      "id": "call_377cdd98e8094f1a923114d7bb7fb1f9",
+      "name": "get_video_segments",
+      "is_error": false,
+      "result": {
+        "ad_id": "ad_117",
+        "as_of": "2026-07-23",
+        "delivery_id": "delivery_423",
+        "notes": [
+          "Ranges are offsets from the start of the original video. Engagement picks what to test; funding follows qualifying outcomes only."
+        ],
+        "segments": [
+          {
+            "cta_clicks": 9,
+            "cta_clicks_per_100_playbacks": 1.32,
+            "end_ms": 2433,
+            "playbacks_at_end": 544,
+            "playbacks_at_start": 680,
+            "range": "00:00–00:02.433",
+            "reported_on": "2026-07-17",
+            "retention_pct": 80.0,
+            "segment_report_id": "video-segment_303",
+            "start_ms": 0
+          },
+          {
+            "cta_clicks": 3,
+            "cta_clicks_per_100_playbacks": 0.55,
+            "end_ms": 4367,
+            "playbacks_at_end": 487,
+            "playbacks_at_start": 544,
+            "range": "00:02.433–00:04.367",
+            "reported_on": "2026-07-17",
+            "retention_pct": 89.52,
+            "segment_report_id": "video-segment_304",
+            "start_ms": 2433
+          }
+        ]
+      }
+    },
+    {
+      "kind": "tool_result",
+      "turn": 1,
+      "id": "call_a3917e297b3848d0b0df045aa0beeef7",
+      "name": "get_video_segments",
+      "is_error": false,
+      "result": {
+        "ad_id": "ad_118",
+        "as_of": "2026-07-23",
+        "delivery_id": "delivery_424",
+        "notes": [
+          "Ranges are offsets from the start of the original video. Engagement picks what to test; funding follows qualifying outcomes only."
+        ],
+        "segments": [
+          {
+            "cta_clicks": 14,
+            "cta_clicks_per_100_playbacks": 1.48,
+            "end_ms": 4400,
+            "playbacks_at_end": 508,
+            "playbacks_at_start": 943,
+            "range": "00:00–00:04.4",
+            "reported_on": "2026-07-17",
+            "retention_pct": 53.87,
+            "segment_report_id": "video-segment_305",
+            "start_ms": 0
+          },
+          {
+            "cta_clicks": 0,
+            "cta_clicks_per_100_playbacks": 0.0,
+            "end_ms": 10200,
+            "playbacks_at_end": 304,
+            "playbacks_at_start": 508,
+            "range": "00:04.4–00:10.2",
+            "reported_on": "2026-07-17",
+            "retention_pct": 59.84,
+            "segment_report_id": "video-segment_306",
+            "start_ms": 4400
+          }
+        ]
+      }
+    },
+    {
+      "kind": "tool_result",
+      "turn": 1,
+      "id": "call_8017e7ac23144c4b879d5d28154fbcd2",
+      "name": "get_video_segments",
+      "is_error": false,
+      "result": {
+        "ad_id": "ad_121",
+        "as_of": "2026-07-23",
+        "delivery_id": "delivery_429",
+        "notes": [
+          "Ranges are offsets from the start of the original video. Engagement picks what to test; funding follows qualifying outcomes only."
+        ],
+        "segments": [
+          {
+            "cta_clicks": 10,
+            "cta_clicks_per_100_playbacks": 1.3,
+            "end_ms": 2433,
+            "playbacks_at_end": 658,
+            "playbacks_at_start": 772,
+            "range": "00:00–00:02.433",
+            "reported_on": "2026-07-18",
+            "retention_pct": 85.23,
+            "segment_report_id": "video-segment_315",
+            "start_ms": 0
+          },
+          {
+            "cta_clicks": 33,
+            "cta_clicks_per_100_playbacks": 5.02,
+            "end_ms": 4367,
+            "playbacks_at_end": 567,
+            "playbacks_at_start": 658,
+            "range": "00:02.433–00:04.367",
+            "reported_on": "2026-07-18",
+            "retention_pct": 86.17,
+            "segment_report_id": "video-segment_316",
+            "start_ms": 2433
+          }
+        ]
+      }
+    },
+    {
+      "kind": "tool_result",
+      "turn": 1,
+      "id": "call_77e429da16fe4c08ab57b43d17851ba1",
+      "name": "get_video_segments",
+      "is_error": false,
+      "result": {
+        "ad_id": "ad_120",
+        "as_of": "2026-07-23",
+        "delivery_id": "delivery_430",
+        "notes": [
+          "Ranges are offsets from the start of the original video. Engagement picks what to test; funding follows qualifying outcomes only."
+        ],
+        "segments": [
+          {
+            "cta_clicks": 9,
+            "cta_clicks_per_100_playbacks": 0.81,
+            "end_ms": 4400,
+            "playbacks_at_end": 765,
+            "playbacks_at_start": 1105,
+            "range": "00:00–00:04.4",
+            "reported_on": "2026-07-19",
+            "retention_pct": 69.23,
+            "segment_report_id": "video-segment_317",
+            "start_ms": 0
+          },
+          {
+            "cta_clicks": 7,
+            "cta_clicks_per_100_playbacks": 0.92,
+            "end_ms": 10200,
+            "playbacks_at_end": 541,
+            "playbacks_at_start": 765,
+            "range": "00:04.4–00:10.2",
+            "reported_on": "2026-07-19",
+            "retention_pct": 70.72,
+            "segment_report_id": "video-segment_318",
+            "start_ms": 4400
+          }
+        ]
+      }
+    },
+    {
+      "kind": "tool_result",
+      "turn": 1,
+      "id": "call_aab915a2001d4f9f9c41baeb71dcaaa3",
+      "name": "get_video_segments",
+      "is_error": false,
+      "result": {
+        "ad_id": "ad_118",
+        "as_of": "2026-07-23",
+        "delivery_id": "delivery_431",
+        "notes": [
+          "Ranges are offsets from the start of the original video. Engagement picks what to test; funding follows qualifying outcomes only."
+        ],
+        "segments": [
+          {
+            "cta_clicks": 1,
+            "cta_clicks_per_100_playbacks": 0.13,
+            "end_ms": 4400,
+            "playbacks_at_end": 447,
+            "playbacks_at_start": 782,
+            "range": "00:00–00:04.4",
+            "reported_on": "2026-07-18",
+            "retention_pct": 57.16,
+            "segment_report_id": "video-segment_319",
+            "start_ms": 0
+          },
+          {
+            "cta_clicks": 4,
+            "cta_clicks_per_100_playbacks": 0.89,
+            "end_ms": 10200,
+            "playbacks_at_end": 329,
+            "playbacks_at_start": 447,
+            "range": "00:04.4–00:10.2",
+            "reported_on": "2026-07-18",
+            "retention_pct": 73.6,
+            "segment_report_id": "video-segment_320",
+            "start_ms": 4400
+          }
+        ]
+      }
+    },
+    {
+      "kind": "tool_result",
+      "turn": 1,
+      "id": "call_14e2068a047245579e5aef225d6877a6",
+      "name": "get_video_segments",
+      "is_error": false,
+      "result": {
+        "ad_id": "ad_117",
+        "as_of": "2026-07-23",
+        "delivery_id": "delivery_432",
+        "notes": [
+          "Ranges are offsets from the start of the original video. Engagement picks what to test; funding follows qualifying outcomes only."
+        ],
+        "segments": [
+          {
+            "cta_clicks": 2,
+            "cta_clicks_per_100_playbacks": 0.19,
+            "end_ms": 2433,
+            "playbacks_at_end": 767,
+            "playbacks_at_start": 1034,
+            "range": "00:00–00:02.433",
+            "reported_on": "2026-07-17",
+            "retention_pct": 74.18,
+            "segment_report_id": "video-segment_321",
+            "start_ms": 0
+          },
+          {
+            "cta_clicks": 3,
+            "cta_clicks_per_100_playbacks": 0.39,
+            "end_ms": 4367,
+            "playbacks_at_end": 652,
+            "playbacks_at_start": 767,
+            "range": "00:02.433–00:04.367",
+            "reported_on": "2026-07-17",
+            "retention_pct": 85.01,
+            "segment_report_id": "video-segment_322",
+            "start_ms": 2433
+          }
+        ]
+      }
+    },
+    {
+      "kind": "tool_result",
+      "turn": 1,
+      "id": "call_75005149959041bd94130a6b4e814ee6",
+      "name": "get_creative",
+      "is_error": false,
+      "result": {
+        "ad_copy": "Somehow this turned into sister training camp 😭 @jblaudio Soundgear Clips keeping the vibes up #JBLPartner Kyra Megan Green",
+        "ad_id": "ad_120",
+        "ad_source": "campaign",
+        "brand": "JBL",
+        "campaign_id": "campaign_25",
+        "cta": "Shop now",
+        "duration": "00:53.93",
+        "file": "soundgear-sisters-training-1022795287549995.mp4",
+        "media_type": "video",
+        "notes": []
+      }
+    },
+    {
+      "kind": "tool_result",
+      "turn": 1,
+      "id": "call_fe3d177286d6411e81c67c3df605ec9b",
+      "name": "inspect_media",
+      "is_error": false,
+      "result": {
+        "ad_copy": "Somehow this turned into sister training camp 😭 @jblaudio Soundgear Clips keeping the vibes up #JBLPartner Kyra Megan Green",
+        "ad_id": "ad_120",
+        "cta": "Shop now",
+        "duration": "00:53.93",
+        "focus": "Identify scenes and on-screen text corresponding to the video segments and opportunities to improve the creative.",
+        "frames": [
+          "t=00:00.000",
+          "t=00:00.400",
+          "t=00:01.039",
+          "t=00:01.500",
+          "t=00:02.200",
+          "t=00:02.459",
+          "t=00:03.000",
+          "t=00:03.819",
+          "t=00:04.400",
+          "t=00:06.000",
+          "t=00:07.300",
+          "t=00:08.000",
+          "t=00:10.200",
+          "t=00:12.000",
+          "t=00:14.000",
+          "t=00:16.000",
+          "t=00:18.000",
+          "t=00:20.000",
+          "t=00:22.000",
+          "t=00:24.000",
+          "t=00:26.000",
+          "t=00:28.000",
+          "t=00:30.000",
+          "t=00:31.700",
+          "t=00:32.000",
+          "t=00:32.355",
+          "t=00:33.011",
+          "t=00:33.810",
+          "t=00:34.610",
+          "t=00:35.205",
+          "t=00:35.800",
+          "t=00:53.430"
+        ],
+        "media_type": "video",
+        "notes": [
+          "Audio is not analyzed: frames cannot show voice-over, music or sound."
+        ],
+        "reading": {
+          "elements": [
+            "Two women in mauve and black athletic outfits",
+            "Blue earbuds worn during preparation and running",
+            "Black running hydration vest",
+            "Bedroom preparation scenes",
+            "Outdoor running scenes with other participants",
+            "Opening 5K text overlay"
+          ],
+          "notable_details": [
+            "Blue earbuds are visible, including a close side view, but no earbud brand is legible.",
+            "No price, offer, QR code, app-store badge or explicit CTA is shown.",
+            "The supplied frames jump from 00:35.800 to 00:53.430, so intervening action is not shown."
+          ],
+          "on_image_text": [
+            "Signed up for a 5K with my\nrunner sister... accidentally\njoined training camp",
+            "her two seconds later"
+          ],
+          "people": "Two women in athletic wear; other runners and walkers in outdoor scenes.",
+          "product_visible": true,
+          "scene_timeline": [
+            {
+              "description": "A woman in mauve athletic wear, blue earbuds and a black running vest moves along a sunny residential street, holding a phone and sunglasses.",
+              "end_ms": 4400,
+              "on_screen_text": "Signed up for a 5K with my\nrunner sister... accidentally\njoined training camp",
+              "range": "00:00–00:04.4",
+              "start_ms": 0
+            },
+            {
+              "description": "In a bedroom, the woman in mauve and another woman in a black athletic outfit pose and gesture. The woman in black stands in the foreground while the other moves behind her with a phone.",
+              "end_ms": 14000,
+              "on_screen_text": null,
+              "range": "00:04.4–00:14",
+              "start_ms": 4400
+            },
+            {
+              "description": "The woman in mauve adjusts the fastenings on her black running vest in front of a wooden door.",
+              "end_ms": 16000,
+              "on_screen_text": "her two seconds later",
+              "range": "00:14–00:16",
+              "start_ms": 14000
+            },
+            {
+              "description": "The woman in black sits on a bed facing the camera.",
+              "end_ms": 18000,
+              "on_screen_text": null,
+              "range": "00:16–00:18",
+              "start_ms": 16000
+            },
+            {
+              "description": "Both women stand together in the bedroom, looking at a phone, gesturing and smiling. Blue earbuds are visible.",
+              "end_ms": 24000,
+              "on_screen_text": null,
+              "range": "00:18–00:24",
+              "start_ms": 18000
+            },
+            {
+              "description": "The women stand beside a car outdoors; the woman in mauve now wears a gray hoodie.",
+              "end_ms": 26000,
+              "on_screen_text": null,
+              "range": "00:24–00:26",
+              "start_ms": 24000
+            },
+            {
+              "description": "Selfie-style footage shows the women running on a tree-lined residential street, then the woman in black running alone in frame.",
+              "end_ms": 30000,
+              "on_screen_text": null,
+              "range": "00:26–00:30",
+              "start_ms": 26000
+            },
+            {
+              "description": "A crowd of runners and walkers moves through a sunny intersection with mountains in the distance.",
+              "end_ms": 31700,
+              "on_screen_text": null,
+              "range": "00:30–00:31.7",
+              "start_ms": 30000
+            },
+            {
+              "description": "The two women embrace and smile on a sidewalk.",
+              "end_ms": 32000,
+              "on_screen_text": null,
+              "range": "00:31.7–00:32",
+              "start_ms": 31700
+            },
+            {
+              "description": "Participants cross a street, including a person walking a brown dog.",
+              "end_ms": 33011,
+              "on_screen_text": null,
+              "range": "00:32–00:33.011",
+              "start_ms": 32000
+            },
+            {
+              "description": "The woman in black films herself running alongside the woman in mauve.",
+              "end_ms": 33810,
+              "on_screen_text": null,
+              "range": "00:33.011–00:33.81",
+              "start_ms": 33011
+            },
+            {
+              "description": "Close side view of the woman in mauve wearing a blue earbud and black running vest near an intersection.",
+              "end_ms": 35205,
+              "on_screen_text": null,
+              "range": "00:33.81–00:35.205",
+              "start_ms": 33810
+            },
+            {
+              "description": "Low-angle footage shows the woman in black outdoors; at the last supplied frame, both women smile together in a crowded outdoor area.",
+              "end_ms": 53430,
+              "on_screen_text": null,
+              "range": "00:35.205–00:53.43",
+              "start_ms": 35205
+            }
+          ],
+          "store_or_market_named": null,
+          "summary": "A vertical video follows two women in workout clothes preparing for and participating in a run. Blue earbuds are visible on both women; no explicit call to action or product brand is shown.",
+          "text_language": "English"
+        }
+      }
+    },
+    {
+      "kind": "tool_result",
+      "turn": 1,
+      "id": "call_97ef8c53020b45909c6265e91d3a735f",
+      "name": "get_creative",
+      "is_error": false,
+      "result": {
+        "ad_copy": "Heading out for a walk or a workout? See how JBL Soundgear Clips sit on the ear in an everyday setting.",
+        "ad_id": "ad_118",
+        "ad_source": "campaign",
+        "brand": "JBL",
+        "campaign_id": "campaign_25",
+        "cta": "Shop now",
+        "duration": "00:53.93",
+        "file": "soundgear-sisters-training-1022795287549995.mp4",
+        "media_type": "video",
+        "notes": []
+      }
+    },
+    {
+      "kind": "tool_result",
+      "turn": 1,
+      "id": "call_76a8a518709f4c289f70376932a1aeb7",
+      "name": "inspect_media",
+      "is_error": false,
+      "result": {
+        "ad_copy": "Heading out for a walk or a workout? See how JBL Soundgear Clips sit on the ear in an everyday setting.",
+        "ad_id": "ad_118",
+        "cta": "Shop now",
+        "duration": "00:53.93",
+        "focus": "Identify scenes and on-screen text corresponding to the video segments and opportunities to improve the creative.",
+        "frames": [
+          "t=00:00.000",
+          "t=00:00.400",
+          "t=00:01.039",
+          "t=00:01.500",
+          "t=00:02.200",
+          "t=00:02.459",
+          "t=00:03.000",
+          "t=00:03.819",
+          "t=00:04.400",
+          "t=00:06.000",
+          "t=00:07.300",
+          "t=00:08.000",
+          "t=00:10.200",
+          "t=00:12.000",
+          "t=00:14.000",
+          "t=00:16.000",
+          "t=00:18.000",
+          "t=00:20.000",
+          "t=00:22.000",
+          "t=00:24.000",
+          "t=00:26.000",
+          "t=00:28.000",
+          "t=00:30.000",
+          "t=00:31.700",
+          "t=00:32.000",
+          "t=00:32.355",
+          "t=00:33.011",
+          "t=00:33.810",
+          "t=00:34.610",
+          "t=00:35.205",
+          "t=00:35.800",
+          "t=00:53.430"
+        ],
+        "media_type": "video",
+        "notes": [
+          "Audio is not analyzed: frames cannot show voice-over, music or sound."
+        ],
+        "reading": {
+          "elements": [
+            "Two women in mauve and black athletic outfits",
+            "Blue earbuds worn during preparation and running",
+            "Black running hydration vest",
+            "Bedroom preparation scenes",
+            "Outdoor running scenes with other participants",
+            "Opening 5K text overlay"
+          ],
+          "notable_details": [
+            "Blue earbuds are visible, including a close side view, but no earbud brand is legible.",
+            "No price, offer, QR code, app-store badge or explicit CTA is shown.",
+            "The supplied frames jump from 00:35.800 to 00:53.430, so intervening action is not shown."
+          ],
+          "on_image_text": [
+            "Signed up for a 5K with my\nrunner sister... accidentally\njoined training camp",
+            "her two seconds later"
+          ],
+          "people": "Two women in athletic wear; other runners and walkers in outdoor scenes.",
+          "product_visible": true,
+          "scene_timeline": [
+            {
+              "description": "A woman in mauve athletic wear, blue earbuds and a black running vest moves along a sunny residential street, holding a phone and sunglasses.",
+              "end_ms": 4400,
+              "on_screen_text": "Signed up for a 5K with my\nrunner sister... accidentally\njoined training camp",
+              "range": "00:00–00:04.4",
+              "start_ms": 0
+            },
+            {
+              "description": "In a bedroom, the woman in mauve and another woman in a black athletic outfit pose and gesture. The woman in black stands in the foreground while the other moves behind her with a phone.",
+              "end_ms": 14000,
+              "on_screen_text": null,
+              "range": "00:04.4–00:14",
+              "start_ms": 4400
+            },
+            {
+              "description": "The woman in mauve adjusts the fastenings on her black running vest in front of a wooden door.",
+              "end_ms": 16000,
+              "on_screen_text": "her two seconds later",
+              "range": "00:14–00:16",
+              "start_ms": 14000
+            },
+            {
+              "description": "The woman in black sits on a bed facing the camera.",
+              "end_ms": 18000,
+              "on_screen_text": null,
+              "range": "00:16–00:18",
+              "start_ms": 16000
+            },
+            {
+              "description": "Both women stand together in the bedroom, looking at a phone, gesturing and smiling. Blue earbuds are visible.",
+              "end_ms": 24000,
+              "on_screen_text": null,
+              "range": "00:18–00:24",
+              "start_ms": 18000
+            },
+            {
+              "description": "The women stand beside a car outdoors; the woman in mauve now wears a gray hoodie.",
+              "end_ms": 26000,
+              "on_screen_text": null,
+              "range": "00:24–00:26",
+              "start_ms": 24000
+            },
+            {
+              "description": "Selfie-style footage shows the women running on a tree-lined residential street, then the woman in black running alone in frame.",
+              "end_ms": 30000,
+              "on_screen_text": null,
+              "range": "00:26–00:30",
+              "start_ms": 26000
+            },
+            {
+              "description": "A crowd of runners and walkers moves through a sunny intersection with mountains in the distance.",
+              "end_ms": 31700,
+              "on_screen_text": null,
+              "range": "00:30–00:31.7",
+              "start_ms": 30000
+            },
+            {
+              "description": "The two women embrace and smile on a sidewalk.",
+              "end_ms": 32000,
+              "on_screen_text": null,
+              "range": "00:31.7–00:32",
+              "start_ms": 31700
+            },
+            {
+              "description": "Participants cross a street, including a person walking a brown dog.",
+              "end_ms": 33011,
+              "on_screen_text": null,
+              "range": "00:32–00:33.011",
+              "start_ms": 32000
+            },
+            {
+              "description": "The woman in black films herself running alongside the woman in mauve.",
+              "end_ms": 33810,
+              "on_screen_text": null,
+              "range": "00:33.011–00:33.81",
+              "start_ms": 33011
+            },
+            {
+              "description": "Close side view of the woman in mauve wearing a blue earbud and black running vest near an intersection.",
+              "end_ms": 35205,
+              "on_screen_text": null,
+              "range": "00:33.81–00:35.205",
+              "start_ms": 33810
+            },
+            {
+              "description": "Low-angle footage shows the woman in black outdoors; at the last supplied frame, both women smile together in a crowded outdoor area.",
+              "end_ms": 53430,
+              "on_screen_text": null,
+              "range": "00:35.205–00:53.43",
+              "start_ms": 35205
+            }
+          ],
+          "store_or_market_named": null,
+          "summary": "A vertical video follows two women in workout clothes preparing for and participating in a run. Blue earbuds are visible on both women; no explicit call to action or product brand is shown.",
+          "text_language": "English"
+        }
+      }
+    },
+    {
+      "kind": "tool_result",
+      "turn": 1,
+      "id": "call_959ae0dc93404782b37dfb3d93492377",
+      "name": "get_creative",
+      "is_error": false,
+      "result": {
+        "ad_copy": "Curious what open-ear clips look like on? Take a closer look at the fit of JBL Soundgear Clips.",
+        "ad_id": "ad_117",
+        "ad_source": "campaign",
+        "brand": "JBL",
+        "campaign_id": "campaign_25",
+        "cta": "Shop now",
+        "duration": "00:43.06",
+        "file": "soundgear-sisters-getaway-1148597707925628.mp4",
+        "media_type": "video",
+        "notes": []
+      }
+    },
+    {
+      "kind": "tool_result",
+      "turn": 1,
+      "id": "call_030f677a014647e2b0f13b9bff48de98",
+      "name": "inspect_media",
+      "is_error": false,
+      "result": {
+        "ad_copy": "Curious what open-ear clips look like on? Take a closer look at the fit of JBL Soundgear Clips.",
+        "ad_id": "ad_117",
+        "cta": "Shop now",
+        "duration": "00:43.06",
+        "focus": "Identify scenes and on-screen text corresponding to the video segments and opportunities to improve the creative.",
+        "frames": [
+          "t=00:00.000",
+          "t=00:01.216",
+          "t=00:01.500",
+          "t=00:02.000",
+          "t=00:02.433",
+          "t=00:03.000",
+          "t=00:03.400",
+          "t=00:04.000",
+          "t=00:04.367",
+          "t=00:06.000",
+          "t=00:08.000",
+          "t=00:10.000",
+          "t=00:12.000",
+          "t=00:14.000",
+          "t=00:16.000",
+          "t=00:18.000",
+          "t=00:20.000",
+          "t=00:22.000",
+          "t=00:24.000",
+          "t=00:26.000",
+          "t=00:28.000",
+          "t=00:30.000",
+          "t=00:32.000",
+          "t=00:34.000",
+          "t=00:36.000",
+          "t=00:38.000",
+          "t=00:40.000",
+          "t=00:42.000",
+          "t=00:42.560"
+        ],
+        "media_type": "video",
+        "notes": [
+          "Audio is not analyzed: frames cannot show voice-over, music or sound."
+        ],
+        "reading": {
+          "elements": [
+            "Airport reunion and travel footage",
+            "Two women at a restaurant and getting ready",
+            "Close-up of an earbud being fitted",
+            "JBL OPEN EARBUDS interactive event screen",
+            "Nighttime event and fireworks photo",
+            "Outdoor run and JBL-branded event",
+            "Airport farewell hug"
+          ],
+          "notable_details": [
+            "Small centered captions change throughout the montage.",
+            "The JBL activation includes a touch-to-start screen and a branded photo.",
+            "No price, QR code, app-store badge or purchase CTA is visible.",
+            "Some background and device text is too small or obscured to read."
+          ],
+          "on_image_text": [
+            "distance sister is",
+            "not for the weak",
+            "actually be illegal",
+            "ask her to do",
+            "And you already",
+            "with the sis time",
+            "let’s go to Salt Lake City,",
+            "and then let’s",
+            "okay",
+            "with this hairstyle",
+            "I’m so basic",
+            "JBL\nOPEN EARBUDS\nTAP TO\nSTART",
+            "had an activation",
+            "so much fun",
+            "danced the night away",
+            "And then the next day",
+            "I was terrified",
+            "BREAKAWAY",
+            "at running",
+            "to talk and",
+            "open sound technology",
+            "which is why",
+            "JBL",
+            "And then sadly",
+            "PORT\nAUTHORITY\nNY NJ",
+            "My fiance picked",
+            "I have a yes sister"
+          ],
+          "people": "Two women throughout; other travelers, runners and event attendees in the background.",
+          "product_visible": true,
+          "scene_timeline": [
+            {
+              "description": "A woman runs toward the camera in an airport terminal.",
+              "end_ms": 1216,
+              "on_screen_text": null,
+              "range": "00:00–00:01.216",
+              "start_ms": 0
+            },
+            {
+              "description": "Two women embrace in the terminal.",
+              "end_ms": 2433,
+              "on_screen_text": "distance sister is\nnot for the weak",
+              "range": "00:01.216–00:02.433",
+              "start_ms": 1216
+            },
+            {
+              "description": "Nighttime view through a car windshield while crossing a bridge.",
+              "end_ms": 3400,
+              "on_screen_text": "actually be illegal",
+              "range": "00:02.433–00:03.4",
+              "start_ms": 2433
+            },
+            {
+              "description": "Downward view of someone pulling an olive rolling suitcase.",
+              "end_ms": 4000,
+              "on_screen_text": "actually be illegal",
+              "range": "00:03.4–00:04",
+              "start_ms": 3400
+            },
+            {
+              "description": "A woman films herself pulling the suitcase outside at night.",
+              "end_ms": 4367,
+              "on_screen_text": "ask her to do",
+              "range": "00:04–00:04.367",
+              "start_ms": 4000
+            },
+            {
+              "description": "An airplane is visible through an airport window.",
+              "end_ms": 6000,
+              "on_screen_text": "ask her to do",
+              "range": "00:04.367–00:06",
+              "start_ms": 4367
+            },
+            {
+              "description": "A woman sits at a restaurant table holding a handbag.",
+              "end_ms": 8000,
+              "on_screen_text": "And you already",
+              "range": "00:06–00:08",
+              "start_ms": 6000
+            },
+            {
+              "description": "A woman in a striped shirt poses in a floral-wallpapered entrance.",
+              "end_ms": 10000,
+              "on_screen_text": "with the sis time",
+              "range": "00:08–00:10",
+              "start_ms": 8000
+            },
+            {
+              "description": "A woman in black athletic clothing touches her ear outdoors.",
+              "end_ms": 12000,
+              "on_screen_text": "let’s go to Salt Lake City,",
+              "range": "00:10–00:12",
+              "start_ms": 10000
+            },
+            {
+              "description": "Hands fasten a printed wristband around a wrist.",
+              "end_ms": 14000,
+              "on_screen_text": "and then let’s",
+              "range": "00:12–00:14",
+              "start_ms": 12000
+            },
+            {
+              "description": "One woman styles the hair of another seated on a bed.",
+              "end_ms": 16000,
+              "on_screen_text": "okay",
+              "range": "00:14–00:16",
+              "start_ms": 14000
+            },
+            {
+              "description": "The woman in a green-and-yellow top turns to show her hairstyle.",
+              "end_ms": 18000,
+              "on_screen_text": "with this hairstyle",
+              "range": "00:16–00:18",
+              "start_ms": 16000
+            },
+            {
+              "description": "Close-up of the woman fitting an earbud as another woman stands behind her.",
+              "end_ms": 20000,
+              "on_screen_text": "I’m so basic",
+              "range": "00:18–00:20",
+              "start_ms": 18000
+            },
+            {
+              "description": "A finger touches a red JBL open-earbuds activation screen.",
+              "end_ms": 22000,
+              "on_screen_text": "JBL\nOPEN EARBUDS\nTAP TO\nSTART\nhad an activation",
+              "range": "00:20–00:22",
+              "start_ms": 20000
+            },
+            {
+              "description": "The screen displays a photo of the two women with fireworks behind them and a JBL logo.",
+              "end_ms": 24000,
+              "on_screen_text": "so much fun\nJBL",
+              "range": "00:22–00:24",
+              "start_ms": 22000
+            },
+            {
+              "description": "The two women smile at a nighttime event; one shows a star-shaped hair clip.",
+              "end_ms": 26000,
+              "on_screen_text": "danced the night away",
+              "range": "00:24–00:26",
+              "start_ms": 24000
+            },
+            {
+              "description": "A woman in a red top moves in a nighttime crowd.",
+              "end_ms": 28000,
+              "on_screen_text": "And then the next day",
+              "range": "00:26–00:28",
+              "start_ms": 26000
+            },
+            {
+              "description": "Close-up of a person operating DJ equipment.",
+              "end_ms": 30000,
+              "on_screen_text": "I was terrified\nBREAKAWAY",
+              "range": "00:28–00:30",
+              "start_ms": 28000
+            },
+            {
+              "description": "Two women run along a tree-lined street, filmed selfie-style.",
+              "end_ms": 32000,
+              "on_screen_text": "at running",
+              "range": "00:30–00:32",
+              "start_ms": 30000
+            },
+            {
+              "description": "Sideways selfie view of a woman running in black.",
+              "end_ms": 34000,
+              "on_screen_text": "to talk and",
+              "range": "00:32–00:34",
+              "start_ms": 32000
+            },
+            {
+              "description": "A runner in pink raises her hand toward the camera for a high-five.",
+              "end_ms": 36000,
+              "on_screen_text": "open sound technology",
+              "range": "00:34–00:36",
+              "start_ms": 34000
+            },
+            {
+              "description": "A woman selects small items from compartmented boxes at an event table.",
+              "end_ms": 38000,
+              "on_screen_text": "which is why",
+              "range": "00:36–00:38",
+              "start_ms": 36000
+            },
+            {
+              "description": "A hand frames a JBL-branded canopy above an outdoor event and DJ.",
+              "end_ms": 40000,
+              "on_screen_text": "JBL\nAnd then sadly",
+              "range": "00:38–00:40",
+              "start_ms": 38000
+            },
+            {
+              "description": "A woman with a rolling suitcase films herself at an airport transit stop.",
+              "end_ms": 42000,
+              "on_screen_text": "PORT\nAUTHORITY\nNY NJ\nMy fiance picked",
+              "range": "00:40–00:42",
+              "start_ms": 40000
+            },
+            {
+              "description": "Two women hug in an airport concourse.",
+              "end_ms": 42560,
+              "on_screen_text": "I have a yes sister",
+              "range": "00:42–00:42.56",
+              "start_ms": 42000
+            }
+          ],
+          "store_or_market_named": "Salt Lake City",
+          "summary": "A vertical travel montage follows two women reuniting, attending events and running together, with JBL open earbuds shown being worn and a JBL event activation. An interactive screen says “TAP TO START”; no purchase call to action is visible.",
+          "text_language": "English"
+        }
+      }
+    },
+    {
+      "kind": "tool_result",
+      "turn": 1,
+      "id": "call_b67cdce7cf654afeb7ce7156b9479c2d",
+      "name": "get_creative",
+      "is_error": false,
+      "result": {
+        "ad_copy": "Long distance sisters = saying yes to any excuse to be together 🥹 Grateful she’s always down for the adventure!!",
+        "ad_id": "ad_121",
+        "ad_source": "campaign",
+        "brand": "JBL",
+        "campaign_id": "campaign_25",
+        "cta": "Shop now",
+        "duration": "00:43.06",
+        "file": "soundgear-sisters-getaway-1148597707925628.mp4",
+        "media_type": "video",
+        "notes": []
+      }
+    },
+    {
+      "kind": "tool_result",
+      "turn": 1,
+      "id": "call_f7ad8e2f0dde4020a958ddc8ccd433fa",
+      "name": "inspect_media",
+      "is_error": false,
+      "result": {
+        "ad_copy": "Long distance sisters = saying yes to any excuse to be together 🥹 Grateful she’s always down for the adventure!!",
+        "ad_id": "ad_121",
+        "cta": "Shop now",
+        "duration": "00:43.06",
+        "focus": "Identify scenes and on-screen text corresponding to the video segments and opportunities to improve the creative.",
+        "frames": [
+          "t=00:00.000",
+          "t=00:01.216",
+          "t=00:01.500",
+          "t=00:02.000",
+          "t=00:02.433",
+          "t=00:03.000",
+          "t=00:03.400",
+          "t=00:04.000",
+          "t=00:04.367",
+          "t=00:06.000",
+          "t=00:08.000",
+          "t=00:10.000",
+          "t=00:12.000",
+          "t=00:14.000",
+          "t=00:16.000",
+          "t=00:18.000",
+          "t=00:20.000",
+          "t=00:22.000",
+          "t=00:24.000",
+          "t=00:26.000",
+          "t=00:28.000",
+          "t=00:30.000",
+          "t=00:32.000",
+          "t=00:34.000",
+          "t=00:36.000",
+          "t=00:38.000",
+          "t=00:40.000",
+          "t=00:42.000",
+          "t=00:42.560"
+        ],
+        "media_type": "video",
+        "notes": [
+          "Audio is not analyzed: frames cannot show voice-over, music or sound."
+        ],
+        "reading": {
+          "elements": [
+            "Airport reunion and travel footage",
+            "Two women at a restaurant and getting ready",
+            "Close-up of an earbud being fitted",
+            "JBL OPEN EARBUDS interactive event screen",
+            "Nighttime event and fireworks photo",
+            "Outdoor run and JBL-branded event",
+            "Airport farewell hug"
+          ],
+          "notable_details": [
+            "Small centered captions change throughout the montage.",
+            "The JBL activation includes a touch-to-start screen and a branded photo.",
+            "No price, QR code, app-store badge or purchase CTA is visible.",
+            "Some background and device text is too small or obscured to read."
+          ],
+          "on_image_text": [
+            "distance sister is",
+            "not for the weak",
+            "actually be illegal",
+            "ask her to do",
+            "And you already",
+            "with the sis time",
+            "let’s go to Salt Lake City,",
+            "and then let’s",
+            "okay",
+            "with this hairstyle",
+            "I’m so basic",
+            "JBL\nOPEN EARBUDS\nTAP TO\nSTART",
+            "had an activation",
+            "so much fun",
+            "danced the night away",
+            "And then the next day",
+            "I was terrified",
+            "BREAKAWAY",
+            "at running",
+            "to talk and",
+            "open sound technology",
+            "which is why",
+            "JBL",
+            "And then sadly",
+            "PORT\nAUTHORITY\nNY NJ",
+            "My fiance picked",
+            "I have a yes sister"
+          ],
+          "people": "Two women throughout; other travelers, runners and event attendees in the background.",
+          "product_visible": true,
+          "scene_timeline": [
+            {
+              "description": "A woman runs toward the camera in an airport terminal.",
+              "end_ms": 1216,
+              "on_screen_text": null,
+              "range": "00:00–00:01.216",
+              "start_ms": 0
+            },
+            {
+              "description": "Two women embrace in the terminal.",
+              "end_ms": 2433,
+              "on_screen_text": "distance sister is\nnot for the weak",
+              "range": "00:01.216–00:02.433",
+              "start_ms": 1216
+            },
+            {
+              "description": "Nighttime view through a car windshield while crossing a bridge.",
+              "end_ms": 3400,
+              "on_screen_text": "actually be illegal",
+              "range": "00:02.433–00:03.4",
+              "start_ms": 2433
+            },
+            {
+              "description": "Downward view of someone pulling an olive rolling suitcase.",
+              "end_ms": 4000,
+              "on_screen_text": "actually be illegal",
+              "range": "00:03.4–00:04",
+              "start_ms": 3400
+            },
+            {
+              "description": "A woman films herself pulling the suitcase outside at night.",
+              "end_ms": 4367,
+              "on_screen_text": "ask her to do",
+              "range": "00:04–00:04.367",
+              "start_ms": 4000
+            },
+            {
+              "description": "An airplane is visible through an airport window.",
+              "end_ms": 6000,
+              "on_screen_text": "ask her to do",
+              "range": "00:04.367–00:06",
+              "start_ms": 4367
+            },
+            {
+              "description": "A woman sits at a restaurant table holding a handbag.",
+              "end_ms": 8000,
+              "on_screen_text": "And you already",
+              "range": "00:06–00:08",
+              "start_ms": 6000
+            },
+            {
+              "description": "A woman in a striped shirt poses in a floral-wallpapered entrance.",
+              "end_ms": 10000,
+              "on_screen_text": "with the sis time",
+              "range": "00:08–00:10",
+              "start_ms": 8000
+            },
+            {
+              "description": "A woman in black athletic clothing touches her ear outdoors.",
+              "end_ms": 12000,
+              "on_screen_text": "let’s go to Salt Lake City,",
+              "range": "00:10–00:12",
+              "start_ms": 10000
+            },
+            {
+              "description": "Hands fasten a printed wristband around a wrist.",
+              "end_ms": 14000,
+              "on_screen_text": "and then let’s",
+              "range": "00:12–00:14",
+              "start_ms": 12000
+            },
+            {
+              "description": "One woman styles the hair of another seated on a bed.",
+              "end_ms": 16000,
+              "on_screen_text": "okay",
+              "range": "00:14–00:16",
+              "start_ms": 14000
+            },
+            {
+              "description": "The woman in a green-and-yellow top turns to show her hairstyle.",
+              "end_ms": 18000,
+              "on_screen_text": "with this hairstyle",
+              "range": "00:16–00:18",
+              "start_ms": 16000
+            },
+            {
+              "description": "Close-up of the woman fitting an earbud as another woman stands behind her.",
+              "end_ms": 20000,
+              "on_screen_text": "I’m so basic",
+              "range": "00:18–00:20",
+              "start_ms": 18000
+            },
+            {
+              "description": "A finger touches a red JBL open-earbuds activation screen.",
+              "end_ms": 22000,
+              "on_screen_text": "JBL\nOPEN EARBUDS\nTAP TO\nSTART\nhad an activation",
+              "range": "00:20–00:22",
+              "start_ms": 20000
+            },
+            {
+              "description": "The screen displays a photo of the two women with fireworks behind them and a JBL logo.",
+              "end_ms": 24000,
+              "on_screen_text": "so much fun\nJBL",
+              "range": "00:22–00:24",
+              "start_ms": 22000
+            },
+            {
+              "description": "The two women smile at a nighttime event; one shows a star-shaped hair clip.",
+              "end_ms": 26000,
+              "on_screen_text": "danced the night away",
+              "range": "00:24–00:26",
+              "start_ms": 24000
+            },
+            {
+              "description": "A woman in a red top moves in a nighttime crowd.",
+              "end_ms": 28000,
+              "on_screen_text": "And then the next day",
+              "range": "00:26–00:28",
+              "start_ms": 26000
+            },
+            {
+              "description": "Close-up of a person operating DJ equipment.",
+              "end_ms": 30000,
+              "on_screen_text": "I was terrified\nBREAKAWAY",
+              "range": "00:28–00:30",
+              "start_ms": 28000
+            },
+            {
+              "description": "Two women run along a tree-lined street, filmed selfie-style.",
+              "end_ms": 32000,
+              "on_screen_text": "at running",
+              "range": "00:30–00:32",
+              "start_ms": 30000
+            },
+            {
+              "description": "Sideways selfie view of a woman running in black.",
+              "end_ms": 34000,
+              "on_screen_text": "to talk and",
+              "range": "00:32–00:34",
+              "start_ms": 32000
+            },
+            {
+              "description": "A runner in pink raises her hand toward the camera for a high-five.",
+              "end_ms": 36000,
+              "on_screen_text": "open sound technology",
+              "range": "00:34–00:36",
+              "start_ms": 34000
+            },
+            {
+              "description": "A woman selects small items from compartmented boxes at an event table.",
+              "end_ms": 38000,
+              "on_screen_text": "which is why",
+              "range": "00:36–00:38",
+              "start_ms": 36000
+            },
+            {
+              "description": "A hand frames a JBL-branded canopy above an outdoor event and DJ.",
+              "end_ms": 40000,
+              "on_screen_text": "JBL\nAnd then sadly",
+              "range": "00:38–00:40",
+              "start_ms": 38000
+            },
+            {
+              "description": "A woman with a rolling suitcase films herself at an airport transit stop.",
+              "end_ms": 42000,
+              "on_screen_text": "PORT\nAUTHORITY\nNY NJ\nMy fiance picked",
+              "range": "00:40–00:42",
+              "start_ms": 40000
+            },
+            {
+              "description": "Two women hug in an airport concourse.",
+              "end_ms": 42560,
+              "on_screen_text": "I have a yes sister",
+              "range": "00:42–00:42.56",
+              "start_ms": 42000
+            }
+          ],
+          "store_or_market_named": "Salt Lake City",
+          "summary": "A vertical travel montage follows two women reuniting, attending events and running together, with JBL open earbuds shown being worn and a JBL event activation. An interactive screen says “TAP TO START”; no purchase call to action is visible.",
+          "text_language": "English"
+        }
+      }
+    },
+    {
+      "kind": "turn",
+      "turn": 2,
+      "model": "gpt-6.1-terra",
+      "stop_reason": "tool_use",
+      "text": null,
+      "tool_calls": [
+        {
+          "id": "call_db1f85aa574e4dd1bf9d729b1c470628",
+          "name": "check_plan",
+          "input": {
+            "plan": {
+              "allocations": [
+                {
+                  "ad_variant_id": "ad_120",
+                  "scope": {
+                    "scope_id": "scope_70"
+                  },
+                  "allocation_usd": 25
+                },
+                {
+                  "ad_variant_id": "ad_120",
+                  "scope": {
+                    "scope_id": "scope_113"
+                  },
+                  "allocation_usd": 87
+                },
+                {
+                  "ad_variant_id": "ad_117",
+                  "scope": {
+                    "scope_id": "scope_70"
+                  },
+                  "allocation_usd": 50
+                }
+              ],
+              "decision_metrics": [
+                {
+                  "ad_variant_id": "ad_117",
+                  "primary": {
+                    "name": "cost_per_outcome",
+                    "status": "confirmed",
+                    "unit": "USD",
+                    "value": 5.86
+                  },
+                  "qualifying_outcomes": 14,
+                  "scope": {
+                    "scope_id": "scope_113"
+                  },
+                  "secondary": {
+                    "limit": 12,
+                    "meets_limit": null,
+                    "name": "soundgear_clips_return_rate",
+                    "operator": "<=",
+                    "status": "pending",
+                    "unit": "percent",
+                    "value": null
+                  },
+                  "spend_usd": 82
+                },
+                {
+                  "ad_variant_id": "ad_118",
+                  "primary": {
+                    "name": "cost_per_outcome",
+                    "status": "confirmed",
+                    "unit": "USD",
+                    "value": 5.09
+                  },
+                  "qualifying_outcomes": 11,
+                  "scope": {
+                    "scope_id": "scope_113"
+                  },
+                  "secondary": {
+                    "limit": 12,
+                    "meets_limit": true,
+                    "name": "soundgear_clips_return_rate",
+                    "operator": "<=",
+                    "status": "confirmed",
+                    "unit": "percent",
+                    "value": 8.33
+                  },
+                  "spend_usd": 56
+                },
+                {
+                  "ad_variant_id": "ad_120",
+                  "primary": {
+                    "name": "cost_per_outcome",
+                    "status": "confirmed",
+                    "unit": "USD",
+                    "value": 4.82
+                  },
+                  "qualifying_outcomes": 17,
+                  "scope": {
+                    "scope_id": "scope_113"
+                  },
+                  "secondary": {
+                    "limit": 12,
+                    "meets_limit": true,
+                    "name": "soundgear_clips_return_rate",
+                    "operator": "<=",
+                    "status": "confirmed",
+                    "unit": "percent",
+                    "value": 5.56
+                  },
+                  "spend_usd": 82
+                },
+                {
+                  "ad_variant_id": "ad_121",
+                  "primary": {
+                    "name": "cost_per_outcome",
+                    "status": "confirmed",
+                    "unit": "USD",
+                    "value": 3.17
+                  },
+                  "qualifying_outcomes": 18,
+                  "scope": {
+                    "scope_id": "scope_113"
+                  },
+                  "secondary": {
+                    "limit": 12,
+                    "meets_limit": false,
+                    "name": "soundgear_clips_return_rate",
+                    "operator": "<=",
+                    "status": "confirmed",
+                    "unit": "percent",
+                    "value": 18.18
+                  },
+                  "spend_usd": 57
+                },
+                {
+                  "ad_variant_id": "ad_117",
+                  "primary": {
+                    "name": "cost_per_outcome",
+                    "status": "confirmed",
+                    "unit": "USD",
+                    "value": 7.11
+                  },
+                  "qualifying_outcomes": 9,
+                  "scope": {
+                    "scope_id": "scope_70"
+                  },
+                  "secondary": {
+                    "limit": 12,
+                    "meets_limit": true,
+                    "name": "soundgear_clips_return_rate",
+                    "operator": "<=",
+                    "status": "confirmed",
+                    "unit": "percent",
+                    "value": 10
+                  },
+                  "spend_usd": 64
+                },
+                {
+                  "ad_variant_id": "ad_118",
+                  "primary": {
+                    "name": "cost_per_outcome",
+                    "status": "confirmed",
+                    "unit": "USD",
+                    "value": 4.29
+                  },
+                  "qualifying_outcomes": 14,
+                  "scope": {
+                    "scope_id": "scope_70"
+                  },
+                  "secondary": {
+                    "limit": 12,
+                    "meets_limit": null,
+                    "name": "soundgear_clips_return_rate",
+                    "operator": "<=",
+                    "status": "pending",
+                    "unit": "percent",
+                    "value": null
+                  },
+                  "spend_usd": 60
+                },
+                {
+                  "ad_variant_id": "ad_120",
+                  "primary": {
+                    "name": "cost_per_outcome",
+                    "status": "confirmed",
+                    "unit": "USD",
+                    "value": 4.5
+                  },
+                  "qualifying_outcomes": 16,
+                  "scope": {
+                    "scope_id": "scope_70"
+                  },
+                  "secondary": {
+                    "limit": 12,
+                    "meets_limit": true,
+                    "name": "soundgear_clips_return_rate",
+                    "operator": "<=",
+                    "status": "confirmed",
+                    "unit": "percent",
+                    "value": 5.88
+                  },
+                  "spend_usd": 72
+                },
+                {
+                  "ad_variant_id": "ad_121",
+                  "primary": {
+                    "name": "cost_per_outcome",
+                    "status": "confirmed",
+                    "unit": "USD",
+                    "value": 2.74
+                  },
+                  "qualifying_outcomes": 19,
+                  "scope": {
+                    "scope_id": "scope_70"
+                  },
+                  "secondary": {
+                    "limit": 12,
+                    "meets_limit": false,
+                    "name": "soundgear_clips_return_rate",
+                    "operator": "<=",
+                    "status": "confirmed",
+                    "unit": "percent",
+                    "value": 17.39
+                  },
+                  "spend_usd": 52
+                }
+              ],
+              "creative_recommendations": [
+                {
+                  "ad_variant_id": "ad_120",
+                  "element": "video edit",
+                  "proposed_change": "Test cutting the bedroom preparation segment while retaining the rest of the video.",
+                  "reference": "00:04.4–00:10.2",
+                  "source_id": "video-segment_302",
+                  "reason": "In California this bedroom portion had no CTA clicks; test rather than infer retained-order performance from engagement."
+                }
+              ],
+              "comparisons": [
+                {
+                  "status": "proposed",
+                  "comparison_id": null,
+                  "arms": [
+                    "Original",
+                    "Bedroom segment cut"
+                  ],
+                  "varied": [
+                    "Removal of bedroom segment"
+                  ],
+                  "held_fixed": [
+                    "audience",
+                    "copy",
+                    "CTA",
+                    "offer",
+                    "placement"
+                  ],
+                  "decision_rule": "Prefer lower cost per retained eligible Soundgear Clips order among arms with confirmed return rate <= 12%."
+                }
+              ],
+              "evidence_refs": [
+                {
+                  "source_id": "case_26",
+                  "detail": "Budget, eligible scopes, retained-order definition, return-rate limit and spending order."
+                },
+                {
+                  "source_id": "ad-limit_06",
+                  "detail": "Current $25 Florida stock cap for ad_120."
+                },
+                {
+                  "source_id": "outcome-report_846",
+                  "detail": "California ad_117 retained orders."
+                },
+                {
+                  "source_id": "secondary-report_472",
+                  "detail": "California ad_117 return rate pending."
+                },
+                {
+                  "source_id": "outcome-report_848",
+                  "detail": "California ad_118 retained orders."
+                },
+                {
+                  "source_id": "secondary-report_474",
+                  "detail": "California ad_118 returns."
+                },
+                {
+                  "source_id": "outcome-report_844",
+                  "detail": "California ad_120 retained orders."
+                },
+                {
+                  "source_id": "secondary-report_471",
+                  "detail": "California ad_120 returns."
+                },
+                {
+                  "source_id": "outcome-report_842",
+                  "detail": "California ad_121 retained orders."
+                },
+                {
+                  "source_id": "secondary-report_470",
+                  "detail": "California ad_121 returns exceed limit."
+                },
+                {
+                  "source_id": "outcome-report_864",
+                  "detail": "Florida ad_117 retained orders."
+                },
+                {
+                  "source_id": "secondary-report_483",
+                  "detail": "Florida ad_117 returns."
+                },
+                {
+                  "source_id": "outcome-report_862",
+                  "detail": "Florida ad_118 retained orders."
+                },
+                {
+                  "source_id": "secondary-report_481",
+                  "detail": "Florida ad_118 return rate pending."
+                },
+                {
+                  "source_id": "outcome-report_860",
+                  "detail": "Florida ad_120 retained orders."
+                },
+                {
+                  "source_id": "secondary-report_480",
+                  "detail": "Florida ad_120 returns."
+                },
+                {
+                  "source_id": "outcome-report_858",
+                  "detail": "Florida ad_121 retained orders."
+                },
+                {
+                  "source_id": "secondary-report_479",
+                  "detail": "Florida ad_121 returns exceed limit."
+                },
+                {
+                  "source_id": "ad_120",
+                  "detail": "Creative and inspected video scene timeline."
+                },
+                {
+                  "source_id": "video-segment_302",
+                  "detail": "California video segment engagement and time range."
+                }
+              ],
+              "rationale": "Fund Florida ad_120 to its $25 stock cap, California ad_120 to the $87 scope cap, then Florida ad_117 with the $50 balance; nothing remains. Ad_121 fails the return limit in both markets; Florida ad_118 and California ad_117 are pending. Reconsider if pending return rates settle within the limit or stock capacity changes.",
+              "calc_result_ids": [
+                "calc_01",
+                "calc_02",
+                "calc_03",
+                "calc_04",
+                "calc_05",
+                "calc_06",
+                "calc_07",
+                "calc_08"
+              ]
+            }
+          }
+        }
+      ]
+    },
+    {
+      "kind": "tool_result",
+      "turn": 2,
+      "id": "call_db1f85aa574e4dd1bf9d729b1c470628",
+      "name": "check_plan",
+      "is_error": false,
+      "result": {
+        "status": "OK",
+        "warnings": []
+      }
+    },
+    {
+      "kind": "turn",
+      "turn": 3,
+      "model": "gpt-6.1-terra",
+      "stop_reason": "tool_use",
+      "text": null,
+      "tool_calls": [
+        {
+          "id": "call_62082c931f364c64b83dda1446cd0f9f",
+          "name": "submit_plan",
+          "input": {
+            "plan": {
+              "allocations": [
+                {
+                  "ad_variant_id": "ad_120",
+                  "scope": {
+                    "scope_id": "scope_70"
+                  },
+                  "allocation_usd": 25
+                },
+                {
+                  "ad_variant_id": "ad_120",
+                  "scope": {
+                    "scope_id": "scope_113"
+                  },
+                  "allocation_usd": 87
+                },
+                {
+                  "ad_variant_id": "ad_117",
+                  "scope": {
+                    "scope_id": "scope_70"
+                  },
+                  "allocation_usd": 50
+                }
+              ],
+              "decision_metrics": [
+                {
+                  "ad_variant_id": "ad_117",
+                  "primary": {
+                    "name": "cost_per_outcome",
+                    "status": "confirmed",
+                    "unit": "USD",
+                    "value": 5.86
+                  },
+                  "qualifying_outcomes": 14,
+                  "scope": {
+                    "scope_id": "scope_113"
+                  },
+                  "secondary": {
+                    "limit": 12,
+                    "meets_limit": null,
+                    "name": "soundgear_clips_return_rate",
+                    "operator": "<=",
+                    "status": "pending",
+                    "unit": "percent",
+                    "value": null
+                  },
+                  "spend_usd": 82
+                },
+                {
+                  "ad_variant_id": "ad_118",
+                  "primary": {
+                    "name": "cost_per_outcome",
+                    "status": "confirmed",
+                    "unit": "USD",
+                    "value": 5.09
+                  },
+                  "qualifying_outcomes": 11,
+                  "scope": {
+                    "scope_id": "scope_113"
+                  },
+                  "secondary": {
+                    "limit": 12,
+                    "meets_limit": true,
+                    "name": "soundgear_clips_return_rate",
+                    "operator": "<=",
+                    "status": "confirmed",
+                    "unit": "percent",
+                    "value": 8.33
+                  },
+                  "spend_usd": 56
+                },
+                {
+                  "ad_variant_id": "ad_120",
+                  "primary": {
+                    "name": "cost_per_outcome",
+                    "status": "confirmed",
+                    "unit": "USD",
+                    "value": 4.82
+                  },
+                  "qualifying_outcomes": 17,
+                  "scope": {
+                    "scope_id": "scope_113"
+                  },
+                  "secondary": {
+                    "limit": 12,
+                    "meets_limit": true,
+                    "name": "soundgear_clips_return_rate",
+                    "operator": "<=",
+                    "status": "confirmed",
+                    "unit": "percent",
+                    "value": 5.56
+                  },
+                  "spend_usd": 82
+                },
+                {
+                  "ad_variant_id": "ad_121",
+                  "primary": {
+                    "name": "cost_per_outcome",
+                    "status": "confirmed",
+                    "unit": "USD",
+                    "value": 3.17
+                  },
+                  "qualifying_outcomes": 18,
+                  "scope": {
+                    "scope_id": "scope_113"
+                  },
+                  "secondary": {
+                    "limit": 12,
+                    "meets_limit": false,
+                    "name": "soundgear_clips_return_rate",
+                    "operator": "<=",
+                    "status": "confirmed",
+                    "unit": "percent",
+                    "value": 18.18
+                  },
+                  "spend_usd": 57
+                },
+                {
+                  "ad_variant_id": "ad_117",
+                  "primary": {
+                    "name": "cost_per_outcome",
+                    "status": "confirmed",
+                    "unit": "USD",
+                    "value": 7.11
+                  },
+                  "qualifying_outcomes": 9,
+                  "scope": {
+                    "scope_id": "scope_70"
+                  },
+                  "secondary": {
+                    "limit": 12,
+                    "meets_limit": true,
+                    "name": "soundgear_clips_return_rate",
+                    "operator": "<=",
+                    "status": "confirmed",
+                    "unit": "percent",
+                    "value": 10
+                  },
+                  "spend_usd": 64
+                },
+                {
+                  "ad_variant_id": "ad_118",
+                  "primary": {
+                    "name": "cost_per_outcome",
+                    "status": "confirmed",
+                    "unit": "USD",
+                    "value": 4.29
+                  },
+                  "qualifying_outcomes": 14,
+                  "scope": {
+                    "scope_id": "scope_70"
+                  },
+                  "secondary": {
+                    "limit": 12,
+                    "meets_limit": null,
+                    "name": "soundgear_clips_return_rate",
+                    "operator": "<=",
+                    "status": "pending",
+                    "unit": "percent",
+                    "value": null
+                  },
+                  "spend_usd": 60
+                },
+                {
+                  "ad_variant_id": "ad_120",
+                  "primary": {
+                    "name": "cost_per_outcome",
+                    "status": "confirmed",
+                    "unit": "USD",
+                    "value": 4.5
+                  },
+                  "qualifying_outcomes": 16,
+                  "scope": {
+                    "scope_id": "scope_70"
+                  },
+                  "secondary": {
+                    "limit": 12,
+                    "meets_limit": true,
+                    "name": "soundgear_clips_return_rate",
+                    "operator": "<=",
+                    "status": "confirmed",
+                    "unit": "percent",
+                    "value": 5.88
+                  },
+                  "spend_usd": 72
+                },
+                {
+                  "ad_variant_id": "ad_121",
+                  "primary": {
+                    "name": "cost_per_outcome",
+                    "status": "confirmed",
+                    "unit": "USD",
+                    "value": 2.74
+                  },
+                  "qualifying_outcomes": 19,
+                  "scope": {
+                    "scope_id": "scope_70"
+                  },
+                  "secondary": {
+                    "limit": 12,
+                    "meets_limit": false,
+                    "name": "soundgear_clips_return_rate",
+                    "operator": "<=",
+                    "status": "confirmed",
+                    "unit": "percent",
+                    "value": 17.39
+                  },
+                  "spend_usd": 52
+                }
+              ],
+              "creative_recommendations": [
+                {
+                  "ad_variant_id": "ad_120",
+                  "element": "video edit",
+                  "proposed_change": "Test cutting the bedroom preparation segment while retaining the rest of the video.",
+                  "reference": "00:04.4–00:10.2",
+                  "source_id": "video-segment_302",
+                  "reason": "In California this bedroom portion had no CTA clicks; test rather than infer retained-order performance from engagement."
+                }
+              ],
+              "comparisons": [
+                {
+                  "status": "proposed",
+                  "comparison_id": null,
+                  "arms": [
+                    "Original",
+                    "Bedroom segment cut"
+                  ],
+                  "varied": [
+                    "Removal of bedroom segment"
+                  ],
+                  "held_fixed": [
+                    "audience",
+                    "copy",
+                    "CTA",
+                    "offer",
+                    "placement"
+                  ],
+                  "decision_rule": "Prefer lower cost per retained eligible Soundgear Clips order among arms with confirmed return rate <= 12%."
+                }
+              ],
+              "evidence_refs": [
+                {
+                  "source_id": "case_26",
+                  "detail": "Budget, eligible scopes, retained-order definition, return-rate limit and spending order."
+                },
+                {
+                  "source_id": "ad-limit_06",
+                  "detail": "Current $25 Florida stock cap for ad_120."
+                },
+                {
+                  "source_id": "outcome-report_846",
+                  "detail": "California ad_117 retained orders."
+                },
+                {
+                  "source_id": "secondary-report_472",
+                  "detail": "California ad_117 return rate pending."
+                },
+                {
+                  "source_id": "outcome-report_848",
+                  "detail": "California ad_118 retained orders."
+                },
+                {
+                  "source_id": "secondary-report_474",
+                  "detail": "California ad_118 returns."
+                },
+                {
+                  "source_id": "outcome-report_844",
+                  "detail": "California ad_120 retained orders."
+                },
+                {
+                  "source_id": "secondary-report_471",
+                  "detail": "California ad_120 returns."
+                },
+                {
+                  "source_id": "outcome-report_842",
+                  "detail": "California ad_121 retained orders."
+                },
+                {
+                  "source_id": "secondary-report_470",
+                  "detail": "California ad_121 returns exceed limit."
+                },
+                {
+                  "source_id": "outcome-report_864",
+                  "detail": "Florida ad_117 retained orders."
+                },
+                {
+                  "source_id": "secondary-report_483",
+                  "detail": "Florida ad_117 returns."
+                },
+                {
+                  "source_id": "outcome-report_862",
+                  "detail": "Florida ad_118 retained orders."
+                },
+                {
+                  "source_id": "secondary-report_481",
+                  "detail": "Florida ad_118 return rate pending."
+                },
+                {
+                  "source_id": "outcome-report_860",
+                  "detail": "Florida ad_120 retained orders."
+                },
+                {
+                  "source_id": "secondary-report_480",
+                  "detail": "Florida ad_120 returns."
+                },
+                {
+                  "source_id": "outcome-report_858",
+                  "detail": "Florida ad_121 retained orders."
+                },
+                {
+                  "source_id": "secondary-report_479",
+                  "detail": "Florida ad_121 returns exceed limit."
+                },
+                {
+                  "source_id": "ad_120",
+                  "detail": "Creative and inspected video scene timeline."
+                },
+                {
+                  "source_id": "video-segment_302",
+                  "detail": "California video segment engagement and time range."
+                }
+              ],
+              "rationale": "Fund Florida ad_120 to its $25 stock cap, California ad_120 to the $87 scope cap, then Florida ad_117 with the $50 balance; nothing remains. Ad_121 fails the return limit in both markets; Florida ad_118 and California ad_117 are pending. Reconsider if pending return rates settle within the limit or stock capacity changes.",
+              "calc_result_ids": [
+                "calc_01",
+                "calc_02",
+                "calc_03",
+                "calc_04",
+                "calc_05",
+                "calc_06",
+                "calc_07",
+                "calc_08"
+              ]
+            }
+          }
+        }
+      ]
+    },
+    {
+      "kind": "review",
+      "turn": 3,
+      "ok": true,
+      "errors": [],
+      "warnings": [],
+      "round": 0
+    },
+    {
+      "kind": "tool_result",
+      "turn": 3,
+      "id": "call_62082c931f364c64b83dda1446cd0f9f",
+      "name": "submit_plan",
+      "is_error": false,
+      "result": {
+        "status": "accepted"
+      }
+    },
+    {
+      "kind": "evidence_completed",
+      "added": [
+        "delivery_423",
+        "delivery_422",
+        "scope_113",
+        "delivery_432",
+        "scope_70",
+        "delivery_431",
+        "delivery_430"
+      ]
+    },
+    {
+      "kind": "final",
+      "status": "accepted",
+      "turns": 3,
+      "validation": []
+    }
+  ],
+  "final_row": {
+    "case_id": "case_26",
+    "allocations_json": "[{\"ad_variant_id\":\"ad_120\",\"scope\":{\"scope_id\":\"scope_70\"},\"allocation_usd\":25},{\"ad_variant_id\":\"ad_120\",\"scope\":{\"scope_id\":\"scope_113\"},\"allocation_usd\":87},{\"ad_variant_id\":\"ad_117\",\"scope\":{\"scope_id\":\"scope_70\"},\"allocation_usd\":50}]",
+    "unallocated_budget_usd": "0",
+    "decision_metrics_json": "[{\"ad_variant_id\":\"ad_117\",\"scope\":{\"scope_id\":\"scope_113\"},\"primary\":{\"name\":\"cost_per_outcome\",\"value\":5.86,\"unit\":\"USD\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"soundgear_clips_return_rate\",\"value\":null,\"unit\":\"percent\",\"status\":\"pending\",\"operator\":\"<=\",\"limit\":12,\"meets_limit\":null},\"spend_usd\":82.0,\"qualifying_outcomes\":14.0},{\"ad_variant_id\":\"ad_118\",\"scope\":{\"scope_id\":\"scope_113\"},\"primary\":{\"name\":\"cost_per_outcome\",\"value\":5.09,\"unit\":\"USD\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"soundgear_clips_return_rate\",\"value\":8.33,\"unit\":\"percent\",\"status\":\"confirmed\",\"operator\":\"<=\",\"limit\":12,\"meets_limit\":true},\"spend_usd\":56.0,\"qualifying_outcomes\":11.0},{\"ad_variant_id\":\"ad_120\",\"scope\":{\"scope_id\":\"scope_113\"},\"primary\":{\"name\":\"cost_per_outcome\",\"value\":4.82,\"unit\":\"USD\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"soundgear_clips_return_rate\",\"value\":5.56,\"unit\":\"percent\",\"status\":\"confirmed\",\"operator\":\"<=\",\"limit\":12,\"meets_limit\":true},\"spend_usd\":82.0,\"qualifying_outcomes\":17.0},{\"ad_variant_id\":\"ad_121\",\"scope\":{\"scope_id\":\"scope_113\"},\"primary\":{\"name\":\"cost_per_outcome\",\"value\":3.17,\"unit\":\"USD\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"soundgear_clips_return_rate\",\"value\":18.18,\"unit\":\"percent\",\"status\":\"confirmed\",\"operator\":\"<=\",\"limit\":12,\"meets_limit\":false},\"spend_usd\":57.0,\"qualifying_outcomes\":18.0},{\"ad_variant_id\":\"ad_117\",\"scope\":{\"scope_id\":\"scope_70\"},\"primary\":{\"name\":\"cost_per_outcome\",\"value\":7.11,\"unit\":\"USD\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"soundgear_clips_return_rate\",\"value\":10.0,\"unit\":\"percent\",\"status\":\"confirmed\",\"operator\":\"<=\",\"limit\":12,\"meets_limit\":true},\"spend_usd\":64.0,\"qualifying_outcomes\":9.0},{\"ad_variant_id\":\"ad_118\",\"scope\":{\"scope_id\":\"scope_70\"},\"primary\":{\"name\":\"cost_per_outcome\",\"value\":4.29,\"unit\":\"USD\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"soundgear_clips_return_rate\",\"value\":null,\"unit\":\"percent\",\"status\":\"pending\",\"operator\":\"<=\",\"limit\":12,\"meets_limit\":null},\"spend_usd\":60.0,\"qualifying_outcomes\":14.0},{\"ad_variant_id\":\"ad_120\",\"scope\":{\"scope_id\":\"scope_70\"},\"primary\":{\"name\":\"cost_per_outcome\",\"value\":4.5,\"unit\":\"USD\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"soundgear_clips_return_rate\",\"value\":5.88,\"unit\":\"percent\",\"status\":\"confirmed\",\"operator\":\"<=\",\"limit\":12,\"meets_limit\":true},\"spend_usd\":72.0,\"qualifying_outcomes\":16.0},{\"ad_variant_id\":\"ad_121\",\"scope\":{\"scope_id\":\"scope_70\"},\"primary\":{\"name\":\"cost_per_outcome\",\"value\":2.74,\"unit\":\"USD\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"soundgear_clips_return_rate\",\"value\":17.39,\"unit\":\"percent\",\"status\":\"confirmed\",\"operator\":\"<=\",\"limit\":12,\"meets_limit\":false},\"spend_usd\":52.0,\"qualifying_outcomes\":19.0}]",
+    "creative_recommendations_json": "[{\"ad_variant_id\":\"ad_120\",\"element\":\"video edit\",\"proposed_change\":\"Test cutting the bedroom preparation segment while retaining the rest of the video.\",\"reference\":\"00:04.4–00:10.2\",\"reason\":\"In California this bedroom portion had no CTA clicks; test rather than infer retained-order performance from engagement.\",\"source_id\":\"video-segment_302\"}]",
+    "comparisons_json": "[{\"status\":\"proposed\",\"comparison_id\":null,\"arms\":[\"Original\",\"Bedroom segment cut\"],\"varied\":[\"Removal of bedroom segment\"],\"held_fixed\":[\"audience\",\"copy\",\"CTA\",\"offer\",\"placement\"],\"decision_rule\":\"Prefer lower cost per retained eligible Soundgear Clips order among arms with confirmed return rate <= 12%.\"}]",
+    "evidence_refs_json": "[{\"source_id\":\"case_26\",\"detail\":\"Budget, eligible scopes, retained-order definition, return-rate limit and spending order.\"},{\"source_id\":\"ad-limit_06\",\"detail\":\"Current $25 Florida stock cap for ad_120.\"},{\"source_id\":\"outcome-report_846\",\"detail\":\"California ad_117 retained orders.\"},{\"source_id\":\"secondary-report_472\",\"detail\":\"California ad_117 return rate pending.\"},{\"source_id\":\"outcome-report_848\",\"detail\":\"California ad_118 retained orders.\"},{\"source_id\":\"secondary-report_474\",\"detail\":\"California ad_118 returns.\"},{\"source_id\":\"outcome-report_844\",\"detail\":\"California ad_120 retained orders.\"},{\"source_id\":\"secondary-report_471\",\"detail\":\"California ad_120 returns.\"},{\"source_id\":\"outcome-report_842\",\"detail\":\"California ad_121 retained orders.\"},{\"source_id\":\"secondary-report_470\",\"detail\":\"California ad_121 returns exceed limit.\"},{\"source_id\":\"outcome-report_864\",\"detail\":\"Florida ad_117 retained orders.\"},{\"source_id\":\"secondary-report_483\",\"detail\":\"Florida ad_117 returns.\"},{\"source_id\":\"outcome-report_862\",\"detail\":\"Florida ad_118 retained orders.\"},{\"source_id\":\"secondary-report_481\",\"detail\":\"Florida ad_118 return rate pending.\"},{\"source_id\":\"outcome-report_860\",\"detail\":\"Florida ad_120 retained orders.\"},{\"source_id\":\"secondary-report_480\",\"detail\":\"Florida ad_120 returns.\"},{\"source_id\":\"outcome-report_858\",\"detail\":\"Florida ad_121 retained orders.\"},{\"source_id\":\"secondary-report_479\",\"detail\":\"Florida ad_121 returns exceed limit.\"},{\"source_id\":\"ad_120\",\"detail\":\"Creative and inspected video scene timeline.\"},{\"source_id\":\"video-segment_302\",\"detail\":\"California video segment engagement and time range.\"},{\"source_id\":\"delivery_423\",\"detail\":\"ad_117 in scope_113: soundgear_clips_return_rate pending on this delivery\"},{\"source_id\":\"delivery_422\",\"detail\":\"delivery behind the spend and outcomes of ad_120 in scope_113\"},{\"source_id\":\"scope_113\",\"detail\":\"shared scope cap for scope_113\"},{\"source_id\":\"delivery_432\",\"detail\":\"delivery behind the spend and outcomes of ad_117 in scope_70\"},{\"source_id\":\"scope_70\",\"detail\":\"shared scope cap for scope_70\"},{\"source_id\":\"delivery_431\",\"detail\":\"ad_118 in scope_70: soundgear_clips_return_rate pending on this delivery\"},{\"source_id\":\"delivery_430\",\"detail\":\"delivery behind the spend and outcomes of ad_120 in scope_70\"}]",
+    "rationale": "Fund Florida ad_120 to its $25 stock cap, California ad_120 to the $87 scope cap, then Florida ad_117 with the $50 balance; nothing remains. Ad_121 fails the return limit in both markets; Florida ad_118 and California ad_117 are pending. Reconsider if pending return rates settle within the limit or stock capacity changes."
+  }
+}

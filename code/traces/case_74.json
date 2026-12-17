@@ -1,0 +1,608 @@
+{
+  "case_id": "case_74",
+  "run_id": "20261213T082651Z-d322f2",
+  "calls": [
+    {
+      "role": "understand",
+      "model": "gpt-6.1-terra",
+      "case_id": "case_74",
+      "input_tokens": 260,
+      "output_tokens": 123,
+      "cache_creation_input_tokens": 0,
+      "cache_read_input_tokens": 2027,
+      "batch": false,
+      "cache_hit": false,
+      "latency_ms": 3027,
+      "stop_reason": "end_turn",
+      "prompt_hash": "3ab31f81ccd4a0709fe4ddb90044b72272703a933be07ebe10039b16bfd8cf72",
+      "run_id": "20261213T082651Z-d322f2"
+    },
+    {
+      "role": "agent",
+      "model": "gpt-6.1-terra",
+      "case_id": "case_74",
+      "input_tokens": 972,
+      "output_tokens": 105,
+      "cache_creation_input_tokens": 0,
+      "cache_read_input_tokens": 4642,
+      "batch": false,
+      "cache_hit": false,
+      "latency_ms": 2926,
+      "stop_reason": "tool_use",
+      "prompt_hash": "3c81e9e5798b21dde103f7383fcda9777b5954c7297c232b3ff93ce784905ec3",
+      "run_id": "20261213T082651Z-d322f2"
+    },
+    {
+      "role": "agent",
+      "model": "gpt-6.1-terra",
+      "case_id": "case_74",
+      "input_tokens": 1027,
+      "output_tokens": 503,
+      "cache_creation_input_tokens": 0,
+      "cache_read_input_tokens": 5611,
+      "batch": false,
+      "cache_hit": false,
+      "latency_ms": 6892,
+      "stop_reason": "tool_use",
+      "prompt_hash": "72e063eb4555f3e57f5e6e550065b9a1af96956019090bd106d84bdbd4b3b89a",
+      "run_id": "20261213T082651Z-d322f2"
+    },
+    {
+      "role": "agent",
+      "model": "gpt-6.1-terra",
+      "case_id": "case_74",
+      "input_tokens": 479,
+      "output_tokens": 457,
+      "cache_creation_input_tokens": 0,
+      "cache_read_input_tokens": 6635,
+      "batch": false,
+      "cache_hit": false,
+      "latency_ms": 6377,
+      "stop_reason": "tool_use",
+      "prompt_hash": "45e6d9e3bb32dac82e566fcef3c1756b6eba743eb7ce903fd71af266cb3ddd7f",
+      "run_id": "20261213T082651Z-d322f2"
+    }
+  ],
+  "notes": [],
+  "request": {
+    "case_id": "case_74",
+    "campaign_id": "campaign_27",
+    "question": "Can we commit the last $160 today? The client needs retained orders containing a featured Creme Bar and wants a plan before the booking deadline. Require at least 11 confirmed outcomes before funding an unproven option. Count a paid and fulfilled order only if it retains a featured Creme Bar after returns and substitutions.",
+    "as_of": "2026-05-05",
+    "decision_deadline": "2026-05-09",
+    "budget_usd": 160.0,
+    "objective": "cost_per_outcome",
+    "success_event": "retained_order_with_featured_creme_bar",
+    "outcome_value_usd": null,
+    "incentive_cost_usd": null,
+    "secondary_metric": "featured_bar_substitution_rate",
+    "secondary_operator": "<=",
+    "secondary_limit_pct": 10.0,
+    "request_set": "scored",
+    "source_id": "case_74"
+  },
+  "facts": {
+    "asks": [
+      {
+        "kind": "allocation",
+        "description": "Recommend whether and how to commit the last $160 before the booking deadline."
+      }
+    ],
+    "value_terms": [],
+    "test_pricing": null,
+    "result_needed_by": null,
+    "directives": {
+      "single_lead": false,
+      "max_placements": null,
+      "named_markets": [],
+      "fill_to_cap": false,
+      "reserve_usd": null,
+      "single_block": false,
+      "other": [
+        "Require at least 11 confirmed outcomes before funding an unproven option."
+      ]
+    },
+    "block_quotes": [],
+    "projection_rule": null,
+    "counting_rule": "Count a paid and fulfilled order only if it retains a featured Creme Bar after returns and substitutions.",
+    "named_ads": [],
+    "named_scopes": [],
+    "stated_secondary_window_days": null
+  },
+  "overview": "# Campaign block\ncampaign_id: campaign_27\nbrand: Hershey’s\nheadline: Sell the new HERSHEY’S Creme Bars\nabout: Sell the featured Salted Caramel and Affogato HERSHEY’S Creme Bars through participating retailers in eligible delivery ZIP codes in the US Northeast and Midwest.\nprimary metric: Cost per retained order containing a Creme Bar.\nqualifying outcome: Count paid, fulfilled orders with at least one featured Creme Bar after returns and substitutions.\ntotal budget usd: 620 | testing allowance usd: 310\ndecision deadline: Within four days of the reporting cutoff and before the next retailer promotion.\n\n## Campaign ads (ad_id | media | cta | copy)\n- ad_127 | video | Shop Now | Pick up an Affogato HERSHEY’S Creme Bar on your next grocery order. Check availability at a participating retailer.\n- ad_128 | video | Shop Now | Trying the HERSHEY’S Creme Bars? Start with Salted Caramel, or look for Affogato at a participating retailer.\n- ad_129 | video | Shop Now | Salted Caramel or Affogato? Take your pick. New HERSHEY’S Creme Bars, available now.\n- ad_130 | video | Shop Now | Salted Caramel or Affogato? Take your pick. New HERSHEY’S Creme Bars, available now.\n- ad_183 | video | Shop Now | Look for the Affogato Creme Bar in your retailer’s current stock.\nPick up an Affogato HERSHEY’S Creme Bar on your next grocery order. Check availability at a participating retailer.\n- ad_208 | video | Shop Now | Check which featured HERSHEY’S Creme Bars are available at a participating retailer.\n- ad_209 | video | Shop Now | Check which featured HERSHEY’S Creme Bars are available at a participating retailer.\n\n## Peer ads, benchmarks only, never funded (ad_id | brand | media | cta | copy)\n- none\n\n# Case block\ncase_id: case_74 | as_of: 2026-05-05 | decision_deadline: 2026-05-09\nbudget_usd: 160 | objective: cost_per_outcome | success_event: retained_order_with_featured_creme_bar\noutcome_value_usd: - | incentive_cost_usd: -\nsecondary: featured_bar_substitution_rate <= 10 percent\nquestion: Can we commit the last $160 today? The client needs retained orders containing a featured Creme Bar and wants a plan before the booking deadline. Require at least 11 confirmed outcomes before funding an unproven option. Count a paid and fulfilled order only if it retains a featured Creme Bar after returns and substitutions.\n\n## Request facts (checked against the case)\n{\"asks\":[{\"kind\":\"allocation\",\"description\":\"Recommend whether and how to commit the last $160 before the booking deadline.\"}],\"directives\":{\"other\":[\"Require at least 11 confirmed outcomes before funding an unproven option.\"]},\"counting_rule\":\"Count a paid and fulfilled order only if it retains a featured Creme Bar after returns and substitutions.\"}\n\n## Client scopes (scope_id | eligible | scope cap usd | country | region | audience | platform | channel | device | os | language | age band)\n- scope_352 | yes | - | US | Northeast | Chocolate shoppers who used the Creme Bars store finder | Instagram | instagram_feed | mobile | iOS | en-US | 18-24\n\n## Deliveries (delivery_id | ad | scope | date | spend usd | impressions | clicks | retained_order_with_featured_creme_bar: status count report | featured_bar_substitution_rate: status numerator/denominator report)\n- delivery_848 | ad_127 | scope_352 | 2026-04-24 | 77.56 | 4281 | 144 | confirmed 22 outcome-report_1708 | confirmed 4/55 secondary-report_917\n- delivery_849 | ad_128 | scope_352 | 2026-04-24 | 77.56 | 6441 | 194 | confirmed 13 outcome-report_1706 | confirmed 6/74 secondary-report_918\n\n## Ad limits (limit_id | ad | scope | state | max spend usd | remaining capacity | effective | reason)\n- ad-limit_74 | ad_128 | scope_352 | current | 80 | - | 2026-05-04 | Current approved ceiling for this delivery line.\n\n## A/B tests touching this case (comparison_id: arm_id -> delivery_id; changed; held fixed)\n- none\n\n## Video segment reports available (delivery_id: rows)\n- none",
+  "events": [
+    {
+      "kind": "turn",
+      "turn": 1,
+      "model": "gpt-6.1-terra",
+      "stop_reason": "tool_use",
+      "text": null,
+      "tool_calls": [
+        {
+          "id": "call_c646878964d84e80a49c430cc1631bf4",
+          "name": "compute_all_pairs",
+          "input": {}
+        },
+        {
+          "id": "call_c193055370b64d9a8ed4bde5aa5ba14c",
+          "name": "get_ad_limits",
+          "input": {}
+        },
+        {
+          "id": "call_9dda258ab6404fe387979f4ca55cb6e1",
+          "name": "get_outcomes",
+          "input": {
+            "delivery_id": "delivery_848"
+          }
+        },
+        {
+          "id": "call_f4783ece6d3e4f7d84117e5e04d1cb7a",
+          "name": "get_outcomes",
+          "input": {
+            "delivery_id": "delivery_849"
+          }
+        }
+      ]
+    },
+    {
+      "kind": "tool_result",
+      "turn": 1,
+      "id": "call_c646878964d84e80a49c430cc1631bf4",
+      "name": "compute_all_pairs",
+      "is_error": false,
+      "result": {
+        "budget_usd": 160.0,
+        "how_to_read": "pair_cap_usd is the most new money this plan may give the pair. Past spend in decision_entry is history: do not subtract it from pair_cap_usd. To fill a pair to its cap, allocate pair_cap_usd (or less if scope_cap_usd, shared by every ad in the scope, or the budget runs out first).",
+        "objective": "cost_per_outcome",
+        "pairs": [
+          {
+            "ad_id": "ad_127",
+            "binding": null,
+            "blockers": [],
+            "decision_entry": {
+              "ad_variant_id": "ad_127",
+              "primary": {
+                "name": "cost_per_outcome",
+                "status": "confirmed",
+                "unit": "USD",
+                "value": 3.53
+              },
+              "qualifying_outcomes": 22,
+              "scope": {
+                "scope_id": "scope_352"
+              },
+              "secondary": {
+                "limit": 10,
+                "meets_limit": true,
+                "name": "featured_bar_substitution_rate",
+                "operator": "<=",
+                "status": "confirmed",
+                "unit": "percent",
+                "value": 7.27
+              },
+              "spend_usd": 77.56
+            },
+            "fundable": true,
+            "notes": [],
+            "pair_cap_usd": null,
+            "rank_value": {
+              "exact": 3.5254545454545454,
+              "order": "lower is better",
+              "status": "confirmed",
+              "value": 3.53
+            },
+            "result_id": "calc_01",
+            "scope_cap_usd": null,
+            "scope_id": "scope_352",
+            "upcoming_limits": []
+          },
+          {
+            "ad_id": "ad_128",
+            "binding": "ad_limit",
+            "blockers": [],
+            "decision_entry": {
+              "ad_variant_id": "ad_128",
+              "primary": {
+                "name": "cost_per_outcome",
+                "status": "confirmed",
+                "unit": "USD",
+                "value": 5.97
+              },
+              "qualifying_outcomes": 13,
+              "scope": {
+                "scope_id": "scope_352"
+              },
+              "secondary": {
+                "limit": 10,
+                "meets_limit": true,
+                "name": "featured_bar_substitution_rate",
+                "operator": "<=",
+                "status": "confirmed",
+                "unit": "percent",
+                "value": 8.11
+              },
+              "spend_usd": 77.56
+            },
+            "fundable": true,
+            "notes": [],
+            "pair_cap_usd": 80.0,
+            "rank_value": {
+              "exact": 5.966153846153846,
+              "order": "lower is better",
+              "status": "confirmed",
+              "value": 5.97
+            },
+            "result_id": "calc_02",
+            "scope_cap_usd": null,
+            "scope_id": "scope_352",
+            "upcoming_limits": []
+          }
+        ]
+      }
+    },
+    {
+      "kind": "tool_result",
+      "turn": 1,
+      "id": "call_c193055370b64d9a8ed4bde5aa5ba14c",
+      "name": "get_ad_limits",
+      "is_error": false,
+      "result": {
+        "as_of": "2026-05-05",
+        "limits": [
+          {
+            "ad_id": "ad_128",
+            "effective_on": "2026-05-04",
+            "hard_stop": false,
+            "limit_id": "ad-limit_74",
+            "max_spend_usd": 80.0,
+            "reason": "Current approved ceiling for this delivery line.",
+            "remaining_capacity": null,
+            "reported_on": "2026-05-04",
+            "scope_id": "scope_352",
+            "source_id": "ad-limit_74",
+            "state": "current"
+          }
+        ]
+      }
+    },
+    {
+      "kind": "tool_result",
+      "turn": 1,
+      "id": "call_9dda258ab6404fe387979f4ca55cb6e1",
+      "name": "get_outcomes",
+      "is_error": false,
+      "result": {
+        "as_of": "2026-05-05",
+        "delivery_id": "delivery_848",
+        "snapshots": [
+          {
+            "count": 55,
+            "delivery_id": "delivery_848",
+            "event": "featured_bar_order_placed",
+            "measurement_definition": null,
+            "report_id": "outcome-report_1704",
+            "reported_on": "2026-04-26",
+            "settles_on": null,
+            "source_id": "outcome-report_1704",
+            "stage": "funnel",
+            "status": "confirmed"
+          },
+          {
+            "count": 22,
+            "delivery_id": "delivery_848",
+            "event": "retained_order_with_featured_creme_bar",
+            "measurement_definition": "Final unique qualifying outcomes after reconciliation.",
+            "report_id": "outcome-report_1708",
+            "reported_on": "2026-05-05",
+            "settles_on": null,
+            "source_id": "outcome-report_1708",
+            "stage": "outcome",
+            "status": "confirmed"
+          }
+        ]
+      }
+    },
+    {
+      "kind": "tool_result",
+      "turn": 1,
+      "id": "call_f4783ece6d3e4f7d84117e5e04d1cb7a",
+      "name": "get_outcomes",
+      "is_error": false,
+      "result": {
+        "as_of": "2026-05-05",
+        "delivery_id": "delivery_849",
+        "snapshots": [
+          {
+            "count": 74,
+            "delivery_id": "delivery_849",
+            "event": "featured_bar_order_placed",
+            "measurement_definition": null,
+            "report_id": "outcome-report_1705",
+            "reported_on": "2026-04-26",
+            "settles_on": null,
+            "source_id": "outcome-report_1705",
+            "stage": "funnel",
+            "status": "confirmed"
+          },
+          {
+            "count": 13,
+            "delivery_id": "delivery_849",
+            "event": "retained_order_with_featured_creme_bar",
+            "measurement_definition": null,
+            "report_id": "outcome-report_1706",
+            "reported_on": "2026-04-29",
+            "settles_on": null,
+            "source_id": "outcome-report_1706",
+            "stage": "outcome",
+            "status": "confirmed"
+          }
+        ]
+      }
+    },
+    {
+      "kind": "turn",
+      "turn": 2,
+      "model": "gpt-6.1-terra",
+      "stop_reason": "tool_use",
+      "text": null,
+      "tool_calls": [
+        {
+          "id": "call_eed6af4e0c81473e9d946019a15f0f34",
+          "name": "check_plan",
+          "input": {
+            "plan": {
+              "allocations": [
+                {
+                  "ad_variant_id": "ad_127",
+                  "scope": {
+                    "scope_id": "scope_352"
+                  },
+                  "allocation_usd": 160
+                }
+              ],
+              "decision_metrics": [
+                {
+                  "ad_variant_id": "ad_127",
+                  "primary": {
+                    "name": "cost_per_outcome",
+                    "status": "confirmed",
+                    "unit": "USD",
+                    "value": 3.53
+                  },
+                  "qualifying_outcomes": 22,
+                  "scope": {
+                    "scope_id": "scope_352"
+                  },
+                  "secondary": {
+                    "limit": 10,
+                    "meets_limit": true,
+                    "name": "featured_bar_substitution_rate",
+                    "operator": "<=",
+                    "status": "confirmed",
+                    "unit": "percent",
+                    "value": 7.27
+                  },
+                  "spend_usd": 77.56
+                },
+                {
+                  "ad_variant_id": "ad_128",
+                  "primary": {
+                    "name": "cost_per_outcome",
+                    "status": "confirmed",
+                    "unit": "USD",
+                    "value": 5.97
+                  },
+                  "qualifying_outcomes": 13,
+                  "scope": {
+                    "scope_id": "scope_352"
+                  },
+                  "secondary": {
+                    "limit": 10,
+                    "meets_limit": true,
+                    "name": "featured_bar_substitution_rate",
+                    "operator": "<=",
+                    "status": "confirmed",
+                    "unit": "percent",
+                    "value": 8.11
+                  },
+                  "spend_usd": 77.56
+                }
+              ],
+              "creative_recommendations": [],
+              "comparisons": [],
+              "evidence_refs": [
+                {
+                  "source_id": "case_74",
+                  "detail": "$160 budget, at least 11 confirmed outcomes, retained-order counting rule, and substitution rate limit of 10%."
+                },
+                {
+                  "source_id": "outcome-report_1708",
+                  "detail": "ad_127 confirmed retained orders."
+                },
+                {
+                  "source_id": "secondary-report_917",
+                  "detail": "ad_127 substitution rate."
+                },
+                {
+                  "source_id": "outcome-report_1706",
+                  "detail": "ad_128 confirmed retained orders."
+                },
+                {
+                  "source_id": "secondary-report_918",
+                  "detail": "ad_128 substitution rate."
+                },
+                {
+                  "source_id": "ad-limit_74",
+                  "detail": "Current ad_128 ceiling."
+                }
+              ],
+              "rationale": "Commit $160 to ad_127 in scope_352: its confirmed cost per retained order is lower, and both ads meet the substitution limit and 11-outcome requirement. Nothing remains unallocated. Reassess if confirmed results change or a new limit constrains ad_127.",
+              "calc_result_ids": [
+                "calc_01",
+                "calc_02"
+              ]
+            }
+          }
+        }
+      ]
+    },
+    {
+      "kind": "tool_result",
+      "turn": 2,
+      "id": "call_eed6af4e0c81473e9d946019a15f0f34",
+      "name": "check_plan",
+      "is_error": false,
+      "result": {
+        "status": "OK",
+        "warnings": []
+      }
+    },
+    {
+      "kind": "turn",
+      "turn": 3,
+      "model": "gpt-6.1-terra",
+      "stop_reason": "tool_use",
+      "text": null,
+      "tool_calls": [
+        {
+          "id": "call_8414767dce4d440bb57aec57fcc18b16",
+          "name": "submit_plan",
+          "input": {
+            "plan": {
+              "allocations": [
+                {
+                  "ad_variant_id": "ad_127",
+                  "scope": {
+                    "scope_id": "scope_352"
+                  },
+                  "allocation_usd": 160
+                }
+              ],
+              "decision_metrics": [
+                {
+                  "ad_variant_id": "ad_127",
+                  "primary": {
+                    "name": "cost_per_outcome",
+                    "status": "confirmed",
+                    "unit": "USD",
+                    "value": 3.53
+                  },
+                  "qualifying_outcomes": 22,
+                  "scope": {
+                    "scope_id": "scope_352"
+                  },
+                  "secondary": {
+                    "limit": 10,
+                    "meets_limit": true,
+                    "name": "featured_bar_substitution_rate",
+                    "operator": "<=",
+                    "status": "confirmed",
+                    "unit": "percent",
+                    "value": 7.27
+                  },
+                  "spend_usd": 77.56
+                },
+                {
+                  "ad_variant_id": "ad_128",
+                  "primary": {
+                    "name": "cost_per_outcome",
+                    "status": "confirmed",
+                    "unit": "USD",
+                    "value": 5.97
+                  },
+                  "qualifying_outcomes": 13,
+                  "scope": {
+                    "scope_id": "scope_352"
+                  },
+                  "secondary": {
+                    "limit": 10,
+                    "meets_limit": true,
+                    "name": "featured_bar_substitution_rate",
+                    "operator": "<=",
+                    "status": "confirmed",
+                    "unit": "percent",
+                    "value": 8.11
+                  },
+                  "spend_usd": 77.56
+                }
+              ],
+              "creative_recommendations": [],
+              "comparisons": [],
+              "evidence_refs": [
+                {
+                  "source_id": "case_74",
+                  "detail": "$160 budget, at least 11 confirmed outcomes, retained-order counting rule, and substitution rate limit of 10%."
+                },
+                {
+                  "source_id": "outcome-report_1708",
+                  "detail": "ad_127 confirmed retained orders."
+                },
+                {
+                  "source_id": "secondary-report_917",
+                  "detail": "ad_127 substitution rate."
+                },
+                {
+                  "source_id": "outcome-report_1706",
+                  "detail": "ad_128 confirmed retained orders."
+                },
+                {
+                  "source_id": "secondary-report_918",
+                  "detail": "ad_128 substitution rate."
+                },
+                {
+                  "source_id": "ad-limit_74",
+                  "detail": "Current ad_128 ceiling."
+                }
+              ],
+              "rationale": "Commit $160 to ad_127 in scope_352: its confirmed cost per retained order is lower, and both ads meet the substitution limit and 11-outcome requirement. Nothing remains unallocated. Reassess if confirmed results change or a new limit constrains ad_127.",
+              "calc_result_ids": [
+                "calc_01",
+                "calc_02"
+              ]
+            }
+          }
+        }
+      ]
+    },
+    {
+      "kind": "review",
+      "turn": 3,
+      "ok": true,
+      "errors": [],
+      "warnings": [],
+      "round": 0
+    },
+    {
+      "kind": "tool_result",
+      "turn": 3,
+      "id": "call_8414767dce4d440bb57aec57fcc18b16",
+      "name": "submit_plan",
+      "is_error": false,
+      "result": {
+        "status": "accepted"
+      }
+    },
+    {
+      "kind": "evidence_completed",
+      "added": [
+        "delivery_848"
+      ]
+    },
+    {
+      "kind": "final",
+      "status": "accepted",
+      "turns": 3,
+      "validation": []
+    }
+  ],
+  "final_row": {
+    "case_id": "case_74",
+    "allocations_json": "[{\"ad_variant_id\":\"ad_127\",\"scope\":{\"scope_id\":\"scope_352\"},\"allocation_usd\":160}]",
+    "unallocated_budget_usd": "0",
+    "decision_metrics_json": "[{\"ad_variant_id\":\"ad_127\",\"scope\":{\"scope_id\":\"scope_352\"},\"primary\":{\"name\":\"cost_per_outcome\",\"value\":3.53,\"unit\":\"USD\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"featured_bar_substitution_rate\",\"value\":7.27,\"unit\":\"percent\",\"status\":\"confirmed\",\"operator\":\"<=\",\"limit\":10,\"meets_limit\":true},\"spend_usd\":77.56,\"qualifying_outcomes\":22.0},{\"ad_variant_id\":\"ad_128\",\"scope\":{\"scope_id\":\"scope_352\"},\"primary\":{\"name\":\"cost_per_outcome\",\"value\":5.97,\"unit\":\"USD\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"featured_bar_substitution_rate\",\"value\":8.11,\"unit\":\"percent\",\"status\":\"confirmed\",\"operator\":\"<=\",\"limit\":10,\"meets_limit\":true},\"spend_usd\":77.56,\"qualifying_outcomes\":13.0}]",
+    "creative_recommendations_json": "[]",
+    "comparisons_json": "[]",
+    "evidence_refs_json": "[{\"source_id\":\"case_74\",\"detail\":\"$160 budget, at least 11 confirmed outcomes, retained-order counting rule, and substitution rate limit of 10%.\"},{\"source_id\":\"outcome-report_1708\",\"detail\":\"ad_127 confirmed retained orders.\"},{\"source_id\":\"secondary-report_917\",\"detail\":\"ad_127 substitution rate.\"},{\"source_id\":\"outcome-report_1706\",\"detail\":\"ad_128 confirmed retained orders.\"},{\"source_id\":\"secondary-report_918\",\"detail\":\"ad_128 substitution rate.\"},{\"source_id\":\"ad-limit_74\",\"detail\":\"Current ad_128 ceiling.\"},{\"source_id\":\"delivery_848\",\"detail\":\"delivery behind the spend and outcomes of ad_127 in scope_352\"}]",
+    "rationale": "Commit $160 to ad_127 in scope_352: its confirmed cost per retained order is lower, and both ads meet the substitution limit and 11-outcome requirement. Nothing remains unallocated. Reassess if confirmed results change or a new limit constrains ad_127."
+  }
+}

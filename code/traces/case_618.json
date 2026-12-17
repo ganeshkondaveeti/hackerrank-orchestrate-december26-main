@@ -1,0 +1,1385 @@
+{
+  "case_id": "case_618",
+  "run_id": "20261213T082651Z-d322f2",
+  "calls": [
+    {
+      "role": "understand",
+      "model": "gpt-6.1-terra",
+      "case_id": "case_618",
+      "input_tokens": 349,
+      "output_tokens": 341,
+      "cache_creation_input_tokens": 0,
+      "cache_read_input_tokens": 2027,
+      "batch": false,
+      "cache_hit": false,
+      "latency_ms": 5422,
+      "stop_reason": "end_turn",
+      "prompt_hash": "627852244df77cd3e35dfc6eec3a72e457e1cf42d9bb4b33f57d5a5a726ebca5",
+      "run_id": "20261213T082651Z-d322f2"
+    },
+    {
+      "role": "agent",
+      "model": "gpt-6.1-terra",
+      "case_id": "case_618",
+      "input_tokens": 1342,
+      "output_tokens": 110,
+      "cache_creation_input_tokens": 0,
+      "cache_read_input_tokens": 4642,
+      "batch": false,
+      "cache_hit": false,
+      "latency_ms": 2333,
+      "stop_reason": "tool_use",
+      "prompt_hash": "d79067d3f80aa2d3d36ddd41243b312a8da25eba0d195c11ec11b9a57a1f0de7",
+      "run_id": "20261213T082651Z-d322f2"
+    },
+    {
+      "role": "agent",
+      "model": "gpt-6.1-terra",
+      "case_id": "case_618",
+      "input_tokens": 1349,
+      "output_tokens": 230,
+      "cache_creation_input_tokens": 0,
+      "cache_read_input_tokens": 5981,
+      "batch": false,
+      "cache_hit": false,
+      "latency_ms": 4112,
+      "stop_reason": "tool_use",
+      "prompt_hash": "8afd9cca3e0a7f521f310945a3baa47843dbefa44e4b8cc69af4436067dd63a2",
+      "run_id": "20261213T082651Z-d322f2"
+    },
+    {
+      "role": "agent",
+      "model": "gpt-6.1-terra",
+      "case_id": "case_618",
+      "input_tokens": 3565,
+      "output_tokens": 974,
+      "cache_creation_input_tokens": 0,
+      "cache_read_input_tokens": 7327,
+      "batch": false,
+      "cache_hit": false,
+      "latency_ms": 12206,
+      "stop_reason": "tool_use",
+      "prompt_hash": "e6946b9658350868399094187cedceadf41e0f317b8b105a9097016d21f1f326",
+      "run_id": "20261213T082651Z-d322f2"
+    },
+    {
+      "role": "agent",
+      "model": "gpt-6.1-terra",
+      "case_id": "case_618",
+      "input_tokens": 930,
+      "output_tokens": 908,
+      "cache_creation_input_tokens": 0,
+      "cache_read_input_tokens": 10889,
+      "batch": false,
+      "cache_hit": false,
+      "latency_ms": 11396,
+      "stop_reason": "tool_use",
+      "prompt_hash": "6c1b346dd18097cb47106d7e17e030da2522e946375ca6bb7179ecce2dad3f98",
+      "run_id": "20261213T082651Z-d322f2"
+    }
+  ],
+  "notes": [],
+  "request": {
+    "case_id": "case_618",
+    "campaign_id": "campaign_09",
+    "question": "How should we split $160 across the two approved markets for retained Fold8 switcher orders? Say whether the proposed creative comparison should affect today’s spend. The draft creative question is ‘would showing the exact workflow earlier change qualified orders?’ The test is awaiting approval. Give the current rollout allocation and recommend a comparison if it addresses the question. Count one paid and fulfilled Fold8 switcher order per eligible household if the order is kept through the return window.",
+    "as_of": "2026-03-24",
+    "decision_deadline": "2026-03-27",
+    "budget_usd": 160.0,
+    "objective": "cost_per_outcome",
+    "success_event": "retained_eligible_fold8_switcher_order",
+    "outcome_value_usd": null,
+    "incentive_cost_usd": null,
+    "secondary_metric": "eligible_fold8_return_rate",
+    "secondary_operator": "<=",
+    "secondary_limit_pct": 10.0,
+    "request_set": "scored",
+    "source_id": "case_618"
+  },
+  "facts": {
+    "asks": [
+      {
+        "kind": "allocation",
+        "description": "Give the current rollout allocation, splitting $160 across the two approved markets for retained Fold8 switcher orders."
+      },
+      {
+        "kind": "pending_candidate",
+        "description": "Say whether the creative comparison awaiting approval should affect today's spend."
+      },
+      {
+        "kind": "opening_test",
+        "description": "Recommend a comparison if it addresses whether showing the exact workflow earlier would change qualified orders."
+      }
+    ],
+    "value_terms": [],
+    "test_pricing": null,
+    "result_needed_by": null,
+    "directives": {
+      "single_lead": false,
+      "max_placements": null,
+      "named_markets": [
+        "California",
+        "Texas"
+      ],
+      "fill_to_cap": false,
+      "reserve_usd": null,
+      "single_block": false,
+      "other": []
+    },
+    "block_quotes": [],
+    "projection_rule": null,
+    "counting_rule": "One paid and fulfilled Fold8 switcher order per eligible household if the order is kept through the return window.",
+    "named_ads": [
+      "ad_41",
+      "ad_45",
+      "ad_42"
+    ],
+    "named_scopes": [
+      "scope_1447",
+      "scope_1448"
+    ],
+    "stated_secondary_window_days": null
+  },
+  "overview": "# Campaign block\ncampaign_id: campaign_09\nbrand: Samsung\nheadline: Make the Galaxy switch feel easier\nabout: Increase Galaxy Z Fold8 orders from people switching from another phone brand in eligible California and Texas ZIP codes. The campaign focuses on keeping everyday conversations and file sharing easy through the switch.\nprimary metric: Cost per retained Fold8 switcher order.\nqualifying outcome: Count one paid, fulfilled order for the featured Fold8 per eligible household after cancellations and returns settle.\ntotal budget usd: 620 | testing allowance usd: 310\ndecision deadline: Within three days of the reporting cutoff and before the promotion changes.\n\n## Campaign ads (ad_id | media | cta | copy)\n- ad_41 | video | Learn More | Curious what happens to your group chats when you switch? See how conversations carry over to the Galaxy Z Fold8.\n- ad_42 | video | Learn More | Share photos with your friends on different phones. See how Quick Share works on the Galaxy Z Fold8.\n- ad_43 | video | Learn More | Switch teams, not group chats. Keep your crew and the conversations going on Galaxy Z Fold8. The all-new Galaxy Z Fold8 It’s time to switch\n- ad_45 | video | Learn More | Easy sharing takes weight off your chest. Quick Share is AirDrop capable on Galaxy Z Fold8. The all-new Galaxy Z Fold8 It’s time to switch\n- ad_156 | video | Learn More | See what happens to your group chats when you switch to the Fold8.\nCurious what happens to your group chats when you switch? See how conversations carry over to the Galaxy Z Fold8.\n- ad_194 | video | Learn More | Explore what you can do on the Galaxy Z Fold8.\n- ad_195 | video | Learn More | Explore what you can do on the Galaxy Z Fold8.\n\n## Peer ads, benchmarks only, never funded (ad_id | brand | media | cta | copy)\n- ad_44 | Google Pixel | image | Learn more | Your inner circle just got brighter. HiLight now glows with Google Messages and @WhatsApp 🔦\n\n# Case block\ncase_id: case_618 | as_of: 2026-03-24 | decision_deadline: 2026-03-27\nbudget_usd: 160 | objective: cost_per_outcome | success_event: retained_eligible_fold8_switcher_order\noutcome_value_usd: - | incentive_cost_usd: -\nsecondary: eligible_fold8_return_rate <= 10 percent\nquestion: How should we split $160 across the two approved markets for retained Fold8 switcher orders? Say whether the proposed creative comparison should affect today’s spend. The draft creative question is ‘would showing the exact workflow earlier change qualified orders?’ The test is awaiting approval. Give the current rollout allocation and recommend a comparison if it addresses the question. Count one paid and fulfilled Fold8 switcher order per eligible household if the order is kept through the return window.\n\n## Request facts (checked against the case)\n{\"asks\":[{\"kind\":\"allocation\",\"description\":\"Give the current rollout allocation, splitting $160 across the two approved markets for retained Fold8 switcher orders.\"},{\"kind\":\"pending_candidate\",\"description\":\"Say whether the creative comparison awaiting approval should affect today's spend.\"},{\"kind\":\"opening_test\",\"description\":\"Recommend a comparison if it addresses whether showing the exact workflow earlier would change qualified orders.\"}],\"directives\":{\"named_markets\":[\"California\",\"Texas\"]},\"counting_rule\":\"One paid and fulfilled Fold8 switcher order per eligible household if the order is kept through the return window.\",\"named_ads\":[\"ad_41\",\"ad_45\",\"ad_42\"],\"named_scopes\":[\"scope_1447\",\"scope_1448\"]}\n\n## Client scopes (scope_id | eligible | scope cap usd | country | region | audience | platform | channel | device | os | language | age band)\n- scope_1447 | yes | - | US | California | People switching to Fold8 who want to keep their chats | Instagram | instagram_stories | mobile | iOS | en-US | 35-44\n- scope_1448 | yes | 135 | US | Texas | People switching to Fold8 who want to keep their chats | Instagram | instagram_stories | mobile | Android | en-US | 35-44\n\n## Deliveries (delivery_id | ad | scope | date | spend usd | impressions | clicks | retained_eligible_fold8_switcher_order: status count report | eligible_fold8_return_rate: status numerator/denominator report)\n- delivery_2459 | ad_41 | scope_1447 | 2026-03-13 | 1671.74 | 111826 | 2141 | confirmed 308 outcome-report_5154 | confirmed 28/504 secondary-report_2470\n- delivery_2460 | ad_42 | scope_1448 | 2026-03-13 | 1671.74 | 144197 | 3011 | confirmed 210 outcome-report_5156 | confirmed 70/1050 secondary-report_2471\n- delivery_2461 | ad_45 | scope_1447 | 2026-03-13 | 1671.74 | 153053 | 4703 | confirmed 420 outcome-report_5158 | confirmed 168/1120 secondary-report_2472\n\n## Ad limits (limit_id | ad | scope | state | max spend usd | remaining capacity | effective | reason)\n- ad-limit_613 | ad_41 | scope_1447 | superseded | 75 | - | 2026-03-17 | Earlier provisional allocation limit.\n- ad-limit_614 | ad_41 | scope_1447 | current | 95 | - | 2026-03-23 | Current signed spend clearance for this placement.\n- ad-limit_616 | ad_41 | scope_1447 | upcoming | 160 | - | 2026-03-28 | Next allocation window after the current booking closes.\n- ad-limit_615 | ad_42 | scope_1448 | current | 90 | - | 2026-03-23 | Current signed spend clearance for this placement.\n\n## A/B tests touching this case (comparison_id: arm_id -> delivery_id; changed; held fixed)\n- none\n\n## Video segment reports available (delivery_id: rows)\n- none",
+  "events": [
+    {
+      "kind": "turn",
+      "turn": 1,
+      "model": "gpt-6.1-terra",
+      "stop_reason": "tool_use",
+      "text": null,
+      "tool_calls": [
+        {
+          "id": "call_4d3f9b5480d54a249721358b19ca705f",
+          "name": "compute_all_pairs",
+          "input": {}
+        },
+        {
+          "id": "call_ca7a261f2fb3430f882ea9196c839357",
+          "name": "get_ad_limits",
+          "input": {}
+        },
+        {
+          "id": "call_449c92c5932848af9e8867e93a9ddb3f",
+          "name": "get_ab_test",
+          "input": {}
+        },
+        {
+          "id": "call_4bbec9305caf463c9acc673e7a50bacf",
+          "name": "get_brief",
+          "input": {
+            "campaign_id": "campaign_09"
+          }
+        }
+      ]
+    },
+    {
+      "kind": "tool_result",
+      "turn": 1,
+      "id": "call_4d3f9b5480d54a249721358b19ca705f",
+      "name": "compute_all_pairs",
+      "is_error": false,
+      "result": {
+        "budget_usd": 160.0,
+        "how_to_read": "pair_cap_usd is the most new money this plan may give the pair. Past spend in decision_entry is history: do not subtract it from pair_cap_usd. To fill a pair to its cap, allocate pair_cap_usd (or less if scope_cap_usd, shared by every ad in the scope, or the budget runs out first).",
+        "objective": "cost_per_outcome",
+        "pairs": [
+          {
+            "ad_id": "ad_41",
+            "binding": "ad_limit",
+            "blockers": [],
+            "decision_entry": {
+              "ad_variant_id": "ad_41",
+              "primary": {
+                "name": "cost_per_outcome",
+                "status": "confirmed",
+                "unit": "USD",
+                "value": 5.43
+              },
+              "qualifying_outcomes": 308,
+              "scope": {
+                "scope_id": "scope_1447"
+              },
+              "secondary": {
+                "limit": 10,
+                "meets_limit": true,
+                "name": "eligible_fold8_return_rate",
+                "operator": "<=",
+                "status": "confirmed",
+                "unit": "percent",
+                "value": 5.56
+              },
+              "spend_usd": 1671.74
+            },
+            "fundable": true,
+            "notes": [],
+            "pair_cap_usd": 95.0,
+            "rank_value": {
+              "exact": 5.427727272727273,
+              "order": "lower is better",
+              "status": "confirmed",
+              "value": 5.43
+            },
+            "result_id": "calc_01",
+            "scope_cap_usd": null,
+            "scope_id": "scope_1447",
+            "upcoming_limits": [
+              {
+                "effective_on": "2026-03-28",
+                "limit_id": "ad-limit_616",
+                "max_spend_usd": 160.0,
+                "reason": "Next allocation window after the current booking closes.",
+                "remaining_capacity": null
+              }
+            ]
+          },
+          {
+            "ad_id": "ad_45",
+            "binding": null,
+            "blockers": [
+              "secondary misses the limit"
+            ],
+            "decision_entry": {
+              "ad_variant_id": "ad_45",
+              "primary": {
+                "name": "cost_per_outcome",
+                "status": "confirmed",
+                "unit": "USD",
+                "value": 3.98
+              },
+              "qualifying_outcomes": 420,
+              "scope": {
+                "scope_id": "scope_1447"
+              },
+              "secondary": {
+                "limit": 10,
+                "meets_limit": false,
+                "name": "eligible_fold8_return_rate",
+                "operator": "<=",
+                "status": "confirmed",
+                "unit": "percent",
+                "value": 15.0
+              },
+              "spend_usd": 1671.74
+            },
+            "fundable": false,
+            "notes": [],
+            "pair_cap_usd": null,
+            "rank_value": {
+              "exact": 3.9803333333333333,
+              "order": "lower is better",
+              "status": "confirmed",
+              "value": 3.98
+            },
+            "result_id": "calc_02",
+            "scope_cap_usd": null,
+            "scope_id": "scope_1447",
+            "upcoming_limits": []
+          },
+          {
+            "ad_id": "ad_42",
+            "binding": "ad_limit",
+            "blockers": [],
+            "decision_entry": {
+              "ad_variant_id": "ad_42",
+              "primary": {
+                "name": "cost_per_outcome",
+                "status": "confirmed",
+                "unit": "USD",
+                "value": 7.96
+              },
+              "qualifying_outcomes": 210,
+              "scope": {
+                "scope_id": "scope_1448"
+              },
+              "secondary": {
+                "limit": 10,
+                "meets_limit": true,
+                "name": "eligible_fold8_return_rate",
+                "operator": "<=",
+                "status": "confirmed",
+                "unit": "percent",
+                "value": 6.67
+              },
+              "spend_usd": 1671.74
+            },
+            "fundable": true,
+            "notes": [],
+            "pair_cap_usd": 90.0,
+            "rank_value": {
+              "exact": 7.960666666666667,
+              "order": "lower is better",
+              "status": "confirmed",
+              "value": 7.96
+            },
+            "result_id": "calc_03",
+            "scope_cap_usd": 135.0,
+            "scope_id": "scope_1448",
+            "upcoming_limits": []
+          }
+        ]
+      }
+    },
+    {
+      "kind": "tool_result",
+      "turn": 1,
+      "id": "call_ca7a261f2fb3430f882ea9196c839357",
+      "name": "get_ad_limits",
+      "is_error": false,
+      "result": {
+        "as_of": "2026-03-24",
+        "limits": [
+          {
+            "ad_id": "ad_41",
+            "effective_on": "2026-03-17",
+            "hard_stop": false,
+            "limit_id": "ad-limit_613",
+            "max_spend_usd": 75.0,
+            "reason": "Earlier provisional allocation limit.",
+            "remaining_capacity": null,
+            "reported_on": "2026-03-17",
+            "scope_id": "scope_1447",
+            "source_id": "ad-limit_613",
+            "state": "superseded"
+          },
+          {
+            "ad_id": "ad_41",
+            "effective_on": "2026-03-23",
+            "hard_stop": false,
+            "limit_id": "ad-limit_614",
+            "max_spend_usd": 95.0,
+            "reason": "Current signed spend clearance for this placement.",
+            "remaining_capacity": null,
+            "reported_on": "2026-03-23",
+            "scope_id": "scope_1447",
+            "source_id": "ad-limit_614",
+            "state": "current"
+          },
+          {
+            "ad_id": "ad_41",
+            "effective_on": "2026-03-28",
+            "hard_stop": false,
+            "limit_id": "ad-limit_616",
+            "max_spend_usd": 160.0,
+            "reason": "Next allocation window after the current booking closes.",
+            "remaining_capacity": null,
+            "reported_on": "2026-03-24",
+            "scope_id": "scope_1447",
+            "source_id": "ad-limit_616",
+            "state": "upcoming"
+          },
+          {
+            "ad_id": "ad_42",
+            "effective_on": "2026-03-23",
+            "hard_stop": false,
+            "limit_id": "ad-limit_615",
+            "max_spend_usd": 90.0,
+            "reason": "Current signed spend clearance for this placement.",
+            "remaining_capacity": null,
+            "reported_on": "2026-03-23",
+            "scope_id": "scope_1448",
+            "source_id": "ad-limit_615",
+            "state": "current"
+          }
+        ]
+      }
+    },
+    {
+      "kind": "tool_result",
+      "turn": 1,
+      "id": "call_449c92c5932848af9e8867e93a9ddb3f",
+      "name": "get_ab_test",
+      "is_error": false,
+      "result": {
+        "as_of": "2026-03-24",
+        "comparisons": []
+      }
+    },
+    {
+      "kind": "tool_result",
+      "turn": 1,
+      "id": "call_4bbec9305caf463c9acc673e7a50bacf",
+      "name": "get_brief",
+      "is_error": false,
+      "result": {
+        "brief": {
+          "about": "Increase Galaxy Z Fold8 orders from people switching from another phone brand in eligible California and Texas ZIP codes. The campaign focuses on keeping everyday conversations and file sharing easy through the switch.",
+          "brand": "Samsung",
+          "campaign_id": "campaign_09",
+          "decision_deadline_text": "Within three days of the reporting cutoff and before the promotion changes.",
+          "headline": "Make the Galaxy switch feel easier",
+          "primary_metric_text": "Cost per retained Fold8 switcher order.",
+          "qualifying_outcome": "Count one paid, fulfilled order for the featured Fold8 per eligible household after cancellations and returns settle.",
+          "source_id": "campaign_09",
+          "testing_allowance_usd": 310.0,
+          "total_budget_usd": 620.0
+        }
+      }
+    },
+    {
+      "kind": "turn",
+      "turn": 2,
+      "model": "gpt-6.1-terra",
+      "stop_reason": "tool_use",
+      "text": null,
+      "tool_calls": [
+        {
+          "id": "call_098fd378d2dc413ea1c33738f4d6e39b",
+          "name": "get_creative",
+          "input": {
+            "ad_id": "ad_41"
+          }
+        },
+        {
+          "id": "call_46e5db2a069f4e2680c225525d053981",
+          "name": "inspect_media",
+          "input": {
+            "ad_id": "ad_41",
+            "focus": "Is the exact chat transfer workflow visibly shown, and when? What opening could be compared with an earlier workflow demonstration?"
+          }
+        },
+        {
+          "id": "call_2a118e983b0b4fb08a4abaae26267f5a",
+          "name": "get_creative",
+          "input": {
+            "ad_id": "ad_42"
+          }
+        },
+        {
+          "id": "call_71e168b049634d50bc6ba92b8a06064a",
+          "name": "inspect_media",
+          "input": {
+            "ad_id": "ad_42",
+            "focus": "Is a precise sharing workflow visibly shown, and when?"
+          }
+        },
+        {
+          "id": "call_4e353ec8f12247e4877e24fff13e9e20",
+          "name": "get_creative",
+          "input": {
+            "ad_id": "ad_45"
+          }
+        },
+        {
+          "id": "call_9c291064d0284ab48311c24707037fc2",
+          "name": "inspect_media",
+          "input": {
+            "ad_id": "ad_45",
+            "focus": "Is a precise sharing workflow visibly shown, and when?"
+          }
+        }
+      ]
+    },
+    {
+      "kind": "tool_result",
+      "turn": 2,
+      "id": "call_098fd378d2dc413ea1c33738f4d6e39b",
+      "name": "get_creative",
+      "is_error": false,
+      "result": {
+        "ad_copy": "Curious what happens to your group chats when you switch? See how conversations carry over to the Galaxy Z Fold8.",
+        "ad_id": "ad_41",
+        "ad_source": "campaign",
+        "brand": "Samsung",
+        "campaign_id": "campaign_09",
+        "cta": "Learn More",
+        "duration": "00:15.01",
+        "file": "fold8-keep-group-chats-1127073049896464.mp4",
+        "media_type": "video",
+        "notes": []
+      }
+    },
+    {
+      "kind": "tool_result",
+      "turn": 2,
+      "id": "call_46e5db2a069f4e2680c225525d053981",
+      "name": "inspect_media",
+      "is_error": false,
+      "result": {
+        "ad_copy": "Curious what happens to your group chats when you switch? See how conversations carry over to the Galaxy Z Fold8.",
+        "ad_id": "ad_41",
+        "cta": "Learn More",
+        "duration": "00:15.01",
+        "focus": "Is the exact chat transfer workflow visibly shown, and when? What opening could be compared with an earlier workflow demonstration?",
+        "frames": [
+          "t=00:00.000",
+          "t=00:01.500",
+          "t=00:02.000",
+          "t=00:03.000",
+          "t=00:03.462",
+          "t=00:04.212",
+          "t=00:04.963",
+          "t=00:06.000",
+          "t=00:08.000",
+          "t=00:10.000",
+          "t=00:12.000",
+          "t=00:14.000",
+          "t=00:14.510"
+        ],
+        "media_type": "video",
+        "notes": [
+          "Audio is not analyzed: frames cannot show voice-over, music or sound."
+        ],
+        "reading": {
+          "elements": [
+            "Woman seated in a white armchair",
+            "Two men seated on a blue sofa",
+            "Phone held and shown by a man",
+            "Samsung opening and closing logos",
+            "Product shot of two foldable phones",
+            "RCS Messaging product claim",
+            "Small-print disclaimer"
+          ],
+          "notable_details": [
+            "Fine print appears along the bottom from 8000 ms through 12000 ms; it is too small to transcribe reliably.",
+            "No price, QR code, app store badge, or explicit call-to-action is visible."
+          ],
+          "on_image_text": [
+            "SAMSUNG\npresents",
+            "switchers",
+            "The all-new\nGalaxy Z Fold8 Ultra | Fold8\nwith RCS Messaging",
+            "SAMSUNG"
+          ],
+          "people": "A woman and two men",
+          "product_visible": true,
+          "scene_timeline": [
+            {
+              "description": "A woman gestures while seated in a white armchair; a centered Samsung presentation title overlays her.",
+              "end_ms": 1500,
+              "on_screen_text": "SAMSUNG\npresents",
+              "range": "00:00–00:01.5",
+              "start_ms": 0
+            },
+            {
+              "description": "Two men sit on a blue sofa. One holds a phone and rests a hand on the other man's shoulder; an animated white title appears partially formed.",
+              "end_ms": 3000,
+              "on_screen_text": null,
+              "range": "00:01.5–00:03",
+              "start_ms": 1500
+            },
+            {
+              "description": "The shot focuses on the second man on the sofa as the title resolves.",
+              "end_ms": 3462,
+              "on_screen_text": "switchers",
+              "range": "00:03–00:03.462",
+              "start_ms": 3000
+            },
+            {
+              "description": "The woman leans forward and gestures from her chair.",
+              "end_ms": 4963,
+              "on_screen_text": null,
+              "range": "00:03.462–00:04.963",
+              "start_ms": 3462
+            },
+            {
+              "description": "A closer view shows the first man on the sofa gesturing and holding a phone. At 8000 ms, he gives a thumbs-up and small disclaimer text appears at the bottom.",
+              "end_ms": 12000,
+              "on_screen_text": null,
+              "range": "00:04.963–00:12",
+              "start_ms": 4963
+            },
+            {
+              "description": "Both men are shown on the sofa, with one extending a light-colored phone toward the other. Small disclaimer text remains at the bottom.",
+              "end_ms": 14000,
+              "on_screen_text": null,
+              "range": "00:12–00:14",
+              "start_ms": 12000
+            },
+            {
+              "description": "Two phones stand on a wooden table, one dark and one light, with another dark device lying to the right. Product and messaging text appears above them.",
+              "end_ms": 14510,
+              "on_screen_text": "The all-new\nGalaxy Z Fold8 Ultra | Fold8\nwith RCS Messaging",
+              "range": "00:14–00:14.51",
+              "start_ms": 14000
+            },
+            {
+              "description": "A white Samsung logo appears centered on black.",
+              "end_ms": 14510,
+              "on_screen_text": "SAMSUNG",
+              "range": "00:14.51–00:14.51",
+              "start_ms": 14510
+            }
+          ],
+          "store_or_market_named": null,
+          "summary": "A woman and two men sit together in a furnished room, with one man handling a phone. The video ends with a product shot identifying the Galaxy Z Fold8 Ultra and Fold8 with RCS Messaging, followed by a Samsung logo.",
+          "text_language": "English"
+        }
+      }
+    },
+    {
+      "kind": "tool_result",
+      "turn": 2,
+      "id": "call_2a118e983b0b4fb08a4abaae26267f5a",
+      "name": "get_creative",
+      "is_error": false,
+      "result": {
+        "ad_copy": "Share photos with your friends on different phones. See how Quick Share works on the Galaxy Z Fold8.",
+        "ad_id": "ad_42",
+        "ad_source": "campaign",
+        "brand": "Samsung",
+        "campaign_id": "campaign_09",
+        "cta": "Learn More",
+        "duration": "00:15.01",
+        "file": "fold8-quick-share-2640137879781161.mp4",
+        "media_type": "video",
+        "notes": []
+      }
+    },
+    {
+      "kind": "tool_result",
+      "turn": 2,
+      "id": "call_71e168b049634d50bc6ba92b8a06064a",
+      "name": "inspect_media",
+      "is_error": false,
+      "result": {
+        "ad_copy": "Share photos with your friends on different phones. See how Quick Share works on the Galaxy Z Fold8.",
+        "ad_id": "ad_42",
+        "cta": "Learn More",
+        "duration": "00:15.01",
+        "focus": "Is a precise sharing workflow visibly shown, and when?",
+        "frames": [
+          "t=00:00.000",
+          "t=00:00.833",
+          "t=00:01.500",
+          "t=00:01.835",
+          "t=00:02.683",
+          "t=00:03.000",
+          "t=00:03.700",
+          "t=00:04.000",
+          "t=00:04.450",
+          "t=00:04.817",
+          "t=00:05.200",
+          "t=00:06.000",
+          "t=00:07.799",
+          "t=00:08.473",
+          "t=00:09.147",
+          "t=00:09.968",
+          "t=00:10.789",
+          "t=00:11.394",
+          "t=00:12.000",
+          "t=00:14.000",
+          "t=00:14.510"
+        ],
+        "media_type": "video",
+        "notes": [
+          "Audio is not analyzed: frames cannot show voice-over, music or sound."
+        ],
+        "reading": {
+          "elements": [
+            "Samsung opening and closing logos",
+            "Three adults in a living-room setting",
+            "Foldable phones held and used",
+            "Quick Share photo-sharing demonstration",
+            "Galaxy Z Fold8 Ultra and Fold8 product shot",
+            "Fine-print disclaimer"
+          ],
+          "notable_details": [
+            "Small disclaimer text appears during the phone demonstration but is too small to transcribe reliably.",
+            "No price, QR code, app store badge, or explicit CTA is visible."
+          ],
+          "on_image_text": [
+            "SAMSUNG\npresents",
+            "switchers",
+            "12:45",
+            "Quick Share",
+            "The all-new\nGalaxy Z Fold8 Ultra | Fold8\nwith Quick Share",
+            "SAMSUNG"
+          ],
+          "people": "Two women and one man",
+          "product_visible": true,
+          "scene_timeline": [
+            {
+              "description": "A woman holding a phone sits on a blue sofa beside a man holding another phone; a Samsung presentation title is overlaid.",
+              "end_ms": 1500,
+              "on_screen_text": "SAMSUNG\npresents",
+              "range": "00:00–00:01.5",
+              "start_ms": 0
+            },
+            {
+              "description": "The same sofa shot continues with a large title over the woman.",
+              "end_ms": 1835,
+              "on_screen_text": "switchers",
+              "range": "00:01.5–00:01.835",
+              "start_ms": 1500
+            },
+            {
+              "description": "Close-up of the man in a green shirt on the sofa.",
+              "end_ms": 3000,
+              "on_screen_text": null,
+              "range": "00:01.835–00:03",
+              "start_ms": 1835
+            },
+            {
+              "description": "Close-up of the woman in a yellow cardigan.",
+              "end_ms": 3700,
+              "on_screen_text": null,
+              "range": "00:03–00:03.7",
+              "start_ms": 3000
+            },
+            {
+              "description": "A second woman leans forward in a chair.",
+              "end_ms": 4450,
+              "on_screen_text": null,
+              "range": "00:03.7–00:04.45",
+              "start_ms": 3700
+            },
+            {
+              "description": "The woman in yellow and the man sit together on the blue sofa.",
+              "end_ms": 5200,
+              "on_screen_text": null,
+              "range": "00:04.45–00:05.2",
+              "start_ms": 4450
+            },
+            {
+              "description": "Close-up of the second woman watching.",
+              "end_ms": 7799,
+              "on_screen_text": null,
+              "range": "00:05.2–00:07.799",
+              "start_ms": 5200
+            },
+            {
+              "description": "Close-up of the woman holding and tapping an open lavender foldable phone. A small disclaimer appears at the bottom.",
+              "end_ms": 9147,
+              "on_screen_text": "12:45",
+              "range": "00:07.799–00:09.147",
+              "start_ms": 7799
+            },
+            {
+              "description": "Hands operate an unfolded phone under a Quick Share heading; a photo of the woman and man opens on the screen. Small disclaimer text remains at the bottom.",
+              "end_ms": 11394,
+              "on_screen_text": "Quick Share",
+              "range": "00:09.147–00:11.394",
+              "start_ms": 9147
+            },
+            {
+              "description": "The man is shown shirtless, seated on the blue sofa.",
+              "end_ms": 14000,
+              "on_screen_text": null,
+              "range": "00:11.394–00:14",
+              "start_ms": 11394
+            },
+            {
+              "description": "Two phones stand on a table with another device lying beside them, beneath product and feature text.",
+              "end_ms": 14510,
+              "on_screen_text": "The all-new\nGalaxy Z Fold8 Ultra | Fold8\nwith Quick Share",
+              "range": "00:14–00:14.51",
+              "start_ms": 14000
+            },
+            {
+              "description": "White Samsung logo on a black end card.",
+              "end_ms": 14510,
+              "on_screen_text": "SAMSUNG",
+              "range": "00:14.51–00:14.51",
+              "start_ms": 14510
+            }
+          ],
+          "store_or_market_named": null,
+          "summary": "A Samsung video shows three adults seated in a living room, followed by a demonstration of Quick Share on a foldable phone. It ends with a Galaxy Z Fold8 Ultra and Fold8 product shot and a Samsung logo; no explicit call to action is shown.",
+          "text_language": "English"
+        }
+      }
+    },
+    {
+      "kind": "tool_result",
+      "turn": 2,
+      "id": "call_4e353ec8f12247e4877e24fff13e9e20",
+      "name": "get_creative",
+      "is_error": false,
+      "result": {
+        "ad_copy": "Easy sharing takes weight off your chest. Quick Share is AirDrop capable on Galaxy Z Fold8. The all-new Galaxy Z Fold8 It’s time to switch",
+        "ad_id": "ad_45",
+        "ad_source": "campaign",
+        "brand": "Samsung",
+        "campaign_id": "campaign_09",
+        "cta": "Learn More",
+        "duration": "00:15.01",
+        "file": "fold8-quick-share-2640137879781161.mp4",
+        "media_type": "video",
+        "notes": []
+      }
+    },
+    {
+      "kind": "tool_result",
+      "turn": 2,
+      "id": "call_9c291064d0284ab48311c24707037fc2",
+      "name": "inspect_media",
+      "is_error": false,
+      "result": {
+        "ad_copy": "Easy sharing takes weight off your chest. Quick Share is AirDrop capable on Galaxy Z Fold8. The all-new Galaxy Z Fold8 It’s time to switch",
+        "ad_id": "ad_45",
+        "cta": "Learn More",
+        "duration": "00:15.01",
+        "focus": "Is a precise sharing workflow visibly shown, and when?",
+        "frames": [
+          "t=00:00.000",
+          "t=00:00.833",
+          "t=00:01.500",
+          "t=00:01.835",
+          "t=00:02.683",
+          "t=00:03.000",
+          "t=00:03.700",
+          "t=00:04.000",
+          "t=00:04.450",
+          "t=00:04.817",
+          "t=00:05.200",
+          "t=00:06.000",
+          "t=00:07.799",
+          "t=00:08.473",
+          "t=00:09.147",
+          "t=00:09.968",
+          "t=00:10.789",
+          "t=00:11.394",
+          "t=00:12.000",
+          "t=00:14.000",
+          "t=00:14.510"
+        ],
+        "media_type": "video",
+        "notes": [
+          "Audio is not analyzed: frames cannot show voice-over, music or sound."
+        ],
+        "reading": {
+          "elements": [
+            "Samsung opening and closing logos",
+            "Three adults in a living-room setting",
+            "Foldable phones held and used",
+            "Quick Share photo-sharing demonstration",
+            "Galaxy Z Fold8 Ultra and Fold8 product shot",
+            "Fine-print disclaimer"
+          ],
+          "notable_details": [
+            "Small disclaimer text appears during the phone demonstration but is too small to transcribe reliably.",
+            "No price, QR code, app store badge, or explicit CTA is visible."
+          ],
+          "on_image_text": [
+            "SAMSUNG\npresents",
+            "switchers",
+            "12:45",
+            "Quick Share",
+            "The all-new\nGalaxy Z Fold8 Ultra | Fold8\nwith Quick Share",
+            "SAMSUNG"
+          ],
+          "people": "Two women and one man",
+          "product_visible": true,
+          "scene_timeline": [
+            {
+              "description": "A woman holding a phone sits on a blue sofa beside a man holding another phone; a Samsung presentation title is overlaid.",
+              "end_ms": 1500,
+              "on_screen_text": "SAMSUNG\npresents",
+              "range": "00:00–00:01.5",
+              "start_ms": 0
+            },
+            {
+              "description": "The same sofa shot continues with a large title over the woman.",
+              "end_ms": 1835,
+              "on_screen_text": "switchers",
+              "range": "00:01.5–00:01.835",
+              "start_ms": 1500
+            },
+            {
+              "description": "Close-up of the man in a green shirt on the sofa.",
+              "end_ms": 3000,
+              "on_screen_text": null,
+              "range": "00:01.835–00:03",
+              "start_ms": 1835
+            },
+            {
+              "description": "Close-up of the woman in a yellow cardigan.",
+              "end_ms": 3700,
+              "on_screen_text": null,
+              "range": "00:03–00:03.7",
+              "start_ms": 3000
+            },
+            {
+              "description": "A second woman leans forward in a chair.",
+              "end_ms": 4450,
+              "on_screen_text": null,
+              "range": "00:03.7–00:04.45",
+              "start_ms": 3700
+            },
+            {
+              "description": "The woman in yellow and the man sit together on the blue sofa.",
+              "end_ms": 5200,
+              "on_screen_text": null,
+              "range": "00:04.45–00:05.2",
+              "start_ms": 4450
+            },
+            {
+              "description": "Close-up of the second woman watching.",
+              "end_ms": 7799,
+              "on_screen_text": null,
+              "range": "00:05.2–00:07.799",
+              "start_ms": 5200
+            },
+            {
+              "description": "Close-up of the woman holding and tapping an open lavender foldable phone. A small disclaimer appears at the bottom.",
+              "end_ms": 9147,
+              "on_screen_text": "12:45",
+              "range": "00:07.799–00:09.147",
+              "start_ms": 7799
+            },
+            {
+              "description": "Hands operate an unfolded phone under a Quick Share heading; a photo of the woman and man opens on the screen. Small disclaimer text remains at the bottom.",
+              "end_ms": 11394,
+              "on_screen_text": "Quick Share",
+              "range": "00:09.147–00:11.394",
+              "start_ms": 9147
+            },
+            {
+              "description": "The man is shown shirtless, seated on the blue sofa.",
+              "end_ms": 14000,
+              "on_screen_text": null,
+              "range": "00:11.394–00:14",
+              "start_ms": 11394
+            },
+            {
+              "description": "Two phones stand on a table with another device lying beside them, beneath product and feature text.",
+              "end_ms": 14510,
+              "on_screen_text": "The all-new\nGalaxy Z Fold8 Ultra | Fold8\nwith Quick Share",
+              "range": "00:14–00:14.51",
+              "start_ms": 14000
+            },
+            {
+              "description": "White Samsung logo on a black end card.",
+              "end_ms": 14510,
+              "on_screen_text": "SAMSUNG",
+              "range": "00:14.51–00:14.51",
+              "start_ms": 14510
+            }
+          ],
+          "store_or_market_named": null,
+          "summary": "A Samsung video shows three adults seated in a living room, followed by a demonstration of Quick Share on a foldable phone. It ends with a Galaxy Z Fold8 Ultra and Fold8 product shot and a Samsung logo; no explicit call to action is shown.",
+          "text_language": "English"
+        }
+      }
+    },
+    {
+      "kind": "turn",
+      "turn": 3,
+      "model": "gpt-6.1-terra",
+      "stop_reason": "tool_use",
+      "text": null,
+      "tool_calls": [
+        {
+          "id": "call_dada0868555b493cb6e90be68f44c91d",
+          "name": "check_plan",
+          "input": {
+            "plan": {
+              "allocations": [
+                {
+                  "ad_variant_id": "ad_41",
+                  "scope": {
+                    "scope_id": "scope_1447"
+                  },
+                  "allocation_usd": 95
+                },
+                {
+                  "ad_variant_id": "ad_42",
+                  "scope": {
+                    "scope_id": "scope_1448"
+                  },
+                  "allocation_usd": 65
+                }
+              ],
+              "decision_metrics": [
+                {
+                  "ad_variant_id": "ad_41",
+                  "primary": {
+                    "name": "cost_per_outcome",
+                    "status": "confirmed",
+                    "unit": "USD",
+                    "value": 5.43
+                  },
+                  "qualifying_outcomes": 308,
+                  "scope": {
+                    "scope_id": "scope_1447"
+                  },
+                  "secondary": {
+                    "limit": 10,
+                    "meets_limit": true,
+                    "name": "eligible_fold8_return_rate",
+                    "operator": "<=",
+                    "status": "confirmed",
+                    "unit": "percent",
+                    "value": 5.56
+                  },
+                  "spend_usd": 1671.74
+                },
+                {
+                  "ad_variant_id": "ad_45",
+                  "primary": {
+                    "name": "cost_per_outcome",
+                    "status": "confirmed",
+                    "unit": "USD",
+                    "value": 3.98
+                  },
+                  "qualifying_outcomes": 420,
+                  "scope": {
+                    "scope_id": "scope_1447"
+                  },
+                  "secondary": {
+                    "limit": 10,
+                    "meets_limit": false,
+                    "name": "eligible_fold8_return_rate",
+                    "operator": "<=",
+                    "status": "confirmed",
+                    "unit": "percent",
+                    "value": 15
+                  },
+                  "spend_usd": 1671.74
+                },
+                {
+                  "ad_variant_id": "ad_42",
+                  "primary": {
+                    "name": "cost_per_outcome",
+                    "status": "confirmed",
+                    "unit": "USD",
+                    "value": 7.96
+                  },
+                  "qualifying_outcomes": 210,
+                  "scope": {
+                    "scope_id": "scope_1448"
+                  },
+                  "secondary": {
+                    "limit": 10,
+                    "meets_limit": true,
+                    "name": "eligible_fold8_return_rate",
+                    "operator": "<=",
+                    "status": "confirmed",
+                    "unit": "percent",
+                    "value": 6.67
+                  },
+                  "spend_usd": 1671.74
+                }
+              ],
+              "creative_recommendations": [
+                {
+                  "ad_variant_id": "ad_42",
+                  "element": "Workflow timing",
+                  "proposed_change": "For an approval-pending test, move the existing Quick Share demonstration to the opening, keeping the footage and other ad elements the same; compare with the original sequence.",
+                  "reference": "00:09.147–00:11.394: hands operate the phone under the Quick Share heading",
+                  "source_id": "ad_42",
+                  "reason": "The existing demonstration appears later in the video, making its placement a testable change rather than evidence of improved orders."
+                }
+              ],
+              "comparisons": [
+                {
+                  "status": "proposed",
+                  "comparison_id": null,
+                  "arms": [
+                    "Original ad_42 sequence",
+                    "ad_42 workflow-first sequence"
+                  ],
+                  "varied": [
+                    "Timing of existing Quick Share demonstration"
+                  ],
+                  "held_fixed": [
+                    "Audience",
+                    "Placement",
+                    "Ad copy",
+                    "CTA",
+                    "Offer",
+                    "Video footage and duration"
+                  ],
+                  "decision_rule": "Randomize assignment; prefer the arm with lower cost per retained eligible Fold8 switcher order, provided its confirmed eligible Fold8 return rate is <= 10% after the return window settles."
+                }
+              ],
+              "evidence_refs": [
+                {
+                  "source_id": "case_618",
+                  "detail": "$160 budget, eligible markets, qualifying retained order and 10% return-rate limit; creative comparison awaits approval."
+                },
+                {
+                  "source_id": "outcome-report_5154",
+                  "detail": "ad_41 California retained orders"
+                },
+                {
+                  "source_id": "secondary-report_2470",
+                  "detail": "ad_41 California returns"
+                },
+                {
+                  "source_id": "outcome-report_5158",
+                  "detail": "ad_45 California retained orders"
+                },
+                {
+                  "source_id": "secondary-report_2472",
+                  "detail": "ad_45 California returns"
+                },
+                {
+                  "source_id": "outcome-report_5156",
+                  "detail": "ad_42 Texas retained orders"
+                },
+                {
+                  "source_id": "secondary-report_2471",
+                  "detail": "ad_42 Texas returns"
+                },
+                {
+                  "source_id": "ad-limit_614",
+                  "detail": "Current ad_41 California clearance"
+                },
+                {
+                  "source_id": "ad-limit_615",
+                  "detail": "Current ad_42 Texas clearance"
+                },
+                {
+                  "source_id": "ad-limit_616",
+                  "detail": "Later ad_41 clearance is not yet effective"
+                },
+                {
+                  "source_id": "ad_42",
+                  "detail": "Creative copy, CTA and Quick Share demonstration timing"
+                }
+              ],
+              "rationale": "Fund $95 for ad_41 in California and $65 for ad_42 in Texas; ad_41 has the better eligible cost and its $95 current ad cap binds. Ad_45 fails the return limit despite a lower cost. Allocate all $160; the comparison awaits approval and should not change today's spend. Approved, settled test results meeting the return limit or changed current caps could change the plan.",
+              "calc_result_ids": [
+                "calc_01",
+                "calc_02",
+                "calc_03"
+              ]
+            }
+          }
+        }
+      ]
+    },
+    {
+      "kind": "tool_result",
+      "turn": 3,
+      "id": "call_dada0868555b493cb6e90be68f44c91d",
+      "name": "check_plan",
+      "is_error": false,
+      "result": {
+        "status": "OK",
+        "warnings": []
+      }
+    },
+    {
+      "kind": "turn",
+      "turn": 4,
+      "model": "gpt-6.1-terra",
+      "stop_reason": "tool_use",
+      "text": null,
+      "tool_calls": [
+        {
+          "id": "call_28526d9920754152a076dfd2038b6d9e",
+          "name": "submit_plan",
+          "input": {
+            "plan": {
+              "allocations": [
+                {
+                  "ad_variant_id": "ad_41",
+                  "scope": {
+                    "scope_id": "scope_1447"
+                  },
+                  "allocation_usd": 95
+                },
+                {
+                  "ad_variant_id": "ad_42",
+                  "scope": {
+                    "scope_id": "scope_1448"
+                  },
+                  "allocation_usd": 65
+                }
+              ],
+              "decision_metrics": [
+                {
+                  "ad_variant_id": "ad_41",
+                  "primary": {
+                    "name": "cost_per_outcome",
+                    "status": "confirmed",
+                    "unit": "USD",
+                    "value": 5.43
+                  },
+                  "qualifying_outcomes": 308,
+                  "scope": {
+                    "scope_id": "scope_1447"
+                  },
+                  "secondary": {
+                    "limit": 10,
+                    "meets_limit": true,
+                    "name": "eligible_fold8_return_rate",
+                    "operator": "<=",
+                    "status": "confirmed",
+                    "unit": "percent",
+                    "value": 5.56
+                  },
+                  "spend_usd": 1671.74
+                },
+                {
+                  "ad_variant_id": "ad_45",
+                  "primary": {
+                    "name": "cost_per_outcome",
+                    "status": "confirmed",
+                    "unit": "USD",
+                    "value": 3.98
+                  },
+                  "qualifying_outcomes": 420,
+                  "scope": {
+                    "scope_id": "scope_1447"
+                  },
+                  "secondary": {
+                    "limit": 10,
+                    "meets_limit": false,
+                    "name": "eligible_fold8_return_rate",
+                    "operator": "<=",
+                    "status": "confirmed",
+                    "unit": "percent",
+                    "value": 15
+                  },
+                  "spend_usd": 1671.74
+                },
+                {
+                  "ad_variant_id": "ad_42",
+                  "primary": {
+                    "name": "cost_per_outcome",
+                    "status": "confirmed",
+                    "unit": "USD",
+                    "value": 7.96
+                  },
+                  "qualifying_outcomes": 210,
+                  "scope": {
+                    "scope_id": "scope_1448"
+                  },
+                  "secondary": {
+                    "limit": 10,
+                    "meets_limit": true,
+                    "name": "eligible_fold8_return_rate",
+                    "operator": "<=",
+                    "status": "confirmed",
+                    "unit": "percent",
+                    "value": 6.67
+                  },
+                  "spend_usd": 1671.74
+                }
+              ],
+              "creative_recommendations": [
+                {
+                  "ad_variant_id": "ad_42",
+                  "element": "Workflow timing",
+                  "proposed_change": "For an approval-pending test, move the existing Quick Share demonstration to the opening, keeping the footage and other ad elements the same; compare with the original sequence.",
+                  "reference": "00:09.147–00:11.394: hands operate the phone under the Quick Share heading",
+                  "source_id": "ad_42",
+                  "reason": "The existing demonstration appears later in the video, making its placement a testable change rather than evidence of improved orders."
+                }
+              ],
+              "comparisons": [
+                {
+                  "status": "proposed",
+                  "comparison_id": null,
+                  "arms": [
+                    "Original ad_42 sequence",
+                    "ad_42 workflow-first sequence"
+                  ],
+                  "varied": [
+                    "Timing of existing Quick Share demonstration"
+                  ],
+                  "held_fixed": [
+                    "Audience",
+                    "Placement",
+                    "Ad copy",
+                    "CTA",
+                    "Offer",
+                    "Video footage and duration"
+                  ],
+                  "decision_rule": "Randomize assignment; prefer the arm with lower cost per retained eligible Fold8 switcher order, provided its confirmed eligible Fold8 return rate is <= 10% after the return window settles."
+                }
+              ],
+              "evidence_refs": [
+                {
+                  "source_id": "case_618",
+                  "detail": "$160 budget, eligible markets, qualifying retained order and 10% return-rate limit; creative comparison awaits approval."
+                },
+                {
+                  "source_id": "outcome-report_5154",
+                  "detail": "ad_41 California retained orders"
+                },
+                {
+                  "source_id": "secondary-report_2470",
+                  "detail": "ad_41 California returns"
+                },
+                {
+                  "source_id": "outcome-report_5158",
+                  "detail": "ad_45 California retained orders"
+                },
+                {
+                  "source_id": "secondary-report_2472",
+                  "detail": "ad_45 California returns"
+                },
+                {
+                  "source_id": "outcome-report_5156",
+                  "detail": "ad_42 Texas retained orders"
+                },
+                {
+                  "source_id": "secondary-report_2471",
+                  "detail": "ad_42 Texas returns"
+                },
+                {
+                  "source_id": "ad-limit_614",
+                  "detail": "Current ad_41 California clearance"
+                },
+                {
+                  "source_id": "ad-limit_615",
+                  "detail": "Current ad_42 Texas clearance"
+                },
+                {
+                  "source_id": "ad-limit_616",
+                  "detail": "Later ad_41 clearance is not yet effective"
+                },
+                {
+                  "source_id": "ad_42",
+                  "detail": "Creative copy, CTA and Quick Share demonstration timing"
+                }
+              ],
+              "rationale": "Fund $95 for ad_41 in California and $65 for ad_42 in Texas; ad_41 has the better eligible cost and its $95 current ad cap binds. Ad_45 fails the return limit despite a lower cost. Allocate all $160; the comparison awaits approval and should not change today's spend. Approved, settled test results meeting the return limit or changed current caps could change the plan.",
+              "calc_result_ids": [
+                "calc_01",
+                "calc_02",
+                "calc_03"
+              ]
+            }
+          }
+        }
+      ]
+    },
+    {
+      "kind": "review",
+      "turn": 4,
+      "ok": true,
+      "errors": [],
+      "warnings": [],
+      "round": 0
+    },
+    {
+      "kind": "tool_result",
+      "turn": 4,
+      "id": "call_28526d9920754152a076dfd2038b6d9e",
+      "name": "submit_plan",
+      "is_error": false,
+      "result": {
+        "status": "accepted"
+      }
+    },
+    {
+      "kind": "evidence_completed",
+      "added": [
+        "delivery_2459",
+        "delivery_2460",
+        "scope_1448"
+      ]
+    },
+    {
+      "kind": "final",
+      "status": "accepted",
+      "turns": 4,
+      "validation": []
+    }
+  ],
+  "final_row": {
+    "case_id": "case_618",
+    "allocations_json": "[{\"ad_variant_id\":\"ad_41\",\"scope\":{\"scope_id\":\"scope_1447\"},\"allocation_usd\":95},{\"ad_variant_id\":\"ad_42\",\"scope\":{\"scope_id\":\"scope_1448\"},\"allocation_usd\":65}]",
+    "unallocated_budget_usd": "0",
+    "decision_metrics_json": "[{\"ad_variant_id\":\"ad_41\",\"scope\":{\"scope_id\":\"scope_1447\"},\"primary\":{\"name\":\"cost_per_outcome\",\"value\":5.43,\"unit\":\"USD\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"eligible_fold8_return_rate\",\"value\":5.56,\"unit\":\"percent\",\"status\":\"confirmed\",\"operator\":\"<=\",\"limit\":10,\"meets_limit\":true},\"spend_usd\":1671.74,\"qualifying_outcomes\":308.0},{\"ad_variant_id\":\"ad_45\",\"scope\":{\"scope_id\":\"scope_1447\"},\"primary\":{\"name\":\"cost_per_outcome\",\"value\":3.98,\"unit\":\"USD\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"eligible_fold8_return_rate\",\"value\":15.0,\"unit\":\"percent\",\"status\":\"confirmed\",\"operator\":\"<=\",\"limit\":10,\"meets_limit\":false},\"spend_usd\":1671.74,\"qualifying_outcomes\":420.0},{\"ad_variant_id\":\"ad_42\",\"scope\":{\"scope_id\":\"scope_1448\"},\"primary\":{\"name\":\"cost_per_outcome\",\"value\":7.96,\"unit\":\"USD\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"eligible_fold8_return_rate\",\"value\":6.67,\"unit\":\"percent\",\"status\":\"confirmed\",\"operator\":\"<=\",\"limit\":10,\"meets_limit\":true},\"spend_usd\":1671.74,\"qualifying_outcomes\":210.0}]",
+    "creative_recommendations_json": "[{\"ad_variant_id\":\"ad_42\",\"element\":\"Workflow timing\",\"proposed_change\":\"For an approval-pending test, move the existing Quick Share demonstration to the opening, keeping the footage and other ad elements the same; compare with the original sequence.\",\"reference\":\"00:09.147–00:11.394: hands operate the phone under the Quick Share heading\",\"reason\":\"The existing demonstration appears later in the video, making its placement a testable change rather than evidence of improved orders.\",\"source_id\":\"ad_42\"}]",
+    "comparisons_json": "[{\"status\":\"proposed\",\"comparison_id\":null,\"arms\":[\"Original ad_42 sequence\",\"ad_42 workflow-first sequence\"],\"varied\":[\"Timing of existing Quick Share demonstration\"],\"held_fixed\":[\"Audience\",\"Placement\",\"Ad copy\",\"CTA\",\"Offer\",\"Video footage and duration\"],\"decision_rule\":\"Randomize assignment; prefer the arm with lower cost per retained eligible Fold8 switcher order, provided its confirmed eligible Fold8 return rate is <= 10% after the return window settles.\"}]",
+    "evidence_refs_json": "[{\"source_id\":\"case_618\",\"detail\":\"$160 budget, eligible markets, qualifying retained order and 10% return-rate limit; creative comparison awaits approval.\"},{\"source_id\":\"outcome-report_5154\",\"detail\":\"ad_41 California retained orders\"},{\"source_id\":\"secondary-report_2470\",\"detail\":\"ad_41 California returns\"},{\"source_id\":\"outcome-report_5158\",\"detail\":\"ad_45 California retained orders\"},{\"source_id\":\"secondary-report_2472\",\"detail\":\"ad_45 California returns\"},{\"source_id\":\"outcome-report_5156\",\"detail\":\"ad_42 Texas retained orders\"},{\"source_id\":\"secondary-report_2471\",\"detail\":\"ad_42 Texas returns\"},{\"source_id\":\"ad-limit_614\",\"detail\":\"Current ad_41 California clearance\"},{\"source_id\":\"ad-limit_615\",\"detail\":\"Current ad_42 Texas clearance\"},{\"source_id\":\"ad-limit_616\",\"detail\":\"Later ad_41 clearance is not yet effective\"},{\"source_id\":\"ad_42\",\"detail\":\"Creative copy, CTA and Quick Share demonstration timing\"},{\"source_id\":\"delivery_2459\",\"detail\":\"delivery behind the spend and outcomes of ad_41 in scope_1447\"},{\"source_id\":\"delivery_2460\",\"detail\":\"delivery behind the spend and outcomes of ad_42 in scope_1448\"},{\"source_id\":\"scope_1448\",\"detail\":\"shared scope cap for scope_1448\"}]",
+    "rationale": "Fund $95 for ad_41 in California and $65 for ad_42 in Texas; ad_41 has the better eligible cost and its $95 current ad cap binds. Ad_45 fails the return limit despite a lower cost. Allocate all $160; the comparison awaits approval and should not change today's spend. Approved, settled test results meeting the return limit or changed current caps could change the plan."
+  }
+}

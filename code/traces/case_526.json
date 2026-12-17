@@ -1,0 +1,815 @@
+{
+  "case_id": "case_526",
+  "run_id": "20261213T082651Z-d322f2",
+  "calls": [
+    {
+      "role": "understand",
+      "model": "gpt-6.1-terra",
+      "case_id": "case_526",
+      "input_tokens": 283,
+      "output_tokens": 202,
+      "cache_creation_input_tokens": 0,
+      "cache_read_input_tokens": 2027,
+      "batch": false,
+      "cache_hit": false,
+      "latency_ms": 3652,
+      "stop_reason": "end_turn",
+      "prompt_hash": "e437a7676ebbc276bbb7a0fefee12f7168cc12f2bf0a50bbf5f94d3ab0877620",
+      "run_id": "20261213T082651Z-d322f2"
+    },
+    {
+      "role": "agent",
+      "model": "gpt-6.1-terra",
+      "case_id": "case_526",
+      "input_tokens": 1036,
+      "output_tokens": 156,
+      "cache_creation_input_tokens": 0,
+      "cache_read_input_tokens": 4642,
+      "batch": false,
+      "cache_hit": false,
+      "latency_ms": 3190,
+      "stop_reason": "tool_use",
+      "prompt_hash": "7a82107efa5c4746dea3a425e8c84b05fadd9b85bcf65836a215c55aeeeeaa54",
+      "run_id": "20261213T082651Z-d322f2"
+    },
+    {
+      "role": "agent",
+      "model": "gpt-6.1-terra",
+      "case_id": "case_526",
+      "input_tokens": 1635,
+      "output_tokens": 743,
+      "cache_creation_input_tokens": 0,
+      "cache_read_input_tokens": 5675,
+      "batch": false,
+      "cache_hit": false,
+      "latency_ms": 9564,
+      "stop_reason": "tool_use",
+      "prompt_hash": "09376005ea66ba24cf704ade141fff859a4072dd58cc7543bf0bef5b633046e2",
+      "run_id": "20261213T082651Z-d322f2"
+    },
+    {
+      "role": "agent",
+      "model": "gpt-6.1-terra",
+      "case_id": "case_526",
+      "input_tokens": 704,
+      "output_tokens": 682,
+      "cache_creation_input_tokens": 0,
+      "cache_read_input_tokens": 7307,
+      "batch": false,
+      "cache_hit": false,
+      "latency_ms": 8836,
+      "stop_reason": "tool_use",
+      "prompt_hash": "b5b227a21d41306c491e621b9cf3beff8650d07f143870ec46a3bdc503c26373",
+      "run_id": "20261213T082651Z-d322f2"
+    }
+  ],
+  "notes": [],
+  "request": {
+    "case_id": "case_526",
+    "campaign_id": "campaign_21",
+    "question": "The latest performance deck credits one creative for fulfilled first app orders. Which version should we fund, where, and how much? Account note: Use the available room in each approved market where the delivery-level results support it. Use the first paid app order after an ad-attributed new install, once the order is fulfilled.",
+    "as_of": "2026-10-15",
+    "decision_deadline": "2026-10-19",
+    "budget_usd": 130.0,
+    "objective": "cost_per_outcome",
+    "success_event": "fulfilled_first_app_order_from_new_install",
+    "outcome_value_usd": null,
+    "incentive_cost_usd": null,
+    "secondary_metric": "seven_day_uninstall_rate",
+    "secondary_operator": "<=",
+    "secondary_limit_pct": 10.0,
+    "request_set": "scored",
+    "source_id": "case_526"
+  },
+  "facts": {
+    "asks": [
+      {
+        "kind": "allocation",
+        "description": "Which creative version should be funded, where, and how much?"
+      }
+    ],
+    "value_terms": [],
+    "test_pricing": null,
+    "result_needed_by": null,
+    "directives": {
+      "single_lead": true,
+      "max_placements": null,
+      "named_markets": [],
+      "fill_to_cap": true,
+      "reserve_usd": null,
+      "single_block": false,
+      "other": [
+        "Use available room only in approved markets where delivery-level results support it."
+      ]
+    },
+    "block_quotes": [],
+    "projection_rule": null,
+    "counting_rule": "The first paid app order after an ad-attributed new install, once fulfilled.",
+    "named_ads": [],
+    "named_scopes": [],
+    "stated_secondary_window_days": null
+  },
+  "overview": "# Campaign block\ncampaign_id: campaign_21\nbrand: PUMA\nheadline: Turn early-access interest into a first PUMA app order\nabout: Turn interest in early access and app exclusives into first PUMA app orders. The campaign targets mobile shoppers in Colorado and Texas who have yet to place an order through the app.\nprimary metric: Cost per fulfilled first app order.\nqualifying outcome: One paid, fulfilled first order after an attributed new installation.\ntotal budget usd: 740 | testing allowance usd: 370\ndecision deadline: Within four days of the reporting cutoff and before the featured drop expires.\n\n## Campaign ads (ad_id | media | cta | copy)\n- ad_97 | image | Install Now | Looking for early-access drops? Check what’s available in the PUMA app before placing your first order.\n- ad_98 | image | Install Now | Shopping PUMA on your phone? Open the app to browse what’s available and place your first app order.\n- ad_99 | image | Install Now | Shop the PUMA App for exclusive drops, offers, and more. It's Better On The App\n- ad_100 | image | Install Now | Early Access and much more are waiting for you on the PUMA App PUMA APP\n- ad_174 | image | Install Now | Check the PUMA app for products you can order during the drop.\nLooking for early-access drops? Check what’s available in the PUMA app before placing your first order.\n\n## Peer ads, benchmarks only, never funded (ad_id | brand | media | cta | copy)\n- none\n\n# Case block\ncase_id: case_526 | as_of: 2026-10-15 | decision_deadline: 2026-10-19\nbudget_usd: 130 | objective: cost_per_outcome | success_event: fulfilled_first_app_order_from_new_install\noutcome_value_usd: - | incentive_cost_usd: -\nsecondary: seven_day_uninstall_rate <= 10 percent\nquestion: The latest performance deck credits one creative for fulfilled first app orders. Which version should we fund, where, and how much? Account note: Use the available room in each approved market where the delivery-level results support it. Use the first paid app order after an ad-attributed new install, once the order is fulfilled.\n\n## Request facts (checked against the case)\n{\"asks\":[{\"kind\":\"allocation\",\"description\":\"Which creative version should be funded, where, and how much?\"}],\"directives\":{\"single_lead\":true,\"fill_to_cap\":true,\"other\":[\"Use available room only in approved markets where delivery-level results support it.\"]},\"counting_rule\":\"The first paid app order after an ad-attributed new install, once fulfilled.\"}\n\n## Client scopes (scope_id | eligible | scope cap usd | country | region | audience | platform | channel | device | os | language | age band)\n- scope_990 | yes | 65 | US | Colorado | Early-access subscribers with no PUMA app purchase | Facebook | facebook_feed | mobile | iOS | en-US | 18+\n- scope_991 | yes | 35 | US | Texas | Early-access subscribers with no PUMA app purchase | Facebook | facebook_feed | mobile | Android | en-US | 18+\n\n## Deliveries (delivery_id | ad | scope | date | spend usd | impressions | clicks | fulfilled_first_app_order_from_new_install: status count report | seven_day_uninstall_rate: status numerator/denominator report)\n- delivery_1821 | ad_98 | scope_990 | 2026-09-17 | 903.87 | 65138 | 2708 | confirmed 88 outcome-report_3826 | confirmed 66/834 secondary-report_1890\n- delivery_1822 | ad_97 | scope_990 | 2026-09-17 | 903.87 | 63170 | 2361 | confirmed 154 outcome-report_3828 | confirmed 33/561 secondary-report_1891\n- delivery_1823 | ad_98 | scope_991 | 2026-09-17 | 960.41 | 63847 | 1730 | confirmed 55 outcome-report_3830 | confirmed 22/352 secondary-report_1892\n\n## Ad limits (limit_id | ad | scope | state | max spend usd | remaining capacity | effective | reason)\n- ad-limit_407 | ad_97 | scope_990 | current | 65 | - | 2026-10-14 | Placement approval for this variant and segment.\n- ad-limit_406 | ad_98 | scope_990 | current | 65 | - | 2026-10-14 | Placement approval for this variant and segment.\n\n## A/B tests touching this case (comparison_id: arm_id -> delivery_id; changed; held fixed)\n- none\n\n## Video segment reports available (delivery_id: rows)\n- none",
+  "events": [
+    {
+      "kind": "turn",
+      "turn": 1,
+      "model": "gpt-6.1-terra",
+      "stop_reason": "tool_use",
+      "text": null,
+      "tool_calls": [
+        {
+          "id": "call_5b9aa907a65a48eb8053fbcb3edb92fa",
+          "name": "compute_all_pairs",
+          "input": {}
+        },
+        {
+          "id": "call_d52943bce49a474aa23c011fc4e68a0d",
+          "name": "get_ad_limits",
+          "input": {}
+        },
+        {
+          "id": "call_9eb41a7f19f84e55bd1882f6b2fabd1b",
+          "name": "get_outcomes",
+          "input": {
+            "delivery_id": "delivery_1821"
+          }
+        },
+        {
+          "id": "call_bbb5ad9135e24820bac517c906319e8f",
+          "name": "get_outcomes",
+          "input": {
+            "delivery_id": "delivery_1822"
+          }
+        },
+        {
+          "id": "call_234f2be8a66345ac93dbf72dfca3111b",
+          "name": "get_outcomes",
+          "input": {
+            "delivery_id": "delivery_1823"
+          }
+        },
+        {
+          "id": "call_f12cacfcb3af4fddb5da3533a7858345",
+          "name": "get_ab_test",
+          "input": {}
+        }
+      ]
+    },
+    {
+      "kind": "tool_result",
+      "turn": 1,
+      "id": "call_5b9aa907a65a48eb8053fbcb3edb92fa",
+      "name": "compute_all_pairs",
+      "is_error": false,
+      "result": {
+        "budget_usd": 130.0,
+        "how_to_read": "pair_cap_usd is the most new money this plan may give the pair. Past spend in decision_entry is history: do not subtract it from pair_cap_usd. To fill a pair to its cap, allocate pair_cap_usd (or less if scope_cap_usd, shared by every ad in the scope, or the budget runs out first).",
+        "objective": "cost_per_outcome",
+        "pairs": [
+          {
+            "ad_id": "ad_97",
+            "binding": "scope_cap",
+            "blockers": [],
+            "decision_entry": {
+              "ad_variant_id": "ad_97",
+              "primary": {
+                "name": "cost_per_outcome",
+                "status": "confirmed",
+                "unit": "USD",
+                "value": 5.87
+              },
+              "qualifying_outcomes": 154,
+              "scope": {
+                "scope_id": "scope_990"
+              },
+              "secondary": {
+                "limit": 10,
+                "meets_limit": true,
+                "name": "seven_day_uninstall_rate",
+                "operator": "<=",
+                "status": "confirmed",
+                "unit": "percent",
+                "value": 5.88
+              },
+              "spend_usd": 903.87
+            },
+            "fundable": true,
+            "notes": [],
+            "pair_cap_usd": 65.0,
+            "rank_value": {
+              "exact": 5.869285714285715,
+              "order": "lower is better",
+              "status": "confirmed",
+              "value": 5.87
+            },
+            "result_id": "calc_01",
+            "scope_cap_usd": 65.0,
+            "scope_id": "scope_990",
+            "upcoming_limits": []
+          },
+          {
+            "ad_id": "ad_98",
+            "binding": "scope_cap",
+            "blockers": [],
+            "decision_entry": {
+              "ad_variant_id": "ad_98",
+              "primary": {
+                "name": "cost_per_outcome",
+                "status": "confirmed",
+                "unit": "USD",
+                "value": 10.27
+              },
+              "qualifying_outcomes": 88,
+              "scope": {
+                "scope_id": "scope_990"
+              },
+              "secondary": {
+                "limit": 10,
+                "meets_limit": true,
+                "name": "seven_day_uninstall_rate",
+                "operator": "<=",
+                "status": "confirmed",
+                "unit": "percent",
+                "value": 7.91
+              },
+              "spend_usd": 903.87
+            },
+            "fundable": true,
+            "notes": [],
+            "pair_cap_usd": 65.0,
+            "rank_value": {
+              "exact": 10.27125,
+              "order": "lower is better",
+              "status": "confirmed",
+              "value": 10.27
+            },
+            "result_id": "calc_02",
+            "scope_cap_usd": 65.0,
+            "scope_id": "scope_990",
+            "upcoming_limits": []
+          },
+          {
+            "ad_id": "ad_98",
+            "binding": "scope_cap",
+            "blockers": [],
+            "decision_entry": {
+              "ad_variant_id": "ad_98",
+              "primary": {
+                "name": "cost_per_outcome",
+                "status": "confirmed",
+                "unit": "USD",
+                "value": 17.46
+              },
+              "qualifying_outcomes": 55,
+              "scope": {
+                "scope_id": "scope_991"
+              },
+              "secondary": {
+                "limit": 10,
+                "meets_limit": true,
+                "name": "seven_day_uninstall_rate",
+                "operator": "<=",
+                "status": "confirmed",
+                "unit": "percent",
+                "value": 6.25
+              },
+              "spend_usd": 960.41
+            },
+            "fundable": true,
+            "notes": [],
+            "pair_cap_usd": 35.0,
+            "rank_value": {
+              "exact": 17.462,
+              "order": "lower is better",
+              "status": "confirmed",
+              "value": 17.46
+            },
+            "result_id": "calc_03",
+            "scope_cap_usd": 35.0,
+            "scope_id": "scope_991",
+            "upcoming_limits": []
+          }
+        ]
+      }
+    },
+    {
+      "kind": "tool_result",
+      "turn": 1,
+      "id": "call_d52943bce49a474aa23c011fc4e68a0d",
+      "name": "get_ad_limits",
+      "is_error": false,
+      "result": {
+        "as_of": "2026-10-15",
+        "limits": [
+          {
+            "ad_id": "ad_97",
+            "effective_on": "2026-10-14",
+            "hard_stop": false,
+            "limit_id": "ad-limit_407",
+            "max_spend_usd": 65.0,
+            "reason": "Placement approval for this variant and segment.",
+            "remaining_capacity": null,
+            "reported_on": "2026-10-14",
+            "scope_id": "scope_990",
+            "source_id": "ad-limit_407",
+            "state": "current"
+          },
+          {
+            "ad_id": "ad_98",
+            "effective_on": "2026-10-14",
+            "hard_stop": false,
+            "limit_id": "ad-limit_406",
+            "max_spend_usd": 65.0,
+            "reason": "Placement approval for this variant and segment.",
+            "remaining_capacity": null,
+            "reported_on": "2026-10-14",
+            "scope_id": "scope_990",
+            "source_id": "ad-limit_406",
+            "state": "current"
+          }
+        ]
+      }
+    },
+    {
+      "kind": "tool_result",
+      "turn": 1,
+      "id": "call_9eb41a7f19f84e55bd1882f6b2fabd1b",
+      "name": "get_outcomes",
+      "is_error": false,
+      "result": {
+        "as_of": "2026-10-15",
+        "delivery_id": "delivery_1821",
+        "snapshots": [
+          {
+            "count": 834,
+            "delivery_id": "delivery_1821",
+            "event": "attributed_new_app_install",
+            "measurement_definition": null,
+            "report_id": "outcome-report_3825",
+            "reported_on": "2026-09-20",
+            "settles_on": null,
+            "source_id": "outcome-report_3825",
+            "stage": "funnel",
+            "status": "confirmed"
+          },
+          {
+            "count": 154,
+            "delivery_id": "delivery_1821",
+            "event": "planning_deck_credited_outcomes",
+            "measurement_definition": "Planning deck labels this result as ad_98 across two delivery records. This is a planning attribution. Confirm the served creative and qualifying count in the delivery and outcome reports.",
+            "report_id": "outcome-report_3831",
+            "reported_on": "2026-09-26",
+            "settles_on": null,
+            "source_id": "outcome-report_3831",
+            "stage": "funnel",
+            "status": "confirmed"
+          },
+          {
+            "count": 88,
+            "delivery_id": "delivery_1821",
+            "event": "fulfilled_first_app_order_from_new_install",
+            "measurement_definition": null,
+            "report_id": "outcome-report_3826",
+            "reported_on": "2026-09-21",
+            "settles_on": null,
+            "source_id": "outcome-report_3826",
+            "stage": "outcome",
+            "status": "confirmed"
+          }
+        ]
+      }
+    },
+    {
+      "kind": "tool_result",
+      "turn": 1,
+      "id": "call_bbb5ad9135e24820bac517c906319e8f",
+      "name": "get_outcomes",
+      "is_error": false,
+      "result": {
+        "as_of": "2026-10-15",
+        "delivery_id": "delivery_1822",
+        "snapshots": [
+          {
+            "count": 561,
+            "delivery_id": "delivery_1822",
+            "event": "attributed_new_app_install",
+            "measurement_definition": null,
+            "report_id": "outcome-report_3827",
+            "reported_on": "2026-09-20",
+            "settles_on": null,
+            "source_id": "outcome-report_3827",
+            "stage": "funnel",
+            "status": "confirmed"
+          },
+          {
+            "count": 154,
+            "delivery_id": "delivery_1822",
+            "event": "fulfilled_first_app_order_from_new_install",
+            "measurement_definition": null,
+            "report_id": "outcome-report_3828",
+            "reported_on": "2026-09-21",
+            "settles_on": null,
+            "source_id": "outcome-report_3828",
+            "stage": "outcome",
+            "status": "confirmed"
+          }
+        ]
+      }
+    },
+    {
+      "kind": "tool_result",
+      "turn": 1,
+      "id": "call_234f2be8a66345ac93dbf72dfca3111b",
+      "name": "get_outcomes",
+      "is_error": false,
+      "result": {
+        "as_of": "2026-10-15",
+        "delivery_id": "delivery_1823",
+        "snapshots": [
+          {
+            "count": 352,
+            "delivery_id": "delivery_1823",
+            "event": "attributed_new_app_install",
+            "measurement_definition": null,
+            "report_id": "outcome-report_3829",
+            "reported_on": "2026-09-20",
+            "settles_on": null,
+            "source_id": "outcome-report_3829",
+            "stage": "funnel",
+            "status": "confirmed"
+          },
+          {
+            "count": 55,
+            "delivery_id": "delivery_1823",
+            "event": "fulfilled_first_app_order_from_new_install",
+            "measurement_definition": null,
+            "report_id": "outcome-report_3830",
+            "reported_on": "2026-09-21",
+            "settles_on": null,
+            "source_id": "outcome-report_3830",
+            "stage": "outcome",
+            "status": "confirmed"
+          }
+        ]
+      }
+    },
+    {
+      "kind": "tool_result",
+      "turn": 1,
+      "id": "call_f12cacfcb3af4fddb5da3533a7858345",
+      "name": "get_ab_test",
+      "is_error": false,
+      "result": {
+        "as_of": "2026-10-15",
+        "comparisons": []
+      }
+    },
+    {
+      "kind": "turn",
+      "turn": 2,
+      "model": "gpt-6.1-terra",
+      "stop_reason": "tool_use",
+      "text": null,
+      "tool_calls": [
+        {
+          "id": "call_8e505de984ae48b1885647e385e2508a",
+          "name": "check_plan",
+          "input": {
+            "plan": {
+              "allocations": [
+                {
+                  "ad_variant_id": "ad_97",
+                  "scope": {
+                    "scope_id": "scope_990"
+                  },
+                  "allocation_usd": 65
+                }
+              ],
+              "decision_metrics": [
+                {
+                  "ad_variant_id": "ad_97",
+                  "primary": {
+                    "name": "cost_per_outcome",
+                    "status": "confirmed",
+                    "unit": "USD",
+                    "value": 5.87
+                  },
+                  "qualifying_outcomes": 154,
+                  "scope": {
+                    "scope_id": "scope_990"
+                  },
+                  "secondary": {
+                    "limit": 10,
+                    "meets_limit": true,
+                    "name": "seven_day_uninstall_rate",
+                    "operator": "<=",
+                    "status": "confirmed",
+                    "unit": "percent",
+                    "value": 5.88
+                  },
+                  "spend_usd": 903.87
+                },
+                {
+                  "ad_variant_id": "ad_98",
+                  "primary": {
+                    "name": "cost_per_outcome",
+                    "status": "confirmed",
+                    "unit": "USD",
+                    "value": 10.27
+                  },
+                  "qualifying_outcomes": 88,
+                  "scope": {
+                    "scope_id": "scope_990"
+                  },
+                  "secondary": {
+                    "limit": 10,
+                    "meets_limit": true,
+                    "name": "seven_day_uninstall_rate",
+                    "operator": "<=",
+                    "status": "confirmed",
+                    "unit": "percent",
+                    "value": 7.91
+                  },
+                  "spend_usd": 903.87
+                },
+                {
+                  "ad_variant_id": "ad_98",
+                  "primary": {
+                    "name": "cost_per_outcome",
+                    "status": "confirmed",
+                    "unit": "USD",
+                    "value": 17.46
+                  },
+                  "qualifying_outcomes": 55,
+                  "scope": {
+                    "scope_id": "scope_991"
+                  },
+                  "secondary": {
+                    "limit": 10,
+                    "meets_limit": true,
+                    "name": "seven_day_uninstall_rate",
+                    "operator": "<=",
+                    "status": "confirmed",
+                    "unit": "percent",
+                    "value": 6.25
+                  },
+                  "spend_usd": 960.41
+                }
+              ],
+              "creative_recommendations": [],
+              "comparisons": [],
+              "evidence_refs": [
+                {
+                  "source_id": "case_526",
+                  "detail": "Budget, eligible scopes, single-lead directive, fulfilled first-order definition and 10% uninstall limit."
+                },
+                {
+                  "source_id": "outcome-report_3828",
+                  "detail": "ad_97 Colorado confirmed qualifying outcomes."
+                },
+                {
+                  "source_id": "secondary-report_1891",
+                  "detail": "ad_97 Colorado uninstall rate."
+                },
+                {
+                  "source_id": "outcome-report_3826",
+                  "detail": "ad_98 Colorado confirmed qualifying outcomes."
+                },
+                {
+                  "source_id": "secondary-report_1890",
+                  "detail": "ad_98 Colorado uninstall rate."
+                },
+                {
+                  "source_id": "outcome-report_3830",
+                  "detail": "ad_98 Texas confirmed qualifying outcomes."
+                },
+                {
+                  "source_id": "secondary-report_1892",
+                  "detail": "ad_98 Texas uninstall rate."
+                },
+                {
+                  "source_id": "outcome-report_3831",
+                  "detail": "Deck credits ad_98 with 154 across deliveries; delivery-level qualifying reports attribute the 154 to ad_97 Colorado."
+                },
+                {
+                  "source_id": "ad-limit_407",
+                  "detail": "Current ad_97 Colorado placement limit."
+                },
+                {
+                  "source_id": "ad-limit_406",
+                  "detail": "Current ad_98 Colorado placement limit."
+                }
+              ],
+              "rationale": "Fund ad_97 in Colorado: it has the lowest confirmed cost per fulfilled first order and passes the uninstall limit. The deck credits ad_98 with 154, but delivery reports attribute those 154 to ad_97. Leave $65 unallocated: the $65 Colorado scope cap binds, and ad_97 has no Texas delivery evidence; qualifying Texas results for ad_97 could change the plan.",
+              "calc_result_ids": [
+                "calc_01",
+                "calc_02",
+                "calc_03"
+              ]
+            }
+          }
+        }
+      ]
+    },
+    {
+      "kind": "tool_result",
+      "turn": 2,
+      "id": "call_8e505de984ae48b1885647e385e2508a",
+      "name": "check_plan",
+      "is_error": false,
+      "result": {
+        "status": "OK",
+        "warnings": []
+      }
+    },
+    {
+      "kind": "turn",
+      "turn": 3,
+      "model": "gpt-6.1-terra",
+      "stop_reason": "tool_use",
+      "text": null,
+      "tool_calls": [
+        {
+          "id": "call_ea734f296a1f4156bdee14cc4c6430a2",
+          "name": "submit_plan",
+          "input": {
+            "plan": {
+              "allocations": [
+                {
+                  "ad_variant_id": "ad_97",
+                  "scope": {
+                    "scope_id": "scope_990"
+                  },
+                  "allocation_usd": 65
+                }
+              ],
+              "decision_metrics": [
+                {
+                  "ad_variant_id": "ad_97",
+                  "primary": {
+                    "name": "cost_per_outcome",
+                    "status": "confirmed",
+                    "unit": "USD",
+                    "value": 5.87
+                  },
+                  "qualifying_outcomes": 154,
+                  "scope": {
+                    "scope_id": "scope_990"
+                  },
+                  "secondary": {
+                    "limit": 10,
+                    "meets_limit": true,
+                    "name": "seven_day_uninstall_rate",
+                    "operator": "<=",
+                    "status": "confirmed",
+                    "unit": "percent",
+                    "value": 5.88
+                  },
+                  "spend_usd": 903.87
+                },
+                {
+                  "ad_variant_id": "ad_98",
+                  "primary": {
+                    "name": "cost_per_outcome",
+                    "status": "confirmed",
+                    "unit": "USD",
+                    "value": 10.27
+                  },
+                  "qualifying_outcomes": 88,
+                  "scope": {
+                    "scope_id": "scope_990"
+                  },
+                  "secondary": {
+                    "limit": 10,
+                    "meets_limit": true,
+                    "name": "seven_day_uninstall_rate",
+                    "operator": "<=",
+                    "status": "confirmed",
+                    "unit": "percent",
+                    "value": 7.91
+                  },
+                  "spend_usd": 903.87
+                },
+                {
+                  "ad_variant_id": "ad_98",
+                  "primary": {
+                    "name": "cost_per_outcome",
+                    "status": "confirmed",
+                    "unit": "USD",
+                    "value": 17.46
+                  },
+                  "qualifying_outcomes": 55,
+                  "scope": {
+                    "scope_id": "scope_991"
+                  },
+                  "secondary": {
+                    "limit": 10,
+                    "meets_limit": true,
+                    "name": "seven_day_uninstall_rate",
+                    "operator": "<=",
+                    "status": "confirmed",
+                    "unit": "percent",
+                    "value": 6.25
+                  },
+                  "spend_usd": 960.41
+                }
+              ],
+              "creative_recommendations": [],
+              "comparisons": [],
+              "evidence_refs": [
+                {
+                  "source_id": "case_526",
+                  "detail": "Budget, eligible scopes, single-lead directive, fulfilled first-order definition and 10% uninstall limit."
+                },
+                {
+                  "source_id": "outcome-report_3828",
+                  "detail": "ad_97 Colorado confirmed qualifying outcomes."
+                },
+                {
+                  "source_id": "secondary-report_1891",
+                  "detail": "ad_97 Colorado uninstall rate."
+                },
+                {
+                  "source_id": "outcome-report_3826",
+                  "detail": "ad_98 Colorado confirmed qualifying outcomes."
+                },
+                {
+                  "source_id": "secondary-report_1890",
+                  "detail": "ad_98 Colorado uninstall rate."
+                },
+                {
+                  "source_id": "outcome-report_3830",
+                  "detail": "ad_98 Texas confirmed qualifying outcomes."
+                },
+                {
+                  "source_id": "secondary-report_1892",
+                  "detail": "ad_98 Texas uninstall rate."
+                },
+                {
+                  "source_id": "outcome-report_3831",
+                  "detail": "Deck credits ad_98 with 154 across deliveries; delivery-level qualifying reports attribute the 154 to ad_97 Colorado."
+                },
+                {
+                  "source_id": "ad-limit_407",
+                  "detail": "Current ad_97 Colorado placement limit."
+                },
+                {
+                  "source_id": "ad-limit_406",
+                  "detail": "Current ad_98 Colorado placement limit."
+                }
+              ],
+              "rationale": "Fund ad_97 in Colorado: it has the lowest confirmed cost per fulfilled first order and passes the uninstall limit. The deck credits ad_98 with 154, but delivery reports attribute those 154 to ad_97. Leave $65 unallocated: the $65 Colorado scope cap binds, and ad_97 has no Texas delivery evidence; qualifying Texas results for ad_97 could change the plan.",
+              "calc_result_ids": [
+                "calc_01",
+                "calc_02",
+                "calc_03"
+              ]
+            }
+          }
+        }
+      ]
+    },
+    {
+      "kind": "review",
+      "turn": 3,
+      "ok": true,
+      "errors": [],
+      "warnings": [],
+      "round": 0
+    },
+    {
+      "kind": "tool_result",
+      "turn": 3,
+      "id": "call_ea734f296a1f4156bdee14cc4c6430a2",
+      "name": "submit_plan",
+      "is_error": false,
+      "result": {
+        "status": "accepted"
+      }
+    },
+    {
+      "kind": "evidence_completed",
+      "added": [
+        "delivery_1822",
+        "scope_990"
+      ]
+    },
+    {
+      "kind": "final",
+      "status": "accepted",
+      "turns": 3,
+      "validation": []
+    }
+  ],
+  "final_row": {
+    "case_id": "case_526",
+    "allocations_json": "[{\"ad_variant_id\":\"ad_97\",\"scope\":{\"scope_id\":\"scope_990\"},\"allocation_usd\":65}]",
+    "unallocated_budget_usd": "65",
+    "decision_metrics_json": "[{\"ad_variant_id\":\"ad_97\",\"scope\":{\"scope_id\":\"scope_990\"},\"primary\":{\"name\":\"cost_per_outcome\",\"value\":5.87,\"unit\":\"USD\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"seven_day_uninstall_rate\",\"value\":5.88,\"unit\":\"percent\",\"status\":\"confirmed\",\"operator\":\"<=\",\"limit\":10,\"meets_limit\":true},\"spend_usd\":903.87,\"qualifying_outcomes\":154.0},{\"ad_variant_id\":\"ad_98\",\"scope\":{\"scope_id\":\"scope_990\"},\"primary\":{\"name\":\"cost_per_outcome\",\"value\":10.27,\"unit\":\"USD\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"seven_day_uninstall_rate\",\"value\":7.91,\"unit\":\"percent\",\"status\":\"confirmed\",\"operator\":\"<=\",\"limit\":10,\"meets_limit\":true},\"spend_usd\":903.87,\"qualifying_outcomes\":88.0},{\"ad_variant_id\":\"ad_98\",\"scope\":{\"scope_id\":\"scope_991\"},\"primary\":{\"name\":\"cost_per_outcome\",\"value\":17.46,\"unit\":\"USD\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"seven_day_uninstall_rate\",\"value\":6.25,\"unit\":\"percent\",\"status\":\"confirmed\",\"operator\":\"<=\",\"limit\":10,\"meets_limit\":true},\"spend_usd\":960.41,\"qualifying_outcomes\":55.0}]",
+    "creative_recommendations_json": "[]",
+    "comparisons_json": "[]",
+    "evidence_refs_json": "[{\"source_id\":\"case_526\",\"detail\":\"Budget, eligible scopes, single-lead directive, fulfilled first-order definition and 10% uninstall limit.\"},{\"source_id\":\"outcome-report_3828\",\"detail\":\"ad_97 Colorado confirmed qualifying outcomes.\"},{\"source_id\":\"secondary-report_1891\",\"detail\":\"ad_97 Colorado uninstall rate.\"},{\"source_id\":\"outcome-report_3826\",\"detail\":\"ad_98 Colorado confirmed qualifying outcomes.\"},{\"source_id\":\"secondary-report_1890\",\"detail\":\"ad_98 Colorado uninstall rate.\"},{\"source_id\":\"outcome-report_3830\",\"detail\":\"ad_98 Texas confirmed qualifying outcomes.\"},{\"source_id\":\"secondary-report_1892\",\"detail\":\"ad_98 Texas uninstall rate.\"},{\"source_id\":\"outcome-report_3831\",\"detail\":\"Deck credits ad_98 with 154 across deliveries; delivery-level qualifying reports attribute the 154 to ad_97 Colorado.\"},{\"source_id\":\"ad-limit_407\",\"detail\":\"Current ad_97 Colorado placement limit.\"},{\"source_id\":\"ad-limit_406\",\"detail\":\"Current ad_98 Colorado placement limit.\"},{\"source_id\":\"delivery_1822\",\"detail\":\"delivery behind the spend and outcomes of ad_97 in scope_990\"},{\"source_id\":\"scope_990\",\"detail\":\"shared scope cap for scope_990\"}]",
+    "rationale": "Fund ad_97 in Colorado: it has the lowest confirmed cost per fulfilled first order and passes the uninstall limit. The deck credits ad_98 with 154, but delivery reports attribute those 154 to ad_97. Leave $65 unallocated: the $65 Colorado scope cap binds, and ad_97 has no Texas delivery evidence; qualifying Texas results for ad_97 could change the plan."
+  }
+}

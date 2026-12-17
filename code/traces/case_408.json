@@ -1,0 +1,952 @@
+{
+  "case_id": "case_408",
+  "run_id": "20261213T082651Z-d322f2",
+  "calls": [
+    {
+      "role": "understand",
+      "model": "gpt-6.1-terra",
+      "case_id": "case_408",
+      "input_tokens": 304,
+      "output_tokens": 201,
+      "cache_creation_input_tokens": 0,
+      "cache_read_input_tokens": 2027,
+      "batch": false,
+      "cache_hit": false,
+      "latency_ms": 4021,
+      "stop_reason": "end_turn",
+      "prompt_hash": "eb34eb9b69d239d7a44df74d1b9b3ed381ac2025fc04a53df549c04ae725728b",
+      "run_id": "20261213T082651Z-d322f2"
+    },
+    {
+      "role": "agent",
+      "model": "gpt-6.1-terra",
+      "case_id": "case_408",
+      "input_tokens": 1003,
+      "output_tokens": 251,
+      "cache_creation_input_tokens": 0,
+      "cache_read_input_tokens": 4642,
+      "batch": false,
+      "cache_hit": false,
+      "latency_ms": 4193,
+      "stop_reason": "tool_use",
+      "prompt_hash": "5d0874c816474cf713fdd69ca56dc5fd1bccadd4a5ef34147c1ac51a2d3d8396",
+      "run_id": "20261213T082651Z-d322f2"
+    },
+    {
+      "role": "agent",
+      "model": "gpt-6.1-terra",
+      "case_id": "case_408",
+      "input_tokens": 3376,
+      "output_tokens": 875,
+      "cache_creation_input_tokens": 0,
+      "cache_read_input_tokens": 5642,
+      "batch": false,
+      "cache_hit": false,
+      "latency_ms": 10696,
+      "stop_reason": "tool_use",
+      "prompt_hash": "01586f48100420bb09ed26042a1d6543ca27f3a11782c8bc6822ea27064d32f8",
+      "run_id": "20261213T082651Z-d322f2"
+    },
+    {
+      "role": "agent",
+      "model": "gpt-6.1-terra",
+      "case_id": "case_408",
+      "input_tokens": 634,
+      "output_tokens": 612,
+      "cache_creation_input_tokens": 0,
+      "cache_read_input_tokens": 9015,
+      "batch": false,
+      "cache_hit": false,
+      "latency_ms": 7723,
+      "stop_reason": "tool_use",
+      "prompt_hash": "27461fbaf401b3c680aef9860a586a1c98c71c00f431026f20536f8d5a4e841c",
+      "run_id": "20261213T082651Z-d322f2"
+    }
+  ],
+  "notes": [],
+  "request": {
+    "case_id": "case_408",
+    "campaign_id": "campaign_24",
+    "question": "Which creative earns the next $145 when the client is optimizing for verified first published working projects and caps the post-publish verification failure rate at 10%? Count one first published project per builder after its URL and prescribed workflow are verified.",
+    "as_of": "2026-02-08",
+    "decision_deadline": "2026-02-11",
+    "budget_usd": 145.0,
+    "objective": "cost_per_outcome",
+    "success_event": "verified_first_published_working_project",
+    "outcome_value_usd": null,
+    "incentive_cost_usd": null,
+    "secondary_metric": "post_publish_verification_failure_rate",
+    "secondary_operator": "<=",
+    "secondary_limit_pct": 10.0,
+    "request_set": "scored",
+    "source_id": "case_408"
+  },
+  "facts": {
+    "asks": [
+      {
+        "kind": "allocation",
+        "description": "Choose the creative to receive the next $145, optimizing for verified first published working projects with a post-publish verification failure rate cap of 10%."
+      }
+    ],
+    "value_terms": [],
+    "test_pricing": null,
+    "result_needed_by": null,
+    "directives": {
+      "single_lead": true,
+      "max_placements": null,
+      "named_markets": [],
+      "fill_to_cap": false,
+      "reserve_usd": null,
+      "single_block": false,
+      "other": []
+    },
+    "block_quotes": [],
+    "projection_rule": null,
+    "counting_rule": "One first published project per builder after its URL and prescribed workflow are verified.",
+    "named_ads": [],
+    "named_scopes": [],
+    "stated_secondary_window_days": null
+  },
+  "overview": "# Campaign block\ncampaign_id: campaign_24\nbrand: Lovable\nheadline: Get first-time builders to publish a working project\nabout: Help first-time builders in the US Northeast and on the West Coast publish a working Lovable project from the same starter brief.\nprimary metric: Cost per verified first published project.\nqualifying outcome: One first project published per builder, with the published URL and prescribed workflow verified.\ntotal budget usd: 600 | testing allowance usd: 300\ndecision deadline: Within three days of the reporting cutoff and after project checks settle.\n\n## Campaign ads (ad_id | media | cta | copy)\n- ad_113 | video | - | Ready to share your first Lovable project? Verify that the required workflow works, then publish it and check the URL.\n- ad_114 | video | - | Start with the example brief and build a working version in Lovable. Check the starter workflow before you publish.\n- ad_115 | video | - | -\n- ad_116 | video | - | -\n- ad_179 | video | - | Run the required workflow before publishing your first project.\nReady to share your first Lovable project? Verify that the required workflow works, then publish it and check the URL.\n- ad_180 | video | Learn More | Run the required workflow before publishing your first project.\nReady to share your first Lovable project? Verify that the required workflow works, then publish it and check the URL.\n- ad_198 | video | - | Build the assigned starter workflow, check that it works, and verify the URL after you publish.\n- ad_199 | video | - | Build the assigned starter workflow, check that it works, and verify the URL after you publish.\n\n## Peer ads, benchmarks only, never funded (ad_id | brand | media | cta | copy)\n- none\n\n# Case block\ncase_id: case_408 | as_of: 2026-02-08 | decision_deadline: 2026-02-11\nbudget_usd: 145 | objective: cost_per_outcome | success_event: verified_first_published_working_project\noutcome_value_usd: - | incentive_cost_usd: -\nsecondary: post_publish_verification_failure_rate <= 10 percent\nquestion: Which creative earns the next $145 when the client is optimizing for verified first published working projects and caps the post-publish verification failure rate at 10%? Count one first published project per builder after its URL and prescribed workflow are verified.\n\n## Request facts (checked against the case)\n{\"asks\":[{\"kind\":\"allocation\",\"description\":\"Choose the creative to receive the next $145, optimizing for verified first published working projects with a post-publish verification failure rate cap of 10%.\"}],\"directives\":{\"single_lead\":true},\"counting_rule\":\"One first published project per builder after its URL and prescribed workflow are verified.\"}\n\n## Client scopes (scope_id | eligible | scope cap usd | country | region | audience | platform | channel | device | os | language | age band)\n- scope_536 | yes | - | US | Northeast | New Lovable users with a draft they have yet to publish | LinkedIn | linkedin_feed | mobile | iOS | en-US | 25-44\n- scope_537 | no | - | US | West Coast | New Lovable users with a draft they have yet to publish | LinkedIn | linkedin_feed | mobile | Android | en-US | 25-44\n\n## Deliveries (delivery_id | ad | scope | date | spend usd | impressions | clicks | verified_first_published_working_project: status count report | post_publish_verification_failure_rate: status numerator/denominator report)\n- delivery_1130 | ad_113 | scope_536 | 2025-09-22 | 518.4 | 29515 | 1450 | confirmed 114 outcome-report_2356 | confirmed 66/600 secondary-report_1199\n- delivery_1131 | ad_114 | scope_536 | 2025-09-22 | 518.4 | 39911 | 815 | confirmed 84 outcome-report_2358 | confirmed 40/500 secondary-report_1200\n- delivery_1132 | ad_113 | scope_537 | 2025-09-10 | 648 | 38455 | 1179 | confirmed 150 outcome-report_2360 | confirmed 54/600 secondary-report_1201\n\n## Ad limits (limit_id | ad | scope | state | max spend usd | remaining capacity | effective | reason)\n- none\n\n## A/B tests touching this case (comparison_id: arm_id -> delivery_id; changed; held fixed)\n- none\n\n## Video segment reports available (delivery_id: rows)\n- none",
+  "events": [
+    {
+      "kind": "turn",
+      "turn": 1,
+      "model": "gpt-6.1-terra",
+      "stop_reason": "tool_use",
+      "text": null,
+      "tool_calls": [
+        {
+          "id": "call_7e299c4fc1b34b6cbcfbf416c6e91337",
+          "name": "compute_all_pairs",
+          "input": {}
+        },
+        {
+          "id": "call_1a956578d4794f5c9b1f4292845ed5ec",
+          "name": "get_creative",
+          "input": {
+            "ad_id": "ad_113"
+          }
+        },
+        {
+          "id": "call_95817903464d4929ace75493e0a81132",
+          "name": "get_creative",
+          "input": {
+            "ad_id": "ad_114"
+          }
+        },
+        {
+          "id": "call_daa3229eca8949c0a4518e7a0e81d4db",
+          "name": "inspect_media",
+          "input": {
+            "ad_id": "ad_113",
+            "focus": "Identify the visual content and the sequence relevant to the verified first published project."
+          }
+        },
+        {
+          "id": "call_c36aaece409b46908c08d0fb15025a83",
+          "name": "inspect_media",
+          "input": {
+            "ad_id": "ad_114",
+            "focus": "Identify the visual content and the sequence relevant to the verified first published project."
+          }
+        },
+        {
+          "id": "call_ffee3788fa4f401c806cb98999f177df",
+          "name": "get_ad_limits",
+          "input": {}
+        }
+      ]
+    },
+    {
+      "kind": "tool_result",
+      "turn": 1,
+      "id": "call_7e299c4fc1b34b6cbcfbf416c6e91337",
+      "name": "compute_all_pairs",
+      "is_error": false,
+      "result": {
+        "budget_usd": 145.0,
+        "how_to_read": "pair_cap_usd is the most new money this plan may give the pair. Past spend in decision_entry is history: do not subtract it from pair_cap_usd. To fill a pair to its cap, allocate pair_cap_usd (or less if scope_cap_usd, shared by every ad in the scope, or the budget runs out first).",
+        "objective": "cost_per_outcome",
+        "pairs": [
+          {
+            "ad_id": "ad_113",
+            "binding": null,
+            "blockers": [
+              "secondary misses the limit"
+            ],
+            "decision_entry": {
+              "ad_variant_id": "ad_113",
+              "primary": {
+                "name": "cost_per_outcome",
+                "status": "confirmed",
+                "unit": "USD",
+                "value": 4.55
+              },
+              "qualifying_outcomes": 114,
+              "scope": {
+                "scope_id": "scope_536"
+              },
+              "secondary": {
+                "limit": 10,
+                "meets_limit": false,
+                "name": "post_publish_verification_failure_rate",
+                "operator": "<=",
+                "status": "confirmed",
+                "unit": "percent",
+                "value": 11.0
+              },
+              "spend_usd": 518.4
+            },
+            "fundable": false,
+            "notes": [],
+            "pair_cap_usd": null,
+            "rank_value": {
+              "exact": 4.5473684210526315,
+              "order": "lower is better",
+              "status": "confirmed",
+              "value": 4.55
+            },
+            "result_id": "calc_01",
+            "scope_cap_usd": null,
+            "scope_id": "scope_536",
+            "upcoming_limits": []
+          },
+          {
+            "ad_id": "ad_114",
+            "binding": null,
+            "blockers": [],
+            "decision_entry": {
+              "ad_variant_id": "ad_114",
+              "primary": {
+                "name": "cost_per_outcome",
+                "status": "confirmed",
+                "unit": "USD",
+                "value": 6.17
+              },
+              "qualifying_outcomes": 84,
+              "scope": {
+                "scope_id": "scope_536"
+              },
+              "secondary": {
+                "limit": 10,
+                "meets_limit": true,
+                "name": "post_publish_verification_failure_rate",
+                "operator": "<=",
+                "status": "confirmed",
+                "unit": "percent",
+                "value": 8.0
+              },
+              "spend_usd": 518.4
+            },
+            "fundable": true,
+            "notes": [],
+            "pair_cap_usd": null,
+            "rank_value": {
+              "exact": 6.171428571428572,
+              "order": "lower is better",
+              "status": "confirmed",
+              "value": 6.17
+            },
+            "result_id": "calc_02",
+            "scope_cap_usd": null,
+            "scope_id": "scope_536",
+            "upcoming_limits": []
+          }
+        ]
+      }
+    },
+    {
+      "kind": "tool_result",
+      "turn": 1,
+      "id": "call_1a956578d4794f5c9b1f4292845ed5ec",
+      "name": "get_creative",
+      "is_error": false,
+      "result": {
+        "ad_copy": "Ready to share your first Lovable project? Verify that the required workflow works, then publish it and check the URL.",
+        "ad_id": "ad_113",
+        "ad_source": "campaign",
+        "brand": "Lovable",
+        "campaign_id": "campaign_24",
+        "cta": null,
+        "duration": "00:15",
+        "file": "tools-that-fit-15s-2671352843267916.mp4",
+        "media_type": "video",
+        "notes": [
+          "cta is null: the ad has no CTA label."
+        ]
+      }
+    },
+    {
+      "kind": "tool_result",
+      "turn": 1,
+      "id": "call_95817903464d4929ace75493e0a81132",
+      "name": "get_creative",
+      "is_error": false,
+      "result": {
+        "ad_copy": "Start with the example brief and build a working version in Lovable. Check the starter workflow before you publish.",
+        "ad_id": "ad_114",
+        "ad_source": "campaign",
+        "brand": "Lovable",
+        "campaign_id": "campaign_24",
+        "cta": null,
+        "duration": "00:15",
+        "file": "tools-that-fit-15s-2671352843267916.mp4",
+        "media_type": "video",
+        "notes": [
+          "cta is null: the ad has no CTA label."
+        ]
+      }
+    },
+    {
+      "kind": "tool_result",
+      "turn": 1,
+      "id": "call_daa3229eca8949c0a4518e7a0e81d4db",
+      "name": "inspect_media",
+      "is_error": false,
+      "result": {
+        "ad_copy": "Ready to share your first Lovable project? Verify that the required workflow works, then publish it and check the URL.",
+        "ad_id": "ad_113",
+        "cta": null,
+        "duration": "00:15",
+        "focus": "Identify the visual content and the sequence relevant to the verified first published project.",
+        "frames": [
+          "t=00:00.000",
+          "t=00:00.500",
+          "t=00:01.000",
+          "t=00:01.500",
+          "t=00:02.000",
+          "t=00:02.677",
+          "t=00:03.000",
+          "t=00:03.366",
+          "t=00:03.691",
+          "t=00:04.000",
+          "t=00:04.445",
+          "t=00:05.200",
+          "t=00:05.733",
+          "t=00:06.000",
+          "t=00:06.300",
+          "t=00:07.131",
+          "t=00:07.963",
+          "t=00:08.977",
+          "t=00:09.991",
+          "t=00:10.745",
+          "t=00:11.500",
+          "t=00:12.000",
+          "t=00:14.000",
+          "t=00:14.500"
+        ],
+        "media_type": "video",
+        "notes": [
+          "cta is null: the ad has no CTA label.",
+          "Audio is not analyzed: frames cannot show voice-over, music or sound."
+        ],
+        "reading": {
+          "elements": [
+            "Group chat mockup about shifts",
+            "Lovable prompt input and send button",
+            "Team scheduling dashboard with attendance and time-off controls",
+            "Black background with blue and pink gradient",
+            "Lovable logo and end card"
+          ],
+          "notable_details": [
+            "The dashboard is presented as a generated shift schedule, with attendance and time-off features.",
+            "No price, QR code or app-store badge is visible.",
+            "Some dashboard text is small."
+          ],
+          "on_image_text": [
+            "Still sorting shifts\nin the group chat?",
+            "Damson & Rye crew · 10",
+            "Maya",
+            "Anyone take my Thu close?",
+            "Sam",
+            "Running 10 late",
+            "Priya",
+            "Off Fri–Mon?",
+            "Ask Lovable...",
+            "Create a shared shift schedule\nwith attendance and leave",
+            "Damson & Rye",
+            "Shifts",
+            "Shared with 10",
+            "This week",
+            "Thu, Nov 12 to Sun, Nov 15",
+            "Crew",
+            "Thu 12",
+            "Today",
+            "Fri 13",
+            "Sat 14",
+            "Sun 15",
+            "Maya Chen",
+            "Shift lead",
+            "Leo Ramos",
+            "Barista",
+            "Sam Whitfield",
+            "Priya Nair",
+            "Front of house",
+            "3–10p",
+            "6a–1p",
+            "10a–4p",
+            "9a–3p",
+            "7a–2p",
+            "Close",
+            "Open",
+            "Mid",
+            "1 of 2 in",
+            "Time off",
+            "1 request",
+            "In 5:58a",
+            "Check in",
+            "Fri, Nov 13 to Mon, Nov 16 · 4 days",
+            "Decline",
+            "Approve",
+            "2 of 2 in",
+            "All caught up",
+            "In 9:10a",
+            "Approved",
+            "Off",
+            "Leave",
+            "One schedule the\nwhole team can see",
+            "Build what\nyou need with",
+            "Lovable"
+          ],
+          "people": "Small staff profile photos in the chat and dashboard; no full people shown.",
+          "product_visible": true,
+          "scene_timeline": [
+            {
+              "description": "A group chat mockup shows three staff messages about shifts as a headline appears above it.",
+              "end_ms": 1000,
+              "on_screen_text": "Still sorting shifts\nin the group chat?\nDamson & Rye crew · 10\nMaya\nAnyone take my Thu close?\nSam\nRunning 10 late\nPriya\nOff Fri–Mon?",
+              "range": "00:00–00:01",
+              "start_ms": 0
+            },
+            {
+              "description": "The chat is replaced by a Lovable prompt box. A request is typed progressively, and a cursor moves to the send arrow.",
+              "end_ms": 5733,
+              "on_screen_text": "Still sorting shifts\nin the group chat?\nAsk Lovable...\nCreate a shared shift schedule\nwith attendance and leave",
+              "range": "00:01–00:05.733",
+              "start_ms": 1000
+            },
+            {
+              "description": "The prompt view transitions into a blurred dashboard.",
+              "end_ms": 6000,
+              "on_screen_text": null,
+              "range": "00:05.733–00:06",
+              "start_ms": 5733
+            },
+            {
+              "description": "A weekly shift dashboard appears. A shift moves between staff rows, a check-in is recorded, and a time-off request is approved, changing the schedule to show leave.",
+              "end_ms": 9991,
+              "on_screen_text": "Damson & Rye  Shifts\nShared with 10\nThis week\nThu, Nov 12 to Sun, Nov 15\nCrew\nThu 12  Today  Fri 13  Sat 14  Sun 15\nMaya Chen\nShift lead\nLeo Ramos\nBarista\nSam Whitfield\nBarista\nPriya Nair\nFront of house\nToday\n1 of 2 in\nTime off\n1 request\nCheck in\nDecline\nApprove\n2 of 2 in\nAll caught up\nApproved\nOff\nLeave",
+              "range": "00:06–00:09.991",
+              "start_ms": 6000
+            },
+            {
+              "description": "The completed dashboard moves beneath a large headline about the shared schedule.",
+              "end_ms": 14000,
+              "on_screen_text": "One schedule the\nwhole team can see\nDamson & Rye  Shifts\nShared with 10\nThis week\nToday\nTime off\nApproved",
+              "range": "00:09.991–00:14",
+              "start_ms": 9991
+            },
+            {
+              "description": "Black end card with the multicolored Lovable logo and a white message.",
+              "end_ms": 14500,
+              "on_screen_text": "Build what\nyou need with\nLovable",
+              "range": "00:14–00:14.5",
+              "start_ms": 14000
+            }
+          ],
+          "store_or_market_named": null,
+          "summary": "A Lovable interface is shown turning a typed request for a shared shift schedule into a team scheduling dashboard. The video ends with the message “Build what you need with Lovable.”",
+          "text_language": "English"
+        }
+      }
+    },
+    {
+      "kind": "tool_result",
+      "turn": 1,
+      "id": "call_c36aaece409b46908c08d0fb15025a83",
+      "name": "inspect_media",
+      "is_error": false,
+      "result": {
+        "ad_copy": "Start with the example brief and build a working version in Lovable. Check the starter workflow before you publish.",
+        "ad_id": "ad_114",
+        "cta": null,
+        "duration": "00:15",
+        "focus": "Identify the visual content and the sequence relevant to the verified first published project.",
+        "frames": [
+          "t=00:00.000",
+          "t=00:00.500",
+          "t=00:01.000",
+          "t=00:01.500",
+          "t=00:02.000",
+          "t=00:02.677",
+          "t=00:03.000",
+          "t=00:03.366",
+          "t=00:03.691",
+          "t=00:04.000",
+          "t=00:04.445",
+          "t=00:05.200",
+          "t=00:05.733",
+          "t=00:06.000",
+          "t=00:06.300",
+          "t=00:07.131",
+          "t=00:07.963",
+          "t=00:08.977",
+          "t=00:09.991",
+          "t=00:10.745",
+          "t=00:11.500",
+          "t=00:12.000",
+          "t=00:14.000",
+          "t=00:14.500"
+        ],
+        "media_type": "video",
+        "notes": [
+          "cta is null: the ad has no CTA label.",
+          "Audio is not analyzed: frames cannot show voice-over, music or sound."
+        ],
+        "reading": {
+          "elements": [
+            "Group chat mockup about shifts",
+            "Lovable prompt input and send button",
+            "Team scheduling dashboard with attendance and time-off controls",
+            "Black background with blue and pink gradient",
+            "Lovable logo and end card"
+          ],
+          "notable_details": [
+            "The dashboard is presented as a generated shift schedule, with attendance and time-off features.",
+            "No price, QR code or app-store badge is visible.",
+            "Some dashboard text is small."
+          ],
+          "on_image_text": [
+            "Still sorting shifts\nin the group chat?",
+            "Damson & Rye crew · 10",
+            "Maya",
+            "Anyone take my Thu close?",
+            "Sam",
+            "Running 10 late",
+            "Priya",
+            "Off Fri–Mon?",
+            "Ask Lovable...",
+            "Create a shared shift schedule\nwith attendance and leave",
+            "Damson & Rye",
+            "Shifts",
+            "Shared with 10",
+            "This week",
+            "Thu, Nov 12 to Sun, Nov 15",
+            "Crew",
+            "Thu 12",
+            "Today",
+            "Fri 13",
+            "Sat 14",
+            "Sun 15",
+            "Maya Chen",
+            "Shift lead",
+            "Leo Ramos",
+            "Barista",
+            "Sam Whitfield",
+            "Priya Nair",
+            "Front of house",
+            "3–10p",
+            "6a–1p",
+            "10a–4p",
+            "9a–3p",
+            "7a–2p",
+            "Close",
+            "Open",
+            "Mid",
+            "1 of 2 in",
+            "Time off",
+            "1 request",
+            "In 5:58a",
+            "Check in",
+            "Fri, Nov 13 to Mon, Nov 16 · 4 days",
+            "Decline",
+            "Approve",
+            "2 of 2 in",
+            "All caught up",
+            "In 9:10a",
+            "Approved",
+            "Off",
+            "Leave",
+            "One schedule the\nwhole team can see",
+            "Build what\nyou need with",
+            "Lovable"
+          ],
+          "people": "Small staff profile photos in the chat and dashboard; no full people shown.",
+          "product_visible": true,
+          "scene_timeline": [
+            {
+              "description": "A group chat mockup shows three staff messages about shifts as a headline appears above it.",
+              "end_ms": 1000,
+              "on_screen_text": "Still sorting shifts\nin the group chat?\nDamson & Rye crew · 10\nMaya\nAnyone take my Thu close?\nSam\nRunning 10 late\nPriya\nOff Fri–Mon?",
+              "range": "00:00–00:01",
+              "start_ms": 0
+            },
+            {
+              "description": "The chat is replaced by a Lovable prompt box. A request is typed progressively, and a cursor moves to the send arrow.",
+              "end_ms": 5733,
+              "on_screen_text": "Still sorting shifts\nin the group chat?\nAsk Lovable...\nCreate a shared shift schedule\nwith attendance and leave",
+              "range": "00:01–00:05.733",
+              "start_ms": 1000
+            },
+            {
+              "description": "The prompt view transitions into a blurred dashboard.",
+              "end_ms": 6000,
+              "on_screen_text": null,
+              "range": "00:05.733–00:06",
+              "start_ms": 5733
+            },
+            {
+              "description": "A weekly shift dashboard appears. A shift moves between staff rows, a check-in is recorded, and a time-off request is approved, changing the schedule to show leave.",
+              "end_ms": 9991,
+              "on_screen_text": "Damson & Rye  Shifts\nShared with 10\nThis week\nThu, Nov 12 to Sun, Nov 15\nCrew\nThu 12  Today  Fri 13  Sat 14  Sun 15\nMaya Chen\nShift lead\nLeo Ramos\nBarista\nSam Whitfield\nBarista\nPriya Nair\nFront of house\nToday\n1 of 2 in\nTime off\n1 request\nCheck in\nDecline\nApprove\n2 of 2 in\nAll caught up\nApproved\nOff\nLeave",
+              "range": "00:06–00:09.991",
+              "start_ms": 6000
+            },
+            {
+              "description": "The completed dashboard moves beneath a large headline about the shared schedule.",
+              "end_ms": 14000,
+              "on_screen_text": "One schedule the\nwhole team can see\nDamson & Rye  Shifts\nShared with 10\nThis week\nToday\nTime off\nApproved",
+              "range": "00:09.991–00:14",
+              "start_ms": 9991
+            },
+            {
+              "description": "Black end card with the multicolored Lovable logo and a white message.",
+              "end_ms": 14500,
+              "on_screen_text": "Build what\nyou need with\nLovable",
+              "range": "00:14–00:14.5",
+              "start_ms": 14000
+            }
+          ],
+          "store_or_market_named": null,
+          "summary": "A Lovable interface is shown turning a typed request for a shared shift schedule into a team scheduling dashboard. The video ends with the message “Build what you need with Lovable.”",
+          "text_language": "English"
+        }
+      }
+    },
+    {
+      "kind": "tool_result",
+      "turn": 1,
+      "id": "call_ffee3788fa4f401c806cb98999f177df",
+      "name": "get_ad_limits",
+      "is_error": false,
+      "result": {
+        "as_of": "2026-02-08",
+        "limits": []
+      }
+    },
+    {
+      "kind": "turn",
+      "turn": 2,
+      "model": "gpt-6.1-terra",
+      "stop_reason": "tool_use",
+      "text": null,
+      "tool_calls": [
+        {
+          "id": "call_527e5a8d0ed4466088b3492fa0668f08",
+          "name": "check_plan",
+          "input": {
+            "plan": {
+              "allocations": [
+                {
+                  "ad_variant_id": "ad_114",
+                  "scope": {
+                    "scope_id": "scope_536"
+                  },
+                  "allocation_usd": 145
+                }
+              ],
+              "decision_metrics": [
+                {
+                  "ad_variant_id": "ad_113",
+                  "primary": {
+                    "name": "cost_per_outcome",
+                    "status": "confirmed",
+                    "unit": "USD",
+                    "value": 4.55
+                  },
+                  "qualifying_outcomes": 114,
+                  "scope": {
+                    "scope_id": "scope_536"
+                  },
+                  "secondary": {
+                    "limit": 10,
+                    "meets_limit": false,
+                    "name": "post_publish_verification_failure_rate",
+                    "operator": "<=",
+                    "status": "confirmed",
+                    "unit": "percent",
+                    "value": 11.0
+                  },
+                  "spend_usd": 518.4
+                },
+                {
+                  "ad_variant_id": "ad_114",
+                  "primary": {
+                    "name": "cost_per_outcome",
+                    "status": "confirmed",
+                    "unit": "USD",
+                    "value": 6.17
+                  },
+                  "qualifying_outcomes": 84,
+                  "scope": {
+                    "scope_id": "scope_536"
+                  },
+                  "secondary": {
+                    "limit": 10,
+                    "meets_limit": true,
+                    "name": "post_publish_verification_failure_rate",
+                    "operator": "<=",
+                    "status": "confirmed",
+                    "unit": "percent",
+                    "value": 8.0
+                  },
+                  "spend_usd": 518.4
+                }
+              ],
+              "creative_recommendations": [],
+              "comparisons": [
+                {
+                  "status": "proposed",
+                  "comparison_id": null,
+                  "arms": [
+                    "ad_113 copy",
+                    "ad_114 copy"
+                  ],
+                  "varied": [
+                    "ad copy"
+                  ],
+                  "held_fixed": [
+                    "video",
+                    "audience",
+                    "CTA",
+                    "offer",
+                    "placement"
+                  ],
+                  "decision_rule": "Randomly assign the two copy versions; select the lower cost per verified first published working project among arms with confirmed post-publish verification failure rate at or below 10%."
+                }
+              ],
+              "evidence_refs": [
+                {
+                  "source_id": "case_408",
+                  "detail": "$145 budget, eligible Northeast placement, single lead and 10% verification failure limit."
+                },
+                {
+                  "source_id": "outcome-report_2356",
+                  "detail": "ad_113 verified first published projects in scope_536."
+                },
+                {
+                  "source_id": "secondary-report_1199",
+                  "detail": "ad_113 post-publish verification failures in scope_536."
+                },
+                {
+                  "source_id": "outcome-report_2358",
+                  "detail": "ad_114 verified first published projects in scope_536."
+                },
+                {
+                  "source_id": "secondary-report_1200",
+                  "detail": "ad_114 post-publish verification failures in scope_536."
+                },
+                {
+                  "source_id": "ad_113",
+                  "detail": "Current ad copy, null CTA and video used to design the proposed test."
+                },
+                {
+                  "source_id": "ad_114",
+                  "detail": "Current ad copy, null CTA and video used to design the proposed test."
+                }
+              ],
+              "rationale": "Fund ad_114 with $145 in the eligible Northeast placement: its confirmed $6.17 cost and 8% failure rate pass. Ad_113 costs $4.55 but fails at 11%. Nothing remains unallocated. Reconsider ad_113 if new confirmed results bring its failure rate to 10% or less while it retains a lower cost.",
+              "calc_result_ids": [
+                "calc_01",
+                "calc_02"
+              ]
+            }
+          }
+        }
+      ]
+    },
+    {
+      "kind": "tool_result",
+      "turn": 2,
+      "id": "call_527e5a8d0ed4466088b3492fa0668f08",
+      "name": "check_plan",
+      "is_error": false,
+      "result": {
+        "status": "OK",
+        "warnings": []
+      }
+    },
+    {
+      "kind": "turn",
+      "turn": 3,
+      "model": "gpt-6.1-terra",
+      "stop_reason": "tool_use",
+      "text": null,
+      "tool_calls": [
+        {
+          "id": "call_5118eb14ab2e4a95bd10d4fd36c0d4a2",
+          "name": "submit_plan",
+          "input": {
+            "plan": {
+              "allocations": [
+                {
+                  "ad_variant_id": "ad_114",
+                  "scope": {
+                    "scope_id": "scope_536"
+                  },
+                  "allocation_usd": 145
+                }
+              ],
+              "decision_metrics": [
+                {
+                  "ad_variant_id": "ad_113",
+                  "primary": {
+                    "name": "cost_per_outcome",
+                    "status": "confirmed",
+                    "unit": "USD",
+                    "value": 4.55
+                  },
+                  "qualifying_outcomes": 114,
+                  "scope": {
+                    "scope_id": "scope_536"
+                  },
+                  "secondary": {
+                    "limit": 10,
+                    "meets_limit": false,
+                    "name": "post_publish_verification_failure_rate",
+                    "operator": "<=",
+                    "status": "confirmed",
+                    "unit": "percent",
+                    "value": 11.0
+                  },
+                  "spend_usd": 518.4
+                },
+                {
+                  "ad_variant_id": "ad_114",
+                  "primary": {
+                    "name": "cost_per_outcome",
+                    "status": "confirmed",
+                    "unit": "USD",
+                    "value": 6.17
+                  },
+                  "qualifying_outcomes": 84,
+                  "scope": {
+                    "scope_id": "scope_536"
+                  },
+                  "secondary": {
+                    "limit": 10,
+                    "meets_limit": true,
+                    "name": "post_publish_verification_failure_rate",
+                    "operator": "<=",
+                    "status": "confirmed",
+                    "unit": "percent",
+                    "value": 8.0
+                  },
+                  "spend_usd": 518.4
+                }
+              ],
+              "creative_recommendations": [],
+              "comparisons": [
+                {
+                  "status": "proposed",
+                  "comparison_id": null,
+                  "arms": [
+                    "ad_113 copy",
+                    "ad_114 copy"
+                  ],
+                  "varied": [
+                    "ad copy"
+                  ],
+                  "held_fixed": [
+                    "video",
+                    "audience",
+                    "CTA",
+                    "offer",
+                    "placement"
+                  ],
+                  "decision_rule": "Randomly assign the two copy versions; select the lower cost per verified first published working project among arms with confirmed post-publish verification failure rate at or below 10%."
+                }
+              ],
+              "evidence_refs": [
+                {
+                  "source_id": "case_408",
+                  "detail": "$145 budget, eligible Northeast placement, single lead and 10% verification failure limit."
+                },
+                {
+                  "source_id": "outcome-report_2356",
+                  "detail": "ad_113 verified first published projects in scope_536."
+                },
+                {
+                  "source_id": "secondary-report_1199",
+                  "detail": "ad_113 post-publish verification failures in scope_536."
+                },
+                {
+                  "source_id": "outcome-report_2358",
+                  "detail": "ad_114 verified first published projects in scope_536."
+                },
+                {
+                  "source_id": "secondary-report_1200",
+                  "detail": "ad_114 post-publish verification failures in scope_536."
+                },
+                {
+                  "source_id": "ad_113",
+                  "detail": "Current ad copy, null CTA and video used to design the proposed test."
+                },
+                {
+                  "source_id": "ad_114",
+                  "detail": "Current ad copy, null CTA and video used to design the proposed test."
+                }
+              ],
+              "rationale": "Fund ad_114 with $145 in the eligible Northeast placement: its confirmed $6.17 cost and 8% failure rate pass. Ad_113 costs $4.55 but fails at 11%. Nothing remains unallocated. Reconsider ad_113 if new confirmed results bring its failure rate to 10% or less while it retains a lower cost.",
+              "calc_result_ids": [
+                "calc_01",
+                "calc_02"
+              ]
+            }
+          }
+        }
+      ]
+    },
+    {
+      "kind": "review",
+      "turn": 3,
+      "ok": true,
+      "errors": [],
+      "warnings": [],
+      "round": 0
+    },
+    {
+      "kind": "tool_result",
+      "turn": 3,
+      "id": "call_5118eb14ab2e4a95bd10d4fd36c0d4a2",
+      "name": "submit_plan",
+      "is_error": false,
+      "result": {
+        "status": "accepted"
+      }
+    },
+    {
+      "kind": "evidence_completed",
+      "added": [
+        "delivery_1131"
+      ]
+    },
+    {
+      "kind": "final",
+      "status": "accepted",
+      "turns": 3,
+      "validation": []
+    }
+  ],
+  "final_row": {
+    "case_id": "case_408",
+    "allocations_json": "[{\"ad_variant_id\":\"ad_114\",\"scope\":{\"scope_id\":\"scope_536\"},\"allocation_usd\":145}]",
+    "unallocated_budget_usd": "0",
+    "decision_metrics_json": "[{\"ad_variant_id\":\"ad_113\",\"scope\":{\"scope_id\":\"scope_536\"},\"primary\":{\"name\":\"cost_per_outcome\",\"value\":4.55,\"unit\":\"USD\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"post_publish_verification_failure_rate\",\"value\":11.0,\"unit\":\"percent\",\"status\":\"confirmed\",\"operator\":\"<=\",\"limit\":10,\"meets_limit\":false},\"spend_usd\":518.4,\"qualifying_outcomes\":114.0},{\"ad_variant_id\":\"ad_114\",\"scope\":{\"scope_id\":\"scope_536\"},\"primary\":{\"name\":\"cost_per_outcome\",\"value\":6.17,\"unit\":\"USD\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"post_publish_verification_failure_rate\",\"value\":8.0,\"unit\":\"percent\",\"status\":\"confirmed\",\"operator\":\"<=\",\"limit\":10,\"meets_limit\":true},\"spend_usd\":518.4,\"qualifying_outcomes\":84.0}]",
+    "creative_recommendations_json": "[]",
+    "comparisons_json": "[{\"status\":\"proposed\",\"comparison_id\":null,\"arms\":[\"ad_113 copy\",\"ad_114 copy\"],\"varied\":[\"ad copy\"],\"held_fixed\":[\"video\",\"audience\",\"CTA\",\"offer\",\"placement\"],\"decision_rule\":\"Randomly assign the two copy versions; select the lower cost per verified first published working project among arms with confirmed post-publish verification failure rate at or below 10%.\"}]",
+    "evidence_refs_json": "[{\"source_id\":\"case_408\",\"detail\":\"$145 budget, eligible Northeast placement, single lead and 10% verification failure limit.\"},{\"source_id\":\"outcome-report_2356\",\"detail\":\"ad_113 verified first published projects in scope_536.\"},{\"source_id\":\"secondary-report_1199\",\"detail\":\"ad_113 post-publish verification failures in scope_536.\"},{\"source_id\":\"outcome-report_2358\",\"detail\":\"ad_114 verified first published projects in scope_536.\"},{\"source_id\":\"secondary-report_1200\",\"detail\":\"ad_114 post-publish verification failures in scope_536.\"},{\"source_id\":\"ad_113\",\"detail\":\"Current ad copy, null CTA and video used to design the proposed test.\"},{\"source_id\":\"ad_114\",\"detail\":\"Current ad copy, null CTA and video used to design the proposed test.\"},{\"source_id\":\"delivery_1131\",\"detail\":\"delivery behind the spend and outcomes of ad_114 in scope_536\"}]",
+    "rationale": "Fund ad_114 with $145 in the eligible Northeast placement: its confirmed $6.17 cost and 8% failure rate pass. Ad_113 costs $4.55 but fails at 11%. Nothing remains unallocated. Reconsider ad_113 if new confirmed results bring its failure rate to 10% or less while it retains a lower cost."
+  }
+}

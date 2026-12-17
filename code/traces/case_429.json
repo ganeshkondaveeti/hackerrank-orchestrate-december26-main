@@ -1,0 +1,806 @@
+{
+  "case_id": "case_429",
+  "run_id": "20261213T082651Z-d322f2",
+  "calls": [
+    {
+      "role": "understand",
+      "model": "gpt-6.1-terra",
+      "case_id": "case_429",
+      "input_tokens": 399,
+      "output_tokens": 225,
+      "cache_creation_input_tokens": 0,
+      "cache_read_input_tokens": 2027,
+      "batch": false,
+      "cache_hit": false,
+      "latency_ms": 3926,
+      "stop_reason": "end_turn",
+      "prompt_hash": "a219d83ed304eababb67aca12a7d01733b3f8be50bcf7bc653a5dd07f1ab431c",
+      "run_id": "20261213T082651Z-d322f2"
+    },
+    {
+      "role": "agent",
+      "model": "gpt-6.1-terra",
+      "case_id": "case_429",
+      "input_tokens": 1343,
+      "output_tokens": 158,
+      "cache_creation_input_tokens": 0,
+      "cache_read_input_tokens": 4642,
+      "batch": false,
+      "cache_hit": false,
+      "latency_ms": 2957,
+      "stop_reason": "tool_use",
+      "prompt_hash": "755a723a386847430ba25492d35f5cafe5fda85c03b8a38d22b006ddfa5c213a",
+      "run_id": "20261213T082651Z-d322f2"
+    },
+    {
+      "role": "agent",
+      "model": "gpt-6.1-terra",
+      "case_id": "case_429",
+      "input_tokens": 1180,
+      "output_tokens": 177,
+      "cache_creation_input_tokens": 0,
+      "cache_read_input_tokens": 5982,
+      "batch": false,
+      "cache_hit": false,
+      "latency_ms": 3127,
+      "stop_reason": "tool_use",
+      "prompt_hash": "18eeee7df4127cf2d9a80011109f77bcafb28b32c89925bf0f299b5ceab30067",
+      "run_id": "20261213T082651Z-d322f2"
+    },
+    {
+      "role": "agent",
+      "model": "gpt-6.1-terra",
+      "case_id": "case_429",
+      "input_tokens": 643,
+      "output_tokens": 512,
+      "cache_creation_input_tokens": 0,
+      "cache_read_input_tokens": 7159,
+      "batch": false,
+      "cache_hit": false,
+      "latency_ms": 6927,
+      "stop_reason": "tool_use",
+      "prompt_hash": "af031aa136a7050799768698ee976e1fced35d85c4c9dc67ccb30916e4cead1d",
+      "run_id": "20261213T082651Z-d322f2"
+    },
+    {
+      "role": "agent",
+      "model": "gpt-6.1-terra",
+      "case_id": "case_429",
+      "input_tokens": 505,
+      "output_tokens": 483,
+      "cache_creation_input_tokens": 0,
+      "cache_read_input_tokens": 7799,
+      "batch": false,
+      "cache_hit": false,
+      "latency_ms": 6765,
+      "stop_reason": "tool_use",
+      "prompt_hash": "f0403e145d9b798ff9eefeebeb679f8445c15e13aec8e65d1b43a2c800619c6e",
+      "run_id": "20261213T082651Z-d322f2"
+    }
+  ],
+  "notes": [],
+  "request": {
+    "case_id": "case_429",
+    "campaign_id": "campaign_23",
+    "question": "Before releasing the US Eastern Stripe budget, confirm whether either ad clears the first-attempt routing requirement. Spend only if both safety checks pass. Among approved ads, prefer lower cost per merchant’s first completed checkout on the assigned test-mode link. The audited rate must be at least 94%. Divide audited merchants whose first checkout attempt used their assigned test-mode link by all audited merchants who attempted a checkout. A corrected retry can count as an eventual qualifying checkout but cannot pass this first-attempt check. Require zero live-mode misroutes in the separate live-mode routing review. The first-attempt floor and the zero-misroute requirement apply separately.",
+    "as_of": "2026-10-23",
+    "decision_deadline": "2026-10-26",
+    "budget_usd": 140.0,
+    "objective": "cost_per_outcome",
+    "success_event": "first_completed_assigned_test_mode_checkout",
+    "outcome_value_usd": null,
+    "incentive_cost_usd": null,
+    "secondary_metric": "first_attempt_assigned_test_link_share",
+    "secondary_operator": ">=",
+    "secondary_limit_pct": 94.0,
+    "request_set": "scored",
+    "source_id": "case_429"
+  },
+  "facts": {
+    "asks": [
+      {
+        "kind": "allocation",
+        "description": "Decide whether to release the US Eastern Stripe budget, preferring the lower cost per merchant’s first completed checkout among approved ads."
+      },
+      {
+        "kind": "other",
+        "description": "Confirm whether each ad passes both separate routing safety checks: an audited first-attempt assigned-link rate of at least 94% and 0 live-mode misroutes."
+      }
+    ],
+    "value_terms": [],
+    "test_pricing": null,
+    "result_needed_by": null,
+    "directives": {
+      "single_lead": false,
+      "max_placements": null,
+      "named_markets": [
+        "US Eastern"
+      ],
+      "fill_to_cap": false,
+      "reserve_usd": null,
+      "single_block": false,
+      "other": [
+        "Spend only if both safety checks pass.",
+        "Apply the first-attempt floor and live-mode misroute requirement separately."
+      ]
+    },
+    "block_quotes": [],
+    "projection_rule": null,
+    "counting_rule": "For the first-attempt rate, divide audited merchants whose first checkout attempt used their assigned test-mode link by all audited merchants who attempted a checkout. A corrected retry can count as an eventual qualifying checkout but cannot pass the first-attempt check.",
+    "named_ads": [
+      "ad_107",
+      "ad_108"
+    ],
+    "named_scopes": [
+      "scope_548"
+    ],
+    "stated_secondary_window_days": null
+  },
+  "overview": "# Campaign block\ncampaign_id: campaign_23\nbrand: Stripe\nheadline: Get merchants to complete their first Payment Link checkout\nabout: Get small merchants in the US Eastern and Pacific time zones to complete their first Stripe Payment Link checkout in test mode. Each merchant uses the assigned test exercise.\nprimary metric: Cost per completed test checkout.\nqualifying outcome: The first completed Stripe test checkout on the Payment Link for the assigned exercise.\ntotal budget usd: 620 | testing allowance usd: 310\ndecision deadline: Within three days of the reporting cutoff, using settled test-mode events.\n\n## Campaign ads (ad_id | media | cta | copy)\n- ad_107 | video | Sign Up | Try the Payment Link workflow in test mode. Share your link, open it as a customer, and complete your first test checkout.\n- ad_108 | video | Sign Up | Start with a Payment Link instead of building a checkout page. Create a link and try a payment in Stripe test mode.\n- ad_111 | video | Sign Up | Create a payment link and share with your customers across multiple channels. Get started with Stripe\n- ad_112 | video | Sign Up | Get paid today with no code, no website. Launch today\n- ad_177 | video | Sign Up | Open the assigned Payment Link in test mode before starting checkout.\nTry the Payment Link workflow in test mode. Share your link, open it as a customer, and complete your first test checkout.\n- ad_178 | video | Learn More | Open the assigned Payment Link in test mode before starting checkout.\nTry the Payment Link workflow in test mode. Share your link, open it as a customer, and complete your first test checkout.\n- ad_191 | video | Sign Up | Prueba el proceso de Payment Link en modo de prueba. Comparte tu enlace, ábrelo como si fueras un cliente y completa tu primer pago de prueba.\n- ad_204 | video | Learn More | Use the assigned Stripe Payment Link to complete a test-mode checkout.\n- ad_205 | video | Sign Up | Use the assigned Stripe Payment Link to complete a test-mode checkout.\n\n## Peer ads, benchmarks only, never funded (ad_id | brand | media | cta | copy)\n- ad_109 | Square | image | Learn More | Automate billing by storing customer cards on file — which means you get paid faster. Get Square Invoices now.\n- ad_110 | Square | image | See details | Square makes it easy to get your business set up and ready to take payments. Sign up and start selling today.\n\n# Case block\ncase_id: case_429 | as_of: 2026-10-23 | decision_deadline: 2026-10-26\nbudget_usd: 140 | objective: cost_per_outcome | success_event: first_completed_assigned_test_mode_checkout\noutcome_value_usd: - | incentive_cost_usd: -\nsecondary: first_attempt_assigned_test_link_share >= 94 percent\nquestion: Before releasing the US Eastern Stripe budget, confirm whether either ad clears the first-attempt routing requirement. Spend only if both safety checks pass. Among approved ads, prefer lower cost per merchant’s first completed checkout on the assigned test-mode link. The audited rate must be at least 94%. Divide audited merchants whose first checkout attempt used their assigned test-mode link by all audited merchants who attempted a checkout. A corrected retry can count as an eventual qualifying checkout but cannot pass this first-attempt check. Require zero live-mode misroutes in the separate live-mode routing review. The first-attempt floor and the zero-misroute requirement apply separately.\n\n## Request facts (checked against the case)\n{\"asks\":[{\"kind\":\"allocation\",\"description\":\"Decide whether to release the US Eastern Stripe budget, preferring the lower cost per merchant’s first completed checkout among approved ads.\"},{\"kind\":\"other\",\"description\":\"Confirm whether each ad passes both separate routing safety checks: an audited first-attempt assigned-link rate of at least 94% and 0 live-mode misroutes.\"}],\"directives\":{\"named_markets\":[\"US Eastern\"],\"other\":[\"Spend only if both safety checks pass.\",\"Apply the first-attempt floor and live-mode misroute requirement separately.\"]},\"counting_rule\":\"For the first-attempt rate, divide audited merchants whose first checkout attempt used their assigned test-mode link by all audited merchants who attempted a checkout. A corrected retry can count as an eventual qualifying checkout but cannot pass the first-attempt check.\",\"named_ads\":[\"ad_107\",\"ad_108\"],\"named_scopes\":[\"scope_548\"]}\n\n## Client scopes (scope_id | eligible | scope cap usd | country | region | audience | platform | channel | device | os | language | age band)\n- scope_548 | yes | 140 | US | US Eastern | Merchant teams preparing a first checkout in test mode | Facebook | facebook_feed | desktop | ChromeOS | en-US | 45-54\n- scope_549 | no | - | BR | São Paulo | Merchant teams preparing a first checkout in test mode | Facebook | facebook_feed | desktop | ChromeOS | en-US | 45-54\n\n## Deliveries (delivery_id | ad | scope | date | spend usd | impressions | clicks | first_completed_assigned_test_mode_checkout: status count report | first_attempt_assigned_test_link_share: status numerator/denominator report)\n- delivery_1148 | ad_107 | scope_548 | 2026-10-07 | 479.85 | 26842 | 855 | confirmed 115 outcome-report_2395 | confirmed 93/100 secondary-report_2524\n- delivery_1149 | ad_108 | scope_548 | 2026-10-07 | 479.85 | 37940 | 2158 | confirmed 85 outcome-report_2397 | confirmed 92/100 secondary-report_2525\n- delivery_1150 | ad_107 | scope_549 | 2026-10-07 | 479.85 | 57971 | 1909 | confirmed 140 outcome-report_2400 | unavailable -/- -\n\n## Ad limits (limit_id | ad | scope | state | max spend usd | remaining capacity | effective | reason)\n- none\n\n## A/B tests touching this case (comparison_id: arm_id -> delivery_id; changed; held fixed)\n- none\n\n## Video segment reports available (delivery_id: rows)\n- none",
+  "events": [
+    {
+      "kind": "turn",
+      "turn": 1,
+      "model": "gpt-6.1-terra",
+      "stop_reason": "tool_use",
+      "text": null,
+      "tool_calls": [
+        {
+          "id": "call_70a5c2c8cdd04aa39b590b88519594ec",
+          "name": "compute_all_pairs",
+          "input": {}
+        },
+        {
+          "id": "call_949a6cba95d04c9089921a4ace04a349",
+          "name": "get_secondary",
+          "input": {
+            "delivery_id": "delivery_1148",
+            "metric": "first_attempt_assigned_test_link_share"
+          }
+        },
+        {
+          "id": "call_ff09de935a074793b069a29380461794",
+          "name": "get_secondary",
+          "input": {
+            "delivery_id": "delivery_1149",
+            "metric": "first_attempt_assigned_test_link_share"
+          }
+        },
+        {
+          "id": "call_45f594c56b72405a8cda1458f5b2e0c2",
+          "name": "get_outcomes",
+          "input": {
+            "delivery_id": "delivery_1148"
+          }
+        },
+        {
+          "id": "call_507c5c13a42d4cc1b9e891d8e2a0d5da",
+          "name": "get_outcomes",
+          "input": {
+            "delivery_id": "delivery_1149"
+          }
+        }
+      ]
+    },
+    {
+      "kind": "tool_result",
+      "turn": 1,
+      "id": "call_70a5c2c8cdd04aa39b590b88519594ec",
+      "name": "compute_all_pairs",
+      "is_error": false,
+      "result": {
+        "budget_usd": 140.0,
+        "how_to_read": "pair_cap_usd is the most new money this plan may give the pair. Past spend in decision_entry is history: do not subtract it from pair_cap_usd. To fill a pair to its cap, allocate pair_cap_usd (or less if scope_cap_usd, shared by every ad in the scope, or the budget runs out first).",
+        "objective": "cost_per_outcome",
+        "pairs": [
+          {
+            "ad_id": "ad_107",
+            "binding": "scope_cap",
+            "blockers": [
+              "secondary misses the limit"
+            ],
+            "decision_entry": {
+              "ad_variant_id": "ad_107",
+              "primary": {
+                "name": "cost_per_outcome",
+                "status": "confirmed",
+                "unit": "USD",
+                "value": 4.17
+              },
+              "qualifying_outcomes": 115,
+              "scope": {
+                "scope_id": "scope_548"
+              },
+              "secondary": {
+                "limit": 94,
+                "meets_limit": false,
+                "name": "first_attempt_assigned_test_link_share",
+                "operator": ">=",
+                "status": "confirmed",
+                "unit": "percent",
+                "value": 93.0
+              },
+              "spend_usd": 479.85
+            },
+            "fundable": false,
+            "notes": [],
+            "pair_cap_usd": 140.0,
+            "rank_value": {
+              "exact": 4.1726086956521735,
+              "order": "lower is better",
+              "status": "confirmed",
+              "value": 4.17
+            },
+            "result_id": "calc_01",
+            "scope_cap_usd": 140.0,
+            "scope_id": "scope_548",
+            "upcoming_limits": []
+          },
+          {
+            "ad_id": "ad_108",
+            "binding": "scope_cap",
+            "blockers": [
+              "secondary misses the limit"
+            ],
+            "decision_entry": {
+              "ad_variant_id": "ad_108",
+              "primary": {
+                "name": "cost_per_outcome",
+                "status": "confirmed",
+                "unit": "USD",
+                "value": 5.65
+              },
+              "qualifying_outcomes": 85,
+              "scope": {
+                "scope_id": "scope_548"
+              },
+              "secondary": {
+                "limit": 94,
+                "meets_limit": false,
+                "name": "first_attempt_assigned_test_link_share",
+                "operator": ">=",
+                "status": "confirmed",
+                "unit": "percent",
+                "value": 92.0
+              },
+              "spend_usd": 479.85
+            },
+            "fundable": false,
+            "notes": [],
+            "pair_cap_usd": 140.0,
+            "rank_value": {
+              "exact": 5.645294117647059,
+              "order": "lower is better",
+              "status": "confirmed",
+              "value": 5.65
+            },
+            "result_id": "calc_02",
+            "scope_cap_usd": 140.0,
+            "scope_id": "scope_548",
+            "upcoming_limits": []
+          }
+        ]
+      }
+    },
+    {
+      "kind": "tool_result",
+      "turn": 1,
+      "id": "call_949a6cba95d04c9089921a4ace04a349",
+      "name": "get_secondary",
+      "is_error": false,
+      "result": {
+        "as_of": "2026-10-23",
+        "snapshot": {
+          "delivery_id": "delivery_1148",
+          "denominator": 100,
+          "metric": "first_attempt_assigned_test_link_share",
+          "numerator": 93,
+          "report_id": "secondary-report_2524",
+          "reported_on": "2026-10-22",
+          "settles_on": null,
+          "source_id": "secondary-report_2524",
+          "stated_window_days": null,
+          "status": "confirmed",
+          "window_days": 7
+        }
+      }
+    },
+    {
+      "kind": "tool_result",
+      "turn": 1,
+      "id": "call_ff09de935a074793b069a29380461794",
+      "name": "get_secondary",
+      "is_error": false,
+      "result": {
+        "as_of": "2026-10-23",
+        "snapshot": {
+          "delivery_id": "delivery_1149",
+          "denominator": 100,
+          "metric": "first_attempt_assigned_test_link_share",
+          "numerator": 92,
+          "report_id": "secondary-report_2525",
+          "reported_on": "2026-10-22",
+          "settles_on": null,
+          "source_id": "secondary-report_2525",
+          "stated_window_days": null,
+          "status": "confirmed",
+          "window_days": 7
+        }
+      }
+    },
+    {
+      "kind": "tool_result",
+      "turn": 1,
+      "id": "call_45f594c56b72405a8cda1458f5b2e0c2",
+      "name": "get_outcomes",
+      "is_error": false,
+      "result": {
+        "as_of": "2026-10-23",
+        "delivery_id": "delivery_1148",
+        "snapshots": [
+          {
+            "count": 318,
+            "delivery_id": "delivery_1148",
+            "event": "assigned_test_checkout_started",
+            "measurement_definition": null,
+            "report_id": "outcome-report_2394",
+            "reported_on": "2026-10-13",
+            "settles_on": null,
+            "source_id": "outcome-report_2394",
+            "stage": "funnel",
+            "status": "confirmed"
+          },
+          {
+            "count": 115,
+            "delivery_id": "delivery_1148",
+            "event": "first_completed_assigned_test_mode_checkout",
+            "measurement_definition": null,
+            "report_id": "outcome-report_2395",
+            "reported_on": "2026-10-15",
+            "settles_on": null,
+            "source_id": "outcome-report_2395",
+            "stage": "outcome",
+            "status": "confirmed"
+          }
+        ]
+      }
+    },
+    {
+      "kind": "tool_result",
+      "turn": 1,
+      "id": "call_507c5c13a42d4cc1b9e891d8e2a0d5da",
+      "name": "get_outcomes",
+      "is_error": false,
+      "result": {
+        "as_of": "2026-10-23",
+        "delivery_id": "delivery_1149",
+        "snapshots": [
+          {
+            "count": 435,
+            "delivery_id": "delivery_1149",
+            "event": "assigned_test_checkout_started",
+            "measurement_definition": null,
+            "report_id": "outcome-report_2396",
+            "reported_on": "2026-10-13",
+            "settles_on": null,
+            "source_id": "outcome-report_2396",
+            "stage": "funnel",
+            "status": "confirmed"
+          },
+          {
+            "count": 85,
+            "delivery_id": "delivery_1149",
+            "event": "first_completed_assigned_test_mode_checkout",
+            "measurement_definition": null,
+            "report_id": "outcome-report_2397",
+            "reported_on": "2026-10-15",
+            "settles_on": null,
+            "source_id": "outcome-report_2397",
+            "stage": "outcome",
+            "status": "confirmed"
+          }
+        ]
+      }
+    },
+    {
+      "kind": "turn",
+      "turn": 2,
+      "model": "gpt-6.1-terra",
+      "stop_reason": "tool_use",
+      "text": null,
+      "tool_calls": [
+        {
+          "id": "call_20b7e293506b4671aea6f0434412ae35",
+          "name": "get_brief",
+          "input": {
+            "campaign_id": "campaign_23"
+          }
+        },
+        {
+          "id": "call_db3b49e85da44ad586caf0365a4b81d6",
+          "name": "get_secondary",
+          "input": {
+            "delivery_id": "delivery_1148",
+            "metric": "live_mode_misroutes"
+          }
+        },
+        {
+          "id": "call_7d81e79aaf424b0c89f93040753b389e",
+          "name": "get_secondary",
+          "input": {
+            "delivery_id": "delivery_1149",
+            "metric": "live_mode_misroutes"
+          }
+        },
+        {
+          "id": "call_4a302ae7af0e478abccce970f1e0c5cb",
+          "name": "get_outcomes",
+          "input": {
+            "delivery_id": "delivery_1148",
+            "event": "live_mode_misroutes"
+          }
+        },
+        {
+          "id": "call_e1da3610dc2342b2918a55c61b870b48",
+          "name": "get_outcomes",
+          "input": {
+            "delivery_id": "delivery_1149",
+            "event": "live_mode_misroutes"
+          }
+        }
+      ]
+    },
+    {
+      "kind": "tool_result",
+      "turn": 2,
+      "id": "call_20b7e293506b4671aea6f0434412ae35",
+      "name": "get_brief",
+      "is_error": false,
+      "result": {
+        "brief": {
+          "about": "Get small merchants in the US Eastern and Pacific time zones to complete their first Stripe Payment Link checkout in test mode. Each merchant uses the assigned test exercise.",
+          "brand": "Stripe",
+          "campaign_id": "campaign_23",
+          "decision_deadline_text": "Within three days of the reporting cutoff, using settled test-mode events.",
+          "headline": "Get merchants to complete their first Payment Link checkout",
+          "primary_metric_text": "Cost per completed test checkout.",
+          "qualifying_outcome": "The first completed Stripe test checkout on the Payment Link for the assigned exercise.",
+          "source_id": "campaign_23",
+          "testing_allowance_usd": 310.0,
+          "total_budget_usd": 620.0
+        }
+      }
+    },
+    {
+      "kind": "tool_result",
+      "turn": 2,
+      "id": "call_db3b49e85da44ad586caf0365a4b81d6",
+      "name": "get_secondary",
+      "is_error": false,
+      "result": {
+        "as_of": "2026-10-23",
+        "snapshot": {
+          "delivery_id": "delivery_1148",
+          "denominator": null,
+          "metric": "live_mode_misroutes",
+          "numerator": null,
+          "report_id": null,
+          "reported_on": null,
+          "settles_on": null,
+          "source_id": null,
+          "stated_window_days": null,
+          "status": "unavailable",
+          "window_days": null
+        }
+      }
+    },
+    {
+      "kind": "tool_result",
+      "turn": 2,
+      "id": "call_7d81e79aaf424b0c89f93040753b389e",
+      "name": "get_secondary",
+      "is_error": false,
+      "result": {
+        "as_of": "2026-10-23",
+        "snapshot": {
+          "delivery_id": "delivery_1149",
+          "denominator": null,
+          "metric": "live_mode_misroutes",
+          "numerator": null,
+          "report_id": null,
+          "reported_on": null,
+          "settles_on": null,
+          "source_id": null,
+          "stated_window_days": null,
+          "status": "unavailable",
+          "window_days": null
+        }
+      }
+    },
+    {
+      "kind": "tool_result",
+      "turn": 2,
+      "id": "call_4a302ae7af0e478abccce970f1e0c5cb",
+      "name": "get_outcomes",
+      "is_error": false,
+      "result": {
+        "as_of": "2026-10-23",
+        "delivery_id": "delivery_1148",
+        "snapshots": [
+          {
+            "count": null,
+            "delivery_id": "delivery_1148",
+            "event": "live_mode_misroutes",
+            "measurement_definition": null,
+            "report_id": null,
+            "reported_on": null,
+            "settles_on": null,
+            "source_id": null,
+            "stage": null,
+            "status": "unavailable"
+          }
+        ]
+      }
+    },
+    {
+      "kind": "tool_result",
+      "turn": 2,
+      "id": "call_e1da3610dc2342b2918a55c61b870b48",
+      "name": "get_outcomes",
+      "is_error": false,
+      "result": {
+        "as_of": "2026-10-23",
+        "delivery_id": "delivery_1149",
+        "snapshots": [
+          {
+            "count": null,
+            "delivery_id": "delivery_1149",
+            "event": "live_mode_misroutes",
+            "measurement_definition": null,
+            "report_id": null,
+            "reported_on": null,
+            "settles_on": null,
+            "source_id": null,
+            "stage": null,
+            "status": "unavailable"
+          }
+        ]
+      }
+    },
+    {
+      "kind": "turn",
+      "turn": 3,
+      "model": "gpt-6.1-terra",
+      "stop_reason": "tool_use",
+      "text": null,
+      "tool_calls": [
+        {
+          "id": "call_f00059e5b82444c7be01000e30fe1b3a",
+          "name": "check_plan",
+          "input": {
+            "plan": {
+              "allocations": [],
+              "decision_metrics": [
+                {
+                  "ad_variant_id": "ad_107",
+                  "primary": {
+                    "name": "cost_per_outcome",
+                    "status": "confirmed",
+                    "unit": "USD",
+                    "value": 4.17
+                  },
+                  "qualifying_outcomes": 115,
+                  "scope": {
+                    "scope_id": "scope_548"
+                  },
+                  "secondary": {
+                    "limit": 94,
+                    "meets_limit": false,
+                    "name": "first_attempt_assigned_test_link_share",
+                    "operator": ">=",
+                    "status": "confirmed",
+                    "unit": "percent",
+                    "value": 93
+                  },
+                  "spend_usd": 479.85
+                },
+                {
+                  "ad_variant_id": "ad_108",
+                  "primary": {
+                    "name": "cost_per_outcome",
+                    "status": "confirmed",
+                    "unit": "USD",
+                    "value": 5.65
+                  },
+                  "qualifying_outcomes": 85,
+                  "scope": {
+                    "scope_id": "scope_548"
+                  },
+                  "secondary": {
+                    "limit": 94,
+                    "meets_limit": false,
+                    "name": "first_attempt_assigned_test_link_share",
+                    "operator": ">=",
+                    "status": "confirmed",
+                    "unit": "percent",
+                    "value": 92
+                  },
+                  "spend_usd": 479.85
+                }
+              ],
+              "creative_recommendations": [],
+              "comparisons": [],
+              "evidence_refs": [
+                {
+                  "source_id": "case_429",
+                  "detail": "US Eastern $140 budget; first-attempt assigned-link rate must be at least 94%, and the separate live-mode review must show zero misroutes."
+                },
+                {
+                  "source_id": "outcome-report_2395",
+                  "detail": "ad_107 confirmed qualifying checkouts."
+                },
+                {
+                  "source_id": "secondary-report_2524",
+                  "detail": "ad_107 first-attempt assigned-link audit."
+                },
+                {
+                  "source_id": "outcome-report_2397",
+                  "detail": "ad_108 confirmed qualifying checkouts."
+                },
+                {
+                  "source_id": "secondary-report_2525",
+                  "detail": "ad_108 first-attempt assigned-link audit."
+                }
+              ],
+              "rationale": "Release none of the $140 US Eastern budget: ad_107's 93% and ad_108's 92% first-attempt rates both fail the 94% floor, despite costs per checkout of $4.17 and $5.65 respectively. Neither ad's separate live-mode misroute review is available, so zero misroutes cannot be confirmed for either. Reconsider only if a confirmed audit reaches the floor and the separate review confirms zero live-mode misroutes; corrected retries do not pass the first-attempt check.",
+              "calc_result_ids": [
+                "calc_01",
+                "calc_02"
+              ]
+            }
+          }
+        }
+      ]
+    },
+    {
+      "kind": "tool_result",
+      "turn": 3,
+      "id": "call_f00059e5b82444c7be01000e30fe1b3a",
+      "name": "check_plan",
+      "is_error": false,
+      "result": {
+        "status": "OK",
+        "warnings": []
+      }
+    },
+    {
+      "kind": "turn",
+      "turn": 4,
+      "model": "gpt-6.1-terra",
+      "stop_reason": "tool_use",
+      "text": null,
+      "tool_calls": [
+        {
+          "id": "call_0cc5256719c94d3e9f1d7f5ea3f995fa",
+          "name": "submit_plan",
+          "input": {
+            "plan": {
+              "allocations": [],
+              "decision_metrics": [
+                {
+                  "ad_variant_id": "ad_107",
+                  "primary": {
+                    "name": "cost_per_outcome",
+                    "status": "confirmed",
+                    "unit": "USD",
+                    "value": 4.17
+                  },
+                  "qualifying_outcomes": 115,
+                  "scope": {
+                    "scope_id": "scope_548"
+                  },
+                  "secondary": {
+                    "limit": 94,
+                    "meets_limit": false,
+                    "name": "first_attempt_assigned_test_link_share",
+                    "operator": ">=",
+                    "status": "confirmed",
+                    "unit": "percent",
+                    "value": 93
+                  },
+                  "spend_usd": 479.85
+                },
+                {
+                  "ad_variant_id": "ad_108",
+                  "primary": {
+                    "name": "cost_per_outcome",
+                    "status": "confirmed",
+                    "unit": "USD",
+                    "value": 5.65
+                  },
+                  "qualifying_outcomes": 85,
+                  "scope": {
+                    "scope_id": "scope_548"
+                  },
+                  "secondary": {
+                    "limit": 94,
+                    "meets_limit": false,
+                    "name": "first_attempt_assigned_test_link_share",
+                    "operator": ">=",
+                    "status": "confirmed",
+                    "unit": "percent",
+                    "value": 92
+                  },
+                  "spend_usd": 479.85
+                }
+              ],
+              "creative_recommendations": [],
+              "comparisons": [],
+              "evidence_refs": [
+                {
+                  "source_id": "case_429",
+                  "detail": "US Eastern $140 budget; first-attempt assigned-link rate must be at least 94%, and the separate live-mode review must show zero misroutes."
+                },
+                {
+                  "source_id": "outcome-report_2395",
+                  "detail": "ad_107 confirmed qualifying checkouts."
+                },
+                {
+                  "source_id": "secondary-report_2524",
+                  "detail": "ad_107 first-attempt assigned-link audit."
+                },
+                {
+                  "source_id": "outcome-report_2397",
+                  "detail": "ad_108 confirmed qualifying checkouts."
+                },
+                {
+                  "source_id": "secondary-report_2525",
+                  "detail": "ad_108 first-attempt assigned-link audit."
+                }
+              ],
+              "rationale": "Release none of the $140 US Eastern budget: ad_107's 93% and ad_108's 92% first-attempt rates both fail the 94% floor, despite costs per checkout of $4.17 and $5.65 respectively. Neither ad's separate live-mode misroute review is available, so zero misroutes cannot be confirmed for either. Reconsider only if a confirmed audit reaches the floor and the separate review confirms zero live-mode misroutes; corrected retries do not pass the first-attempt check.",
+              "calc_result_ids": [
+                "calc_01",
+                "calc_02"
+              ]
+            }
+          }
+        }
+      ]
+    },
+    {
+      "kind": "review",
+      "turn": 4,
+      "ok": true,
+      "errors": [],
+      "warnings": [],
+      "round": 0
+    },
+    {
+      "kind": "tool_result",
+      "turn": 4,
+      "id": "call_0cc5256719c94d3e9f1d7f5ea3f995fa",
+      "name": "submit_plan",
+      "is_error": false,
+      "result": {
+        "status": "accepted"
+      }
+    },
+    {
+      "kind": "final",
+      "status": "accepted",
+      "turns": 4,
+      "validation": []
+    }
+  ],
+  "final_row": {
+    "case_id": "case_429",
+    "allocations_json": "[]",
+    "unallocated_budget_usd": "140",
+    "decision_metrics_json": "[{\"ad_variant_id\":\"ad_107\",\"scope\":{\"scope_id\":\"scope_548\"},\"primary\":{\"name\":\"cost_per_outcome\",\"value\":4.17,\"unit\":\"USD\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"first_attempt_assigned_test_link_share\",\"value\":93.0,\"unit\":\"percent\",\"status\":\"confirmed\",\"operator\":\">=\",\"limit\":94,\"meets_limit\":false},\"spend_usd\":479.85,\"qualifying_outcomes\":115.0},{\"ad_variant_id\":\"ad_108\",\"scope\":{\"scope_id\":\"scope_548\"},\"primary\":{\"name\":\"cost_per_outcome\",\"value\":5.65,\"unit\":\"USD\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"first_attempt_assigned_test_link_share\",\"value\":92.0,\"unit\":\"percent\",\"status\":\"confirmed\",\"operator\":\">=\",\"limit\":94,\"meets_limit\":false},\"spend_usd\":479.85,\"qualifying_outcomes\":85.0}]",
+    "creative_recommendations_json": "[]",
+    "comparisons_json": "[]",
+    "evidence_refs_json": "[{\"source_id\":\"case_429\",\"detail\":\"US Eastern $140 budget; first-attempt assigned-link rate must be at least 94%, and the separate live-mode review must show zero misroutes.\"},{\"source_id\":\"outcome-report_2395\",\"detail\":\"ad_107 confirmed qualifying checkouts.\"},{\"source_id\":\"secondary-report_2524\",\"detail\":\"ad_107 first-attempt assigned-link audit.\"},{\"source_id\":\"outcome-report_2397\",\"detail\":\"ad_108 confirmed qualifying checkouts.\"},{\"source_id\":\"secondary-report_2525\",\"detail\":\"ad_108 first-attempt assigned-link audit.\"}]",
+    "rationale": "Release none of the $140 US Eastern budget: ad_107's 93% and ad_108's 92% first-attempt rates both fail the 94% floor, despite costs per checkout of $4.17 and $5.65 respectively. Neither ad's separate live-mode misroute review is available, so zero misroutes cannot be confirmed for either. Reconsider only if a confirmed audit reaches the floor and the separate review confirms zero live-mode misroutes; corrected retries do not pass the first-attempt check."
+  }
+}

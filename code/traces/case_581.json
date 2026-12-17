@@ -1,0 +1,991 @@
+{
+  "case_id": "case_581",
+  "run_id": "20261213T082651Z-d322f2",
+  "calls": [
+    {
+      "role": "understand",
+      "model": "gpt-6.1-terra",
+      "case_id": "case_581",
+      "input_tokens": 281,
+      "output_tokens": 252,
+      "cache_creation_input_tokens": 0,
+      "cache_read_input_tokens": 2027,
+      "batch": false,
+      "cache_hit": false,
+      "latency_ms": 4642,
+      "stop_reason": "end_turn",
+      "prompt_hash": "25ba6248882dd3979779036279d3ac58a2e4cbaf9a888933262581a7bd217526",
+      "run_id": "20261213T082651Z-d322f2"
+    },
+    {
+      "role": "agent",
+      "model": "gpt-6.1-terra",
+      "case_id": "case_581",
+      "input_tokens": 985,
+      "output_tokens": 276,
+      "cache_creation_input_tokens": 0,
+      "cache_read_input_tokens": 4642,
+      "batch": false,
+      "cache_hit": false,
+      "latency_ms": 4315,
+      "stop_reason": "tool_use",
+      "prompt_hash": "7bc36cf166a90841bd8c34b65a11ebda5a6487b42f102769a9ea2bb94edd2ede",
+      "run_id": "20261213T082651Z-d322f2"
+    },
+    {
+      "role": "agent",
+      "model": "gpt-6.1-terra",
+      "case_id": "case_581",
+      "input_tokens": 3218,
+      "output_tokens": 1261,
+      "cache_creation_input_tokens": 0,
+      "cache_read_input_tokens": 5624,
+      "batch": false,
+      "cache_hit": false,
+      "latency_ms": 15294,
+      "stop_reason": "tool_use",
+      "prompt_hash": "58a99981029f5d2012dfd9d912636bcf27886da7bec53c94d7a93b226fde4f3e",
+      "run_id": "20261213T082651Z-d322f2"
+    },
+    {
+      "role": "agent",
+      "model": "gpt-6.1-terra",
+      "case_id": "case_581",
+      "input_tokens": 877,
+      "output_tokens": 855,
+      "cache_creation_input_tokens": 0,
+      "cache_read_input_tokens": 8839,
+      "batch": false,
+      "cache_hit": false,
+      "latency_ms": 11107,
+      "stop_reason": "tool_use",
+      "prompt_hash": "f53b06e9b95f93cbcd6c47066e05761840667f59900b308fcfd4eaba4dcbff50",
+      "run_id": "20261213T082651Z-d322f2"
+    }
+  ],
+  "notes": [],
+  "request": {
+    "case_id": "case_581",
+    "campaign_id": "campaign_15",
+    "question": "Which existing ad can we fund under the placement review, and what exactly should we keep visible? Should retailer availability appear before the festive montage? Placement approval requires the shipped creative to use festive get-together multipack video. Count each paid order for the featured multipack once it is fulfilled.",
+    "as_of": "2026-12-18",
+    "decision_deadline": "2026-12-21",
+    "budget_usd": 145.0,
+    "objective": "cost_per_outcome",
+    "success_event": "fulfilled_featured_multipack_order",
+    "outcome_value_usd": null,
+    "incentive_cost_usd": null,
+    "secondary_metric": "stock_related_cancellation_rate",
+    "secondary_operator": "<=",
+    "secondary_limit_pct": 8.0,
+    "request_set": "scored",
+    "source_id": "case_581"
+  },
+  "facts": {
+    "asks": [
+      {
+        "kind": "allocation",
+        "description": "Identify which existing ad can be funded under the placement review."
+      },
+      {
+        "kind": "creative_brief",
+        "description": "Specify what should remain visible and whether retailer availability should appear before the festive montage."
+      }
+    ],
+    "value_terms": [],
+    "test_pricing": null,
+    "result_needed_by": null,
+    "directives": {
+      "single_lead": true,
+      "max_placements": null,
+      "named_markets": [],
+      "fill_to_cap": false,
+      "reserve_usd": null,
+      "single_block": false,
+      "other": [
+        "Placement approval requires the shipped creative to use festive get-together multipack video."
+      ]
+    },
+    "block_quotes": [],
+    "projection_rule": null,
+    "counting_rule": "Count each paid order for the featured multipack once it is fulfilled.",
+    "named_ads": [],
+    "named_scopes": [],
+    "stated_secondary_window_days": null
+  },
+  "overview": "# Campaign block\ncampaign_id: campaign_15\nbrand: Red Bull\nheadline: Get Red Bull into the festive shop\nabout: Sell the featured Red Bull multipack to adults shopping for festive gatherings in eligible retailer delivery areas in Greater London and the West Midlands.\nprimary metric: Cost per verified multipack order.\nqualifying outcome: Count a paid, fulfilled order for the featured pack once.\ntotal budget usd: 720 | testing allowance usd: 360\ndecision deadline: Within three days of the reporting cutoff and before the holiday fulfillment window closes.\n\n## Campaign ads (ad_id | media | cta | copy)\n- ad_67 | video | Learn more | Getting together over the holidays? Look for the featured Red Bull multipack at a participating retailer.\n- ad_68 | video | Learn more | Picking up drinks for the weekend? Check whether the featured Red Bull multipack is available from your retailer.\n- ad_69 | video | Learn more | A season full of plans? Red Bull gives you wiiings to do it all and make the most of every festive moment. Red Bull\n- ad_70 | video | Learn more | A season full of plans? Red Bull gives you wiiings to do it all and make the most of every festive moment. Red Bull\n- ad_166 | video | Learn more | Check participating retailers for the featured multipack before the holidays.\nGetting together over the holidays? Look for the featured Red Bull multipack at a participating retailer.\n\n## Peer ads, benchmarks only, never funded (ad_id | brand | media | cta | copy)\n- none\n\n# Case block\ncase_id: case_581 | as_of: 2026-12-18 | decision_deadline: 2026-12-21\nbudget_usd: 145 | objective: cost_per_outcome | success_event: fulfilled_featured_multipack_order\noutcome_value_usd: - | incentive_cost_usd: -\nsecondary: stock_related_cancellation_rate <= 8 percent\nquestion: Which existing ad can we fund under the placement review, and what exactly should we keep visible? Should retailer availability appear before the festive montage? Placement approval requires the shipped creative to use festive get-together multipack video. Count each paid order for the featured multipack once it is fulfilled.\n\n## Request facts (checked against the case)\n{\"asks\":[{\"kind\":\"allocation\",\"description\":\"Identify which existing ad can be funded under the placement review.\"},{\"kind\":\"creative_brief\",\"description\":\"Specify what should remain visible and whether retailer availability should appear before the festive montage.\"}],\"directives\":{\"single_lead\":true,\"other\":[\"Placement approval requires the shipped creative to use festive get-together multipack video.\"]},\"counting_rule\":\"Count each paid order for the featured multipack once it is fulfilled.\"}\n\n## Client scopes (scope_id | eligible | scope cap usd | country | region | audience | platform | channel | device | os | language | age band)\n- scope_1344 | yes | 145 | GB | Greater London | Adults planning drinks for a holiday gathering | Facebook | facebook_feed | mobile | iOS | en-GB | 18-24\n- scope_1345 | no | - | GB | West Midlands | Adults planning drinks for a holiday gathering | Facebook | facebook_feed | tablet | Android | en-GB | 18-24\n\n## Deliveries (delivery_id | ad | scope | date | spend usd | impressions | clicks | fulfilled_featured_multipack_order: status count report | stock_related_cancellation_rate: status numerator/denominator report)\n- delivery_2325 | ad_67 | scope_1344 | 2026-12-02 | 609.76 | 49563 | 1556 | confirmed 136 outcome-report_4883 | confirmed 24/480 secondary-report_2341\n- delivery_2326 | ad_68 | scope_1344 | 2026-12-02 | 609.76 | 61406 | 1305 | confirmed 136 outcome-report_4885 | confirmed 24/400 secondary-report_2342\n- delivery_2327 | ad_70 | scope_1345 | 2026-11-18 | 724.16 | 66229 | 3714 | confirmed 184 outcome-report_4887 | confirmed 56/968 secondary-report_2343\n\n## Ad limits (limit_id | ad | scope | state | max spend usd | remaining capacity | effective | reason)\n- none\n\n## A/B tests touching this case (comparison_id: arm_id -> delivery_id; changed; held fixed)\n- none\n\n## Video segment reports available (delivery_id: rows)\n- none",
+  "events": [
+    {
+      "kind": "turn",
+      "turn": 1,
+      "model": "gpt-6.1-terra",
+      "stop_reason": "tool_use",
+      "text": null,
+      "tool_calls": [
+        {
+          "id": "call_ce625a80835142248916147fd562af51",
+          "name": "compute_all_pairs",
+          "input": {}
+        },
+        {
+          "id": "call_bc9b11e9e4de4bada9dc687c69f9c961",
+          "name": "get_creative",
+          "input": {
+            "ad_id": "ad_67"
+          }
+        },
+        {
+          "id": "call_6f63fc179efd49e99365eaddd5127957",
+          "name": "inspect_media",
+          "input": {
+            "ad_id": "ad_67",
+            "focus": "Describe the festive get-together, multipack, retailer availability text and their order and visibility."
+          }
+        },
+        {
+          "id": "call_907485191ef744b586f6ec56282a862a",
+          "name": "get_creative",
+          "input": {
+            "ad_id": "ad_68"
+          }
+        },
+        {
+          "id": "call_a49cf5663d3142be8e9aeb1bcb7a2cce",
+          "name": "inspect_media",
+          "input": {
+            "ad_id": "ad_68",
+            "focus": "Describe the setting, pack, retailer availability and whether this is festive get-together multipack video."
+          }
+        },
+        {
+          "id": "call_c2567c4e8fa54f93ad5995139abc5ff8",
+          "name": "get_creative",
+          "input": {
+            "ad_id": "ad_166"
+          }
+        },
+        {
+          "id": "call_17811b7401934f4d8974e694ceea2d8e",
+          "name": "inspect_media",
+          "input": {
+            "ad_id": "ad_166",
+            "focus": "Describe the opening, festive montage, multipack and retailer availability text, their ordering and visibility."
+          }
+        },
+        {
+          "id": "call_4f1ad6b036f04cbfa8488dde3077c364",
+          "name": "get_ad_limits",
+          "input": {
+            "scope_id": "scope_1344"
+          }
+        }
+      ]
+    },
+    {
+      "kind": "tool_result",
+      "turn": 1,
+      "id": "call_ce625a80835142248916147fd562af51",
+      "name": "compute_all_pairs",
+      "is_error": false,
+      "result": {
+        "budget_usd": 145.0,
+        "how_to_read": "pair_cap_usd is the most new money this plan may give the pair. Past spend in decision_entry is history: do not subtract it from pair_cap_usd. To fill a pair to its cap, allocate pair_cap_usd (or less if scope_cap_usd, shared by every ad in the scope, or the budget runs out first).",
+        "objective": "cost_per_outcome",
+        "pairs": [
+          {
+            "ad_id": "ad_67",
+            "binding": "scope_cap",
+            "blockers": [],
+            "decision_entry": {
+              "ad_variant_id": "ad_67",
+              "primary": {
+                "name": "cost_per_outcome",
+                "status": "confirmed",
+                "unit": "USD",
+                "value": 4.48
+              },
+              "qualifying_outcomes": 136,
+              "scope": {
+                "scope_id": "scope_1344"
+              },
+              "secondary": {
+                "limit": 8,
+                "meets_limit": true,
+                "name": "stock_related_cancellation_rate",
+                "operator": "<=",
+                "status": "confirmed",
+                "unit": "percent",
+                "value": 5.0
+              },
+              "spend_usd": 609.76
+            },
+            "fundable": true,
+            "notes": [],
+            "pair_cap_usd": 145.0,
+            "rank_value": {
+              "exact": 4.483529411764706,
+              "order": "lower is better",
+              "status": "confirmed",
+              "value": 4.48
+            },
+            "result_id": "calc_01",
+            "scope_cap_usd": 145.0,
+            "scope_id": "scope_1344",
+            "upcoming_limits": []
+          },
+          {
+            "ad_id": "ad_68",
+            "binding": "scope_cap",
+            "blockers": [],
+            "decision_entry": {
+              "ad_variant_id": "ad_68",
+              "primary": {
+                "name": "cost_per_outcome",
+                "status": "confirmed",
+                "unit": "USD",
+                "value": 4.48
+              },
+              "qualifying_outcomes": 136,
+              "scope": {
+                "scope_id": "scope_1344"
+              },
+              "secondary": {
+                "limit": 8,
+                "meets_limit": true,
+                "name": "stock_related_cancellation_rate",
+                "operator": "<=",
+                "status": "confirmed",
+                "unit": "percent",
+                "value": 6.0
+              },
+              "spend_usd": 609.76
+            },
+            "fundable": true,
+            "notes": [],
+            "pair_cap_usd": 145.0,
+            "rank_value": {
+              "exact": 4.483529411764706,
+              "order": "lower is better",
+              "status": "confirmed",
+              "value": 4.48
+            },
+            "result_id": "calc_02",
+            "scope_cap_usd": 145.0,
+            "scope_id": "scope_1344",
+            "upcoming_limits": []
+          }
+        ]
+      }
+    },
+    {
+      "kind": "tool_result",
+      "turn": 1,
+      "id": "call_bc9b11e9e4de4bada9dc687c69f9c961",
+      "name": "get_creative",
+      "is_error": false,
+      "result": {
+        "ad_copy": "Getting together over the holidays? Look for the featured Red Bull multipack at a participating retailer.",
+        "ad_id": "ad_67",
+        "ad_source": "campaign",
+        "brand": "Red Bull",
+        "campaign_id": "campaign_15",
+        "cta": "Learn more",
+        "duration": "00:06",
+        "file": "festive-plans-1-1141689365129194.mp4",
+        "media_type": "video",
+        "notes": []
+      }
+    },
+    {
+      "kind": "tool_result",
+      "turn": 1,
+      "id": "call_6f63fc179efd49e99365eaddd5127957",
+      "name": "inspect_media",
+      "is_error": false,
+      "result": {
+        "ad_copy": "Getting together over the holidays? Look for the featured Red Bull multipack at a participating retailer.",
+        "ad_id": "ad_67",
+        "cta": "Learn more",
+        "duration": "00:06",
+        "focus": "Describe the festive get-together, multipack, retailer availability text and their order and visibility.",
+        "frames": [
+          "t=00:00.000",
+          "t=00:01.500",
+          "t=00:02.000",
+          "t=00:02.680",
+          "t=00:03.000",
+          "t=00:03.470",
+          "t=00:04.000",
+          "t=00:04.260",
+          "t=00:05.500"
+        ],
+        "media_type": "video",
+        "notes": [
+          "Audio is not analyzed: frames cannot show voice-over, music or sound."
+        ],
+        "reading": {
+          "elements": [
+            "Hand-drawn festive dancing scene with string lights and musical notes",
+            "Two illustrated people with wings holding cans",
+            "Dancing reindeer in festive accessories",
+            "Close-up reindeer holding a Red Bull can",
+            "Red Bull Zero and Pink Edition Sugarfree cans in a sleigh",
+            "Brand slogan on white background"
+          ],
+          "notable_details": [
+            "Vertical illustrated video on a predominantly white background.",
+            "The final frame is the last supplied frame, at 5.5 seconds.",
+            "No price, QR code, store or explicit call-to-action button is visible."
+          ],
+          "on_image_text": [
+            "Red Bull",
+            "ZERO CALORIES",
+            "ZERO",
+            "THE PINK EDITION SUGARFREE",
+            "Forest Fruits",
+            "ENERGY DRINK",
+            "Red Bull gives you wiiings."
+          ],
+          "people": "Two illustrated people, one wearing a red jacket and antlers, the other a yellow top; both have wings.",
+          "product_visible": true,
+          "scene_timeline": [
+            {
+              "description": "Two winged people and two reindeer dance beneath festive string lights, surrounded by illustrated musical notes. The people hold cans.",
+              "end_ms": 2000,
+              "on_screen_text": null,
+              "range": "00:00–00:02",
+              "start_ms": 0
+            },
+            {
+              "description": "A large reindeer enters the foreground holding a blue and silver Red Bull can as the dancing continues behind it.",
+              "end_ms": 3000,
+              "on_screen_text": "Red Bull",
+              "range": "00:02–00:03",
+              "start_ms": 2000
+            },
+            {
+              "description": "Close-up from behind of a reindeer in a red-and-white scarf dancing and holding a Red Bull can against a white background.",
+              "end_ms": 4000,
+              "on_screen_text": "Red Bull",
+              "range": "00:03–00:04",
+              "start_ms": 3000
+            },
+            {
+              "description": "The reindeer moves across the white background as a product sleigh and slogan begin to appear, partly obscured.",
+              "end_ms": 5500,
+              "on_screen_text": null,
+              "range": "00:04–00:05.5",
+              "start_ms": 4000
+            },
+            {
+              "description": "Final product image: a silver-blue Red Bull Zero can and a pink Red Bull Pink Edition Sugarfree can sit in a pink and gold sleigh above the slogan.",
+              "end_ms": 5500,
+              "on_screen_text": "ZERO CALORIES\nRed Bull\nZERO\nTHE PINK EDITION SUGARFREE\nForest Fruits\nENERGY DRINK\nRed Bull gives you wiiings.",
+              "range": "00:05.5–00:05.5",
+              "start_ms": 5500
+            }
+          ],
+          "store_or_market_named": null,
+          "summary": "A festive illustrated animation shows two people and reindeer dancing with Red Bull cans, followed by a close-up of a scarf-wearing reindeer. The final image presents two Red Bull cans in a sleigh with the brand slogan; no direct call to action is shown.",
+          "text_language": "English"
+        }
+      }
+    },
+    {
+      "kind": "tool_result",
+      "turn": 1,
+      "id": "call_907485191ef744b586f6ec56282a862a",
+      "name": "get_creative",
+      "is_error": false,
+      "result": {
+        "ad_copy": "Picking up drinks for the weekend? Check whether the featured Red Bull multipack is available from your retailer.",
+        "ad_id": "ad_68",
+        "ad_source": "campaign",
+        "brand": "Red Bull",
+        "campaign_id": "campaign_15",
+        "cta": "Learn more",
+        "duration": "00:06",
+        "file": "festive-plans-2-4732549503647523.mp4",
+        "media_type": "video",
+        "notes": []
+      }
+    },
+    {
+      "kind": "tool_result",
+      "turn": 1,
+      "id": "call_a49cf5663d3142be8e9aeb1bcb7a2cce",
+      "name": "inspect_media",
+      "is_error": false,
+      "result": {
+        "ad_copy": "Picking up drinks for the weekend? Check whether the featured Red Bull multipack is available from your retailer.",
+        "ad_id": "ad_68",
+        "cta": "Learn more",
+        "duration": "00:06",
+        "focus": "Describe the setting, pack, retailer availability and whether this is festive get-together multipack video.",
+        "frames": [
+          "t=00:00.000",
+          "t=00:01.500",
+          "t=00:02.000",
+          "t=00:02.680",
+          "t=00:03.000",
+          "t=00:03.470",
+          "t=00:04.000",
+          "t=00:04.260",
+          "t=00:05.500"
+        ],
+        "media_type": "video",
+        "notes": [
+          "Audio is not analyzed: frames cannot show voice-over, music or sound."
+        ],
+        "reading": {
+          "elements": [
+            "Illustrated people and reindeer dancing",
+            "Holiday lights and musical notes",
+            "Red Bull cans",
+            "Close-up of a scarf-wearing reindeer",
+            "Two product cans in a pink sleigh",
+            "Red Bull slogan"
+          ],
+          "notable_details": [
+            "The end card features Red Bull Zero and a pink sugar-free edition.",
+            "The animation has a white background and a hand-drawn style.",
+            "Some small text on the cans is not fully legible."
+          ],
+          "on_image_text": [
+            "Red Bull",
+            "ZERO CALORIES",
+            "ZERO",
+            "THE\nPINK\nEDITION SUGARFREE",
+            "Forest Fruits",
+            "Red Bull gives you wiiings."
+          ],
+          "people": "Two illustrated people dancing",
+          "product_visible": true,
+          "scene_timeline": [
+            {
+              "description": "Two illustrated people and two reindeer dance beneath festive lights, with musical notes around them. The people hold cans.",
+              "end_ms": 2000,
+              "on_screen_text": null,
+              "range": "00:00–00:02",
+              "start_ms": 0
+            },
+            {
+              "description": "A large reindeer moves into the foreground holding a Red Bull can as the dancing scene fades behind it.",
+              "end_ms": 3000,
+              "on_screen_text": "Red Bull",
+              "range": "00:02–00:03",
+              "start_ms": 2000
+            },
+            {
+              "description": "Close-up from behind of a dancing reindeer wearing a red-and-white scarf and holding a can. Black slogan text begins to appear at the bottom but is partly obscured.",
+              "end_ms": 4260,
+              "on_screen_text": "Red Bull",
+              "range": "00:03–00:04.26",
+              "start_ms": 3000
+            },
+            {
+              "description": "The reindeer moves aside as a pink can and decorated sleigh enter from the left; the slogan remains partly obscured.",
+              "end_ms": 5500,
+              "on_screen_text": "Red Bull",
+              "range": "00:04.26–00:05.5",
+              "start_ms": 4260
+            },
+            {
+              "description": "End card shows silver and pink Red Bull cans in a pink sleigh against a white background, with the slogan below.",
+              "end_ms": 5500,
+              "on_screen_text": "ZERO CALORIES\nRed Bull\nZERO\nTHE\nPINK\nEDITION SUGARFREE\nForest Fruits\nRed Bull gives you wiiings.",
+              "range": "00:05.5–00:05.5",
+              "start_ms": 5500
+            }
+          ],
+          "store_or_market_named": null,
+          "summary": "A festive animation shows two people and reindeer dancing with Red Bull cans. It ends with two cans in a pink sleigh above the Red Bull slogan; no explicit call to action is shown.",
+          "text_language": "English"
+        }
+      }
+    },
+    {
+      "kind": "tool_result",
+      "turn": 1,
+      "id": "call_c2567c4e8fa54f93ad5995139abc5ff8",
+      "name": "get_creative",
+      "is_error": false,
+      "result": {
+        "ad_copy": "Check participating retailers for the featured multipack before the holidays.\nGetting together over the holidays? Look for the featured Red Bull multipack at a participating retailer.",
+        "ad_id": "ad_166",
+        "ad_source": "campaign",
+        "brand": "Red Bull",
+        "campaign_id": "campaign_15",
+        "cta": "Learn more",
+        "duration": "00:06",
+        "file": "festive-plans-1-1141689365129194.mp4",
+        "media_type": "video",
+        "notes": []
+      }
+    },
+    {
+      "kind": "tool_result",
+      "turn": 1,
+      "id": "call_17811b7401934f4d8974e694ceea2d8e",
+      "name": "inspect_media",
+      "is_error": false,
+      "result": {
+        "ad_copy": "Check participating retailers for the featured multipack before the holidays.\nGetting together over the holidays? Look for the featured Red Bull multipack at a participating retailer.",
+        "ad_id": "ad_166",
+        "cta": "Learn more",
+        "duration": "00:06",
+        "focus": "Describe the opening, festive montage, multipack and retailer availability text, their ordering and visibility.",
+        "frames": [
+          "t=00:00.000",
+          "t=00:01.500",
+          "t=00:02.000",
+          "t=00:02.680",
+          "t=00:03.000",
+          "t=00:03.470",
+          "t=00:04.000",
+          "t=00:04.260",
+          "t=00:05.500"
+        ],
+        "media_type": "video",
+        "notes": [
+          "Audio is not analyzed: frames cannot show voice-over, music or sound."
+        ],
+        "reading": {
+          "elements": [
+            "Hand-drawn festive dancing scene with string lights and musical notes",
+            "Two illustrated people with wings holding cans",
+            "Dancing reindeer in festive accessories",
+            "Close-up reindeer holding a Red Bull can",
+            "Red Bull Zero and Pink Edition Sugarfree cans in a sleigh",
+            "Brand slogan on white background"
+          ],
+          "notable_details": [
+            "Vertical illustrated video on a predominantly white background.",
+            "The final frame is the last supplied frame, at 5.5 seconds.",
+            "No price, QR code, store or explicit call-to-action button is visible."
+          ],
+          "on_image_text": [
+            "Red Bull",
+            "ZERO CALORIES",
+            "ZERO",
+            "THE PINK EDITION SUGARFREE",
+            "Forest Fruits",
+            "ENERGY DRINK",
+            "Red Bull gives you wiiings."
+          ],
+          "people": "Two illustrated people, one wearing a red jacket and antlers, the other a yellow top; both have wings.",
+          "product_visible": true,
+          "scene_timeline": [
+            {
+              "description": "Two winged people and two reindeer dance beneath festive string lights, surrounded by illustrated musical notes. The people hold cans.",
+              "end_ms": 2000,
+              "on_screen_text": null,
+              "range": "00:00–00:02",
+              "start_ms": 0
+            },
+            {
+              "description": "A large reindeer enters the foreground holding a blue and silver Red Bull can as the dancing continues behind it.",
+              "end_ms": 3000,
+              "on_screen_text": "Red Bull",
+              "range": "00:02–00:03",
+              "start_ms": 2000
+            },
+            {
+              "description": "Close-up from behind of a reindeer in a red-and-white scarf dancing and holding a Red Bull can against a white background.",
+              "end_ms": 4000,
+              "on_screen_text": "Red Bull",
+              "range": "00:03–00:04",
+              "start_ms": 3000
+            },
+            {
+              "description": "The reindeer moves across the white background as a product sleigh and slogan begin to appear, partly obscured.",
+              "end_ms": 5500,
+              "on_screen_text": null,
+              "range": "00:04–00:05.5",
+              "start_ms": 4000
+            },
+            {
+              "description": "Final product image: a silver-blue Red Bull Zero can and a pink Red Bull Pink Edition Sugarfree can sit in a pink and gold sleigh above the slogan.",
+              "end_ms": 5500,
+              "on_screen_text": "ZERO CALORIES\nRed Bull\nZERO\nTHE PINK EDITION SUGARFREE\nForest Fruits\nENERGY DRINK\nRed Bull gives you wiiings.",
+              "range": "00:05.5–00:05.5",
+              "start_ms": 5500
+            }
+          ],
+          "store_or_market_named": null,
+          "summary": "A festive illustrated animation shows two people and reindeer dancing with Red Bull cans, followed by a close-up of a scarf-wearing reindeer. The final image presents two Red Bull cans in a sleigh with the brand slogan; no direct call to action is shown.",
+          "text_language": "English"
+        }
+      }
+    },
+    {
+      "kind": "tool_result",
+      "turn": 1,
+      "id": "call_4f1ad6b036f04cbfa8488dde3077c364",
+      "name": "get_ad_limits",
+      "is_error": false,
+      "result": {
+        "as_of": "2026-12-18",
+        "limits": []
+      }
+    },
+    {
+      "kind": "turn",
+      "turn": 2,
+      "model": "gpt-6.1-terra",
+      "stop_reason": "tool_use",
+      "text": null,
+      "tool_calls": [
+        {
+          "id": "call_1658672ce2b54f34bc0c0a709b38d019",
+          "name": "check_plan",
+          "input": {
+            "plan": {
+              "allocations": [
+                {
+                  "ad_variant_id": "ad_67",
+                  "scope": {
+                    "scope_id": "scope_1344"
+                  },
+                  "allocation_usd": 145
+                }
+              ],
+              "decision_metrics": [
+                {
+                  "ad_variant_id": "ad_67",
+                  "primary": {
+                    "name": "cost_per_outcome",
+                    "status": "confirmed",
+                    "unit": "USD",
+                    "value": 4.48
+                  },
+                  "qualifying_outcomes": 136,
+                  "scope": {
+                    "scope_id": "scope_1344"
+                  },
+                  "secondary": {
+                    "limit": 8,
+                    "meets_limit": true,
+                    "name": "stock_related_cancellation_rate",
+                    "operator": "<=",
+                    "status": "confirmed",
+                    "unit": "percent",
+                    "value": 5.0
+                  },
+                  "spend_usd": 609.76
+                },
+                {
+                  "ad_variant_id": "ad_68",
+                  "primary": {
+                    "name": "cost_per_outcome",
+                    "status": "confirmed",
+                    "unit": "USD",
+                    "value": 4.48
+                  },
+                  "qualifying_outcomes": 136,
+                  "scope": {
+                    "scope_id": "scope_1344"
+                  },
+                  "secondary": {
+                    "limit": 8,
+                    "meets_limit": true,
+                    "name": "stock_related_cancellation_rate",
+                    "operator": "<=",
+                    "status": "confirmed",
+                    "unit": "percent",
+                    "value": 6.0
+                  },
+                  "spend_usd": 609.76
+                }
+              ],
+              "creative_recommendations": [
+                {
+                  "ad_variant_id": "ad_67",
+                  "element": "Creative and copy",
+                  "proposed_change": "Keep the festive dancing people and reindeer, product end card, CTA “Learn more,” and exact copy “Getting together over the holidays? Look for the featured Red Bull multipack at a participating retailer.” Confirm placement approval: the video shows individual cans, not a visibly identifiable multipack.",
+                  "reference": "Getting together over the holidays? Look for the featured Red Bull multipack at a participating retailer.",
+                  "reason": "Fits the festive get-together and retailer message; the multipack itself is not visibly established in the inspected frames.",
+                  "source_id": "ad_67"
+                },
+                {
+                  "ad_variant_id": "ad_67",
+                  "element": "Retailer availability placement",
+                  "proposed_change": "Test an opening availability message before the festive montage, retaining the full festive video; do not assert it improves orders or replace the approved video without placement review.",
+                  "reference": "Check participating retailers for the featured multipack before the holidays.",
+                  "reason": "ad_166 has this retailer message in its copy, not visibly as an opening video slate; its ordering has not been tested against ad_67.",
+                  "source_id": "ad_166"
+                }
+              ],
+              "comparisons": [
+                {
+                  "status": "proposed",
+                  "comparison_id": null,
+                  "arms": [
+                    "Current video",
+                    "Availability-first video"
+                  ],
+                  "varied": [
+                    "Opening retailer-availability slate before montage"
+                  ],
+                  "held_fixed": [
+                    "Audience",
+                    "Placement",
+                    "Copy",
+                    "CTA",
+                    "Offer",
+                    "Festive montage and product end card"
+                  ],
+                  "decision_rule": "Prefer lower confirmed cost per fulfilled featured multipack order, provided stock-related cancellation rate is at most 8%; require placement approval."
+                }
+              ],
+              "evidence_refs": [
+                {
+                  "source_id": "case_581",
+                  "detail": "Budget, eligible Greater London placement, single lead, counting rule, placement requirement and cancellation limit."
+                },
+                {
+                  "source_id": "outcome-report_4883",
+                  "detail": "ad_67 fulfilled-order outcome."
+                },
+                {
+                  "source_id": "secondary-report_2341",
+                  "detail": "ad_67 cancellation rate."
+                },
+                {
+                  "source_id": "outcome-report_4885",
+                  "detail": "ad_68 fulfilled-order outcome."
+                },
+                {
+                  "source_id": "secondary-report_2342",
+                  "detail": "ad_68 cancellation rate."
+                },
+                {
+                  "source_id": "ad_67",
+                  "detail": "Exact copy, CTA and inspected festive video frames."
+                },
+                {
+                  "source_id": "ad_68",
+                  "detail": "Exact copy and inspected festive video frames."
+                },
+                {
+                  "source_id": "ad_166",
+                  "detail": "Availability-first copy and inspected video; the message is not an opening video slate."
+                }
+              ],
+              "rationale": "Allocate $145 to ad_67 in scope_1344: its confirmed cost ties ad_68 and its festive get-together copy fits the placement; both pass the cancellation limit. No budget remains. Keep the festive video and multipack/retailer copy; an availability-first opening is unproven and needs a test and placement approval. The frames show cans, not a clearly identifiable multipack, so confirm the existing video meets approval before launch.",
+              "calc_result_ids": [
+                "calc_01",
+                "calc_02"
+              ]
+            }
+          }
+        }
+      ]
+    },
+    {
+      "kind": "tool_result",
+      "turn": 2,
+      "id": "call_1658672ce2b54f34bc0c0a709b38d019",
+      "name": "check_plan",
+      "is_error": false,
+      "result": {
+        "status": "OK",
+        "warnings": []
+      }
+    },
+    {
+      "kind": "turn",
+      "turn": 3,
+      "model": "gpt-6.1-terra",
+      "stop_reason": "tool_use",
+      "text": null,
+      "tool_calls": [
+        {
+          "id": "call_131aba645c6d4251b0b6afc3c8bba454",
+          "name": "submit_plan",
+          "input": {
+            "plan": {
+              "allocations": [
+                {
+                  "ad_variant_id": "ad_67",
+                  "scope": {
+                    "scope_id": "scope_1344"
+                  },
+                  "allocation_usd": 145
+                }
+              ],
+              "decision_metrics": [
+                {
+                  "ad_variant_id": "ad_67",
+                  "primary": {
+                    "name": "cost_per_outcome",
+                    "status": "confirmed",
+                    "unit": "USD",
+                    "value": 4.48
+                  },
+                  "qualifying_outcomes": 136,
+                  "scope": {
+                    "scope_id": "scope_1344"
+                  },
+                  "secondary": {
+                    "limit": 8,
+                    "meets_limit": true,
+                    "name": "stock_related_cancellation_rate",
+                    "operator": "<=",
+                    "status": "confirmed",
+                    "unit": "percent",
+                    "value": 5.0
+                  },
+                  "spend_usd": 609.76
+                },
+                {
+                  "ad_variant_id": "ad_68",
+                  "primary": {
+                    "name": "cost_per_outcome",
+                    "status": "confirmed",
+                    "unit": "USD",
+                    "value": 4.48
+                  },
+                  "qualifying_outcomes": 136,
+                  "scope": {
+                    "scope_id": "scope_1344"
+                  },
+                  "secondary": {
+                    "limit": 8,
+                    "meets_limit": true,
+                    "name": "stock_related_cancellation_rate",
+                    "operator": "<=",
+                    "status": "confirmed",
+                    "unit": "percent",
+                    "value": 6.0
+                  },
+                  "spend_usd": 609.76
+                }
+              ],
+              "creative_recommendations": [
+                {
+                  "ad_variant_id": "ad_67",
+                  "element": "Creative and copy",
+                  "proposed_change": "Keep the festive dancing people and reindeer, product end card, CTA “Learn more,” and exact copy “Getting together over the holidays? Look for the featured Red Bull multipack at a participating retailer.” Confirm placement approval: the video shows individual cans, not a visibly identifiable multipack.",
+                  "reference": "Getting together over the holidays? Look for the featured Red Bull multipack at a participating retailer.",
+                  "reason": "Fits the festive get-together and retailer message; the multipack itself is not visibly established in the inspected frames.",
+                  "source_id": "ad_67"
+                },
+                {
+                  "ad_variant_id": "ad_67",
+                  "element": "Retailer availability placement",
+                  "proposed_change": "Test an opening availability message before the festive montage, retaining the full festive video; do not assert it improves orders or replace the approved video without placement review.",
+                  "reference": "Check participating retailers for the featured multipack before the holidays.",
+                  "reason": "ad_166 has this retailer message in its copy, not visibly as an opening video slate; its ordering has not been tested against ad_67.",
+                  "source_id": "ad_166"
+                }
+              ],
+              "comparisons": [
+                {
+                  "status": "proposed",
+                  "comparison_id": null,
+                  "arms": [
+                    "Current video",
+                    "Availability-first video"
+                  ],
+                  "varied": [
+                    "Opening retailer-availability slate before montage"
+                  ],
+                  "held_fixed": [
+                    "Audience",
+                    "Placement",
+                    "Copy",
+                    "CTA",
+                    "Offer",
+                    "Festive montage and product end card"
+                  ],
+                  "decision_rule": "Prefer lower confirmed cost per fulfilled featured multipack order, provided stock-related cancellation rate is at most 8%; require placement approval."
+                }
+              ],
+              "evidence_refs": [
+                {
+                  "source_id": "case_581",
+                  "detail": "Budget, eligible Greater London placement, single lead, counting rule, placement requirement and cancellation limit."
+                },
+                {
+                  "source_id": "outcome-report_4883",
+                  "detail": "ad_67 fulfilled-order outcome."
+                },
+                {
+                  "source_id": "secondary-report_2341",
+                  "detail": "ad_67 cancellation rate."
+                },
+                {
+                  "source_id": "outcome-report_4885",
+                  "detail": "ad_68 fulfilled-order outcome."
+                },
+                {
+                  "source_id": "secondary-report_2342",
+                  "detail": "ad_68 cancellation rate."
+                },
+                {
+                  "source_id": "ad_67",
+                  "detail": "Exact copy, CTA and inspected festive video frames."
+                },
+                {
+                  "source_id": "ad_68",
+                  "detail": "Exact copy and inspected festive video frames."
+                },
+                {
+                  "source_id": "ad_166",
+                  "detail": "Availability-first copy and inspected video; the message is not an opening video slate."
+                }
+              ],
+              "rationale": "Allocate $145 to ad_67 in scope_1344: its confirmed cost ties ad_68 and its festive get-together copy fits the placement; both pass the cancellation limit. No budget remains. Keep the festive video and multipack/retailer copy; an availability-first opening is unproven and needs a test and placement approval. The frames show cans, not a clearly identifiable multipack, so confirm the existing video meets approval before launch.",
+              "calc_result_ids": [
+                "calc_01",
+                "calc_02"
+              ]
+            }
+          }
+        }
+      ]
+    },
+    {
+      "kind": "review",
+      "turn": 3,
+      "ok": true,
+      "errors": [],
+      "warnings": [],
+      "round": 0
+    },
+    {
+      "kind": "tool_result",
+      "turn": 3,
+      "id": "call_131aba645c6d4251b0b6afc3c8bba454",
+      "name": "submit_plan",
+      "is_error": false,
+      "result": {
+        "status": "accepted"
+      }
+    },
+    {
+      "kind": "evidence_completed",
+      "added": [
+        "delivery_2325",
+        "scope_1344"
+      ]
+    },
+    {
+      "kind": "final",
+      "status": "accepted",
+      "turns": 3,
+      "validation": []
+    }
+  ],
+  "final_row": {
+    "case_id": "case_581",
+    "allocations_json": "[{\"ad_variant_id\":\"ad_67\",\"scope\":{\"scope_id\":\"scope_1344\"},\"allocation_usd\":145}]",
+    "unallocated_budget_usd": "0",
+    "decision_metrics_json": "[{\"ad_variant_id\":\"ad_67\",\"scope\":{\"scope_id\":\"scope_1344\"},\"primary\":{\"name\":\"cost_per_outcome\",\"value\":4.48,\"unit\":\"USD\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"stock_related_cancellation_rate\",\"value\":5.0,\"unit\":\"percent\",\"status\":\"confirmed\",\"operator\":\"<=\",\"limit\":8,\"meets_limit\":true},\"spend_usd\":609.76,\"qualifying_outcomes\":136.0},{\"ad_variant_id\":\"ad_68\",\"scope\":{\"scope_id\":\"scope_1344\"},\"primary\":{\"name\":\"cost_per_outcome\",\"value\":4.48,\"unit\":\"USD\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"stock_related_cancellation_rate\",\"value\":6.0,\"unit\":\"percent\",\"status\":\"confirmed\",\"operator\":\"<=\",\"limit\":8,\"meets_limit\":true},\"spend_usd\":609.76,\"qualifying_outcomes\":136.0}]",
+    "creative_recommendations_json": "[{\"ad_variant_id\":\"ad_67\",\"element\":\"Creative and copy\",\"proposed_change\":\"Keep the festive dancing people and reindeer, product end card, CTA “Learn more,” and exact copy “Getting together over the holidays? Look for the featured Red Bull multipack at a participating retailer.” Confirm placement approval: the video shows individual cans, not a visibly identifiable multipack.\",\"reference\":\"Getting together over the holidays? Look for the featured Red Bull multipack at a participating retailer.\",\"reason\":\"Fits the festive get-together and retailer message; the multipack itself is not visibly established in the inspected frames.\",\"source_id\":\"ad_67\"},{\"ad_variant_id\":\"ad_67\",\"element\":\"Retailer availability placement\",\"proposed_change\":\"Test an opening availability message before the festive montage, retaining the full festive video; do not assert it improves orders or replace the approved video without placement review.\",\"reference\":\"Check participating retailers for the featured multipack before the holidays.\",\"reason\":\"ad_166 has this retailer message in its copy, not visibly as an opening video slate; its ordering has not been tested against ad_67.\",\"source_id\":\"ad_166\"}]",
+    "comparisons_json": "[{\"status\":\"proposed\",\"comparison_id\":null,\"arms\":[\"Current video\",\"Availability-first video\"],\"varied\":[\"Opening retailer-availability slate before montage\"],\"held_fixed\":[\"Audience\",\"Placement\",\"Copy\",\"CTA\",\"Offer\",\"Festive montage and product end card\"],\"decision_rule\":\"Prefer lower confirmed cost per fulfilled featured multipack order, provided stock-related cancellation rate is at most 8%; require placement approval.\"}]",
+    "evidence_refs_json": "[{\"source_id\":\"case_581\",\"detail\":\"Budget, eligible Greater London placement, single lead, counting rule, placement requirement and cancellation limit.\"},{\"source_id\":\"outcome-report_4883\",\"detail\":\"ad_67 fulfilled-order outcome.\"},{\"source_id\":\"secondary-report_2341\",\"detail\":\"ad_67 cancellation rate.\"},{\"source_id\":\"outcome-report_4885\",\"detail\":\"ad_68 fulfilled-order outcome.\"},{\"source_id\":\"secondary-report_2342\",\"detail\":\"ad_68 cancellation rate.\"},{\"source_id\":\"ad_67\",\"detail\":\"Exact copy, CTA and inspected festive video frames.\"},{\"source_id\":\"ad_68\",\"detail\":\"Exact copy and inspected festive video frames.\"},{\"source_id\":\"ad_166\",\"detail\":\"Availability-first copy and inspected video; the message is not an opening video slate.\"},{\"source_id\":\"delivery_2325\",\"detail\":\"delivery behind the spend and outcomes of ad_67 in scope_1344\"},{\"source_id\":\"scope_1344\",\"detail\":\"shared scope cap for scope_1344\"}]",
+    "rationale": "Allocate $145 to ad_67 in scope_1344: its confirmed cost ties ad_68 and its festive get-together copy fits the placement; both pass the cancellation limit. No budget remains. Keep the festive video and multipack/retailer copy; an availability-first opening is unproven and needs a test and placement approval. The frames show cans, not a clearly identifiable multipack, so confirm the existing video meets approval before launch."
+  }
+}

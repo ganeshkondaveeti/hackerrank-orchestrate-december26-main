@@ -1,0 +1,982 @@
+{
+  "case_id": "case_610",
+  "run_id": "20261213T082651Z-d322f2",
+  "calls": [
+    {
+      "role": "understand",
+      "model": "gpt-6.1-terra",
+      "case_id": "case_610",
+      "input_tokens": 293,
+      "output_tokens": 244,
+      "cache_creation_input_tokens": 0,
+      "cache_read_input_tokens": 2027,
+      "batch": false,
+      "cache_hit": false,
+      "latency_ms": 4038,
+      "stop_reason": "end_turn",
+      "prompt_hash": "cf3999219c3c08f9663c07b39d65fb5918f68842e184815bbe74f21ed3cc1a17",
+      "run_id": "20261213T082651Z-d322f2"
+    },
+    {
+      "role": "agent",
+      "model": "gpt-6.1-terra",
+      "case_id": "case_610",
+      "input_tokens": 983,
+      "output_tokens": 305,
+      "cache_creation_input_tokens": 0,
+      "cache_read_input_tokens": 4642,
+      "batch": false,
+      "cache_hit": false,
+      "latency_ms": 4800,
+      "stop_reason": "tool_use",
+      "prompt_hash": "13a72680e3c78a950706da3c96a230bece012c77491817cce21664f20d0f669d",
+      "run_id": "20261213T082651Z-d322f2"
+    },
+    {
+      "role": "agent",
+      "model": "gpt-6.1-terra",
+      "case_id": "case_610",
+      "input_tokens": 2542,
+      "output_tokens": 1035,
+      "cache_creation_input_tokens": 0,
+      "cache_read_input_tokens": 5622,
+      "batch": false,
+      "cache_hit": false,
+      "latency_ms": 12735,
+      "stop_reason": "tool_use",
+      "prompt_hash": "abbb9e713cbcb530a0ef2bd05cd5f90055bbed28cade8e1f7f48da7eed15b6a6",
+      "run_id": "20261213T082651Z-d322f2"
+    },
+    {
+      "role": "agent",
+      "model": "gpt-6.1-terra",
+      "case_id": "case_610",
+      "input_tokens": 938,
+      "output_tokens": 916,
+      "cache_creation_input_tokens": 0,
+      "cache_read_input_tokens": 8161,
+      "batch": false,
+      "cache_hit": false,
+      "latency_ms": 11384,
+      "stop_reason": "tool_use",
+      "prompt_hash": "eb5290eb60515c5f9c92e9ae5d8b15eb5dbee061199f4b09202692f836ae66d4",
+      "run_id": "20261213T082651Z-d322f2"
+    }
+  ],
+  "notes": [],
+  "request": {
+    "case_id": "case_610",
+    "campaign_id": "campaign_26",
+    "question": "Which existing ad can we fund under the placement review, and what exactly should we keep visible? Would putting actual sku availability before the collection message help? Placement approval requires the shipped creative to use Coastal Collection open-ear earbuds still. Use paid, fulfilled orders for a featured Coastal Collection product after accounting for returns.",
+    "as_of": "2026-06-19",
+    "decision_deadline": "2026-06-22",
+    "budget_usd": 155.0,
+    "objective": "net_value",
+    "success_event": "retained_eligible_coastal_collection_order",
+    "outcome_value_usd": 42.0,
+    "incentive_cost_usd": null,
+    "secondary_metric": "coastal_collection_return_rate",
+    "secondary_operator": "<=",
+    "secondary_limit_pct": 8.0,
+    "request_set": "scored",
+    "source_id": "case_610"
+  },
+  "facts": {
+    "asks": [
+      {
+        "kind": "allocation",
+        "description": "Which existing ad can be funded under the placement review?"
+      },
+      {
+        "kind": "creative_brief",
+        "description": "What exactly should remain visible in the creative?"
+      },
+      {
+        "kind": "opening_test",
+        "description": "Would putting actual SKU availability before the collection message help?"
+      }
+    ],
+    "value_terms": [],
+    "test_pricing": null,
+    "result_needed_by": null,
+    "directives": {
+      "single_lead": false,
+      "max_placements": null,
+      "named_markets": [],
+      "fill_to_cap": false,
+      "reserve_usd": null,
+      "single_block": false,
+      "other": [
+        "Shipped creative must still use Coastal Collection open-ear earbuds for placement approval."
+      ]
+    },
+    "block_quotes": [],
+    "projection_rule": null,
+    "counting_rule": "A paid, fulfilled order for a featured Coastal Collection product, after accounting for returns.",
+    "named_ads": [],
+    "named_scopes": [],
+    "stated_secondary_window_days": null
+  },
+  "overview": "# Campaign block\ncampaign_id: campaign_26\nbrand: Bose\nheadline: Sell the Bose Coastal Collection before it sells out\nabout: Sell limited-edition Bose Coastal Collection headphones and earbuds in New York and Massachusetts, while accounting for available stock and returns.\nprimary metric: Net contribution from eligible orders after returns and ad spend.\nqualifying outcome: A paid, fulfilled order for one of the featured Coastal Collection SKUs, with returns accounted for.\ntotal budget usd: 690 | testing allowance usd: 340\ndecision deadline: Within three days of the reporting cutoff and before the next stock allocation.\n\n## Campaign ads (ad_id | media | cta | copy)\n- ad_123 | image | Shop Now | Looking for the open-ear option? Check availability for Bose Sport Open Earbuds in the Coastal Collection.\n- ad_124 | video | Check availability | QuietComfort Headphones (2nd Gen). Limited-edition Coastal Collection. Limited-edition Coastal Collection\n- ad_125 | image | Shop Now | Shop Sport Open Earbuds in the limited-edition Coastal Collection. Limited-edition Coastal Collection\n- ad_126 | video | Shop Now | QuietComfort Headphones (2nd Gen). Limited-edition Coastal Collection. Limited-edition Coastal Collection\n- ad_182 | image | Shop Now | Check availability for the Coastal Collection open earbuds first.\nLooking for the open-ear option? Check availability for Bose Sport Open Earbuds in the Coastal Collection.\n\n## Peer ads, benchmarks only, never funded (ad_id | brand | media | cta | copy)\n- none\n\n# Case block\ncase_id: case_610 | as_of: 2026-06-19 | decision_deadline: 2026-06-22\nbudget_usd: 155 | objective: net_value | success_event: retained_eligible_coastal_collection_order\noutcome_value_usd: 42 | incentive_cost_usd: -\nsecondary: coastal_collection_return_rate <= 8 percent\nquestion: Which existing ad can we fund under the placement review, and what exactly should we keep visible? Would putting actual sku availability before the collection message help? Placement approval requires the shipped creative to use Coastal Collection open-ear earbuds still. Use paid, fulfilled orders for a featured Coastal Collection product after accounting for returns.\n\n## Request facts (checked against the case)\n{\"asks\":[{\"kind\":\"allocation\",\"description\":\"Which existing ad can be funded under the placement review?\"},{\"kind\":\"creative_brief\",\"description\":\"What exactly should remain visible in the creative?\"},{\"kind\":\"opening_test\",\"description\":\"Would putting actual SKU availability before the collection message help?\"}],\"directives\":{\"other\":[\"Shipped creative must still use Coastal Collection open-ear earbuds for placement approval.\"]},\"counting_rule\":\"A paid, fulfilled order for a featured Coastal Collection product, after accounting for returns.\"}\n\n## Client scopes (scope_id | eligible | scope cap usd | country | region | audience | platform | channel | device | os | language | age band)\n- scope_1369 | yes | 155 | US | New York | People checking delivery for limited-edition Bose headphones and earbuds | Facebook | facebook_feed | mobile | iOS | en-US | 55+\n- scope_1370 | no | - | US | Massachusetts | People checking delivery for limited-edition Bose headphones and earbuds | Facebook | facebook_feed | mobile | Android | en-US | 55+\n\n## Deliveries (delivery_id | ad | scope | date | spend usd | impressions | clicks | retained_eligible_coastal_collection_order: status count report | coastal_collection_return_rate: status numerator/denominator report)\n- delivery_2357 | ad_123 | scope_1369 | 2026-06-06 | 518.72 | 49398 | 1629 | confirmed 112 outcome-report_4950 | confirmed 18/360 secondary-report_2368\n- delivery_2358 | ad_124 | scope_1369 | 2026-06-06 | 518.72 | 39644 | 1166 | confirmed 112 outcome-report_4952 | confirmed 12/248 secondary-report_2369\n- delivery_2359 | ad_126 | scope_1370 | 2026-05-23 | 560 | 49759 | 2281 | confirmed 160 outcome-report_4954 | confirmed 28/496 secondary-report_2370\n\n## Ad limits (limit_id | ad | scope | state | max spend usd | remaining capacity | effective | reason)\n- none\n\n## A/B tests touching this case (comparison_id: arm_id -> delivery_id; changed; held fixed)\n- none\n\n## Video segment reports available (delivery_id: rows)\n- none",
+  "events": [
+    {
+      "kind": "turn",
+      "turn": 1,
+      "model": "gpt-6.1-terra",
+      "stop_reason": "tool_use",
+      "text": null,
+      "tool_calls": [
+        {
+          "id": "call_a4a05dffcb914b95b5953229ed2ba4fb",
+          "name": "compute_all_pairs",
+          "input": {}
+        },
+        {
+          "id": "call_02e0ca1fa1a9486891865297769a339f",
+          "name": "get_creative",
+          "input": {
+            "ad_id": "ad_123"
+          }
+        },
+        {
+          "id": "call_91484c2a570340658742667fddfae043",
+          "name": "inspect_media",
+          "input": {
+            "ad_id": "ad_123",
+            "focus": "Identify exactly what product and SKU availability or collection message is visible, and placement approval requirements."
+          }
+        },
+        {
+          "id": "call_2b3b061a50a14c92affe08a4f0c0a9dc",
+          "name": "get_creative",
+          "input": {
+            "ad_id": "ad_124"
+          }
+        },
+        {
+          "id": "call_f60d280b00f64333a6e92849f3227e3a",
+          "name": "inspect_media",
+          "input": {
+            "ad_id": "ad_124",
+            "focus": "Identify the product visibly shown and on-media text for placement approval."
+          }
+        },
+        {
+          "id": "call_4fa6a5f8a5684088b59942c1cfd78cb2",
+          "name": "get_creative",
+          "input": {
+            "ad_id": "ad_182"
+          }
+        },
+        {
+          "id": "call_33389e3417114e32a3c04edfd26f9eb8",
+          "name": "inspect_media",
+          "input": {
+            "ad_id": "ad_182",
+            "focus": "Identify the earbuds and actual SKU availability and collection message shown, and details that could support an opening test."
+          }
+        },
+        {
+          "id": "call_27a11367c6eb4976bd081a39f02ab81d",
+          "name": "list_case_scopes",
+          "input": {
+            "case_id": "case_610"
+          }
+        },
+        {
+          "id": "call_2d6b2b6104854224a1ddd30e5dc8d6b8",
+          "name": "get_ad_limits",
+          "input": {}
+        },
+        {
+          "id": "call_e8916348526d404ab76001057762c7c8",
+          "name": "get_ab_test",
+          "input": {}
+        }
+      ]
+    },
+    {
+      "kind": "tool_result",
+      "turn": 1,
+      "id": "call_a4a05dffcb914b95b5953229ed2ba4fb",
+      "name": "compute_all_pairs",
+      "is_error": false,
+      "result": {
+        "budget_usd": 155.0,
+        "how_to_read": "pair_cap_usd is the most new money this plan may give the pair. Past spend in decision_entry is history: do not subtract it from pair_cap_usd. To fill a pair to its cap, allocate pair_cap_usd (or less if scope_cap_usd, shared by every ad in the scope, or the budget runs out first).",
+        "objective": "net_value",
+        "pairs": [
+          {
+            "ad_id": "ad_123",
+            "binding": "scope_cap",
+            "blockers": [],
+            "decision_entry": {
+              "ad_variant_id": "ad_123",
+              "primary": {
+                "name": "net_value",
+                "status": "confirmed",
+                "unit": "USD",
+                "value": 4185.28
+              },
+              "qualifying_outcomes": 112,
+              "scope": {
+                "scope_id": "scope_1369"
+              },
+              "secondary": {
+                "limit": 8,
+                "meets_limit": true,
+                "name": "coastal_collection_return_rate",
+                "operator": "<=",
+                "status": "confirmed",
+                "unit": "percent",
+                "value": 5.0
+              },
+              "spend_usd": 518.72
+            },
+            "fundable": true,
+            "notes": [],
+            "pair_cap_usd": 155.0,
+            "rank_value": {
+              "exact": 8.06847624922887,
+              "order": "higher is better",
+              "status": "confirmed",
+              "value": 8.07
+            },
+            "result_id": "calc_01",
+            "scope_cap_usd": 155.0,
+            "scope_id": "scope_1369",
+            "upcoming_limits": []
+          },
+          {
+            "ad_id": "ad_124",
+            "binding": "scope_cap",
+            "blockers": [],
+            "decision_entry": {
+              "ad_variant_id": "ad_124",
+              "primary": {
+                "name": "net_value",
+                "status": "confirmed",
+                "unit": "USD",
+                "value": 4185.28
+              },
+              "qualifying_outcomes": 112,
+              "scope": {
+                "scope_id": "scope_1369"
+              },
+              "secondary": {
+                "limit": 8,
+                "meets_limit": true,
+                "name": "coastal_collection_return_rate",
+                "operator": "<=",
+                "status": "confirmed",
+                "unit": "percent",
+                "value": 4.84
+              },
+              "spend_usd": 518.72
+            },
+            "fundable": true,
+            "notes": [],
+            "pair_cap_usd": 155.0,
+            "rank_value": {
+              "exact": 8.06847624922887,
+              "order": "higher is better",
+              "status": "confirmed",
+              "value": 8.07
+            },
+            "result_id": "calc_02",
+            "scope_cap_usd": 155.0,
+            "scope_id": "scope_1369",
+            "upcoming_limits": []
+          }
+        ]
+      }
+    },
+    {
+      "kind": "tool_result",
+      "turn": 1,
+      "id": "call_02e0ca1fa1a9486891865297769a339f",
+      "name": "get_creative",
+      "is_error": false,
+      "result": {
+        "ad_copy": "Looking for the open-ear option? Check availability for Bose Sport Open Earbuds in the Coastal Collection.",
+        "ad_id": "ad_123",
+        "ad_source": "campaign",
+        "brand": "Bose",
+        "campaign_id": "campaign_26",
+        "cta": "Shop Now",
+        "file": "coastal-sport-open-earbuds-2400310990780695.jpg",
+        "media_type": "image",
+        "notes": []
+      }
+    },
+    {
+      "kind": "tool_result",
+      "turn": 1,
+      "id": "call_91484c2a570340658742667fddfae043",
+      "name": "inspect_media",
+      "is_error": false,
+      "result": {
+        "ad_copy": "Looking for the open-ear option? Check availability for Bose Sport Open Earbuds in the Coastal Collection.",
+        "ad_id": "ad_123",
+        "cta": "Shop Now",
+        "focus": "Identify exactly what product and SKU availability or collection message is visible, and placement approval requirements.",
+        "media_type": "image",
+        "notes": [],
+        "reading": {
+          "elements": [
+            "Person wearing a blue earbud and a navy jacket",
+            "Close-up of the blue earbud on the ear",
+            "Bose logo and product name",
+            "Headline in white and turquoise"
+          ],
+          "notable_details": [
+            "The lower image shows the earbud’s open-ear design and Bose branding.",
+            "No price or button is shown."
+          ],
+          "on_image_text": [
+            "Flex a cool hue",
+            "BOSE",
+            "Sport Open Earbuds",
+            "BOSE"
+          ],
+          "people": "One person with short brown hair wearing an earbud",
+          "product_visible": true,
+          "store_or_market_named": null,
+          "summary": "A split-image ad shows a person wearing blue Bose Sport Open Earbuds, with a close-up of the earbud in the lower half. The headline reads “Flex a cool hue”; no explicit call to action is shown.",
+          "text_language": "English"
+        }
+      }
+    },
+    {
+      "kind": "tool_result",
+      "turn": 1,
+      "id": "call_2b3b061a50a14c92affe08a4f0c0a9dc",
+      "name": "get_creative",
+      "is_error": false,
+      "result": {
+        "ad_copy": "QuietComfort Headphones (2nd Gen). Limited-edition Coastal Collection. Limited-edition Coastal Collection",
+        "ad_id": "ad_124",
+        "ad_source": "campaign",
+        "brand": "Bose",
+        "campaign_id": "campaign_26",
+        "cta": "Check availability",
+        "duration": "00:13.06",
+        "file": "coastal-quietcomfort-headphones-4530401040552792.mp4",
+        "media_type": "video",
+        "notes": []
+      }
+    },
+    {
+      "kind": "tool_result",
+      "turn": 1,
+      "id": "call_f60d280b00f64333a6e92849f3227e3a",
+      "name": "inspect_media",
+      "is_error": false,
+      "result": {
+        "ad_copy": "QuietComfort Headphones (2nd Gen). Limited-edition Coastal Collection. Limited-edition Coastal Collection",
+        "ad_id": "ad_124",
+        "cta": "Check availability",
+        "duration": "00:13.06",
+        "focus": "Identify the product visibly shown and on-media text for placement approval.",
+        "frames": [
+          "t=00:00.000",
+          "t=00:00.850",
+          "t=00:01.500",
+          "t=00:02.000",
+          "t=00:03.000",
+          "t=00:03.616",
+          "t=00:04.000",
+          "t=00:05.533",
+          "t=00:06.000",
+          "t=00:08.000",
+          "t=00:10.000",
+          "t=00:12.000",
+          "t=00:12.560"
+        ],
+        "media_type": "video",
+        "notes": [
+          "Audio is not analyzed: frames cannot show voice-over, music or sound."
+        ],
+        "reading": {
+          "elements": [
+            "Light-blue Bose over-ear headphones",
+            "Earbuds and charging cases with orange accents",
+            "Woman wearing headphones and denim",
+            "Blue studio backgrounds",
+            "Bose logo",
+            "Collection and product text"
+          ],
+          "notable_details": [
+            "The collection is labeled limited-edition.",
+            "No price, store, QR code or explicit purchase CTA is shown."
+          ],
+          "on_image_text": [
+            "BOSE",
+            "COASTAL\nLIMITED-EDITION COLLECTION",
+            "Soak up",
+            "Soak up\nepic sound",
+            "QuietComfort"
+          ],
+          "people": "One woman with long reddish-brown hair, wearing denim and headphones.",
+          "product_visible": true,
+          "scene_timeline": [
+            {
+              "description": "Light-blue over-ear headphones, earbuds and cases are arranged on a reflective blue surface; Bose logo at upper right.",
+              "end_ms": 2000,
+              "on_screen_text": "BOSE\nCOASTAL\nLIMITED-EDITION COLLECTION",
+              "range": "00:00–00:02",
+              "start_ms": 0
+            },
+            {
+              "description": "Close-up of a woman in denim wearing light-blue headphones against a blue background.",
+              "end_ms": 3000,
+              "on_screen_text": "BOSE",
+              "range": "00:02–00:03",
+              "start_ms": 2000
+            },
+            {
+              "description": "The woman holds her denim collar; text appears at lower left.",
+              "end_ms": 3616,
+              "on_screen_text": "BOSE\nSoak up",
+              "range": "00:03–00:03.616",
+              "start_ms": 3000
+            },
+            {
+              "description": "A wider view shows the woman raising her arms while wearing the headphones and denim.",
+              "end_ms": 5533,
+              "on_screen_text": "BOSE\nSoak up\nepic sound",
+              "range": "00:03.616–00:05.533",
+              "start_ms": 3616
+            },
+            {
+              "description": "Close side view of the woman holding up her denim collar, with the headphones visible.",
+              "end_ms": 6000,
+              "on_screen_text": "BOSE",
+              "range": "00:05.533–00:06",
+              "start_ms": 5533
+            },
+            {
+              "description": "The same close view includes product text at lower left.",
+              "end_ms": 8000,
+              "on_screen_text": "BOSE\nQuietComfort",
+              "range": "00:06–00:08",
+              "start_ms": 6000
+            },
+            {
+              "description": "Light-blue headphones hang over a folded denim garment against a pale background.",
+              "end_ms": 10000,
+              "on_screen_text": "BOSE",
+              "range": "00:08–00:10",
+              "start_ms": 8000
+            },
+            {
+              "description": "The woman appears in profile wearing the headphones, with a large Bose logo and horizontal lines across the center.",
+              "end_ms": 12560,
+              "on_screen_text": "BOSE",
+              "range": "00:10–00:12.56",
+              "start_ms": 10000
+            }
+          ],
+          "store_or_market_named": null,
+          "summary": "A Bose video presents the Coastal limited-edition collection, featuring light-blue headphones and earbuds against blue backgrounds. A woman in denim models the headphones, and the video closes on a Bose logo over her profile.",
+          "text_language": "English"
+        }
+      }
+    },
+    {
+      "kind": "tool_result",
+      "turn": 1,
+      "id": "call_4fa6a5f8a5684088b59942c1cfd78cb2",
+      "name": "get_creative",
+      "is_error": false,
+      "result": {
+        "ad_copy": "Check availability for the Coastal Collection open earbuds first.\nLooking for the open-ear option? Check availability for Bose Sport Open Earbuds in the Coastal Collection.",
+        "ad_id": "ad_182",
+        "ad_source": "campaign",
+        "brand": "Bose",
+        "campaign_id": "campaign_26",
+        "cta": "Shop Now",
+        "file": "coastal-sport-open-earbuds-2400310990780695.jpg",
+        "media_type": "image",
+        "notes": []
+      }
+    },
+    {
+      "kind": "tool_result",
+      "turn": 1,
+      "id": "call_33389e3417114e32a3c04edfd26f9eb8",
+      "name": "inspect_media",
+      "is_error": false,
+      "result": {
+        "ad_copy": "Check availability for the Coastal Collection open earbuds first.\nLooking for the open-ear option? Check availability for Bose Sport Open Earbuds in the Coastal Collection.",
+        "ad_id": "ad_182",
+        "cta": "Shop Now",
+        "focus": "Identify the earbuds and actual SKU availability and collection message shown, and details that could support an opening test.",
+        "media_type": "image",
+        "notes": [],
+        "reading": {
+          "elements": [
+            "Person wearing a blue earbud and a navy jacket",
+            "Close-up of the blue earbud on the ear",
+            "Bose logo and product name",
+            "Headline in white and turquoise"
+          ],
+          "notable_details": [
+            "The lower image shows the earbud’s open-ear design and Bose branding.",
+            "No price or button is shown."
+          ],
+          "on_image_text": [
+            "Flex a cool hue",
+            "BOSE",
+            "Sport Open Earbuds",
+            "BOSE"
+          ],
+          "people": "One person with short brown hair wearing an earbud",
+          "product_visible": true,
+          "store_or_market_named": null,
+          "summary": "A split-image ad shows a person wearing blue Bose Sport Open Earbuds, with a close-up of the earbud in the lower half. The headline reads “Flex a cool hue”; no explicit call to action is shown.",
+          "text_language": "English"
+        }
+      }
+    },
+    {
+      "kind": "tool_result",
+      "turn": 1,
+      "id": "call_27a11367c6eb4976bd081a39f02ab81d",
+      "name": "list_case_scopes",
+      "is_error": false,
+      "result": {
+        "case_id": "case_610",
+        "scopes": [
+          {
+            "age_band": "55+",
+            "audience": "People checking delivery for limited-edition Bose headphones and earbuds",
+            "case_id": "case_610",
+            "channel": "facebook_feed",
+            "country": "US",
+            "device": "mobile",
+            "eligible": true,
+            "language": "en-US",
+            "max_spend_usd": 155.0,
+            "os": "iOS",
+            "platform": "Facebook",
+            "region": "New York",
+            "scope_id": "scope_1369",
+            "source_id": "scope_1369"
+          },
+          {
+            "age_band": "55+",
+            "audience": "People checking delivery for limited-edition Bose headphones and earbuds",
+            "case_id": "case_610",
+            "channel": "facebook_feed",
+            "country": "US",
+            "device": "mobile",
+            "eligible": false,
+            "language": "en-US",
+            "max_spend_usd": null,
+            "os": "Android",
+            "platform": "Facebook",
+            "region": "Massachusetts",
+            "scope_id": "scope_1370",
+            "source_id": "scope_1370"
+          }
+        ]
+      }
+    },
+    {
+      "kind": "tool_result",
+      "turn": 1,
+      "id": "call_2d6b2b6104854224a1ddd30e5dc8d6b8",
+      "name": "get_ad_limits",
+      "is_error": false,
+      "result": {
+        "as_of": "2026-06-19",
+        "limits": []
+      }
+    },
+    {
+      "kind": "tool_result",
+      "turn": 1,
+      "id": "call_e8916348526d404ab76001057762c7c8",
+      "name": "get_ab_test",
+      "is_error": false,
+      "result": {
+        "as_of": "2026-06-19",
+        "comparisons": []
+      }
+    },
+    {
+      "kind": "turn",
+      "turn": 2,
+      "model": "gpt-6.1-terra",
+      "stop_reason": "tool_use",
+      "text": null,
+      "tool_calls": [
+        {
+          "id": "call_ca5033e1222c4b8ca26b007ac1371863",
+          "name": "check_plan",
+          "input": {
+            "plan": {
+              "allocations": [
+                {
+                  "ad_variant_id": "ad_123",
+                  "scope": {
+                    "scope_id": "scope_1369"
+                  },
+                  "allocation_usd": 155
+                }
+              ],
+              "decision_metrics": [
+                {
+                  "ad_variant_id": "ad_123",
+                  "primary": {
+                    "name": "net_value",
+                    "status": "confirmed",
+                    "unit": "USD",
+                    "value": 4185.28
+                  },
+                  "qualifying_outcomes": 112,
+                  "scope": {
+                    "scope_id": "scope_1369"
+                  },
+                  "secondary": {
+                    "limit": 8,
+                    "meets_limit": true,
+                    "name": "coastal_collection_return_rate",
+                    "operator": "<=",
+                    "status": "confirmed",
+                    "unit": "percent",
+                    "value": 5.0
+                  },
+                  "spend_usd": 518.72
+                },
+                {
+                  "ad_variant_id": "ad_124",
+                  "primary": {
+                    "name": "net_value",
+                    "status": "confirmed",
+                    "unit": "USD",
+                    "value": 4185.28
+                  },
+                  "qualifying_outcomes": 112,
+                  "scope": {
+                    "scope_id": "scope_1369"
+                  },
+                  "secondary": {
+                    "limit": 8,
+                    "meets_limit": true,
+                    "name": "coastal_collection_return_rate",
+                    "operator": "<=",
+                    "status": "confirmed",
+                    "unit": "percent",
+                    "value": 4.84
+                  },
+                  "spend_usd": 518.72
+                }
+              ],
+              "creative_recommendations": [
+                {
+                  "ad_variant_id": "ad_123",
+                  "element": "Image and copy",
+                  "proposed_change": "Keep the person wearing the blue open-ear earbud, the lower close-up showing its open-ear design, Bose branding, and the visible product name “Sport Open Earbuds”. Retain “Flex a cool hue”, the existing copy and “Shop Now” CTA.",
+                  "reference": "Split image; “Sport Open Earbuds”",
+                  "reason": "The visible Coastal Collection open-ear product supports placement approval and this ad has confirmed positive net contribution with return rate within the limit.",
+                  "source_id": "ad_123"
+                },
+                {
+                  "ad_variant_id": "ad_123",
+                  "element": "Opening copy",
+                  "proposed_change": "Test an opening with the actual, verified availability of Bose Sport Open Earbuds before the collection message; retain the same open-ear image, rest of copy and CTA. Do not claim a stock status without verification.",
+                  "reference": "“Looking for the open-ear option? Check availability for Bose Sport Open Earbuds in the Coastal Collection.”",
+                  "reason": "An availability-first opening may help delivery-checking shoppers, but its impact is unproven; ad_182 asks shoppers to check availability without stating actual stock.",
+                  "source_id": "ad_123"
+                }
+              ],
+              "comparisons": [
+                {
+                  "status": "proposed",
+                  "comparison_id": null,
+                  "arms": [
+                    "Current opening",
+                    "Verified SKU-availability opening"
+                  ],
+                  "varied": [
+                    "Opening copy: current versus verified actual SKU availability first"
+                  ],
+                  "held_fixed": [
+                    "Audience",
+                    "Open-ear product image",
+                    "Remaining copy",
+                    "CTA",
+                    "Offer",
+                    "Placement"
+                  ],
+                  "decision_rule": "Prefer higher confirmed net value per dollar on retained eligible orders, provided the confirmed Coastal Collection return rate is at or below 8%."
+                }
+              ],
+              "evidence_refs": [
+                {
+                  "source_id": "case_610",
+                  "detail": "Budget, retained-order definition, 8% return-rate limit and open-ear creative requirement."
+                },
+                {
+                  "source_id": "scope_1369",
+                  "detail": "Eligible New York Facebook feed placement and shared $155 cap."
+                },
+                {
+                  "source_id": "scope_1370",
+                  "detail": "Massachusetts placement is ineligible."
+                },
+                {
+                  "source_id": "outcome-report_4950",
+                  "detail": "Confirmed retained eligible orders for ad_123."
+                },
+                {
+                  "source_id": "secondary-report_2368",
+                  "detail": "Confirmed return rate for ad_123."
+                },
+                {
+                  "source_id": "outcome-report_4952",
+                  "detail": "Confirmed retained eligible orders for ad_124."
+                },
+                {
+                  "source_id": "secondary-report_2369",
+                  "detail": "Confirmed return rate for ad_124."
+                },
+                {
+                  "source_id": "ad_123",
+                  "detail": "Copy, CTA and visible open-ear product, close-up and branding."
+                },
+                {
+                  "source_id": "ad_124",
+                  "detail": "Video mainly features over-ear headphones; open-ear SKU is not established."
+                },
+                {
+                  "source_id": "ad_182",
+                  "detail": "Its undelivered opening asks shoppers to check availability, but does not state actual availability."
+                }
+              ],
+              "rationale": "Fund ad_123 in the eligible New York feed: it ties ad_124 on confirmed net value per dollar, passes the return limit and visibly shows the required open-ear product. The $155 budget is fully allocated; ad_124 mainly shows over-ear headphones and its open-ear SKU is not established. An availability-first opening might help, but requires verified stock and a controlled test before changing the plan.",
+              "calc_result_ids": [
+                "calc_01",
+                "calc_02"
+              ]
+            }
+          }
+        }
+      ]
+    },
+    {
+      "kind": "tool_result",
+      "turn": 2,
+      "id": "call_ca5033e1222c4b8ca26b007ac1371863",
+      "name": "check_plan",
+      "is_error": false,
+      "result": {
+        "status": "OK",
+        "warnings": []
+      }
+    },
+    {
+      "kind": "turn",
+      "turn": 3,
+      "model": "gpt-6.1-terra",
+      "stop_reason": "tool_use",
+      "text": null,
+      "tool_calls": [
+        {
+          "id": "call_7b873a317a664e9298d4406abb1a7fca",
+          "name": "submit_plan",
+          "input": {
+            "plan": {
+              "allocations": [
+                {
+                  "ad_variant_id": "ad_123",
+                  "scope": {
+                    "scope_id": "scope_1369"
+                  },
+                  "allocation_usd": 155
+                }
+              ],
+              "decision_metrics": [
+                {
+                  "ad_variant_id": "ad_123",
+                  "primary": {
+                    "name": "net_value",
+                    "status": "confirmed",
+                    "unit": "USD",
+                    "value": 4185.28
+                  },
+                  "qualifying_outcomes": 112,
+                  "scope": {
+                    "scope_id": "scope_1369"
+                  },
+                  "secondary": {
+                    "limit": 8,
+                    "meets_limit": true,
+                    "name": "coastal_collection_return_rate",
+                    "operator": "<=",
+                    "status": "confirmed",
+                    "unit": "percent",
+                    "value": 5.0
+                  },
+                  "spend_usd": 518.72
+                },
+                {
+                  "ad_variant_id": "ad_124",
+                  "primary": {
+                    "name": "net_value",
+                    "status": "confirmed",
+                    "unit": "USD",
+                    "value": 4185.28
+                  },
+                  "qualifying_outcomes": 112,
+                  "scope": {
+                    "scope_id": "scope_1369"
+                  },
+                  "secondary": {
+                    "limit": 8,
+                    "meets_limit": true,
+                    "name": "coastal_collection_return_rate",
+                    "operator": "<=",
+                    "status": "confirmed",
+                    "unit": "percent",
+                    "value": 4.84
+                  },
+                  "spend_usd": 518.72
+                }
+              ],
+              "creative_recommendations": [
+                {
+                  "ad_variant_id": "ad_123",
+                  "element": "Image and copy",
+                  "proposed_change": "Keep the person wearing the blue open-ear earbud, the lower close-up showing its open-ear design, Bose branding, and the visible product name “Sport Open Earbuds”. Retain “Flex a cool hue”, the existing copy and “Shop Now” CTA.",
+                  "reference": "Split image; “Sport Open Earbuds”",
+                  "reason": "The visible Coastal Collection open-ear product supports placement approval and this ad has confirmed positive net contribution with return rate within the limit.",
+                  "source_id": "ad_123"
+                },
+                {
+                  "ad_variant_id": "ad_123",
+                  "element": "Opening copy",
+                  "proposed_change": "Test an opening with the actual, verified availability of Bose Sport Open Earbuds before the collection message; retain the same open-ear image, rest of copy and CTA. Do not claim a stock status without verification.",
+                  "reference": "“Looking for the open-ear option? Check availability for Bose Sport Open Earbuds in the Coastal Collection.”",
+                  "reason": "An availability-first opening may help delivery-checking shoppers, but its impact is unproven; ad_182 asks shoppers to check availability without stating actual stock.",
+                  "source_id": "ad_123"
+                }
+              ],
+              "comparisons": [
+                {
+                  "status": "proposed",
+                  "comparison_id": null,
+                  "arms": [
+                    "Current opening",
+                    "Verified SKU-availability opening"
+                  ],
+                  "varied": [
+                    "Opening copy: current versus verified actual SKU availability first"
+                  ],
+                  "held_fixed": [
+                    "Audience",
+                    "Open-ear product image",
+                    "Remaining copy",
+                    "CTA",
+                    "Offer",
+                    "Placement"
+                  ],
+                  "decision_rule": "Prefer higher confirmed net value per dollar on retained eligible orders, provided the confirmed Coastal Collection return rate is at or below 8%."
+                }
+              ],
+              "evidence_refs": [
+                {
+                  "source_id": "case_610",
+                  "detail": "Budget, retained-order definition, 8% return-rate limit and open-ear creative requirement."
+                },
+                {
+                  "source_id": "scope_1369",
+                  "detail": "Eligible New York Facebook feed placement and shared $155 cap."
+                },
+                {
+                  "source_id": "scope_1370",
+                  "detail": "Massachusetts placement is ineligible."
+                },
+                {
+                  "source_id": "outcome-report_4950",
+                  "detail": "Confirmed retained eligible orders for ad_123."
+                },
+                {
+                  "source_id": "secondary-report_2368",
+                  "detail": "Confirmed return rate for ad_123."
+                },
+                {
+                  "source_id": "outcome-report_4952",
+                  "detail": "Confirmed retained eligible orders for ad_124."
+                },
+                {
+                  "source_id": "secondary-report_2369",
+                  "detail": "Confirmed return rate for ad_124."
+                },
+                {
+                  "source_id": "ad_123",
+                  "detail": "Copy, CTA and visible open-ear product, close-up and branding."
+                },
+                {
+                  "source_id": "ad_124",
+                  "detail": "Video mainly features over-ear headphones; open-ear SKU is not established."
+                },
+                {
+                  "source_id": "ad_182",
+                  "detail": "Its undelivered opening asks shoppers to check availability, but does not state actual availability."
+                }
+              ],
+              "rationale": "Fund ad_123 in the eligible New York feed: it ties ad_124 on confirmed net value per dollar, passes the return limit and visibly shows the required open-ear product. The $155 budget is fully allocated; ad_124 mainly shows over-ear headphones and its open-ear SKU is not established. An availability-first opening might help, but requires verified stock and a controlled test before changing the plan.",
+              "calc_result_ids": [
+                "calc_01",
+                "calc_02"
+              ]
+            }
+          }
+        }
+      ]
+    },
+    {
+      "kind": "review",
+      "turn": 3,
+      "ok": true,
+      "errors": [],
+      "warnings": [],
+      "round": 0
+    },
+    {
+      "kind": "tool_result",
+      "turn": 3,
+      "id": "call_7b873a317a664e9298d4406abb1a7fca",
+      "name": "submit_plan",
+      "is_error": false,
+      "result": {
+        "status": "accepted"
+      }
+    },
+    {
+      "kind": "evidence_completed",
+      "added": [
+        "delivery_2357"
+      ]
+    },
+    {
+      "kind": "final",
+      "status": "accepted",
+      "turns": 3,
+      "validation": []
+    }
+  ],
+  "final_row": {
+    "case_id": "case_610",
+    "allocations_json": "[{\"ad_variant_id\":\"ad_123\",\"scope\":{\"scope_id\":\"scope_1369\"},\"allocation_usd\":155}]",
+    "unallocated_budget_usd": "0",
+    "decision_metrics_json": "[{\"ad_variant_id\":\"ad_123\",\"scope\":{\"scope_id\":\"scope_1369\"},\"primary\":{\"name\":\"net_value\",\"value\":4185.28,\"unit\":\"USD\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"coastal_collection_return_rate\",\"value\":5.0,\"unit\":\"percent\",\"status\":\"confirmed\",\"operator\":\"<=\",\"limit\":8,\"meets_limit\":true},\"spend_usd\":518.72,\"qualifying_outcomes\":112.0},{\"ad_variant_id\":\"ad_124\",\"scope\":{\"scope_id\":\"scope_1369\"},\"primary\":{\"name\":\"net_value\",\"value\":4185.28,\"unit\":\"USD\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"coastal_collection_return_rate\",\"value\":4.84,\"unit\":\"percent\",\"status\":\"confirmed\",\"operator\":\"<=\",\"limit\":8,\"meets_limit\":true},\"spend_usd\":518.72,\"qualifying_outcomes\":112.0}]",
+    "creative_recommendations_json": "[{\"ad_variant_id\":\"ad_123\",\"element\":\"Image and copy\",\"proposed_change\":\"Keep the person wearing the blue open-ear earbud, the lower close-up showing its open-ear design, Bose branding, and the visible product name “Sport Open Earbuds”. Retain “Flex a cool hue”, the existing copy and “Shop Now” CTA.\",\"reference\":\"Split image; “Sport Open Earbuds”\",\"reason\":\"The visible Coastal Collection open-ear product supports placement approval and this ad has confirmed positive net contribution with return rate within the limit.\",\"source_id\":\"ad_123\"},{\"ad_variant_id\":\"ad_123\",\"element\":\"Opening copy\",\"proposed_change\":\"Test an opening with the actual, verified availability of Bose Sport Open Earbuds before the collection message; retain the same open-ear image, rest of copy and CTA. Do not claim a stock status without verification.\",\"reference\":\"“Looking for the open-ear option? Check availability for Bose Sport Open Earbuds in the Coastal Collection.”\",\"reason\":\"An availability-first opening may help delivery-checking shoppers, but its impact is unproven; ad_182 asks shoppers to check availability without stating actual stock.\",\"source_id\":\"ad_123\"}]",
+    "comparisons_json": "[{\"status\":\"proposed\",\"comparison_id\":null,\"arms\":[\"Current opening\",\"Verified SKU-availability opening\"],\"varied\":[\"Opening copy: current versus verified actual SKU availability first\"],\"held_fixed\":[\"Audience\",\"Open-ear product image\",\"Remaining copy\",\"CTA\",\"Offer\",\"Placement\"],\"decision_rule\":\"Prefer higher confirmed net value per dollar on retained eligible orders, provided the confirmed Coastal Collection return rate is at or below 8%.\"}]",
+    "evidence_refs_json": "[{\"source_id\":\"case_610\",\"detail\":\"Budget, retained-order definition, 8% return-rate limit and open-ear creative requirement.\"},{\"source_id\":\"scope_1369\",\"detail\":\"Eligible New York Facebook feed placement and shared $155 cap.\"},{\"source_id\":\"scope_1370\",\"detail\":\"Massachusetts placement is ineligible.\"},{\"source_id\":\"outcome-report_4950\",\"detail\":\"Confirmed retained eligible orders for ad_123.\"},{\"source_id\":\"secondary-report_2368\",\"detail\":\"Confirmed return rate for ad_123.\"},{\"source_id\":\"outcome-report_4952\",\"detail\":\"Confirmed retained eligible orders for ad_124.\"},{\"source_id\":\"secondary-report_2369\",\"detail\":\"Confirmed return rate for ad_124.\"},{\"source_id\":\"ad_123\",\"detail\":\"Copy, CTA and visible open-ear product, close-up and branding.\"},{\"source_id\":\"ad_124\",\"detail\":\"Video mainly features over-ear headphones; open-ear SKU is not established.\"},{\"source_id\":\"ad_182\",\"detail\":\"Its undelivered opening asks shoppers to check availability, but does not state actual availability.\"},{\"source_id\":\"delivery_2357\",\"detail\":\"delivery behind the spend and outcomes of ad_123 in scope_1369\"}]",
+    "rationale": "Fund ad_123 in the eligible New York feed: it ties ad_124 on confirmed net value per dollar, passes the return limit and visibly shows the required open-ear product. The $155 budget is fully allocated; ad_124 mainly shows over-ear headphones and its open-ear SKU is not established. An availability-first opening might help, but requires verified stock and a controlled test before changing the plan."
+  }
+}

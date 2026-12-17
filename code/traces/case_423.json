@@ -1,0 +1,584 @@
+{
+  "case_id": "case_423",
+  "run_id": "20261213T082651Z-d322f2",
+  "calls": [
+    {
+      "role": "understand",
+      "model": "gpt-6.1-terra",
+      "case_id": "case_423",
+      "input_tokens": 263,
+      "output_tokens": 186,
+      "cache_creation_input_tokens": 0,
+      "cache_read_input_tokens": 2027,
+      "batch": false,
+      "cache_hit": false,
+      "latency_ms": 3445,
+      "stop_reason": "end_turn",
+      "prompt_hash": "8982ec96ec303f28ad2a8294b34ddfdf4eea549b19006e08fe5831f3a0c0b40e",
+      "run_id": "20261213T082651Z-d322f2"
+    },
+    {
+      "role": "agent",
+      "model": "gpt-6.1-terra",
+      "case_id": "case_423",
+      "input_tokens": 1070,
+      "output_tokens": 58,
+      "cache_creation_input_tokens": 0,
+      "cache_read_input_tokens": 4642,
+      "batch": false,
+      "cache_hit": false,
+      "latency_ms": 1780,
+      "stop_reason": "tool_use",
+      "prompt_hash": "b84d176012fb9d940bb6352a9196ce26115b2c332127df04069d4c78d19e6bdc",
+      "run_id": "20261213T082651Z-d322f2"
+    },
+    {
+      "role": "agent",
+      "model": "gpt-6.1-terra",
+      "case_id": "case_423",
+      "input_tokens": 964,
+      "output_tokens": 578,
+      "cache_creation_input_tokens": 0,
+      "cache_read_input_tokens": 5709,
+      "batch": false,
+      "cache_hit": false,
+      "latency_ms": 7619,
+      "stop_reason": "tool_use",
+      "prompt_hash": "27288e39da674100c7457fc77c5fc862b845bc91cbed80d672b7e2987d1bcdd9",
+      "run_id": "20261213T082651Z-d322f2"
+    },
+    {
+      "role": "agent",
+      "model": "gpt-6.1-terra",
+      "case_id": "case_423",
+      "input_tokens": 570,
+      "output_tokens": 548,
+      "cache_creation_input_tokens": 0,
+      "cache_read_input_tokens": 6670,
+      "batch": false,
+      "cache_hit": false,
+      "latency_ms": 7277,
+      "stop_reason": "tool_use",
+      "prompt_hash": "09289eccd7f7a1614f7eb3589b5bd32bc0e9649123ce495cdf0d2874cc7ff6e2",
+      "run_id": "20261213T082651Z-d322f2"
+    }
+  ],
+  "notes": [],
+  "request": {
+    "case_id": "case_423",
+    "campaign_id": "campaign_14",
+    "question": "Which additional spend can we actually use for eligible attributed first app opens before the next operating cutoff? Count one eligible first app open following a new install attributed to the ad.",
+    "as_of": "2026-09-16",
+    "decision_deadline": "2026-09-18",
+    "budget_usd": 140.0,
+    "objective": "cost_per_outcome",
+    "success_event": "eligible_attributed_first_app_open",
+    "outcome_value_usd": null,
+    "incentive_cost_usd": null,
+    "secondary_metric": "install_eligibility_rejection_rate",
+    "secondary_operator": "<=",
+    "secondary_limit_pct": 5.0,
+    "request_set": "scored",
+    "source_id": "case_423"
+  },
+  "facts": {
+    "asks": [
+      {
+        "kind": "allocation",
+        "description": "Determine which additional spend can be used for eligible attributed first app opens before the next operating cutoff."
+      }
+    ],
+    "value_terms": [],
+    "test_pricing": null,
+    "result_needed_by": null,
+    "directives": {
+      "single_lead": false,
+      "max_placements": null,
+      "named_markets": [],
+      "fill_to_cap": false,
+      "reserve_usd": null,
+      "single_block": false,
+      "other": []
+    },
+    "block_quotes": [],
+    "projection_rule": null,
+    "counting_rule": "One eligible first app open following a new install attributed to the ad.",
+    "named_ads": [],
+    "named_scopes": [],
+    "stated_secondary_window_days": null
+  },
+  "overview": "# Campaign block\ncampaign_id: campaign_14\nbrand: DraftKings\nheadline: Get football fans through their first app session\nabout: Get eligible adult football fans in the exercise’s designated US areas to install and open the DraftKings fantasy app for the first time. The exercise ends at the first app open.\nprimary metric: Cost per eligible first app open.\nqualifying outcome: One attributed first app open after an eligible new install.\ntotal budget usd: 600 | testing allowance usd: 300\ndecision deadline: Within two days of the reporting cutoff and before the designated game window.\n\n## Campaign ads (ad_id | media | cta | copy)\n- ad_63 | image | Install Now | Want to see how Battle Royale works? Eligible adults can open the DraftKings fantasy app and explore the format.\n- ad_64 | image | Install Now | New to the DraftKings fantasy app? Eligible adults can download it and see what the first session looks like.\n- ad_65 | image | Install Now | Get in on the action and take your shot to win BIG all season long!🏈 Play DraftKings DFS today!\n- ad_66 | image | Install Now | Introducing the new way to play - Battle Royale!🏈 Snake Drafts. BIG Same-Day Prizes!\n- ad_164 | image | Install Now | Eligible adults can open the fantasy app to see the Battle Royale format.\nWant to see how Battle Royale works? Eligible adults can open the DraftKings fantasy app and explore the format.\n- ad_165 | image | Learn More | Eligible adults can open the fantasy app to see the Battle Royale format.\nWant to see how Battle Royale works? Eligible adults can open the DraftKings fantasy app and explore the format.\n\n## Peer ads, benchmarks only, never funded (ad_id | brand | media | cta | copy)\n- none\n\n# Case block\ncase_id: case_423 | as_of: 2026-09-16 | decision_deadline: 2026-09-18\nbudget_usd: 140 | objective: cost_per_outcome | success_event: eligible_attributed_first_app_open\noutcome_value_usd: - | incentive_cost_usd: -\nsecondary: install_eligibility_rejection_rate <= 5 percent\nquestion: Which additional spend can we actually use for eligible attributed first app opens before the next operating cutoff? Count one eligible first app open following a new install attributed to the ad.\n\n## Request facts (checked against the case)\n{\"asks\":[{\"kind\":\"allocation\",\"description\":\"Determine which additional spend can be used for eligible attributed first app opens before the next operating cutoff.\"}],\"counting_rule\":\"One eligible first app open following a new install attributed to the ad.\"}\n\n## Client scopes (scope_id | eligible | scope cap usd | country | region | audience | platform | channel | device | os | language | age band)\n- scope_908 | yes | - | US | designated area A | Eligible adults viewing the lineup guide for a first contest | Facebook | facebook_feed | mobile | iOS | en-US | 18+\n- scope_909 | yes | 140 | US | designated area B | Eligible adults viewing the lineup guide for a first contest | Facebook | facebook_feed | mobile | Android | en-US | 18+\n\n## Deliveries (delivery_id | ad | scope | date | spend usd | impressions | clicks | eligible_attributed_first_app_open: status count report | install_eligibility_rejection_rate: status numerator/denominator report)\n- delivery_1705 | ad_63 | scope_908 | 2026-09-03 | 486 | 45710 | 2183 | confirmed 126 outcome-report_3584 | confirmed 18/708 secondary-report_1774\n- delivery_1706 | ad_64 | scope_909 | 2026-09-03 | 486 | 44432 | 2290 | confirmed 90 outcome-report_3586 | confirmed 12/624 secondary-report_1775\n\n## Ad limits (limit_id | ad | scope | state | max spend usd | remaining capacity | effective | reason)\n- ad-limit_334 | ad_63 | scope_908 | superseded | 140 | - | 2026-09-10 | Provisional allocation before review of campaign delivery in eligible adult exercise areas.\n- ad-limit_335 | ad_63 | scope_908 | current | 0 | 0 | 2026-09-15 | Updated operations approval for campaign delivery in eligible adult exercise areas. Availability is local and cannot be transferred.\n- ad-limit_336 | ad_63 | scope_908 | upcoming | 140 | - | 2026-09-19 | Next release for campaign delivery in eligible adult exercise areas.\n- ad-limit_337 | ad_64 | scope_909 | current | 70 | - | 2026-09-15 | Approved local backup capacity.\n\n## A/B tests touching this case (comparison_id: arm_id -> delivery_id; changed; held fixed)\n- none\n\n## Video segment reports available (delivery_id: rows)\n- none",
+  "events": [
+    {
+      "kind": "turn",
+      "turn": 1,
+      "model": "gpt-6.1-terra",
+      "stop_reason": "tool_use",
+      "text": null,
+      "tool_calls": [
+        {
+          "id": "call_12d86145c5cb498abb2ec8da1d17b326",
+          "name": "compute_all_pairs",
+          "input": {}
+        },
+        {
+          "id": "call_02b599428e9a41bebdabfbe6d2f7a9d9",
+          "name": "get_ad_limits",
+          "input": {}
+        }
+      ]
+    },
+    {
+      "kind": "tool_result",
+      "turn": 1,
+      "id": "call_12d86145c5cb498abb2ec8da1d17b326",
+      "name": "compute_all_pairs",
+      "is_error": false,
+      "result": {
+        "budget_usd": 140.0,
+        "how_to_read": "pair_cap_usd is the most new money this plan may give the pair. Past spend in decision_entry is history: do not subtract it from pair_cap_usd. To fill a pair to its cap, allocate pair_cap_usd (or less if scope_cap_usd, shared by every ad in the scope, or the budget runs out first).",
+        "objective": "cost_per_outcome",
+        "pairs": [
+          {
+            "ad_id": "ad_63",
+            "binding": "ad_limit",
+            "blockers": [
+              "hard stop"
+            ],
+            "decision_entry": {
+              "ad_variant_id": "ad_63",
+              "primary": {
+                "name": "cost_per_outcome",
+                "status": "confirmed",
+                "unit": "USD",
+                "value": 3.86
+              },
+              "qualifying_outcomes": 126,
+              "scope": {
+                "scope_id": "scope_908"
+              },
+              "secondary": {
+                "limit": 5,
+                "meets_limit": true,
+                "name": "install_eligibility_rejection_rate",
+                "operator": "<=",
+                "status": "confirmed",
+                "unit": "percent",
+                "value": 2.54
+              },
+              "spend_usd": 486.0
+            },
+            "fundable": false,
+            "notes": [],
+            "pair_cap_usd": 0.0,
+            "rank_value": {
+              "exact": 3.857142857142857,
+              "order": "lower is better",
+              "status": "confirmed",
+              "value": 3.86
+            },
+            "result_id": "calc_01",
+            "scope_cap_usd": null,
+            "scope_id": "scope_908",
+            "upcoming_limits": [
+              {
+                "effective_on": "2026-09-19",
+                "limit_id": "ad-limit_336",
+                "max_spend_usd": 140.0,
+                "reason": "Next release for campaign delivery in eligible adult exercise areas.",
+                "remaining_capacity": null
+              }
+            ]
+          },
+          {
+            "ad_id": "ad_64",
+            "binding": "ad_limit",
+            "blockers": [],
+            "decision_entry": {
+              "ad_variant_id": "ad_64",
+              "primary": {
+                "name": "cost_per_outcome",
+                "status": "confirmed",
+                "unit": "USD",
+                "value": 5.4
+              },
+              "qualifying_outcomes": 90,
+              "scope": {
+                "scope_id": "scope_909"
+              },
+              "secondary": {
+                "limit": 5,
+                "meets_limit": true,
+                "name": "install_eligibility_rejection_rate",
+                "operator": "<=",
+                "status": "confirmed",
+                "unit": "percent",
+                "value": 1.92
+              },
+              "spend_usd": 486.0
+            },
+            "fundable": true,
+            "notes": [],
+            "pair_cap_usd": 70.0,
+            "rank_value": {
+              "exact": 5.4,
+              "order": "lower is better",
+              "status": "confirmed",
+              "value": 5.4
+            },
+            "result_id": "calc_02",
+            "scope_cap_usd": 140.0,
+            "scope_id": "scope_909",
+            "upcoming_limits": []
+          }
+        ]
+      }
+    },
+    {
+      "kind": "tool_result",
+      "turn": 1,
+      "id": "call_02b599428e9a41bebdabfbe6d2f7a9d9",
+      "name": "get_ad_limits",
+      "is_error": false,
+      "result": {
+        "as_of": "2026-09-16",
+        "limits": [
+          {
+            "ad_id": "ad_63",
+            "effective_on": "2026-09-10",
+            "hard_stop": false,
+            "limit_id": "ad-limit_334",
+            "max_spend_usd": 140.0,
+            "reason": "Provisional allocation before review of campaign delivery in eligible adult exercise areas.",
+            "remaining_capacity": null,
+            "reported_on": "2026-09-10",
+            "scope_id": "scope_908",
+            "source_id": "ad-limit_334",
+            "state": "superseded"
+          },
+          {
+            "ad_id": "ad_63",
+            "effective_on": "2026-09-15",
+            "hard_stop": true,
+            "limit_id": "ad-limit_335",
+            "max_spend_usd": 0.0,
+            "reason": "Updated operations approval for campaign delivery in eligible adult exercise areas. Availability is local and cannot be transferred.",
+            "remaining_capacity": 0,
+            "reported_on": "2026-09-15",
+            "scope_id": "scope_908",
+            "source_id": "ad-limit_335",
+            "state": "current"
+          },
+          {
+            "ad_id": "ad_63",
+            "effective_on": "2026-09-19",
+            "hard_stop": false,
+            "limit_id": "ad-limit_336",
+            "max_spend_usd": 140.0,
+            "reason": "Next release for campaign delivery in eligible adult exercise areas.",
+            "remaining_capacity": null,
+            "reported_on": "2026-09-16",
+            "scope_id": "scope_908",
+            "source_id": "ad-limit_336",
+            "state": "upcoming"
+          },
+          {
+            "ad_id": "ad_64",
+            "effective_on": "2026-09-15",
+            "hard_stop": false,
+            "limit_id": "ad-limit_337",
+            "max_spend_usd": 70.0,
+            "reason": "Approved local backup capacity.",
+            "remaining_capacity": null,
+            "reported_on": "2026-09-15",
+            "scope_id": "scope_909",
+            "source_id": "ad-limit_337",
+            "state": "current"
+          }
+        ]
+      }
+    },
+    {
+      "kind": "turn",
+      "turn": 2,
+      "model": "gpt-6.1-terra",
+      "stop_reason": "tool_use",
+      "text": null,
+      "tool_calls": [
+        {
+          "id": "call_6b306d7829a04c379f6ace6b20be424b",
+          "name": "check_plan",
+          "input": {
+            "plan": {
+              "allocations": [
+                {
+                  "ad_variant_id": "ad_64",
+                  "scope": {
+                    "scope_id": "scope_909"
+                  },
+                  "allocation_usd": 70
+                }
+              ],
+              "decision_metrics": [
+                {
+                  "ad_variant_id": "ad_63",
+                  "primary": {
+                    "name": "cost_per_outcome",
+                    "status": "confirmed",
+                    "unit": "USD",
+                    "value": 3.86
+                  },
+                  "qualifying_outcomes": 126,
+                  "scope": {
+                    "scope_id": "scope_908"
+                  },
+                  "secondary": {
+                    "limit": 5,
+                    "meets_limit": true,
+                    "name": "install_eligibility_rejection_rate",
+                    "operator": "<=",
+                    "status": "confirmed",
+                    "unit": "percent",
+                    "value": 2.54
+                  },
+                  "spend_usd": 486
+                },
+                {
+                  "ad_variant_id": "ad_64",
+                  "primary": {
+                    "name": "cost_per_outcome",
+                    "status": "confirmed",
+                    "unit": "USD",
+                    "value": 5.4
+                  },
+                  "qualifying_outcomes": 90,
+                  "scope": {
+                    "scope_id": "scope_909"
+                  },
+                  "secondary": {
+                    "limit": 5,
+                    "meets_limit": true,
+                    "name": "install_eligibility_rejection_rate",
+                    "operator": "<=",
+                    "status": "confirmed",
+                    "unit": "percent",
+                    "value": 1.92
+                  },
+                  "spend_usd": 486
+                }
+              ],
+              "creative_recommendations": [],
+              "comparisons": [],
+              "evidence_refs": [
+                {
+                  "source_id": "case_423",
+                  "detail": "$140 budget; eligible first opens and rejection rate limit of 5%; decision deadline."
+                },
+                {
+                  "source_id": "outcome-report_3584",
+                  "detail": "Confirmed first opens for ad_63 in scope_908."
+                },
+                {
+                  "source_id": "secondary-report_1774",
+                  "detail": "Confirmed eligibility rejections for ad_63 in scope_908."
+                },
+                {
+                  "source_id": "outcome-report_3586",
+                  "detail": "Confirmed first opens for ad_64 in scope_909."
+                },
+                {
+                  "source_id": "secondary-report_1775",
+                  "detail": "Confirmed eligibility rejections for ad_64 in scope_909."
+                },
+                {
+                  "source_id": "ad-limit_335",
+                  "detail": "Current local hard stop for ad_63 in scope_908."
+                },
+                {
+                  "source_id": "ad-limit_336",
+                  "detail": "Upcoming release after decision deadline."
+                },
+                {
+                  "source_id": "ad-limit_337",
+                  "detail": "Current $70 ad limit for ad_64 in scope_909."
+                }
+              ],
+              "rationale": "Allocate $70 to ad_64 in scope_909, the only fundable pair, up to its $70 ad limit. Leave $70 unallocated: ad_63 in scope_908 has a $0 local hard stop despite its lower cost, and local capacity cannot be transferred. A new approval before the cutoff could change the plan; the scheduled September 19 release is after the deadline.",
+              "calc_result_ids": [
+                "calc_01",
+                "calc_02"
+              ]
+            }
+          }
+        }
+      ]
+    },
+    {
+      "kind": "tool_result",
+      "turn": 2,
+      "id": "call_6b306d7829a04c379f6ace6b20be424b",
+      "name": "check_plan",
+      "is_error": false,
+      "result": {
+        "status": "OK",
+        "warnings": []
+      }
+    },
+    {
+      "kind": "turn",
+      "turn": 3,
+      "model": "gpt-6.1-terra",
+      "stop_reason": "tool_use",
+      "text": null,
+      "tool_calls": [
+        {
+          "id": "call_fd9f47c668f54d2bbe324716b34245fe",
+          "name": "submit_plan",
+          "input": {
+            "plan": {
+              "allocations": [
+                {
+                  "ad_variant_id": "ad_64",
+                  "scope": {
+                    "scope_id": "scope_909"
+                  },
+                  "allocation_usd": 70
+                }
+              ],
+              "decision_metrics": [
+                {
+                  "ad_variant_id": "ad_63",
+                  "primary": {
+                    "name": "cost_per_outcome",
+                    "status": "confirmed",
+                    "unit": "USD",
+                    "value": 3.86
+                  },
+                  "qualifying_outcomes": 126,
+                  "scope": {
+                    "scope_id": "scope_908"
+                  },
+                  "secondary": {
+                    "limit": 5,
+                    "meets_limit": true,
+                    "name": "install_eligibility_rejection_rate",
+                    "operator": "<=",
+                    "status": "confirmed",
+                    "unit": "percent",
+                    "value": 2.54
+                  },
+                  "spend_usd": 486
+                },
+                {
+                  "ad_variant_id": "ad_64",
+                  "primary": {
+                    "name": "cost_per_outcome",
+                    "status": "confirmed",
+                    "unit": "USD",
+                    "value": 5.4
+                  },
+                  "qualifying_outcomes": 90,
+                  "scope": {
+                    "scope_id": "scope_909"
+                  },
+                  "secondary": {
+                    "limit": 5,
+                    "meets_limit": true,
+                    "name": "install_eligibility_rejection_rate",
+                    "operator": "<=",
+                    "status": "confirmed",
+                    "unit": "percent",
+                    "value": 1.92
+                  },
+                  "spend_usd": 486
+                }
+              ],
+              "creative_recommendations": [],
+              "comparisons": [],
+              "evidence_refs": [
+                {
+                  "source_id": "case_423",
+                  "detail": "$140 budget; eligible first opens and rejection rate limit of 5%; decision deadline."
+                },
+                {
+                  "source_id": "outcome-report_3584",
+                  "detail": "Confirmed first opens for ad_63 in scope_908."
+                },
+                {
+                  "source_id": "secondary-report_1774",
+                  "detail": "Confirmed eligibility rejections for ad_63 in scope_908."
+                },
+                {
+                  "source_id": "outcome-report_3586",
+                  "detail": "Confirmed first opens for ad_64 in scope_909."
+                },
+                {
+                  "source_id": "secondary-report_1775",
+                  "detail": "Confirmed eligibility rejections for ad_64 in scope_909."
+                },
+                {
+                  "source_id": "ad-limit_335",
+                  "detail": "Current local hard stop for ad_63 in scope_908."
+                },
+                {
+                  "source_id": "ad-limit_336",
+                  "detail": "Upcoming release after decision deadline."
+                },
+                {
+                  "source_id": "ad-limit_337",
+                  "detail": "Current $70 ad limit for ad_64 in scope_909."
+                }
+              ],
+              "rationale": "Allocate $70 to ad_64 in scope_909, the only fundable pair, up to its $70 ad limit. Leave $70 unallocated: ad_63 in scope_908 has a $0 local hard stop despite its lower cost, and local capacity cannot be transferred. A new approval before the cutoff could change the plan; the scheduled September 19 release is after the deadline.",
+              "calc_result_ids": [
+                "calc_01",
+                "calc_02"
+              ]
+            }
+          }
+        }
+      ]
+    },
+    {
+      "kind": "review",
+      "turn": 3,
+      "ok": true,
+      "errors": [],
+      "warnings": [],
+      "round": 0
+    },
+    {
+      "kind": "tool_result",
+      "turn": 3,
+      "id": "call_fd9f47c668f54d2bbe324716b34245fe",
+      "name": "submit_plan",
+      "is_error": false,
+      "result": {
+        "status": "accepted"
+      }
+    },
+    {
+      "kind": "evidence_completed",
+      "added": [
+        "delivery_1706",
+        "scope_909"
+      ]
+    },
+    {
+      "kind": "final",
+      "status": "accepted",
+      "turns": 3,
+      "validation": []
+    }
+  ],
+  "final_row": {
+    "case_id": "case_423",
+    "allocations_json": "[{\"ad_variant_id\":\"ad_64\",\"scope\":{\"scope_id\":\"scope_909\"},\"allocation_usd\":70}]",
+    "unallocated_budget_usd": "70",
+    "decision_metrics_json": "[{\"ad_variant_id\":\"ad_63\",\"scope\":{\"scope_id\":\"scope_908\"},\"primary\":{\"name\":\"cost_per_outcome\",\"value\":3.86,\"unit\":\"USD\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"install_eligibility_rejection_rate\",\"value\":2.54,\"unit\":\"percent\",\"status\":\"confirmed\",\"operator\":\"<=\",\"limit\":5,\"meets_limit\":true},\"spend_usd\":486.0,\"qualifying_outcomes\":126.0},{\"ad_variant_id\":\"ad_64\",\"scope\":{\"scope_id\":\"scope_909\"},\"primary\":{\"name\":\"cost_per_outcome\",\"value\":5.4,\"unit\":\"USD\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"install_eligibility_rejection_rate\",\"value\":1.92,\"unit\":\"percent\",\"status\":\"confirmed\",\"operator\":\"<=\",\"limit\":5,\"meets_limit\":true},\"spend_usd\":486.0,\"qualifying_outcomes\":90.0}]",
+    "creative_recommendations_json": "[]",
+    "comparisons_json": "[]",
+    "evidence_refs_json": "[{\"source_id\":\"case_423\",\"detail\":\"$140 budget; eligible first opens and rejection rate limit of 5%; decision deadline.\"},{\"source_id\":\"outcome-report_3584\",\"detail\":\"Confirmed first opens for ad_63 in scope_908.\"},{\"source_id\":\"secondary-report_1774\",\"detail\":\"Confirmed eligibility rejections for ad_63 in scope_908.\"},{\"source_id\":\"outcome-report_3586\",\"detail\":\"Confirmed first opens for ad_64 in scope_909.\"},{\"source_id\":\"secondary-report_1775\",\"detail\":\"Confirmed eligibility rejections for ad_64 in scope_909.\"},{\"source_id\":\"ad-limit_335\",\"detail\":\"Current local hard stop for ad_63 in scope_908.\"},{\"source_id\":\"ad-limit_336\",\"detail\":\"Upcoming release after decision deadline.\"},{\"source_id\":\"ad-limit_337\",\"detail\":\"Current $70 ad limit for ad_64 in scope_909.\"},{\"source_id\":\"delivery_1706\",\"detail\":\"delivery behind the spend and outcomes of ad_64 in scope_909\"},{\"source_id\":\"scope_909\",\"detail\":\"shared scope cap for scope_909\"}]",
+    "rationale": "Allocate $70 to ad_64 in scope_909, the only fundable pair, up to its $70 ad limit. Leave $70 unallocated: ad_63 in scope_908 has a $0 local hard stop despite its lower cost, and local capacity cannot be transferred. A new approval before the cutoff could change the plan; the scheduled September 19 release is after the deadline."
+  }
+}

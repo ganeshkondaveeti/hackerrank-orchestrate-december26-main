@@ -1,0 +1,826 @@
+{
+  "case_id": "case_76",
+  "run_id": "20261213T082651Z-d322f2",
+  "calls": [
+    {
+      "role": "understand",
+      "model": "gpt-6.1-terra",
+      "case_id": "case_76",
+      "input_tokens": 341,
+      "output_tokens": 327,
+      "cache_creation_input_tokens": 0,
+      "cache_read_input_tokens": 2027,
+      "batch": false,
+      "cache_hit": false,
+      "latency_ms": 5156,
+      "stop_reason": "end_turn",
+      "prompt_hash": "2da04ebc58d360e07f16f0770b09f3dbda090abf12dcdf716b49042d928b1719",
+      "run_id": "20261213T082651Z-d322f2"
+    },
+    {
+      "role": "agent",
+      "model": "gpt-6.1-terra",
+      "case_id": "case_76",
+      "input_tokens": 1281,
+      "output_tokens": 164,
+      "cache_creation_input_tokens": 0,
+      "cache_read_input_tokens": 4642,
+      "batch": false,
+      "cache_hit": false,
+      "latency_ms": 3475,
+      "stop_reason": "tool_use",
+      "prompt_hash": "af939874e6b41099593182b2f96232ac088409ac4d068ef2cce1237d413d6dba",
+      "run_id": "20261213T082651Z-d322f2"
+    },
+    {
+      "role": "agent",
+      "model": "gpt-6.1-terra",
+      "case_id": "case_76",
+      "input_tokens": 1203,
+      "output_tokens": 148,
+      "cache_creation_input_tokens": 0,
+      "cache_read_input_tokens": 5920,
+      "batch": false,
+      "cache_hit": false,
+      "latency_ms": 3237,
+      "stop_reason": "tool_use",
+      "prompt_hash": "14647e68f00b1a40a53a85e94ac07289420d1aa8e97ebfeb29c4eb5a263762cb",
+      "run_id": "20261213T082651Z-d322f2"
+    },
+    {
+      "role": "agent",
+      "model": "gpt-6.1-terra",
+      "case_id": "case_76",
+      "input_tokens": 549,
+      "output_tokens": 567,
+      "cache_creation_input_tokens": 0,
+      "cache_read_input_tokens": 7120,
+      "batch": false,
+      "cache_hit": false,
+      "latency_ms": 7716,
+      "stop_reason": "tool_use",
+      "prompt_hash": "7a2f406d444e395d524b18da33266b8b629031edc8b89bbb24e31f01c770edac",
+      "run_id": "20261213T082651Z-d322f2"
+    },
+    {
+      "role": "agent",
+      "model": "gpt-6.1-terra",
+      "case_id": "case_76",
+      "input_tokens": 547,
+      "output_tokens": 525,
+      "cache_creation_input_tokens": 0,
+      "cache_read_input_tokens": 7666,
+      "batch": false,
+      "cache_hit": false,
+      "latency_ms": 7124,
+      "stop_reason": "tool_use",
+      "prompt_hash": "0a5fe02be54fba884943ac72f4d0adbce316eff10588dc96f920a769b33f8277",
+      "run_id": "20261213T082651Z-d322f2"
+    }
+  ],
+  "notes": [],
+  "request": {
+    "case_id": "case_76",
+    "campaign_id": "campaign_04",
+    "question": "Cadbury wants the London budget to support the participating Secret Santa poster network. Check the source audit before comparing cost per confirmed gift claim. Count only eligible claims confirmed for dispatch. The audited rate must be at least 88%. Divide audited QR sessions initiated at signed Greater London campaign posters by all audited QR sessions attributed to the ad, including sessions that never submitted a claim.",
+    "as_of": "2026-12-11",
+    "decision_deadline": "2026-12-13",
+    "budget_usd": 135.0,
+    "objective": "cost_per_outcome",
+    "success_event": "confirmed_eligible_gift_claim",
+    "outcome_value_usd": null,
+    "incentive_cost_usd": null,
+    "secondary_metric": "approved_poster_share_of_qr_entries",
+    "secondary_operator": ">=",
+    "secondary_limit_pct": 88.0,
+    "request_set": "scored",
+    "source_id": "case_76"
+  },
+  "facts": {
+    "asks": [
+      {
+        "kind": "allocation",
+        "description": "Recommend how to use the London budget to support the participating Secret Santa poster network."
+      },
+      {
+        "kind": "other",
+        "description": "Check the source audit against the minimum audited rate of 88% before comparing cost per confirmed gift claim."
+      },
+      {
+        "kind": "other",
+        "description": "Compare cost per confirmed gift claim."
+      }
+    ],
+    "value_terms": [],
+    "test_pricing": null,
+    "result_needed_by": null,
+    "directives": {
+      "single_lead": false,
+      "max_placements": null,
+      "named_markets": [
+        "Greater London"
+      ],
+      "fill_to_cap": false,
+      "reserve_usd": null,
+      "single_block": false,
+      "other": [
+        "Calculate the audited rate as audited QR sessions initiated at signed Greater London campaign posters divided by all audited QR sessions attributed to the ad, including sessions that never submitted a claim."
+      ]
+    },
+    "block_quotes": [],
+    "projection_rule": null,
+    "counting_rule": "Count only eligible claims confirmed for dispatch.",
+    "named_ads": [
+      "ad_21",
+      "ad_23"
+    ],
+    "named_scopes": [
+      "scope_353"
+    ],
+    "stated_secondary_window_days": null
+  },
+  "overview": "# Campaign block\ncampaign_id: campaign_04\nbrand: Cadbury\nheadline: Secret Santa Postal Service\nabout: Help eligible UK adults in Greater London and the West Midlands send a free Cadbury chocolate bar as an anonymous Christmas gift. Participants scan a QR code at a participating poster and complete a claim while bars are available. The promotion closes at 23:59 UK time on 20 December 2026.\nprimary metric: Cost per confirmed free-gift claim. Divide paid ad spend by confirmed free-gift claims in the same assigned poster areas and reporting dates. When a group has zero confirmed claims, report its spend and zero claims and leave the ratio blank.\nqualifying outcome: One eligible participant completes the free-gift flow and receives confirmation that their gift will be sent. Count each confirmed claim once.\ntotal budget usd: 640 | testing allowance usd: 320\ndecision deadline: Within 48 hours of the reporting cutoff and before the promotion closes on 20 December 2026.\n\n## Campaign ads (ad_id | media | cta | copy)\n- ad_18 | video | Learn More | Spot a Cadbury Secret Santa poster, scan the code, and check if you can send a free chocolate gift. Gifts are available while stocks last.\n- ad_19 | video | Learn More | Know someone who could use a little Christmas surprise? Send them a free Cadbury bar in secret through a participating poster, while gifts last.\n- ad_21 | video | Learn More | What if you could send a free gift, in secret, to someone special? Look out for a poster near you…\n- ad_22 | video | Learn More | What if you could send a free gift, in secret, to someone special? Look out for a poster near you…\n- ad_23 | video | Learn More | What if you could send a free gift, in secret, to someone special? Look out for a poster near you…\n- ad_147 | video | Learn More | Find a participating Secret Santa poster to start your gift claim.\nWhat if you could send a free gift, in secret, to someone special? Look out for a poster near you…\n- ad_148 | video | See Details | Find a participating Secret Santa poster to start your gift claim.\nWhat if you could send a free gift, in secret, to someone special? Look out for a poster near you…\n\n## Peer ads, benchmarks only, never funded (ad_id | brand | media | cta | copy)\n- ad_20 | Lindt | image | Shop Now | 🎁🍫 Find something they'll love this Christmas. Wrapped, ready and delivered straight to their door. Gifts they'll actually love Beautifully wrapped gifts\n\n# Case block\ncase_id: case_76 | as_of: 2026-12-11 | decision_deadline: 2026-12-13\nbudget_usd: 135 | objective: cost_per_outcome | success_event: confirmed_eligible_gift_claim\noutcome_value_usd: - | incentive_cost_usd: -\nsecondary: approved_poster_share_of_qr_entries >= 88 percent\nquestion: Cadbury wants the London budget to support the participating Secret Santa poster network. Check the source audit before comparing cost per confirmed gift claim. Count only eligible claims confirmed for dispatch. The audited rate must be at least 88%. Divide audited QR sessions initiated at signed Greater London campaign posters by all audited QR sessions attributed to the ad, including sessions that never submitted a claim.\n\n## Request facts (checked against the case)\n{\"asks\":[{\"kind\":\"allocation\",\"description\":\"Recommend how to use the London budget to support the participating Secret Santa poster network.\"},{\"kind\":\"other\",\"description\":\"Check the source audit against the minimum audited rate of 88% before comparing cost per confirmed gift claim.\"},{\"kind\":\"other\",\"description\":\"Compare cost per confirmed gift claim.\"}],\"directives\":{\"named_markets\":[\"Greater London\"],\"other\":[\"Calculate the audited rate as audited QR sessions initiated at signed Greater London campaign posters divided by all audited QR sessions attributed to the ad, including sessions that never submitted a claim.\"]},\"counting_rule\":\"Count only eligible claims confirmed for dispatch.\",\"named_ads\":[\"ad_21\",\"ad_23\"],\"named_scopes\":[\"scope_353\"]}\n\n## Client scopes (scope_id | eligible | scope cap usd | country | region | audience | platform | channel | device | os | language | age band)\n- scope_353 | yes | 135 | GB | Greater London | Adults near a participating poster who viewed the claim instructions | YouTube | youtube_in_feed | mobile | iOS | en-GB | 35-54\n- scope_354 | no | - | IE | Dublin | Adults near a participating poster who viewed the claim instructions | YouTube | youtube_in_feed | mobile | Android | en-GB | 35-54\n\n## Deliveries (delivery_id | ad | scope | date | spend usd | impressions | clicks | confirmed_eligible_gift_claim: status count report | approved_poster_share_of_qr_entries: status numerator/denominator report)\n- delivery_850 | ad_21 | scope_353 | 2026-11-26 | 1234.08 | 112437 | 4762 | confirmed 288 outcome-report_1710 | confirmed 90/108 secondary-report_2511\n- delivery_851 | ad_23 | scope_353 | 2026-11-26 | 1234.08 | 106987 | 5492 | confirmed 192 outcome-report_1712 | confirmed 97/110 secondary-report_2512\n- delivery_852 | ad_21 | scope_354 | 2026-11-26 | 1234.08 | 145121 | 6533 | confirmed 368 outcome-report_1715 | unavailable -/- -\n\n## Ad limits (limit_id | ad | scope | state | max spend usd | remaining capacity | effective | reason)\n- none\n\n## A/B tests touching this case (comparison_id: arm_id -> delivery_id; changed; held fixed)\n- none\n\n## Video segment reports available (delivery_id: rows)\n- none",
+  "events": [
+    {
+      "kind": "turn",
+      "turn": 1,
+      "model": "gpt-6.1-terra",
+      "stop_reason": "tool_use",
+      "text": null,
+      "tool_calls": [
+        {
+          "id": "call_d6e050a495074d42998cd3bfaa7460a1",
+          "name": "compute_all_pairs",
+          "input": {}
+        },
+        {
+          "id": "call_12ac8673fe7b4667a7331dac6a2a74bb",
+          "name": "get_secondary",
+          "input": {
+            "delivery_id": "delivery_850",
+            "metric": "approved_poster_share_of_qr_entries"
+          }
+        },
+        {
+          "id": "call_b6aca1fb748f4a83a86b1a5b7ea0e3a5",
+          "name": "get_secondary",
+          "input": {
+            "delivery_id": "delivery_851",
+            "metric": "approved_poster_share_of_qr_entries"
+          }
+        },
+        {
+          "id": "call_90c0ba86b00e44059a943f5bf893398e",
+          "name": "get_outcomes",
+          "input": {
+            "delivery_id": "delivery_850"
+          }
+        },
+        {
+          "id": "call_47dade967d0f44a58a18acd5dc4f2198",
+          "name": "get_outcomes",
+          "input": {
+            "delivery_id": "delivery_851"
+          }
+        },
+        {
+          "id": "call_3aa3233a8fdd4991a030a5c55c8ef0f1",
+          "name": "get_ad_limits",
+          "input": {
+            "scope_id": "scope_353"
+          }
+        }
+      ]
+    },
+    {
+      "kind": "tool_result",
+      "turn": 1,
+      "id": "call_d6e050a495074d42998cd3bfaa7460a1",
+      "name": "compute_all_pairs",
+      "is_error": false,
+      "result": {
+        "budget_usd": 135.0,
+        "how_to_read": "pair_cap_usd is the most new money this plan may give the pair. Past spend in decision_entry is history: do not subtract it from pair_cap_usd. To fill a pair to its cap, allocate pair_cap_usd (or less if scope_cap_usd, shared by every ad in the scope, or the budget runs out first).",
+        "objective": "cost_per_outcome",
+        "pairs": [
+          {
+            "ad_id": "ad_21",
+            "binding": "scope_cap",
+            "blockers": [
+              "secondary misses the limit"
+            ],
+            "decision_entry": {
+              "ad_variant_id": "ad_21",
+              "primary": {
+                "name": "cost_per_outcome",
+                "status": "confirmed",
+                "unit": "USD",
+                "value": 4.29
+              },
+              "qualifying_outcomes": 288,
+              "scope": {
+                "scope_id": "scope_353"
+              },
+              "secondary": {
+                "limit": 88,
+                "meets_limit": false,
+                "name": "approved_poster_share_of_qr_entries",
+                "operator": ">=",
+                "status": "confirmed",
+                "unit": "percent",
+                "value": 83.33
+              },
+              "spend_usd": 1234.08
+            },
+            "fundable": false,
+            "notes": [],
+            "pair_cap_usd": 135.0,
+            "rank_value": {
+              "exact": 4.285,
+              "order": "lower is better",
+              "status": "confirmed",
+              "value": 4.29
+            },
+            "result_id": "calc_01",
+            "scope_cap_usd": 135.0,
+            "scope_id": "scope_353",
+            "upcoming_limits": []
+          },
+          {
+            "ad_id": "ad_23",
+            "binding": "scope_cap",
+            "blockers": [],
+            "decision_entry": {
+              "ad_variant_id": "ad_23",
+              "primary": {
+                "name": "cost_per_outcome",
+                "status": "confirmed",
+                "unit": "USD",
+                "value": 6.43
+              },
+              "qualifying_outcomes": 192,
+              "scope": {
+                "scope_id": "scope_353"
+              },
+              "secondary": {
+                "limit": 88,
+                "meets_limit": true,
+                "name": "approved_poster_share_of_qr_entries",
+                "operator": ">=",
+                "status": "confirmed",
+                "unit": "percent",
+                "value": 88.18
+              },
+              "spend_usd": 1234.08
+            },
+            "fundable": true,
+            "notes": [],
+            "pair_cap_usd": 135.0,
+            "rank_value": {
+              "exact": 6.4275,
+              "order": "lower is better",
+              "status": "confirmed",
+              "value": 6.43
+            },
+            "result_id": "calc_02",
+            "scope_cap_usd": 135.0,
+            "scope_id": "scope_353",
+            "upcoming_limits": []
+          }
+        ]
+      }
+    },
+    {
+      "kind": "tool_result",
+      "turn": 1,
+      "id": "call_12ac8673fe7b4667a7331dac6a2a74bb",
+      "name": "get_secondary",
+      "is_error": false,
+      "result": {
+        "as_of": "2026-12-11",
+        "snapshot": {
+          "delivery_id": "delivery_850",
+          "denominator": 108,
+          "metric": "approved_poster_share_of_qr_entries",
+          "numerator": 90,
+          "report_id": "secondary-report_2511",
+          "reported_on": "2026-12-10",
+          "settles_on": null,
+          "source_id": "secondary-report_2511",
+          "stated_window_days": null,
+          "status": "confirmed",
+          "window_days": 7
+        }
+      }
+    },
+    {
+      "kind": "tool_result",
+      "turn": 1,
+      "id": "call_b6aca1fb748f4a83a86b1a5b7ea0e3a5",
+      "name": "get_secondary",
+      "is_error": false,
+      "result": {
+        "as_of": "2026-12-11",
+        "snapshot": {
+          "delivery_id": "delivery_851",
+          "denominator": 110,
+          "metric": "approved_poster_share_of_qr_entries",
+          "numerator": 97,
+          "report_id": "secondary-report_2512",
+          "reported_on": "2026-12-10",
+          "settles_on": null,
+          "source_id": "secondary-report_2512",
+          "stated_window_days": null,
+          "status": "confirmed",
+          "window_days": 7
+        }
+      }
+    },
+    {
+      "kind": "tool_result",
+      "turn": 1,
+      "id": "call_90c0ba86b00e44059a943f5bf893398e",
+      "name": "get_outcomes",
+      "is_error": false,
+      "result": {
+        "as_of": "2026-12-11",
+        "delivery_id": "delivery_850",
+        "snapshots": [
+          {
+            "count": 1600,
+            "delivery_id": "delivery_850",
+            "event": "gift_claim_started",
+            "measurement_definition": null,
+            "report_id": "outcome-report_1709",
+            "reported_on": "2026-12-01",
+            "settles_on": null,
+            "source_id": "outcome-report_1709",
+            "stage": "funnel",
+            "status": "confirmed"
+          },
+          {
+            "count": 288,
+            "delivery_id": "delivery_850",
+            "event": "confirmed_eligible_gift_claim",
+            "measurement_definition": null,
+            "report_id": "outcome-report_1710",
+            "reported_on": "2026-12-03",
+            "settles_on": null,
+            "source_id": "outcome-report_1710",
+            "stage": "outcome",
+            "status": "confirmed"
+          }
+        ]
+      }
+    },
+    {
+      "kind": "tool_result",
+      "turn": 1,
+      "id": "call_47dade967d0f44a58a18acd5dc4f2198",
+      "name": "get_outcomes",
+      "is_error": false,
+      "result": {
+        "as_of": "2026-12-11",
+        "delivery_id": "delivery_851",
+        "snapshots": [
+          {
+            "count": 1648,
+            "delivery_id": "delivery_851",
+            "event": "gift_claim_started",
+            "measurement_definition": null,
+            "report_id": "outcome-report_1711",
+            "reported_on": "2026-12-01",
+            "settles_on": null,
+            "source_id": "outcome-report_1711",
+            "stage": "funnel",
+            "status": "confirmed"
+          },
+          {
+            "count": 192,
+            "delivery_id": "delivery_851",
+            "event": "confirmed_eligible_gift_claim",
+            "measurement_definition": null,
+            "report_id": "outcome-report_1712",
+            "reported_on": "2026-12-03",
+            "settles_on": null,
+            "source_id": "outcome-report_1712",
+            "stage": "outcome",
+            "status": "confirmed"
+          }
+        ]
+      }
+    },
+    {
+      "kind": "tool_result",
+      "turn": 1,
+      "id": "call_3aa3233a8fdd4991a030a5c55c8ef0f1",
+      "name": "get_ad_limits",
+      "is_error": false,
+      "result": {
+        "as_of": "2026-12-11",
+        "limits": []
+      }
+    },
+    {
+      "kind": "turn",
+      "turn": 2,
+      "model": "gpt-6.1-terra",
+      "stop_reason": "tool_use",
+      "text": null,
+      "tool_calls": [
+        {
+          "id": "call_bbd8d490718441b09643f02b522f73e0",
+          "name": "sensitivity",
+          "input": {
+            "ad_id": "ad_23",
+            "scope_id": "scope_353",
+            "change": "secondary_numerator",
+            "delta": -1
+          }
+        },
+        {
+          "id": "call_f9f1ed51b81c4f19ab09cf369f163092",
+          "name": "sensitivity",
+          "input": {
+            "ad_id": "ad_21",
+            "scope_id": "scope_353",
+            "change": "secondary_numerator",
+            "delta": 6
+          }
+        }
+      ]
+    },
+    {
+      "kind": "tool_result",
+      "turn": 2,
+      "id": "call_bbd8d490718441b09643f02b522f73e0",
+      "name": "sensitivity",
+      "is_error": false,
+      "result": {
+        "after": {
+          "cushion_pp": -0.73,
+          "denominator": 110,
+          "exact": 87.27272727272727,
+          "limit": 88,
+          "meets_limit": false,
+          "name": "approved_poster_share_of_qr_entries",
+          "note": "sensitivity",
+          "numerator": 96,
+          "operator": ">=",
+          "sources": [
+            "delivery_851",
+            "secondary-report_2512"
+          ],
+          "status": "confirmed",
+          "tolerance_numerator": 97,
+          "unit": "percent",
+          "value": 87.27,
+          "window_days": [
+            7
+          ]
+        },
+        "before": {
+          "cushion_pp": 0.18,
+          "denominator": 110,
+          "exact": 88.18181818181819,
+          "limit": 88,
+          "meets_limit": true,
+          "name": "approved_poster_share_of_qr_entries",
+          "numerator": 97,
+          "operator": ">=",
+          "sources": [
+            "delivery_851",
+            "secondary-report_2512"
+          ],
+          "status": "confirmed",
+          "tolerance_numerator": 97,
+          "unit": "percent",
+          "value": 88.18,
+          "window_days": [
+            7
+          ]
+        },
+        "change": "secondary_numerator",
+        "delta": -1,
+        "result_id": "calc_03"
+      }
+    },
+    {
+      "kind": "tool_result",
+      "turn": 2,
+      "id": "call_f9f1ed51b81c4f19ab09cf369f163092",
+      "name": "sensitivity",
+      "is_error": false,
+      "result": {
+        "after": {
+          "cushion_pp": 0.89,
+          "denominator": 108,
+          "exact": 88.88888888888889,
+          "limit": 88,
+          "meets_limit": true,
+          "name": "approved_poster_share_of_qr_entries",
+          "note": "sensitivity",
+          "numerator": 96,
+          "operator": ">=",
+          "sources": [
+            "delivery_850",
+            "secondary-report_2511"
+          ],
+          "status": "confirmed",
+          "tolerance_numerator": 96,
+          "unit": "percent",
+          "value": 88.89,
+          "window_days": [
+            7
+          ]
+        },
+        "before": {
+          "cushion_pp": -4.67,
+          "denominator": 108,
+          "exact": 83.33333333333333,
+          "limit": 88,
+          "meets_limit": false,
+          "name": "approved_poster_share_of_qr_entries",
+          "numerator": 90,
+          "operator": ">=",
+          "sources": [
+            "delivery_850",
+            "secondary-report_2511"
+          ],
+          "status": "confirmed",
+          "tolerance_numerator": 96,
+          "unit": "percent",
+          "value": 83.33,
+          "window_days": [
+            7
+          ]
+        },
+        "change": "secondary_numerator",
+        "delta": 6,
+        "result_id": "calc_04"
+      }
+    },
+    {
+      "kind": "turn",
+      "turn": 3,
+      "model": "gpt-6.1-terra",
+      "stop_reason": "tool_use",
+      "text": null,
+      "tool_calls": [
+        {
+          "id": "call_76100bef8c42456bbd5cee38974392dc",
+          "name": "check_plan",
+          "input": {
+            "plan": {
+              "allocations": [
+                {
+                  "ad_variant_id": "ad_23",
+                  "scope": {
+                    "scope_id": "scope_353"
+                  },
+                  "allocation_usd": 135
+                }
+              ],
+              "decision_metrics": [
+                {
+                  "ad_variant_id": "ad_21",
+                  "primary": {
+                    "name": "cost_per_outcome",
+                    "status": "confirmed",
+                    "unit": "USD",
+                    "value": 4.29
+                  },
+                  "qualifying_outcomes": 288,
+                  "scope": {
+                    "scope_id": "scope_353"
+                  },
+                  "secondary": {
+                    "limit": 88,
+                    "meets_limit": false,
+                    "name": "approved_poster_share_of_qr_entries",
+                    "operator": ">=",
+                    "status": "confirmed",
+                    "unit": "percent",
+                    "value": 83.33
+                  },
+                  "spend_usd": 1234.08
+                },
+                {
+                  "ad_variant_id": "ad_23",
+                  "primary": {
+                    "name": "cost_per_outcome",
+                    "status": "confirmed",
+                    "unit": "USD",
+                    "value": 6.43
+                  },
+                  "qualifying_outcomes": 192,
+                  "scope": {
+                    "scope_id": "scope_353"
+                  },
+                  "secondary": {
+                    "limit": 88,
+                    "meets_limit": true,
+                    "name": "approved_poster_share_of_qr_entries",
+                    "operator": ">=",
+                    "status": "confirmed",
+                    "unit": "percent",
+                    "value": 88.18
+                  },
+                  "spend_usd": 1234.08
+                }
+              ],
+              "creative_recommendations": [],
+              "comparisons": [],
+              "evidence_refs": [
+                {
+                  "source_id": "case_76",
+                  "detail": "$135 Greater London budget; audited approved-poster share must be at least 88%, using all attributed audited QR sessions, including non-submitters."
+                },
+                {
+                  "source_id": "outcome-report_1710",
+                  "detail": "ad_21 confirmed eligible claims"
+                },
+                {
+                  "source_id": "secondary-report_2511",
+                  "detail": "ad_21 poster source audit: 90 of 108 sessions"
+                },
+                {
+                  "source_id": "outcome-report_1712",
+                  "detail": "ad_23 confirmed eligible claims"
+                },
+                {
+                  "source_id": "secondary-report_2512",
+                  "detail": "ad_23 poster source audit: 97 of 110 sessions"
+                }
+              ],
+              "rationale": "Fund ad_23 in Greater London at $135: its audit is 97/110 (88.18%) and cost is $6.43 per confirmed claim. ad_21 costs $4.29 but fails the audit at 90/108 (83.33%); no budget remains. If ad_21's confirmed audit were corrected to 96/108, it would pass at 88.89% and be preferred; one fewer approved ad_23 session would make it fail at 87.27%.",
+              "calc_result_ids": [
+                "calc_01",
+                "calc_02",
+                "calc_03",
+                "calc_04"
+              ]
+            }
+          }
+        }
+      ]
+    },
+    {
+      "kind": "tool_result",
+      "turn": 3,
+      "id": "call_76100bef8c42456bbd5cee38974392dc",
+      "name": "check_plan",
+      "is_error": false,
+      "result": {
+        "status": "OK",
+        "warnings": []
+      }
+    },
+    {
+      "kind": "turn",
+      "turn": 4,
+      "model": "gpt-6.1-terra",
+      "stop_reason": "tool_use",
+      "text": null,
+      "tool_calls": [
+        {
+          "id": "call_1bf7a19e17a944d59d4f1ac282f5421d",
+          "name": "submit_plan",
+          "input": {
+            "plan": {
+              "allocations": [
+                {
+                  "ad_variant_id": "ad_23",
+                  "scope": {
+                    "scope_id": "scope_353"
+                  },
+                  "allocation_usd": 135
+                }
+              ],
+              "decision_metrics": [
+                {
+                  "ad_variant_id": "ad_21",
+                  "primary": {
+                    "name": "cost_per_outcome",
+                    "status": "confirmed",
+                    "unit": "USD",
+                    "value": 4.29
+                  },
+                  "qualifying_outcomes": 288,
+                  "scope": {
+                    "scope_id": "scope_353"
+                  },
+                  "secondary": {
+                    "limit": 88,
+                    "meets_limit": false,
+                    "name": "approved_poster_share_of_qr_entries",
+                    "operator": ">=",
+                    "status": "confirmed",
+                    "unit": "percent",
+                    "value": 83.33
+                  },
+                  "spend_usd": 1234.08
+                },
+                {
+                  "ad_variant_id": "ad_23",
+                  "primary": {
+                    "name": "cost_per_outcome",
+                    "status": "confirmed",
+                    "unit": "USD",
+                    "value": 6.43
+                  },
+                  "qualifying_outcomes": 192,
+                  "scope": {
+                    "scope_id": "scope_353"
+                  },
+                  "secondary": {
+                    "limit": 88,
+                    "meets_limit": true,
+                    "name": "approved_poster_share_of_qr_entries",
+                    "operator": ">=",
+                    "status": "confirmed",
+                    "unit": "percent",
+                    "value": 88.18
+                  },
+                  "spend_usd": 1234.08
+                }
+              ],
+              "creative_recommendations": [],
+              "comparisons": [],
+              "evidence_refs": [
+                {
+                  "source_id": "case_76",
+                  "detail": "$135 Greater London budget; audited approved-poster share must be at least 88%, using all attributed audited QR sessions, including non-submitters."
+                },
+                {
+                  "source_id": "outcome-report_1710",
+                  "detail": "ad_21 confirmed eligible claims"
+                },
+                {
+                  "source_id": "secondary-report_2511",
+                  "detail": "ad_21 poster source audit: 90 of 108 sessions"
+                },
+                {
+                  "source_id": "outcome-report_1712",
+                  "detail": "ad_23 confirmed eligible claims"
+                },
+                {
+                  "source_id": "secondary-report_2512",
+                  "detail": "ad_23 poster source audit: 97 of 110 sessions"
+                }
+              ],
+              "rationale": "Fund ad_23 in Greater London at $135: its audit is 97/110 (88.18%) and cost is $6.43 per confirmed claim. ad_21 costs $4.29 but fails the audit at 90/108 (83.33%); no budget remains. If ad_21's confirmed audit were corrected to 96/108, it would pass at 88.89% and be preferred; one fewer approved ad_23 session would make it fail at 87.27%.",
+              "calc_result_ids": [
+                "calc_01",
+                "calc_02",
+                "calc_03",
+                "calc_04"
+              ]
+            }
+          }
+        }
+      ]
+    },
+    {
+      "kind": "review",
+      "turn": 4,
+      "ok": true,
+      "errors": [],
+      "warnings": [],
+      "round": 0
+    },
+    {
+      "kind": "tool_result",
+      "turn": 4,
+      "id": "call_1bf7a19e17a944d59d4f1ac282f5421d",
+      "name": "submit_plan",
+      "is_error": false,
+      "result": {
+        "status": "accepted"
+      }
+    },
+    {
+      "kind": "evidence_completed",
+      "added": [
+        "delivery_851",
+        "scope_353"
+      ]
+    },
+    {
+      "kind": "final",
+      "status": "accepted",
+      "turns": 4,
+      "validation": []
+    }
+  ],
+  "final_row": {
+    "case_id": "case_76",
+    "allocations_json": "[{\"ad_variant_id\":\"ad_23\",\"scope\":{\"scope_id\":\"scope_353\"},\"allocation_usd\":135}]",
+    "unallocated_budget_usd": "0",
+    "decision_metrics_json": "[{\"ad_variant_id\":\"ad_21\",\"scope\":{\"scope_id\":\"scope_353\"},\"primary\":{\"name\":\"cost_per_outcome\",\"value\":4.29,\"unit\":\"USD\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"approved_poster_share_of_qr_entries\",\"value\":83.33,\"unit\":\"percent\",\"status\":\"confirmed\",\"operator\":\">=\",\"limit\":88,\"meets_limit\":false},\"spend_usd\":1234.08,\"qualifying_outcomes\":288.0},{\"ad_variant_id\":\"ad_23\",\"scope\":{\"scope_id\":\"scope_353\"},\"primary\":{\"name\":\"cost_per_outcome\",\"value\":6.43,\"unit\":\"USD\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"approved_poster_share_of_qr_entries\",\"value\":88.18,\"unit\":\"percent\",\"status\":\"confirmed\",\"operator\":\">=\",\"limit\":88,\"meets_limit\":true},\"spend_usd\":1234.08,\"qualifying_outcomes\":192.0}]",
+    "creative_recommendations_json": "[]",
+    "comparisons_json": "[]",
+    "evidence_refs_json": "[{\"source_id\":\"case_76\",\"detail\":\"$135 Greater London budget; audited approved-poster share must be at least 88%, using all attributed audited QR sessions, including non-submitters.\"},{\"source_id\":\"outcome-report_1710\",\"detail\":\"ad_21 confirmed eligible claims\"},{\"source_id\":\"secondary-report_2511\",\"detail\":\"ad_21 poster source audit: 90 of 108 sessions\"},{\"source_id\":\"outcome-report_1712\",\"detail\":\"ad_23 confirmed eligible claims\"},{\"source_id\":\"secondary-report_2512\",\"detail\":\"ad_23 poster source audit: 97 of 110 sessions\"},{\"source_id\":\"delivery_851\",\"detail\":\"delivery behind the spend and outcomes of ad_23 in scope_353\"},{\"source_id\":\"scope_353\",\"detail\":\"shared scope cap for scope_353\"}]",
+    "rationale": "Fund ad_23 in Greater London at $135: its audit is 97/110 (88.18%) and cost is $6.43 per confirmed claim. ad_21 costs $4.29 but fails the audit at 90/108 (83.33%); no budget remains. If ad_21's confirmed audit were corrected to 96/108, it would pass at 88.89% and be preferred; one fewer approved ad_23 session would make it fail at 87.27%."
+  }
+}

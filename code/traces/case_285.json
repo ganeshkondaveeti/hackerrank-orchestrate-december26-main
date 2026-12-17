@@ -1,0 +1,877 @@
+{
+  "case_id": "case_285",
+  "run_id": "20261213T082651Z-d322f2",
+  "calls": [
+    {
+      "role": "understand",
+      "model": "gpt-6.1-terra",
+      "case_id": "case_285",
+      "input_tokens": 327,
+      "output_tokens": 204,
+      "cache_creation_input_tokens": 0,
+      "cache_read_input_tokens": 2027,
+      "batch": false,
+      "cache_hit": false,
+      "latency_ms": 3339,
+      "stop_reason": "end_turn",
+      "prompt_hash": "a77a7e4dd2826f5e379dfe48555c6c3e4fa0a7abdfb5787c45761c80b942fb2b",
+      "run_id": "20261213T082651Z-d322f2"
+    },
+    {
+      "role": "agent",
+      "model": "gpt-6.1-terra",
+      "case_id": "case_285",
+      "input_tokens": 1043,
+      "output_tokens": 150,
+      "cache_creation_input_tokens": 0,
+      "cache_read_input_tokens": 4642,
+      "batch": false,
+      "cache_hit": false,
+      "latency_ms": 2664,
+      "stop_reason": "tool_use",
+      "prompt_hash": "a68637df9107c1bd45617927206185b0d01866c1e135e4870341176cccd9079e",
+      "run_id": "20261213T082651Z-d322f2"
+    },
+    {
+      "role": "agent",
+      "model": "gpt-6.1-terra",
+      "case_id": "case_285",
+      "input_tokens": 1150,
+      "output_tokens": 131,
+      "cache_creation_input_tokens": 0,
+      "cache_read_input_tokens": 5682,
+      "batch": false,
+      "cache_hit": false,
+      "latency_ms": 2543,
+      "stop_reason": "tool_use",
+      "prompt_hash": "3b4aa2760c2ec28f722d1a20f1732e0af71981153f930ac16f9678ab980c9b81",
+      "run_id": "20261213T082651Z-d322f2"
+    },
+    {
+      "role": "agent",
+      "model": "gpt-6.1-terra",
+      "case_id": "case_285",
+      "input_tokens": 866,
+      "output_tokens": 603,
+      "cache_creation_input_tokens": 0,
+      "cache_read_input_tokens": 6829,
+      "batch": false,
+      "cache_hit": false,
+      "latency_ms": 7699,
+      "stop_reason": "tool_use",
+      "prompt_hash": "6ca7086e982bb38a6b7bd830fa48347cefea05e0c9ee2b8b43020b92a8359f26",
+      "run_id": "20261213T082651Z-d322f2"
+    },
+    {
+      "role": "agent",
+      "model": "gpt-6.1-terra",
+      "case_id": "case_285",
+      "input_tokens": 585,
+      "output_tokens": 563,
+      "cache_creation_input_tokens": 0,
+      "cache_read_input_tokens": 7692,
+      "batch": false,
+      "cache_hit": false,
+      "latency_ms": 7237,
+      "stop_reason": "tool_use",
+      "prompt_hash": "3be64fb589c23d9b65ca3879453c4932d885d309a107514db93f03140cfb2dfc",
+      "run_id": "20261213T082651Z-d322f2"
+    }
+  ],
+  "notes": [],
+  "request": {
+    "case_id": "case_285",
+    "campaign_id": "campaign_26",
+    "question": "A past campaign report looks stronger. Does it give us a usable benchmark for this client, and where should we spend for net contribution from retained Coastal Collection orders? Use delivery_2147 as the reference extract for this review. Use paid, fulfilled orders for a featured Coastal Collection product after accounting for returns.",
+    "as_of": "2026-06-21",
+    "decision_deadline": "2026-06-24",
+    "budget_usd": 155.0,
+    "objective": "net_value",
+    "success_event": "retained_eligible_coastal_collection_order",
+    "outcome_value_usd": 42.0,
+    "incentive_cost_usd": null,
+    "secondary_metric": "coastal_collection_return_rate",
+    "secondary_operator": "<=",
+    "secondary_limit_pct": 8.0,
+    "request_set": "scored",
+    "source_id": "case_285"
+  },
+  "facts": {
+    "asks": [
+      {
+        "kind": "peer_benchmark_check",
+        "description": "Assess whether the past campaign report provides a usable benchmark for this client."
+      },
+      {
+        "kind": "allocation",
+        "description": "Recommend where to spend for net contribution from retained Coastal Collection orders."
+      }
+    ],
+    "value_terms": [],
+    "test_pricing": null,
+    "result_needed_by": null,
+    "directives": {
+      "single_lead": false,
+      "max_placements": null,
+      "named_markets": [],
+      "fill_to_cap": false,
+      "reserve_usd": null,
+      "single_block": false,
+      "other": [
+        "Use delivery_2147 as the reference extract for the review."
+      ]
+    },
+    "block_quotes": [],
+    "projection_rule": null,
+    "counting_rule": "Paid, fulfilled orders for a featured Coastal Collection product after accounting for returns.",
+    "named_ads": [],
+    "named_scopes": [],
+    "stated_secondary_window_days": null
+  },
+  "overview": "# Campaign block\ncampaign_id: campaign_26\nbrand: Bose\nheadline: Sell the Bose Coastal Collection before it sells out\nabout: Sell limited-edition Bose Coastal Collection headphones and earbuds in New York and Massachusetts, while accounting for available stock and returns.\nprimary metric: Net contribution from eligible orders after returns and ad spend.\nqualifying outcome: A paid, fulfilled order for one of the featured Coastal Collection SKUs, with returns accounted for.\ntotal budget usd: 690 | testing allowance usd: 340\ndecision deadline: Within three days of the reporting cutoff and before the next stock allocation.\n\n## Campaign ads (ad_id | media | cta | copy)\n- ad_123 | image | Shop Now | Looking for the open-ear option? Check availability for Bose Sport Open Earbuds in the Coastal Collection.\n- ad_124 | video | Check availability | QuietComfort Headphones (2nd Gen). Limited-edition Coastal Collection. Limited-edition Coastal Collection\n- ad_125 | image | Shop Now | Shop Sport Open Earbuds in the limited-edition Coastal Collection. Limited-edition Coastal Collection\n- ad_126 | video | Shop Now | QuietComfort Headphones (2nd Gen). Limited-edition Coastal Collection. Limited-edition Coastal Collection\n- ad_182 | image | Shop Now | Check availability for the Coastal Collection open earbuds first.\nLooking for the open-ear option? Check availability for Bose Sport Open Earbuds in the Coastal Collection.\n\n## Peer ads, benchmarks only, never funded (ad_id | brand | media | cta | copy)\n- none\n\n# Case block\ncase_id: case_285 | as_of: 2026-06-21 | decision_deadline: 2026-06-24\nbudget_usd: 155 | objective: net_value | success_event: retained_eligible_coastal_collection_order\noutcome_value_usd: 42 | incentive_cost_usd: -\nsecondary: coastal_collection_return_rate <= 8 percent\nquestion: A past campaign report looks stronger. Does it give us a usable benchmark for this client, and where should we spend for net contribution from retained Coastal Collection orders? Use delivery_2147 as the reference extract for this review. Use paid, fulfilled orders for a featured Coastal Collection product after accounting for returns.\n\n## Request facts (checked against the case)\n{\"asks\":[{\"kind\":\"peer_benchmark_check\",\"description\":\"Assess whether the past campaign report provides a usable benchmark for this client.\"},{\"kind\":\"allocation\",\"description\":\"Recommend where to spend for net contribution from retained Coastal Collection orders.\"}],\"directives\":{\"other\":[\"Use delivery_2147 as the reference extract for the review.\"]},\"counting_rule\":\"Paid, fulfilled orders for a featured Coastal Collection product after accounting for returns.\"}\n\n## Client scopes (scope_id | eligible | scope cap usd | country | region | audience | platform | channel | device | os | language | age band)\n- scope_1212 | no | - | US | New York | Audio shoppers comparing available Coastal Collection colors | Facebook | facebook_feed | mobile | iOS | en-US | 18+\n- scope_1213 | yes | 155 | US | New York | Audio shoppers comparing available Coastal Collection colors | Facebook | facebook_feed | mobile | iOS | en-US | 18+\n- scope_1214 | no | - | US | Massachusetts | Audio shoppers comparing available Coastal Collection colors | Facebook | facebook_feed | mobile | Android | en-US | 18+\n\n## Deliveries (delivery_id | ad | scope | date | spend usd | impressions | clicks | retained_eligible_coastal_collection_order: status count report | coastal_collection_return_rate: status numerator/denominator report)\n- delivery_2144 | ad_123 | scope_1213 | 2026-06-10 | 817.8 | 65940 | 1590 | confirmed 190 outcome-report_4503 | confirmed 17/374 secondary-report_2188\n- delivery_2145 | ad_124 | scope_1213 | 2026-06-10 | 817.8 | 69226 | 1665 | confirmed 150 outcome-report_4505 | confirmed 28/441 secondary-report_2189\n- delivery_2146 | ad_124 | scope_1214 | 2026-05-13 | 963 | 81479 | 2935 | confirmed 290 outcome-report_4507 | confirmed 48/856 secondary-report_2190\n- delivery_2147 | ad_123 | scope_1212 | 2026-05-20 | 772.2 | 77210 | 3360 | unavailable - - | unavailable -/- -\n\n## Ad limits (limit_id | ad | scope | state | max spend usd | remaining capacity | effective | reason)\n- none\n\n## A/B tests touching this case (comparison_id: arm_id -> delivery_id; changed; held fixed)\n- none\n\n## Video segment reports available (delivery_id: rows)\n- none",
+  "events": [
+    {
+      "kind": "turn",
+      "turn": 1,
+      "model": "gpt-6.1-terra",
+      "stop_reason": "tool_use",
+      "text": null,
+      "tool_calls": [
+        {
+          "id": "call_76ec3b699b5a49bb90ca2d3776ddac2a",
+          "name": "compute_all_pairs",
+          "input": {}
+        },
+        {
+          "id": "call_f052914b9fb145beb8ef9ce50d6e5772",
+          "name": "list_peer_ads",
+          "input": {
+            "campaign_id": "campaign_26"
+          }
+        },
+        {
+          "id": "call_e46d51eada68438d88c39f7b989e8d0b",
+          "name": "get_outcomes",
+          "input": {
+            "delivery_id": "delivery_2147"
+          }
+        },
+        {
+          "id": "call_6b0d27e66f42453fa0625860a2768307",
+          "name": "get_secondary",
+          "input": {
+            "delivery_id": "delivery_2147",
+            "metric": "coastal_collection_return_rate"
+          }
+        },
+        {
+          "id": "call_78c22105b54146d08d13da3993bc912b",
+          "name": "get_ad_limits",
+          "input": {}
+        },
+        {
+          "id": "call_9036f20e953c4a28afed4f2ff3113072",
+          "name": "list_case_scopes",
+          "input": {
+            "case_id": "case_285"
+          }
+        }
+      ]
+    },
+    {
+      "kind": "tool_result",
+      "turn": 1,
+      "id": "call_76ec3b699b5a49bb90ca2d3776ddac2a",
+      "name": "compute_all_pairs",
+      "is_error": false,
+      "result": {
+        "budget_usd": 155.0,
+        "how_to_read": "pair_cap_usd is the most new money this plan may give the pair. Past spend in decision_entry is history: do not subtract it from pair_cap_usd. To fill a pair to its cap, allocate pair_cap_usd (or less if scope_cap_usd, shared by every ad in the scope, or the budget runs out first).",
+        "objective": "net_value",
+        "pairs": [
+          {
+            "ad_id": "ad_123",
+            "binding": "scope_cap",
+            "blockers": [],
+            "decision_entry": {
+              "ad_variant_id": "ad_123",
+              "primary": {
+                "name": "net_value",
+                "status": "confirmed",
+                "unit": "USD",
+                "value": 7162.2
+              },
+              "qualifying_outcomes": 190,
+              "scope": {
+                "scope_id": "scope_1213"
+              },
+              "secondary": {
+                "limit": 8,
+                "meets_limit": true,
+                "name": "coastal_collection_return_rate",
+                "operator": "<=",
+                "status": "confirmed",
+                "unit": "percent",
+                "value": 4.55
+              },
+              "spend_usd": 817.8
+            },
+            "fundable": true,
+            "notes": [],
+            "pair_cap_usd": 155.0,
+            "rank_value": {
+              "exact": 8.757887013939838,
+              "order": "higher is better",
+              "status": "confirmed",
+              "value": 8.76
+            },
+            "result_id": "calc_01",
+            "scope_cap_usd": 155.0,
+            "scope_id": "scope_1213",
+            "upcoming_limits": []
+          },
+          {
+            "ad_id": "ad_124",
+            "binding": "scope_cap",
+            "blockers": [],
+            "decision_entry": {
+              "ad_variant_id": "ad_124",
+              "primary": {
+                "name": "net_value",
+                "status": "confirmed",
+                "unit": "USD",
+                "value": 5482.2
+              },
+              "qualifying_outcomes": 150,
+              "scope": {
+                "scope_id": "scope_1213"
+              },
+              "secondary": {
+                "limit": 8,
+                "meets_limit": true,
+                "name": "coastal_collection_return_rate",
+                "operator": "<=",
+                "status": "confirmed",
+                "unit": "percent",
+                "value": 6.35
+              },
+              "spend_usd": 817.8
+            },
+            "fundable": true,
+            "notes": [],
+            "pair_cap_usd": 155.0,
+            "rank_value": {
+              "exact": 6.703595011005135,
+              "order": "higher is better",
+              "status": "confirmed",
+              "value": 6.7
+            },
+            "result_id": "calc_02",
+            "scope_cap_usd": 155.0,
+            "scope_id": "scope_1213",
+            "upcoming_limits": []
+          }
+        ]
+      }
+    },
+    {
+      "kind": "tool_result",
+      "turn": 1,
+      "id": "call_f052914b9fb145beb8ef9ce50d6e5772",
+      "name": "list_peer_ads",
+      "is_error": false,
+      "result": {
+        "as_of": "2026-06-21",
+        "peer_ads": []
+      }
+    },
+    {
+      "kind": "tool_result",
+      "turn": 1,
+      "id": "call_e46d51eada68438d88c39f7b989e8d0b",
+      "name": "get_outcomes",
+      "is_error": false,
+      "result": {
+        "as_of": "2026-06-21",
+        "delivery_id": "delivery_2147",
+        "snapshots": [
+          {
+            "count": 3360,
+            "delivery_id": "delivery_2147",
+            "event": "outbound_click",
+            "measurement_definition": "Paid outbound clicks. Reporting window 2026-05-14 through 2026-05-20.",
+            "report_id": "outcome-report_4509",
+            "reported_on": "2026-05-21",
+            "settles_on": null,
+            "source_id": "outcome-report_4509",
+            "stage": "funnel",
+            "status": "confirmed"
+          }
+        ]
+      }
+    },
+    {
+      "kind": "tool_result",
+      "turn": 1,
+      "id": "call_6b0d27e66f42453fa0625860a2768307",
+      "name": "get_secondary",
+      "is_error": false,
+      "result": {
+        "as_of": "2026-06-21",
+        "snapshot": {
+          "delivery_id": "delivery_2147",
+          "denominator": null,
+          "metric": "coastal_collection_return_rate",
+          "numerator": null,
+          "report_id": null,
+          "reported_on": null,
+          "settles_on": null,
+          "source_id": null,
+          "stated_window_days": null,
+          "status": "unavailable",
+          "window_days": null
+        }
+      }
+    },
+    {
+      "kind": "tool_result",
+      "turn": 1,
+      "id": "call_78c22105b54146d08d13da3993bc912b",
+      "name": "get_ad_limits",
+      "is_error": false,
+      "result": {
+        "as_of": "2026-06-21",
+        "limits": []
+      }
+    },
+    {
+      "kind": "tool_result",
+      "turn": 1,
+      "id": "call_9036f20e953c4a28afed4f2ff3113072",
+      "name": "list_case_scopes",
+      "is_error": false,
+      "result": {
+        "case_id": "case_285",
+        "scopes": [
+          {
+            "age_band": "18+",
+            "audience": "Audio shoppers comparing available Coastal Collection colors",
+            "case_id": "case_285",
+            "channel": "facebook_feed",
+            "country": "US",
+            "device": "mobile",
+            "eligible": false,
+            "language": "en-US",
+            "max_spend_usd": null,
+            "os": "iOS",
+            "platform": "Facebook",
+            "region": "New York",
+            "scope_id": "scope_1212",
+            "source_id": "scope_1212"
+          },
+          {
+            "age_band": "18+",
+            "audience": "Audio shoppers comparing available Coastal Collection colors",
+            "case_id": "case_285",
+            "channel": "facebook_feed",
+            "country": "US",
+            "device": "mobile",
+            "eligible": true,
+            "language": "en-US",
+            "max_spend_usd": 155.0,
+            "os": "iOS",
+            "platform": "Facebook",
+            "region": "New York",
+            "scope_id": "scope_1213",
+            "source_id": "scope_1213"
+          },
+          {
+            "age_band": "18+",
+            "audience": "Audio shoppers comparing available Coastal Collection colors",
+            "case_id": "case_285",
+            "channel": "facebook_feed",
+            "country": "US",
+            "device": "mobile",
+            "eligible": false,
+            "language": "en-US",
+            "max_spend_usd": null,
+            "os": "Android",
+            "platform": "Facebook",
+            "region": "Massachusetts",
+            "scope_id": "scope_1214",
+            "source_id": "scope_1214"
+          }
+        ]
+      }
+    },
+    {
+      "kind": "turn",
+      "turn": 2,
+      "model": "gpt-6.1-terra",
+      "stop_reason": "tool_use",
+      "text": null,
+      "tool_calls": [
+        {
+          "id": "call_698f05fbc30a4aefa6dccf59b638bf0d",
+          "name": "get_brief",
+          "input": {
+            "campaign_id": "campaign_26"
+          }
+        },
+        {
+          "id": "call_5902c2e63bcd4fa88e6c1b7d7666910e",
+          "name": "list_deliveries",
+          "input": {
+            "ad_id": "ad_123"
+          }
+        },
+        {
+          "id": "call_4c222dcd4c5f46e5a5e8762808485e48",
+          "name": "get_outcomes",
+          "input": {
+            "delivery_id": "delivery_2144"
+          }
+        },
+        {
+          "id": "call_fc2c92ffe9f844b298bffb33ecb1fe4e",
+          "name": "get_outcomes",
+          "input": {
+            "delivery_id": "delivery_2145"
+          }
+        }
+      ]
+    },
+    {
+      "kind": "tool_result",
+      "turn": 2,
+      "id": "call_698f05fbc30a4aefa6dccf59b638bf0d",
+      "name": "get_brief",
+      "is_error": false,
+      "result": {
+        "brief": {
+          "about": "Sell limited-edition Bose Coastal Collection headphones and earbuds in New York and Massachusetts, while accounting for available stock and returns.",
+          "brand": "Bose",
+          "campaign_id": "campaign_26",
+          "decision_deadline_text": "Within three days of the reporting cutoff and before the next stock allocation.",
+          "headline": "Sell the Bose Coastal Collection before it sells out",
+          "primary_metric_text": "Net contribution from eligible orders after returns and ad spend.",
+          "qualifying_outcome": "A paid, fulfilled order for one of the featured Coastal Collection SKUs, with returns accounted for.",
+          "source_id": "campaign_26",
+          "testing_allowance_usd": 340.0,
+          "total_budget_usd": 690.0
+        }
+      }
+    },
+    {
+      "kind": "tool_result",
+      "turn": 2,
+      "id": "call_5902c2e63bcd4fa88e6c1b7d7666910e",
+      "name": "list_deliveries",
+      "is_error": false,
+      "result": {
+        "as_of": "2026-06-21",
+        "deliveries": [
+          {
+            "ad_id": "ad_123",
+            "clicks": 1590,
+            "delivery_date": "2026-06-10",
+            "delivery_id": "delivery_2144",
+            "impressions": 65940,
+            "interactions": 2200,
+            "scope_id": "scope_1213",
+            "source_id": "delivery_2144",
+            "spend_usd": 817.8,
+            "video_starts": null
+          },
+          {
+            "ad_id": "ad_123",
+            "clicks": 3360,
+            "delivery_date": "2026-05-20",
+            "delivery_id": "delivery_2147",
+            "impressions": 77210,
+            "interactions": 4790,
+            "scope_id": "scope_1212",
+            "source_id": "delivery_2147",
+            "spend_usd": 772.2,
+            "video_starts": null
+          }
+        ]
+      }
+    },
+    {
+      "kind": "tool_result",
+      "turn": 2,
+      "id": "call_4c222dcd4c5f46e5a5e8762808485e48",
+      "name": "get_outcomes",
+      "is_error": false,
+      "result": {
+        "as_of": "2026-06-21",
+        "delivery_id": "delivery_2144",
+        "snapshots": [
+          {
+            "count": 374,
+            "delivery_id": "delivery_2144",
+            "event": "coastal_order_placed",
+            "measurement_definition": null,
+            "report_id": "outcome-report_4502",
+            "reported_on": "2026-06-11",
+            "settles_on": null,
+            "source_id": "outcome-report_4502",
+            "stage": "funnel",
+            "status": "confirmed"
+          },
+          {
+            "count": 1590,
+            "delivery_id": "delivery_2144",
+            "event": "outbound_click",
+            "measurement_definition": "Paid outbound clicks. Reporting window 2026-06-04 through 2026-06-10.",
+            "report_id": "outcome-report_4508",
+            "reported_on": "2026-06-11",
+            "settles_on": null,
+            "source_id": "outcome-report_4508",
+            "stage": "funnel",
+            "status": "confirmed"
+          },
+          {
+            "count": 190,
+            "delivery_id": "delivery_2144",
+            "event": "retained_eligible_coastal_collection_order",
+            "measurement_definition": null,
+            "report_id": "outcome-report_4503",
+            "reported_on": "2026-06-18",
+            "settles_on": null,
+            "source_id": "outcome-report_4503",
+            "stage": "outcome",
+            "status": "confirmed"
+          }
+        ]
+      }
+    },
+    {
+      "kind": "tool_result",
+      "turn": 2,
+      "id": "call_fc2c92ffe9f844b298bffb33ecb1fe4e",
+      "name": "get_outcomes",
+      "is_error": false,
+      "result": {
+        "as_of": "2026-06-21",
+        "delivery_id": "delivery_2145",
+        "snapshots": [
+          {
+            "count": 441,
+            "delivery_id": "delivery_2145",
+            "event": "coastal_order_placed",
+            "measurement_definition": null,
+            "report_id": "outcome-report_4504",
+            "reported_on": "2026-06-11",
+            "settles_on": null,
+            "source_id": "outcome-report_4504",
+            "stage": "funnel",
+            "status": "confirmed"
+          },
+          {
+            "count": 150,
+            "delivery_id": "delivery_2145",
+            "event": "retained_eligible_coastal_collection_order",
+            "measurement_definition": null,
+            "report_id": "outcome-report_4505",
+            "reported_on": "2026-06-18",
+            "settles_on": null,
+            "source_id": "outcome-report_4505",
+            "stage": "outcome",
+            "status": "confirmed"
+          }
+        ]
+      }
+    },
+    {
+      "kind": "turn",
+      "turn": 3,
+      "model": "gpt-6.1-terra",
+      "stop_reason": "tool_use",
+      "text": null,
+      "tool_calls": [
+        {
+          "id": "call_0d4d6532afc647b782390237ddb23f74",
+          "name": "check_plan",
+          "input": {
+            "plan": {
+              "allocations": [
+                {
+                  "ad_variant_id": "ad_123",
+                  "scope": {
+                    "scope_id": "scope_1213"
+                  },
+                  "allocation_usd": 155
+                }
+              ],
+              "decision_metrics": [
+                {
+                  "ad_variant_id": "ad_123",
+                  "primary": {
+                    "name": "net_value",
+                    "status": "confirmed",
+                    "unit": "USD",
+                    "value": 7162.2
+                  },
+                  "qualifying_outcomes": 190,
+                  "scope": {
+                    "scope_id": "scope_1213"
+                  },
+                  "secondary": {
+                    "limit": 8,
+                    "meets_limit": true,
+                    "name": "coastal_collection_return_rate",
+                    "operator": "<=",
+                    "status": "confirmed",
+                    "unit": "percent",
+                    "value": 4.55
+                  },
+                  "spend_usd": 817.8
+                },
+                {
+                  "ad_variant_id": "ad_124",
+                  "primary": {
+                    "name": "net_value",
+                    "status": "confirmed",
+                    "unit": "USD",
+                    "value": 5482.2
+                  },
+                  "qualifying_outcomes": 150,
+                  "scope": {
+                    "scope_id": "scope_1213"
+                  },
+                  "secondary": {
+                    "limit": 8,
+                    "meets_limit": true,
+                    "name": "coastal_collection_return_rate",
+                    "operator": "<=",
+                    "status": "confirmed",
+                    "unit": "percent",
+                    "value": 6.35
+                  },
+                  "spend_usd": 817.8
+                }
+              ],
+              "creative_recommendations": [],
+              "comparisons": [],
+              "evidence_refs": [
+                {
+                  "source_id": "case_285",
+                  "detail": "$155 budget, retained-order net-value objective and return rate limit of 8%."
+                },
+                {
+                  "source_id": "scope_1213",
+                  "detail": "Eligible New York Facebook feed placement and $155 shared cap."
+                },
+                {
+                  "source_id": "scope_1212",
+                  "detail": "Reference extract is in an ineligible scope with matching visible placement dimensions."
+                },
+                {
+                  "source_id": "delivery_2147",
+                  "detail": "Historical reference extract; retained-order and return data unavailable."
+                },
+                {
+                  "source_id": "outcome-report_4509",
+                  "detail": "Reference measures paid outbound clicks, not retained orders, in an earlier reporting window."
+                },
+                {
+                  "source_id": "outcome-report_4503",
+                  "detail": "ad_123 confirmed retained orders."
+                },
+                {
+                  "source_id": "secondary-report_2188",
+                  "detail": "ad_123 return rate."
+                },
+                {
+                  "source_id": "outcome-report_4505",
+                  "detail": "ad_124 confirmed retained orders."
+                },
+                {
+                  "source_id": "secondary-report_2189",
+                  "detail": "ad_124 return rate."
+                }
+              ],
+              "rationale": "Fund ad_123 in scope_1213: its confirmed net value per dollar is 8.76 versus ad_124's 6.7, and both pass the return limit. The $155 budget is fully allocated. Delivery_2147 is not a usable outcome benchmark: it reports clicks in an earlier window, not retained orders or return rate; comparable settled outcome and return data could change the assessment or plan.",
+              "calc_result_ids": [
+                "calc_01",
+                "calc_02"
+              ]
+            }
+          }
+        }
+      ]
+    },
+    {
+      "kind": "tool_result",
+      "turn": 3,
+      "id": "call_0d4d6532afc647b782390237ddb23f74",
+      "name": "check_plan",
+      "is_error": false,
+      "result": {
+        "status": "OK",
+        "warnings": []
+      }
+    },
+    {
+      "kind": "turn",
+      "turn": 4,
+      "model": "gpt-6.1-terra",
+      "stop_reason": "tool_use",
+      "text": null,
+      "tool_calls": [
+        {
+          "id": "call_bfeb1d5714084343aafdf4af5106e3a2",
+          "name": "submit_plan",
+          "input": {
+            "plan": {
+              "allocations": [
+                {
+                  "ad_variant_id": "ad_123",
+                  "scope": {
+                    "scope_id": "scope_1213"
+                  },
+                  "allocation_usd": 155
+                }
+              ],
+              "decision_metrics": [
+                {
+                  "ad_variant_id": "ad_123",
+                  "primary": {
+                    "name": "net_value",
+                    "status": "confirmed",
+                    "unit": "USD",
+                    "value": 7162.2
+                  },
+                  "qualifying_outcomes": 190,
+                  "scope": {
+                    "scope_id": "scope_1213"
+                  },
+                  "secondary": {
+                    "limit": 8,
+                    "meets_limit": true,
+                    "name": "coastal_collection_return_rate",
+                    "operator": "<=",
+                    "status": "confirmed",
+                    "unit": "percent",
+                    "value": 4.55
+                  },
+                  "spend_usd": 817.8
+                },
+                {
+                  "ad_variant_id": "ad_124",
+                  "primary": {
+                    "name": "net_value",
+                    "status": "confirmed",
+                    "unit": "USD",
+                    "value": 5482.2
+                  },
+                  "qualifying_outcomes": 150,
+                  "scope": {
+                    "scope_id": "scope_1213"
+                  },
+                  "secondary": {
+                    "limit": 8,
+                    "meets_limit": true,
+                    "name": "coastal_collection_return_rate",
+                    "operator": "<=",
+                    "status": "confirmed",
+                    "unit": "percent",
+                    "value": 6.35
+                  },
+                  "spend_usd": 817.8
+                }
+              ],
+              "creative_recommendations": [],
+              "comparisons": [],
+              "evidence_refs": [
+                {
+                  "source_id": "case_285",
+                  "detail": "$155 budget, retained-order net-value objective and return rate limit of 8%."
+                },
+                {
+                  "source_id": "scope_1213",
+                  "detail": "Eligible New York Facebook feed placement and $155 shared cap."
+                },
+                {
+                  "source_id": "scope_1212",
+                  "detail": "Reference extract is in an ineligible scope with matching visible placement dimensions."
+                },
+                {
+                  "source_id": "delivery_2147",
+                  "detail": "Historical reference extract; retained-order and return data unavailable."
+                },
+                {
+                  "source_id": "outcome-report_4509",
+                  "detail": "Reference measures paid outbound clicks, not retained orders, in an earlier reporting window."
+                },
+                {
+                  "source_id": "outcome-report_4503",
+                  "detail": "ad_123 confirmed retained orders."
+                },
+                {
+                  "source_id": "secondary-report_2188",
+                  "detail": "ad_123 return rate."
+                },
+                {
+                  "source_id": "outcome-report_4505",
+                  "detail": "ad_124 confirmed retained orders."
+                },
+                {
+                  "source_id": "secondary-report_2189",
+                  "detail": "ad_124 return rate."
+                }
+              ],
+              "rationale": "Fund ad_123 in scope_1213: its confirmed net value per dollar is 8.76 versus ad_124's 6.7, and both pass the return limit. The $155 budget is fully allocated. Delivery_2147 is not a usable outcome benchmark: it reports clicks in an earlier window, not retained orders or return rate; comparable settled outcome and return data could change the assessment or plan.",
+              "calc_result_ids": [
+                "calc_01",
+                "calc_02"
+              ]
+            }
+          }
+        }
+      ]
+    },
+    {
+      "kind": "review",
+      "turn": 4,
+      "ok": true,
+      "errors": [],
+      "warnings": [],
+      "round": 0
+    },
+    {
+      "kind": "tool_result",
+      "turn": 4,
+      "id": "call_bfeb1d5714084343aafdf4af5106e3a2",
+      "name": "submit_plan",
+      "is_error": false,
+      "result": {
+        "status": "accepted"
+      }
+    },
+    {
+      "kind": "evidence_completed",
+      "added": [
+        "delivery_2144"
+      ]
+    },
+    {
+      "kind": "final",
+      "status": "accepted",
+      "turns": 4,
+      "validation": []
+    }
+  ],
+  "final_row": {
+    "case_id": "case_285",
+    "allocations_json": "[{\"ad_variant_id\":\"ad_123\",\"scope\":{\"scope_id\":\"scope_1213\"},\"allocation_usd\":155}]",
+    "unallocated_budget_usd": "0",
+    "decision_metrics_json": "[{\"ad_variant_id\":\"ad_123\",\"scope\":{\"scope_id\":\"scope_1213\"},\"primary\":{\"name\":\"net_value\",\"value\":7162.2,\"unit\":\"USD\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"coastal_collection_return_rate\",\"value\":4.55,\"unit\":\"percent\",\"status\":\"confirmed\",\"operator\":\"<=\",\"limit\":8,\"meets_limit\":true},\"spend_usd\":817.8,\"qualifying_outcomes\":190.0},{\"ad_variant_id\":\"ad_124\",\"scope\":{\"scope_id\":\"scope_1213\"},\"primary\":{\"name\":\"net_value\",\"value\":5482.2,\"unit\":\"USD\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"coastal_collection_return_rate\",\"value\":6.35,\"unit\":\"percent\",\"status\":\"confirmed\",\"operator\":\"<=\",\"limit\":8,\"meets_limit\":true},\"spend_usd\":817.8,\"qualifying_outcomes\":150.0}]",
+    "creative_recommendations_json": "[]",
+    "comparisons_json": "[]",
+    "evidence_refs_json": "[{\"source_id\":\"case_285\",\"detail\":\"$155 budget, retained-order net-value objective and return rate limit of 8%.\"},{\"source_id\":\"scope_1213\",\"detail\":\"Eligible New York Facebook feed placement and $155 shared cap.\"},{\"source_id\":\"scope_1212\",\"detail\":\"Reference extract is in an ineligible scope with matching visible placement dimensions.\"},{\"source_id\":\"delivery_2147\",\"detail\":\"Historical reference extract; retained-order and return data unavailable.\"},{\"source_id\":\"outcome-report_4509\",\"detail\":\"Reference measures paid outbound clicks, not retained orders, in an earlier reporting window.\"},{\"source_id\":\"outcome-report_4503\",\"detail\":\"ad_123 confirmed retained orders.\"},{\"source_id\":\"secondary-report_2188\",\"detail\":\"ad_123 return rate.\"},{\"source_id\":\"outcome-report_4505\",\"detail\":\"ad_124 confirmed retained orders.\"},{\"source_id\":\"secondary-report_2189\",\"detail\":\"ad_124 return rate.\"},{\"source_id\":\"delivery_2144\",\"detail\":\"delivery behind the spend and outcomes of ad_123 in scope_1213\"}]",
+    "rationale": "Fund ad_123 in scope_1213: its confirmed net value per dollar is 8.76 versus ad_124's 6.7, and both pass the return limit. The $155 budget is fully allocated. Delivery_2147 is not a usable outcome benchmark: it reports clicks in an earlier window, not retained orders or return rate; comparable settled outcome and return data could change the assessment or plan."
+  }
+}

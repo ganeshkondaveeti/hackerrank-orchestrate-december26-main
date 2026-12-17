@@ -1,0 +1,175 @@
+# Settings for the campaign allocation agent.
+#
+# This file holds defaults and is safe to commit: it contains no secrets.
+# To change a value locally, copy it to settings.toml (same folder) and edit that copy;
+# settings.toml is merged over this file. Single values can also be overridden with
+# environment variables named CAA__<section>__<key>, for example CAA__run__concurrency=4
+# or CAA__roles__agent__effort=xhigh. Values are parsed as TOML when possible.
+#
+# The default is the free Gemini profile: no billing, paced to the free quota.
+# Credentials never go here. Put GEMINI_API_KEY in the repository-root .env.
+# For the billed Anthropic profile, copy settings.anthropic.toml to settings.toml.
+
+[paths]
+# Relative paths are resolved against the folder that holds this file (code/).
+dataset = "../dataset"
+output = "../output.csv"
+traces = "traces"
+cache = ".cache"
+notes = "notes"
+
+[llm]
+# gemini (default) and groq are free and go out as JSON over HTTP, paced to the
+# free quota in agent/llm/limits.py. anthropic uses the Anthropic SDK and is
+# billed; settings.anthropic.toml switches to it. openai is billed and goes out as
+# JSON over HTTP (the Responses API); LLM_PROVIDER=openai plus OPENAI_MODEL and
+# OPENAI_VISION_MODEL selects it. LLM_PROVIDER in the repo-root .env overrides this
+# value (gemini, groq, openai, or anthropic). Groq's free minute is
+# 8_000 tokens including the output cap, which a campaign prompt can exceed, so
+# Groq suits short calls only (LLM_PROVIDER=groq plus GROQ_MODEL).
+provider = "gemini"
+# Server-side refusal fallback (architecture §11.1). Anthropic only.
+fallback_beta = "server-side-fallback-2026-07-01"
+fallbacks = "default"
+# Prompt-cache TTL for the cache_control breakpoints: "5m" or "1h".
+cache_ttl = "5m"
+# On-disk response cache (architecture §11.3). Turn off to force fresh calls.
+response_cache = true
+
+# Model, effort and output cap per role (architecture §11.1).
+# Text roles are split across two Flash-Lite models so each uses its own free
+# quota (about 10 requests per minute, 500 per day and 250_000 input tokens per
+# minute each; the client paces each model in its own window). The single-shot
+# roles use gemini-3.1-flash-lite; agent loops are split per case across both
+# (roles.agent.case_models). Those figures are a client-side ceiling; AI Studio shows
+# the live quota per model. Cache hits do not count.
+[roles.understand]
+model = "gemini-3.1-flash-lite"
+effort = "low"
+max_tokens = 4096
+
+[roles.agent]
+model = "gemini-3.5-flash-lite"
+effort = "medium"
+max_tokens = 8192
+# Each case's whole agent loop goes to one of these models, chosen from a hash
+# of the case ID (stable across reruns, so cached turns still match). Weights
+# balance the daily quotas: gemini-3.1-flash-lite also carries understand,
+# ab_text and judge (about 1_100 calls a full run), so it takes one loop in
+# three. Reordering or reweighting moves cases and their cache to the other
+# model. Remove this table to send every loop to `model`.
+case_models = { "gemini-3.5-flash-lite" = 2, "gemini-3.1-flash-lite" = 1 }
+
+[roles.inspect_media]
+# Images go to the larger Flash model. Its free tier is far smaller: about
+# 5 requests per minute and 20 per day, paced in its own window.
+model = "gemini-3.8-flash"
+effort = "low"
+max_tokens = 4096
+
+[roles.ab_text]
+model = "gemini-3.1-flash-lite"
+effort = "low"
+max_tokens = 2048
+
+[roles.judge]
+model = "gemini-3.1-flash-lite"
+effort = "low"
+max_tokens = 4096
+
+[agent]
+max_turns = 12
+correction_rounds = 2
+# New vision readings one case may start. Readings are shared by every ad and
+# case that uses the same file, so most inspections are cache hits; this caps
+# the rest on a small daily vision quota.
+max_media_inspections = 4
+
+[run]
+# One at a time: the free minute window is shared by every call in the process.
+concurrency = 1
+# Cost guard (implementation-plan P9): after this many cases, stop if the average
+# cost per case is above estimate_per_case_usd × multiplier.
+cost_guard_cases = 30
+cost_guard_multiplier = 1.5
+estimate_per_case_usd = 0
+
+[evaluation]
+# Objective differences under this share are treated as ties (evals.md EV-D12).
+tie_tolerance = 0.01
+# Number comparisons after rounding to 2 decimals (evals.md section 4).
+value_tolerance = 0.01
+money_tolerance = 0.005
+
+# Prices in USD per million tokens. Free models are 0. Verify the Anthropic rows
+# against the current price list before any billed run, and update checked_on
+# (evals.md EV-RUN-09).
+[pricing]
+checked_on = "2026-12-12"
+source = "claude-api skill model table (cached 2026-11-03); verify at the live pricing page"
+cache_write_5m_multiplier = 1.25
+cache_write_1h_multiplier = 2.0
+batch_discount = 0.5
+
+[pricing.models.claude-opus-5-5]
+input = 4.00
+output = 20.00
+cache_read = 0.20
+
+[pricing.models.claude-sonnet-5-5]
+input = 2.00
+output = 10.00
+cache_read = 0.10
+
+# Free-tier rates. A call inside the provider's free quota costs nothing.
+# Groq's free minute is 8_000 tokens, which a campaign prompt can exceed.
+# Gemini Flash-Lite is the free profile that can hold one.
+[pricing.models."gemini-3.5-flash-lite"]
+input = 0
+output = 0
+cache_read = 0
+
+[pricing.models."gemini-3.1-flash-lite"]
+input = 0
+output = 0
+cache_read = 0
+
+[pricing.models."gemini-3.8-flash"]
+input = 0
+output = 0
+cache_read = 0
+
+[pricing.models."gemini-3.6-flash"]
+input = 0
+output = 0
+cache_read = 0
+
+[pricing.models."qwen/qwen3.8-27b"]
+input = 0
+output = 0
+cache_read = 0
+
+[pricing.models."openai/gpt-oss-120b"]
+input = 0
+output = 0
+cache_read = 0
+
+[pricing.models."openai/gpt-oss-20b"]
+input = 0
+output = 0
+cache_read = 0
+
+[pricing.models.claude-haiku-5-5]
+# Rates for prompts up to 100K tokens. Cache read assumed at 0.1x input: verify.
+input = 0.10
+output = 0.50
+cache_read = 0.01
+
+# OpenAI (billed, no free tier). Standard rates from OpenAI's GPT-6.1 Terra launch post,
+# checked 2026-12-13: $1 input, $0.05 cached input, $5 output per million tokens. Inputs over
+# 272K tokens cost more; no request here comes near that. OPENAI_MODEL must name a model with a
+# row here, so add one before switching to another OpenAI model.
+[pricing.models."gpt-6.1-terra"]
+input = 1.00
+output = 5.00
+cache_read = 0.05

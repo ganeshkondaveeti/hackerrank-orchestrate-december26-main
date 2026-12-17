@@ -1,0 +1,789 @@
+{
+  "case_id": "case_599",
+  "run_id": "20261213T082651Z-d322f2",
+  "calls": [
+    {
+      "role": "understand",
+      "model": "gpt-6.1-terra",
+      "case_id": "case_599",
+      "input_tokens": 312,
+      "output_tokens": 274,
+      "cache_creation_input_tokens": 0,
+      "cache_read_input_tokens": 2027,
+      "batch": false,
+      "cache_hit": false,
+      "latency_ms": 4677,
+      "stop_reason": "end_turn",
+      "prompt_hash": "857f67eaec2f1fb1667482bcc7be9f66762b37e4060e8d06506b4a58e7311323",
+      "run_id": "20261213T082651Z-d322f2"
+    },
+    {
+      "role": "agent",
+      "model": "gpt-6.1-terra",
+      "case_id": "case_599",
+      "input_tokens": 1032,
+      "output_tokens": 313,
+      "cache_creation_input_tokens": 0,
+      "cache_read_input_tokens": 4642,
+      "batch": false,
+      "cache_hit": false,
+      "latency_ms": 4803,
+      "stop_reason": "tool_use",
+      "prompt_hash": "cd88f73b54fc9f553106a70cf3d66951aa7073f464ae673f9bf34b8aca35c395",
+      "run_id": "20261213T082651Z-d322f2"
+    },
+    {
+      "role": "agent",
+      "model": "gpt-6.1-terra",
+      "case_id": "case_599",
+      "input_tokens": 1389,
+      "output_tokens": 1094,
+      "cache_creation_input_tokens": 0,
+      "cache_read_input_tokens": 5671,
+      "batch": false,
+      "cache_hit": false,
+      "latency_ms": 13416,
+      "stop_reason": "tool_use",
+      "prompt_hash": "e2fda4d5566cf84482625cfce1bf0369cf53dedae702aba30f7c8bac0eed48de",
+      "run_id": "20261213T082651Z-d322f2"
+    },
+    {
+      "role": "agent",
+      "model": "gpt-6.1-terra",
+      "case_id": "case_599",
+      "input_tokens": 817,
+      "output_tokens": 795,
+      "cache_creation_input_tokens": 0,
+      "cache_read_input_tokens": 7057,
+      "batch": false,
+      "cache_hit": false,
+      "latency_ms": 10749,
+      "stop_reason": "tool_use",
+      "prompt_hash": "89ccd5311b9fae048e76abee576fbc87c886a634145d82befe07b9e37d5e7bd6",
+      "run_id": "20261213T082651Z-d322f2"
+    }
+  ],
+  "notes": [],
+  "request": {
+    "case_id": "case_599",
+    "campaign_id": "campaign_13",
+    "question": "Which existing ad can we fund under the placement review, and what exactly should we keep visible? Should the instruction point to the preview and both publishing statuses? Placement approval requires the shipped creative to use calendar-first text proof with no checklist. A workspace counts once its first announcement is confirmed live on both assigned channels.",
+    "as_of": "2026-04-09",
+    "decision_deadline": "2026-04-12",
+    "budget_usd": 135.0,
+    "objective": "cost_per_outcome",
+    "success_event": "first_confirmed_two_channel_cross_post",
+    "outcome_value_usd": null,
+    "incentive_cost_usd": null,
+    "secondary_metric": "two_channel_publication_failure_rate",
+    "secondary_operator": "<=",
+    "secondary_limit_pct": 12.0,
+    "request_set": "scored",
+    "source_id": "case_599"
+  },
+  "facts": {
+    "asks": [
+      {
+        "kind": "allocation",
+        "description": "Identify which existing ad can be funded under the placement review."
+      },
+      {
+        "kind": "creative_brief",
+        "description": "Specify exactly what should remain visible in the creative."
+      },
+      {
+        "kind": "language_check",
+        "description": "Assess whether the instruction should point to the preview and both publishing statuses."
+      }
+    ],
+    "value_terms": [],
+    "test_pricing": null,
+    "result_needed_by": null,
+    "directives": {
+      "single_lead": true,
+      "max_placements": null,
+      "named_markets": [],
+      "fill_to_cap": false,
+      "reserve_usd": null,
+      "single_block": false,
+      "other": [
+        "Placement approval requires shipped creative to use calendar-first text proof with no checklist."
+      ]
+    },
+    "block_quotes": [],
+    "projection_rule": null,
+    "counting_rule": "A workspace counts once its first announcement is confirmed live on both assigned channels.",
+    "named_ads": [],
+    "named_scopes": [],
+    "stated_secondary_window_days": null
+  },
+  "overview": "# Campaign block\ncampaign_id: campaign_13\nbrand: Fanout\nheadline: Publish the first cross-post\nabout: Help small marketing teams in the US Eastern and Pacific time zones schedule and publish their first launch announcement on two test channels using Fanout.\nprimary metric: Cost per first confirmed cross-post.\nqualifying outcome: One scheduled launch post reaches confirmed publication on both assigned test channels. Count each eligible workspace once.\ntotal budget usd: 560 | testing allowance usd: 280\ndecision deadline: Within three days of the reporting cutoff and after the scheduled posts have had time to settle.\n\n## Campaign ads (ad_id | media | cta | copy)\n- ad_58 | text | Schedule a test post | Schedule a test post\nOpen on the calendar\n- ad_59 | text | Schedule a test post | Schedule a test post\nOpen on the calendar\nScheduling checklist\n- ad_60 | text | Schedule a test post | Schedule a test post\nOpen on the scheduled post preview\n- ad_61 | text | Schedule a test post | Schedule a test post\nOpen on the scheduled post preview\nScheduling checklist\n- ad_62 | text | Schedule a test post | Schedule your launch announcement once. Then check that it has gone live on both of your assigned channels.\n- ad_162 | text | Schedule a test post | Open the preview and check both publishing destinations.\nSchedule a test post\nOpen on the calendar\n- ad_163 | text | Learn More | Open the preview and check both publishing destinations.\nSchedule a test post\nOpen on the calendar\n\n## Peer ads, benchmarks only, never funded (ad_id | brand | media | cta | copy)\n- none\n\n# Case block\ncase_id: case_599 | as_of: 2026-04-09 | decision_deadline: 2026-04-12\nbudget_usd: 135 | objective: cost_per_outcome | success_event: first_confirmed_two_channel_cross_post\noutcome_value_usd: - | incentive_cost_usd: -\nsecondary: two_channel_publication_failure_rate <= 12 percent\nquestion: Which existing ad can we fund under the placement review, and what exactly should we keep visible? Should the instruction point to the preview and both publishing statuses? Placement approval requires the shipped creative to use calendar-first text proof with no checklist. A workspace counts once its first announcement is confirmed live on both assigned channels.\n\n## Request facts (checked against the case)\n{\"asks\":[{\"kind\":\"allocation\",\"description\":\"Identify which existing ad can be funded under the placement review.\"},{\"kind\":\"creative_brief\",\"description\":\"Specify exactly what should remain visible in the creative.\"},{\"kind\":\"language_check\",\"description\":\"Assess whether the instruction should point to the preview and both publishing statuses.\"}],\"directives\":{\"single_lead\":true,\"other\":[\"Placement approval requires shipped creative to use calendar-first text proof with no checklist.\"]},\"counting_rule\":\"A workspace counts once its first announcement is confirmed live on both assigned channels.\"}\n\n## Client scopes (scope_id | eligible | scope cap usd | country | region | audience | platform | channel | device | os | language | age band)\n- scope_1358 | yes | 135 | US | US Eastern | Teams checking the preview before publishing to both channels | Fanout | workspace_prompt | desktop | macOS | en-US | 25-34\n- scope_1359 | no | - | US | US Pacific | Teams checking the preview before publishing to both channels | Fanout | workspace_prompt | desktop | macOS | en-US | 25-34\n\n## Deliveries (delivery_id | ad | scope | date | spend usd | impressions | clicks | first_confirmed_two_channel_cross_post: status count report | two_channel_publication_failure_rate: status numerator/denominator report)\n- delivery_2342 | ad_58 | scope_1358 | 2026-02-19 | 581.98 | 56301 | 1486 | confirmed 105 outcome-report_4918 | confirmed 42/434 secondary-report_2356\n- delivery_2343 | ad_61 | scope_1358 | 2026-02-19 | 581.98 | 52883 | 1286 | confirmed 105 outcome-report_4920 | confirmed 35/427 secondary-report_2357\n- delivery_2344 | ad_59 | scope_1359 | 2026-02-05 | 614.25 | 62999 | 3850 | confirmed 147 outcome-report_4922 | confirmed 77/756 secondary-report_2358\n\n## Ad limits (limit_id | ad | scope | state | max spend usd | remaining capacity | effective | reason)\n- none\n\n## A/B tests touching this case (comparison_id: arm_id -> delivery_id; changed; held fixed)\n- none\n\n## Video segment reports available (delivery_id: rows)\n- none",
+  "events": [
+    {
+      "kind": "turn",
+      "turn": 1,
+      "model": "gpt-6.1-terra",
+      "stop_reason": "tool_use",
+      "text": null,
+      "tool_calls": [
+        {
+          "id": "call_600bee1b25a9439dabccdd22846127c0",
+          "name": "compute_all_pairs",
+          "input": {}
+        },
+        {
+          "id": "call_9241ce54954a4ac2bc0738aeb57e907c",
+          "name": "get_creative",
+          "input": {
+            "ad_id": "ad_58"
+          }
+        },
+        {
+          "id": "call_b6bbefa29b27432bb66b9c4fabba1d5c",
+          "name": "inspect_media",
+          "input": {
+            "ad_id": "ad_58",
+            "focus": "Is calendar-first proof visible and is a checklist present?"
+          }
+        },
+        {
+          "id": "call_e83df4e17faa4f4299e2a793c2e01c7d",
+          "name": "get_creative",
+          "input": {
+            "ad_id": "ad_61"
+          }
+        },
+        {
+          "id": "call_e5bb82990c4745c2a081003aeebeeace",
+          "name": "inspect_media",
+          "input": {
+            "ad_id": "ad_61",
+            "focus": "Is calendar-first proof visible and is a checklist present?"
+          }
+        },
+        {
+          "id": "call_09e050a21bb04cec839e072d834876a1",
+          "name": "get_creative",
+          "input": {
+            "ad_id": "ad_162"
+          }
+        },
+        {
+          "id": "call_e20e489e42794cf284b1690bd8fa987d",
+          "name": "inspect_media",
+          "input": {
+            "ad_id": "ad_162",
+            "focus": "Is calendar-first proof visible and is a checklist present?"
+          }
+        },
+        {
+          "id": "call_6205227c92e940e5bdf9dd8c62a807b0",
+          "name": "get_creative",
+          "input": {
+            "ad_id": "ad_163"
+          }
+        },
+        {
+          "id": "call_df2e4334bb544ec0a7dca0b9b96503c0",
+          "name": "inspect_media",
+          "input": {
+            "ad_id": "ad_163",
+            "focus": "Is calendar-first proof visible and is a checklist present?"
+          }
+        }
+      ]
+    },
+    {
+      "kind": "tool_result",
+      "turn": 1,
+      "id": "call_600bee1b25a9439dabccdd22846127c0",
+      "name": "compute_all_pairs",
+      "is_error": false,
+      "result": {
+        "budget_usd": 135.0,
+        "how_to_read": "pair_cap_usd is the most new money this plan may give the pair. Past spend in decision_entry is history: do not subtract it from pair_cap_usd. To fill a pair to its cap, allocate pair_cap_usd (or less if scope_cap_usd, shared by every ad in the scope, or the budget runs out first).",
+        "objective": "cost_per_outcome",
+        "pairs": [
+          {
+            "ad_id": "ad_58",
+            "binding": "scope_cap",
+            "blockers": [],
+            "decision_entry": {
+              "ad_variant_id": "ad_58",
+              "primary": {
+                "name": "cost_per_outcome",
+                "status": "confirmed",
+                "unit": "USD",
+                "value": 5.54
+              },
+              "qualifying_outcomes": 105,
+              "scope": {
+                "scope_id": "scope_1358"
+              },
+              "secondary": {
+                "limit": 12,
+                "meets_limit": true,
+                "name": "two_channel_publication_failure_rate",
+                "operator": "<=",
+                "status": "confirmed",
+                "unit": "percent",
+                "value": 9.68
+              },
+              "spend_usd": 581.98
+            },
+            "fundable": true,
+            "notes": [],
+            "pair_cap_usd": 135.0,
+            "rank_value": {
+              "exact": 5.542666666666666,
+              "order": "lower is better",
+              "status": "confirmed",
+              "value": 5.54
+            },
+            "result_id": "calc_01",
+            "scope_cap_usd": 135.0,
+            "scope_id": "scope_1358",
+            "upcoming_limits": []
+          },
+          {
+            "ad_id": "ad_61",
+            "binding": "scope_cap",
+            "blockers": [],
+            "decision_entry": {
+              "ad_variant_id": "ad_61",
+              "primary": {
+                "name": "cost_per_outcome",
+                "status": "confirmed",
+                "unit": "USD",
+                "value": 5.54
+              },
+              "qualifying_outcomes": 105,
+              "scope": {
+                "scope_id": "scope_1358"
+              },
+              "secondary": {
+                "limit": 12,
+                "meets_limit": true,
+                "name": "two_channel_publication_failure_rate",
+                "operator": "<=",
+                "status": "confirmed",
+                "unit": "percent",
+                "value": 8.2
+              },
+              "spend_usd": 581.98
+            },
+            "fundable": true,
+            "notes": [],
+            "pair_cap_usd": 135.0,
+            "rank_value": {
+              "exact": 5.542666666666666,
+              "order": "lower is better",
+              "status": "confirmed",
+              "value": 5.54
+            },
+            "result_id": "calc_02",
+            "scope_cap_usd": 135.0,
+            "scope_id": "scope_1358",
+            "upcoming_limits": []
+          }
+        ]
+      }
+    },
+    {
+      "kind": "tool_result",
+      "turn": 1,
+      "id": "call_9241ce54954a4ac2bc0738aeb57e907c",
+      "name": "get_creative",
+      "is_error": false,
+      "result": {
+        "ad_copy": "Schedule a test post\nOpen on the calendar",
+        "ad_id": "ad_58",
+        "ad_source": "campaign",
+        "brand": "Fanout",
+        "campaign_id": "campaign_13",
+        "cta": "Schedule a test post",
+        "media_type": "text",
+        "notes": [
+          "Text-only ad: no image or video."
+        ]
+      }
+    },
+    {
+      "kind": "tool_result",
+      "turn": 1,
+      "id": "call_b6bbefa29b27432bb66b9c4fabba1d5c",
+      "name": "inspect_media",
+      "is_error": false,
+      "result": {
+        "ad_copy": "Schedule a test post\nOpen on the calendar",
+        "ad_id": "ad_58",
+        "cta": "Schedule a test post",
+        "focus": "Is calendar-first proof visible and is a checklist present?",
+        "media_type": "text",
+        "notes": [
+          "Text-only ad: no image or video. Judge it from ad_copy and cta only."
+        ],
+        "reading": null
+      }
+    },
+    {
+      "kind": "tool_result",
+      "turn": 1,
+      "id": "call_e83df4e17faa4f4299e2a793c2e01c7d",
+      "name": "get_creative",
+      "is_error": false,
+      "result": {
+        "ad_copy": "Schedule a test post\nOpen on the scheduled post preview\nScheduling checklist",
+        "ad_id": "ad_61",
+        "ad_source": "campaign",
+        "brand": "Fanout",
+        "campaign_id": "campaign_13",
+        "cta": "Schedule a test post",
+        "media_type": "text",
+        "notes": [
+          "Text-only ad: no image or video."
+        ]
+      }
+    },
+    {
+      "kind": "tool_result",
+      "turn": 1,
+      "id": "call_e5bb82990c4745c2a081003aeebeeace",
+      "name": "inspect_media",
+      "is_error": false,
+      "result": {
+        "ad_copy": "Schedule a test post\nOpen on the scheduled post preview\nScheduling checklist",
+        "ad_id": "ad_61",
+        "cta": "Schedule a test post",
+        "focus": "Is calendar-first proof visible and is a checklist present?",
+        "media_type": "text",
+        "notes": [
+          "Text-only ad: no image or video. Judge it from ad_copy and cta only."
+        ],
+        "reading": null
+      }
+    },
+    {
+      "kind": "tool_result",
+      "turn": 1,
+      "id": "call_09e050a21bb04cec839e072d834876a1",
+      "name": "get_creative",
+      "is_error": false,
+      "result": {
+        "ad_copy": "Open the preview and check both publishing destinations.\nSchedule a test post\nOpen on the calendar",
+        "ad_id": "ad_162",
+        "ad_source": "campaign",
+        "brand": "Fanout",
+        "campaign_id": "campaign_13",
+        "cta": "Schedule a test post",
+        "media_type": "text",
+        "notes": [
+          "Text-only ad: no image or video."
+        ]
+      }
+    },
+    {
+      "kind": "tool_result",
+      "turn": 1,
+      "id": "call_e20e489e42794cf284b1690bd8fa987d",
+      "name": "inspect_media",
+      "is_error": false,
+      "result": {
+        "ad_copy": "Open the preview and check both publishing destinations.\nSchedule a test post\nOpen on the calendar",
+        "ad_id": "ad_162",
+        "cta": "Schedule a test post",
+        "focus": "Is calendar-first proof visible and is a checklist present?",
+        "media_type": "text",
+        "notes": [
+          "Text-only ad: no image or video. Judge it from ad_copy and cta only."
+        ],
+        "reading": null
+      }
+    },
+    {
+      "kind": "tool_result",
+      "turn": 1,
+      "id": "call_6205227c92e940e5bdf9dd8c62a807b0",
+      "name": "get_creative",
+      "is_error": false,
+      "result": {
+        "ad_copy": "Open the preview and check both publishing destinations.\nSchedule a test post\nOpen on the calendar",
+        "ad_id": "ad_163",
+        "ad_source": "campaign",
+        "brand": "Fanout",
+        "campaign_id": "campaign_13",
+        "cta": "Learn More",
+        "media_type": "text",
+        "notes": [
+          "Text-only ad: no image or video."
+        ]
+      }
+    },
+    {
+      "kind": "tool_result",
+      "turn": 1,
+      "id": "call_df2e4334bb544ec0a7dca0b9b96503c0",
+      "name": "inspect_media",
+      "is_error": false,
+      "result": {
+        "ad_copy": "Open the preview and check both publishing destinations.\nSchedule a test post\nOpen on the calendar",
+        "ad_id": "ad_163",
+        "cta": "Learn More",
+        "focus": "Is calendar-first proof visible and is a checklist present?",
+        "media_type": "text",
+        "notes": [
+          "Text-only ad: no image or video. Judge it from ad_copy and cta only."
+        ],
+        "reading": null
+      }
+    },
+    {
+      "kind": "turn",
+      "turn": 2,
+      "model": "gpt-6.1-terra",
+      "stop_reason": "tool_use",
+      "text": null,
+      "tool_calls": [
+        {
+          "id": "call_fe651a4fdafc4e318d34e033e16fa26f",
+          "name": "check_plan",
+          "input": {
+            "plan": {
+              "allocations": [
+                {
+                  "ad_variant_id": "ad_58",
+                  "scope": {
+                    "scope_id": "scope_1358"
+                  },
+                  "allocation_usd": 135
+                }
+              ],
+              "decision_metrics": [
+                {
+                  "ad_variant_id": "ad_58",
+                  "primary": {
+                    "name": "cost_per_outcome",
+                    "status": "confirmed",
+                    "unit": "USD",
+                    "value": 5.54
+                  },
+                  "qualifying_outcomes": 105,
+                  "scope": {
+                    "scope_id": "scope_1358"
+                  },
+                  "secondary": {
+                    "limit": 12,
+                    "meets_limit": true,
+                    "name": "two_channel_publication_failure_rate",
+                    "operator": "<=",
+                    "status": "confirmed",
+                    "unit": "percent",
+                    "value": 9.68
+                  },
+                  "spend_usd": 581.98
+                },
+                {
+                  "ad_variant_id": "ad_61",
+                  "primary": {
+                    "name": "cost_per_outcome",
+                    "status": "confirmed",
+                    "unit": "USD",
+                    "value": 5.54
+                  },
+                  "qualifying_outcomes": 105,
+                  "scope": {
+                    "scope_id": "scope_1358"
+                  },
+                  "secondary": {
+                    "limit": 12,
+                    "meets_limit": true,
+                    "name": "two_channel_publication_failure_rate",
+                    "operator": "<=",
+                    "status": "confirmed",
+                    "unit": "percent",
+                    "value": 8.2
+                  },
+                  "spend_usd": 581.98
+                }
+              ],
+              "creative_recommendations": [
+                {
+                  "ad_variant_id": "ad_58",
+                  "element": "Calendar-first text and CTA",
+                  "proposed_change": "Keep the exact text “Schedule a test post” and “Open on the calendar” visible, with the CTA “Schedule a test post”; do not add a checklist.",
+                  "reference": "Open on the calendar",
+                  "source_id": "ad_58",
+                  "reason": "The existing text meets the placement review's calendar-first, no-checklist requirement."
+                },
+                {
+                  "ad_variant_id": "ad_58",
+                  "element": "Preview and publication-status instruction",
+                  "proposed_change": "Test adding, after the existing calendar text: “Open the preview and check that the announcement is live on both assigned channels.” Keep the shipped existing ad unchanged until the revised copy is reviewed and tested.",
+                  "reference": "Open on the calendar",
+                  "source_id": "ad_58",
+                  "reason": "Both assigned channels must be confirmed live for a workspace to count; the instruction complements rather than replaces calendar-first proof."
+                }
+              ],
+              "comparisons": [
+                {
+                  "status": "proposed",
+                  "comparison_id": null,
+                  "arms": [
+                    "Existing calendar text",
+                    "Calendar text plus preview/status instruction"
+                  ],
+                  "varied": [
+                    "Preview and both-channel publication-status instruction"
+                  ],
+                  "held_fixed": [
+                    "Audience",
+                    "Existing calendar text",
+                    "CTA",
+                    "Offer",
+                    "Placement"
+                  ],
+                  "decision_rule": "Prefer lower confirmed cost per first confirmed two-channel cross-post among arms with confirmed two-channel publication failure rate at or below 12%; count each eligible workspace once."
+                }
+              ],
+              "evidence_refs": [
+                {
+                  "source_id": "case_599",
+                  "detail": "$135 budget, eligible Eastern scope, single lead, calendar-first text without checklist, publication counting rule and failure-rate limit."
+                },
+                {
+                  "source_id": "outcome-report_4918",
+                  "detail": "ad_58 confirmed cross-post outcomes in scope_1358."
+                },
+                {
+                  "source_id": "secondary-report_2356",
+                  "detail": "ad_58 publication failures in scope_1358."
+                },
+                {
+                  "source_id": "outcome-report_4920",
+                  "detail": "ad_61 confirmed cross-post outcomes in scope_1358."
+                },
+                {
+                  "source_id": "secondary-report_2357",
+                  "detail": "ad_61 publication failures in scope_1358."
+                },
+                {
+                  "source_id": "ad_58",
+                  "detail": "Exact text and CTA; text-only creative."
+                },
+                {
+                  "source_id": "ad_61",
+                  "detail": "Exact preview and checklist text; text-only creative."
+                }
+              ],
+              "rationale": "Fund ad_58 in scope_1358: it ties ad_61 on confirmed cost, passes the failure limit and meets placement review. Ad_61 has a checklist and is not calendar-first. No budget remains; test a preview and both-status instruction after the calendar text, and reconsider if confirmed test results or placement approval change.",
+              "calc_result_ids": [
+                "calc_01",
+                "calc_02"
+              ]
+            }
+          }
+        }
+      ]
+    },
+    {
+      "kind": "tool_result",
+      "turn": 2,
+      "id": "call_fe651a4fdafc4e318d34e033e16fa26f",
+      "name": "check_plan",
+      "is_error": false,
+      "result": {
+        "status": "OK",
+        "warnings": []
+      }
+    },
+    {
+      "kind": "turn",
+      "turn": 3,
+      "model": "gpt-6.1-terra",
+      "stop_reason": "tool_use",
+      "text": null,
+      "tool_calls": [
+        {
+          "id": "call_2344d5e0e7184f21a87497369dafdfa3",
+          "name": "submit_plan",
+          "input": {
+            "plan": {
+              "allocations": [
+                {
+                  "ad_variant_id": "ad_58",
+                  "scope": {
+                    "scope_id": "scope_1358"
+                  },
+                  "allocation_usd": 135
+                }
+              ],
+              "decision_metrics": [
+                {
+                  "ad_variant_id": "ad_58",
+                  "primary": {
+                    "name": "cost_per_outcome",
+                    "status": "confirmed",
+                    "unit": "USD",
+                    "value": 5.54
+                  },
+                  "qualifying_outcomes": 105,
+                  "scope": {
+                    "scope_id": "scope_1358"
+                  },
+                  "secondary": {
+                    "limit": 12,
+                    "meets_limit": true,
+                    "name": "two_channel_publication_failure_rate",
+                    "operator": "<=",
+                    "status": "confirmed",
+                    "unit": "percent",
+                    "value": 9.68
+                  },
+                  "spend_usd": 581.98
+                },
+                {
+                  "ad_variant_id": "ad_61",
+                  "primary": {
+                    "name": "cost_per_outcome",
+                    "status": "confirmed",
+                    "unit": "USD",
+                    "value": 5.54
+                  },
+                  "qualifying_outcomes": 105,
+                  "scope": {
+                    "scope_id": "scope_1358"
+                  },
+                  "secondary": {
+                    "limit": 12,
+                    "meets_limit": true,
+                    "name": "two_channel_publication_failure_rate",
+                    "operator": "<=",
+                    "status": "confirmed",
+                    "unit": "percent",
+                    "value": 8.2
+                  },
+                  "spend_usd": 581.98
+                }
+              ],
+              "creative_recommendations": [
+                {
+                  "ad_variant_id": "ad_58",
+                  "element": "Calendar-first text and CTA",
+                  "proposed_change": "Keep the exact text “Schedule a test post” and “Open on the calendar” visible, with the CTA “Schedule a test post”; do not add a checklist.",
+                  "reference": "Open on the calendar",
+                  "source_id": "ad_58",
+                  "reason": "The existing text meets the placement review's calendar-first, no-checklist requirement."
+                },
+                {
+                  "ad_variant_id": "ad_58",
+                  "element": "Preview and publication-status instruction",
+                  "proposed_change": "Test adding, after the existing calendar text: “Open the preview and check that the announcement is live on both assigned channels.” Keep the shipped existing ad unchanged until the revised copy is reviewed and tested.",
+                  "reference": "Open on the calendar",
+                  "source_id": "ad_58",
+                  "reason": "Both assigned channels must be confirmed live for a workspace to count; the instruction complements rather than replaces calendar-first proof."
+                }
+              ],
+              "comparisons": [
+                {
+                  "status": "proposed",
+                  "comparison_id": null,
+                  "arms": [
+                    "Existing calendar text",
+                    "Calendar text plus preview/status instruction"
+                  ],
+                  "varied": [
+                    "Preview and both-channel publication-status instruction"
+                  ],
+                  "held_fixed": [
+                    "Audience",
+                    "Existing calendar text",
+                    "CTA",
+                    "Offer",
+                    "Placement"
+                  ],
+                  "decision_rule": "Prefer lower confirmed cost per first confirmed two-channel cross-post among arms with confirmed two-channel publication failure rate at or below 12%; count each eligible workspace once."
+                }
+              ],
+              "evidence_refs": [
+                {
+                  "source_id": "case_599",
+                  "detail": "$135 budget, eligible Eastern scope, single lead, calendar-first text without checklist, publication counting rule and failure-rate limit."
+                },
+                {
+                  "source_id": "outcome-report_4918",
+                  "detail": "ad_58 confirmed cross-post outcomes in scope_1358."
+                },
+                {
+                  "source_id": "secondary-report_2356",
+                  "detail": "ad_58 publication failures in scope_1358."
+                },
+                {
+                  "source_id": "outcome-report_4920",
+                  "detail": "ad_61 confirmed cross-post outcomes in scope_1358."
+                },
+                {
+                  "source_id": "secondary-report_2357",
+                  "detail": "ad_61 publication failures in scope_1358."
+                },
+                {
+                  "source_id": "ad_58",
+                  "detail": "Exact text and CTA; text-only creative."
+                },
+                {
+                  "source_id": "ad_61",
+                  "detail": "Exact preview and checklist text; text-only creative."
+                }
+              ],
+              "rationale": "Fund ad_58 in scope_1358: it ties ad_61 on confirmed cost, passes the failure limit and meets placement review. Ad_61 has a checklist and is not calendar-first. No budget remains; test a preview and both-status instruction after the calendar text, and reconsider if confirmed test results or placement approval change.",
+              "calc_result_ids": [
+                "calc_01",
+                "calc_02"
+              ]
+            }
+          }
+        }
+      ]
+    },
+    {
+      "kind": "review",
+      "turn": 3,
+      "ok": true,
+      "errors": [],
+      "warnings": [],
+      "round": 0
+    },
+    {
+      "kind": "tool_result",
+      "turn": 3,
+      "id": "call_2344d5e0e7184f21a87497369dafdfa3",
+      "name": "submit_plan",
+      "is_error": false,
+      "result": {
+        "status": "accepted"
+      }
+    },
+    {
+      "kind": "evidence_completed",
+      "added": [
+        "delivery_2342",
+        "scope_1358"
+      ]
+    },
+    {
+      "kind": "final",
+      "status": "accepted",
+      "turns": 3,
+      "validation": []
+    }
+  ],
+  "final_row": {
+    "case_id": "case_599",
+    "allocations_json": "[{\"ad_variant_id\":\"ad_58\",\"scope\":{\"scope_id\":\"scope_1358\"},\"allocation_usd\":135}]",
+    "unallocated_budget_usd": "0",
+    "decision_metrics_json": "[{\"ad_variant_id\":\"ad_58\",\"scope\":{\"scope_id\":\"scope_1358\"},\"primary\":{\"name\":\"cost_per_outcome\",\"value\":5.54,\"unit\":\"USD\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"two_channel_publication_failure_rate\",\"value\":9.68,\"unit\":\"percent\",\"status\":\"confirmed\",\"operator\":\"<=\",\"limit\":12,\"meets_limit\":true},\"spend_usd\":581.98,\"qualifying_outcomes\":105.0},{\"ad_variant_id\":\"ad_61\",\"scope\":{\"scope_id\":\"scope_1358\"},\"primary\":{\"name\":\"cost_per_outcome\",\"value\":5.54,\"unit\":\"USD\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"two_channel_publication_failure_rate\",\"value\":8.2,\"unit\":\"percent\",\"status\":\"confirmed\",\"operator\":\"<=\",\"limit\":12,\"meets_limit\":true},\"spend_usd\":581.98,\"qualifying_outcomes\":105.0}]",
+    "creative_recommendations_json": "[{\"ad_variant_id\":\"ad_58\",\"element\":\"Calendar-first text and CTA\",\"proposed_change\":\"Keep the exact text “Schedule a test post” and “Open on the calendar” visible, with the CTA “Schedule a test post”; do not add a checklist.\",\"reference\":\"Open on the calendar\",\"reason\":\"The existing text meets the placement review's calendar-first, no-checklist requirement.\",\"source_id\":\"ad_58\"},{\"ad_variant_id\":\"ad_58\",\"element\":\"Preview and publication-status instruction\",\"proposed_change\":\"Test adding, after the existing calendar text: “Open the preview and check that the announcement is live on both assigned channels.” Keep the shipped existing ad unchanged until the revised copy is reviewed and tested.\",\"reference\":\"Open on the calendar\",\"reason\":\"Both assigned channels must be confirmed live for a workspace to count; the instruction complements rather than replaces calendar-first proof.\",\"source_id\":\"ad_58\"}]",
+    "comparisons_json": "[{\"status\":\"proposed\",\"comparison_id\":null,\"arms\":[\"Existing calendar text\",\"Calendar text plus preview/status instruction\"],\"varied\":[\"Preview and both-channel publication-status instruction\"],\"held_fixed\":[\"Audience\",\"Existing calendar text\",\"CTA\",\"Offer\",\"Placement\"],\"decision_rule\":\"Prefer lower confirmed cost per first confirmed two-channel cross-post among arms with confirmed two-channel publication failure rate at or below 12%; count each eligible workspace once.\"}]",
+    "evidence_refs_json": "[{\"source_id\":\"case_599\",\"detail\":\"$135 budget, eligible Eastern scope, single lead, calendar-first text without checklist, publication counting rule and failure-rate limit.\"},{\"source_id\":\"outcome-report_4918\",\"detail\":\"ad_58 confirmed cross-post outcomes in scope_1358.\"},{\"source_id\":\"secondary-report_2356\",\"detail\":\"ad_58 publication failures in scope_1358.\"},{\"source_id\":\"outcome-report_4920\",\"detail\":\"ad_61 confirmed cross-post outcomes in scope_1358.\"},{\"source_id\":\"secondary-report_2357\",\"detail\":\"ad_61 publication failures in scope_1358.\"},{\"source_id\":\"ad_58\",\"detail\":\"Exact text and CTA; text-only creative.\"},{\"source_id\":\"ad_61\",\"detail\":\"Exact preview and checklist text; text-only creative.\"},{\"source_id\":\"delivery_2342\",\"detail\":\"delivery behind the spend and outcomes of ad_58 in scope_1358\"},{\"source_id\":\"scope_1358\",\"detail\":\"shared scope cap for scope_1358\"}]",
+    "rationale": "Fund ad_58 in scope_1358: it ties ad_61 on confirmed cost, passes the failure limit and meets placement review. Ad_61 has a checklist and is not calendar-first. No budget remains; test a preview and both-status instruction after the calendar text, and reconsider if confirmed test results or placement approval change."
+  }
+}

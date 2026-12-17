@@ -1,0 +1,55 @@
+{
+  "id": "SYN-03",
+  "base_case": "case_32",
+  "changes": {
+    "objective": "net_value",
+    "outcome_value_usd": 2.5
+  },
+  "edge_cases": [
+    "EC-MET-07"
+  ],
+  "note": "net value = outcomes x 2.5 - spend",
+  "facts": {},
+  "expected": {
+    "pairs": {
+      "ad_101/scope_123": {
+        "primary_status": "confirmed",
+        "primary_value": -6.0,
+        "secondary_status": "confirmed",
+        "secondary_value": 3.0,
+        "meets_limit": true,
+        "fundable": true,
+        "rank_value": -0.166667,
+        "pair_cap_usd": 40.0,
+        "current_limit_id": null
+      },
+      "ad_102/scope_123": {
+        "primary_status": "confirmed",
+        "primary_value": 9.0,
+        "secondary_status": "confirmed",
+        "secondary_value": 2.0,
+        "meets_limit": true,
+        "fundable": true,
+        "rank_value": 0.25,
+        "pair_cap_usd": 40.0,
+        "current_limit_id": null
+      }
+    },
+    "hand_checked": {
+      "ad_102/scope_123": {
+        "net_value": 9.0,
+        "why": "18 x 2.5 - 36"
+      },
+      "ad_101/scope_123": {
+        "net_value": -6.0,
+        "why": "12 x 2.5 - 36; passes the hard rules but is not funded"
+      }
+    },
+    "plan": {
+      "allocations": {
+        "ad_102/scope_123": 40
+      },
+      "unallocated_usd": 0.0
+    }
+  }
+}

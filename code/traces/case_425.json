@@ -1,0 +1,1009 @@
+{
+  "case_id": "case_425",
+  "run_id": "20261213T082651Z-d322f2",
+  "calls": [
+    {
+      "role": "understand",
+      "model": "gpt-6.1-terra",
+      "case_id": "case_425",
+      "input_tokens": 335,
+      "output_tokens": 219,
+      "cache_creation_input_tokens": 0,
+      "cache_read_input_tokens": 2027,
+      "batch": false,
+      "cache_hit": false,
+      "latency_ms": 4218,
+      "stop_reason": "end_turn",
+      "prompt_hash": "2db56ac2d78b23aebf7175a7428db123990c70136b7d439ef1c559d59231f996",
+      "run_id": "20261213T082651Z-d322f2"
+    },
+    {
+      "role": "agent",
+      "model": "gpt-6.1-terra",
+      "case_id": "case_425",
+      "input_tokens": 1080,
+      "output_tokens": 127,
+      "cache_creation_input_tokens": 0,
+      "cache_read_input_tokens": 4642,
+      "batch": false,
+      "cache_hit": false,
+      "latency_ms": 2684,
+      "stop_reason": "tool_use",
+      "prompt_hash": "18d8754829b142a2a594f7ccb924836556cefb3e3194bee8b0c4392148a2485f",
+      "run_id": "20261213T082651Z-d322f2"
+    },
+    {
+      "role": "agent",
+      "model": "gpt-6.1-terra",
+      "case_id": "case_425",
+      "input_tokens": 1250,
+      "output_tokens": 163,
+      "cache_creation_input_tokens": 0,
+      "cache_read_input_tokens": 5719,
+      "batch": false,
+      "cache_hit": false,
+      "latency_ms": 3439,
+      "stop_reason": "tool_use",
+      "prompt_hash": "490e320b4f8599b6fd1dd5ac1d23eb9415a866fc3e3944160061614b1890d97c",
+      "run_id": "20261213T082651Z-d322f2"
+    },
+    {
+      "role": "agent",
+      "model": "gpt-6.1-terra",
+      "case_id": "case_425",
+      "input_tokens": 1222,
+      "output_tokens": 666,
+      "cache_creation_input_tokens": 0,
+      "cache_read_input_tokens": 6966,
+      "batch": false,
+      "cache_hit": false,
+      "latency_ms": 8662,
+      "stop_reason": "tool_use",
+      "prompt_hash": "2caf99e1ce770457aac4e54446e806463f2ac4177a326f280a10f18137d15f50",
+      "run_id": "20261213T082651Z-d322f2"
+    },
+    {
+      "role": "agent",
+      "model": "gpt-6.1-terra",
+      "case_id": "case_425",
+      "input_tokens": 648,
+      "output_tokens": 626,
+      "cache_creation_input_tokens": 0,
+      "cache_read_input_tokens": 8185,
+      "batch": false,
+      "cache_hit": false,
+      "latency_ms": 8261,
+      "stop_reason": "tool_use",
+      "prompt_hash": "245fc6014095f0cc43552940d3710d275ba96fe5923f255b3eba5468134cff08",
+      "run_id": "20261213T082651Z-d322f2"
+    }
+  ],
+  "notes": [],
+  "request": {
+    "case_id": "case_425",
+    "campaign_id": "campaign_21",
+    "question": "A past campaign report looks stronger. Does it give us a usable benchmark for this client, and where should we spend for fulfilled first app orders? Use delivery_2248 as the reference extract for this review. Use the first paid app order after an ad-attributed new install, once the order is fulfilled.",
+    "as_of": "2026-10-18",
+    "decision_deadline": "2026-10-22",
+    "budget_usd": 130.0,
+    "objective": "cost_per_outcome",
+    "success_event": "fulfilled_first_app_order_from_new_install",
+    "outcome_value_usd": null,
+    "incentive_cost_usd": null,
+    "secondary_metric": "seven_day_uninstall_rate",
+    "secondary_operator": "<=",
+    "secondary_limit_pct": 10.0,
+    "request_set": "scored",
+    "source_id": "case_425"
+  },
+  "facts": {
+    "asks": [
+      {
+        "kind": "peer_benchmark_check",
+        "description": "Determine whether the past campaign report is a usable benchmark for this client, using delivery_2248 as the reference extract."
+      },
+      {
+        "kind": "allocation",
+        "description": "Recommend where to spend for fulfilled first app orders."
+      }
+    ],
+    "value_terms": [],
+    "test_pricing": null,
+    "result_needed_by": null,
+    "directives": {
+      "single_lead": false,
+      "max_placements": null,
+      "named_markets": [],
+      "fill_to_cap": false,
+      "reserve_usd": null,
+      "single_block": false,
+      "other": [
+        "Use delivery_2248 as the reference extract."
+      ]
+    },
+    "block_quotes": [],
+    "projection_rule": null,
+    "counting_rule": "The first paid app order after an ad-attributed new install, once the order is fulfilled.",
+    "named_ads": [],
+    "named_scopes": [],
+    "stated_secondary_window_days": null
+  },
+  "overview": "# Campaign block\ncampaign_id: campaign_21\nbrand: PUMA\nheadline: Turn early-access interest into a first PUMA app order\nabout: Turn interest in early access and app exclusives into first PUMA app orders. The campaign targets mobile shoppers in Colorado and Texas who have yet to place an order through the app.\nprimary metric: Cost per fulfilled first app order.\nqualifying outcome: One paid, fulfilled first order after an attributed new installation.\ntotal budget usd: 740 | testing allowance usd: 370\ndecision deadline: Within four days of the reporting cutoff and before the featured drop expires.\n\n## Campaign ads (ad_id | media | cta | copy)\n- ad_97 | image | Install Now | Looking for early-access drops? Check what’s available in the PUMA app before placing your first order.\n- ad_98 | image | Install Now | Shopping PUMA on your phone? Open the app to browse what’s available and place your first app order.\n- ad_99 | image | Install Now | Shop the PUMA App for exclusive drops, offers, and more. It's Better On The App\n- ad_100 | image | Install Now | Early Access and much more are waiting for you on the PUMA App PUMA APP\n- ad_174 | image | Install Now | Check the PUMA app for products you can order during the drop.\nLooking for early-access drops? Check what’s available in the PUMA app before placing your first order.\n\n## Peer ads, benchmarks only, never funded (ad_id | brand | media | cta | copy)\n- none\n\n# Case block\ncase_id: case_425 | as_of: 2026-10-18 | decision_deadline: 2026-10-22\nbudget_usd: 130 | objective: cost_per_outcome | success_event: fulfilled_first_app_order_from_new_install\noutcome_value_usd: - | incentive_cost_usd: -\nsecondary: seven_day_uninstall_rate <= 10 percent\nquestion: A past campaign report looks stronger. Does it give us a usable benchmark for this client, and where should we spend for fulfilled first app orders? Use delivery_2248 as the reference extract for this review. Use the first paid app order after an ad-attributed new install, once the order is fulfilled.\n\n## Request facts (checked against the case)\n{\"asks\":[{\"kind\":\"peer_benchmark_check\",\"description\":\"Determine whether the past campaign report is a usable benchmark for this client, using delivery_2248 as the reference extract.\"},{\"kind\":\"allocation\",\"description\":\"Recommend where to spend for fulfilled first app orders.\"}],\"directives\":{\"other\":[\"Use delivery_2248 as the reference extract.\"]},\"counting_rule\":\"The first paid app order after an ad-attributed new install, once the order is fulfilled.\"}\n\n## Client scopes (scope_id | eligible | scope cap usd | country | region | audience | platform | channel | device | os | language | age band)\n- scope_1286 | no | - | US | Colorado | PUMA app users who have yet to place their first order | Facebook | facebook_feed | mobile | iOS | en-US | 18+\n- scope_1287 | yes | 130 | US | Colorado | PUMA app users who have yet to place their first order | Facebook | facebook_feed | mobile | iOS | en-US | 18+\n- scope_1288 | no | - | US | Texas | PUMA app users who have yet to place their first order | Facebook | facebook_feed | mobile | Android | en-US | 18+\n\n## Deliveries (delivery_id | ad | scope | date | spend usd | impressions | clicks | fulfilled_first_app_order_from_new_install: status count report | seven_day_uninstall_rate: status numerator/denominator report)\n- delivery_2245 | ad_97 | scope_1287 | 2026-10-07 | 951.36 | 83664 | 1860 | confirmed 168 outcome-report_4718 | confirmed 48/564 secondary-report_2272\n- delivery_2246 | ad_98 | scope_1287 | 2026-10-07 | 951.36 | 58466 | 1259 | confirmed 120 outcome-report_4720 | confirmed 48/612 secondary-report_2273\n- delivery_2247 | ad_98 | scope_1288 | 2026-09-09 | 1120.32 | 110147 | 2637 | confirmed 288 outcome-report_4722 | confirmed 87/1160 secondary-report_2274\n- delivery_2248 | ad_97 | scope_1286 | 2026-09-16 | 898.44 | 107304 | 2148 | unavailable - - | unavailable -/- -\n\n## Ad limits (limit_id | ad | scope | state | max spend usd | remaining capacity | effective | reason)\n- none\n\n## A/B tests touching this case (comparison_id: arm_id -> delivery_id; changed; held fixed)\n- none\n\n## Video segment reports available (delivery_id: rows)\n- none",
+  "events": [
+    {
+      "kind": "turn",
+      "turn": 1,
+      "model": "gpt-6.1-terra",
+      "stop_reason": "tool_use",
+      "text": null,
+      "tool_calls": [
+        {
+          "id": "call_c45ec1402c014448bf246c26d6e713e5",
+          "name": "compute_all_pairs",
+          "input": {}
+        },
+        {
+          "id": "call_611ff2ec1b3949d4862e64d599b7e92b",
+          "name": "get_outcomes",
+          "input": {
+            "delivery_id": "delivery_2248"
+          }
+        },
+        {
+          "id": "call_b76274d53d3d49cb85de10f2e2cafe18",
+          "name": "get_secondary",
+          "input": {
+            "delivery_id": "delivery_2248",
+            "metric": "seven_day_uninstall_rate"
+          }
+        },
+        {
+          "id": "call_814776d49bf246a68275746721202020",
+          "name": "list_peer_ads",
+          "input": {
+            "campaign_id": "campaign_21"
+          }
+        },
+        {
+          "id": "call_2dd49b03df6b4391a19229d04ae58a19",
+          "name": "list_case_scopes",
+          "input": {
+            "case_id": "case_425"
+          }
+        },
+        {
+          "id": "call_8d98319d90e84dabab6a7e47e347d83e",
+          "name": "get_ad_limits",
+          "input": {}
+        }
+      ]
+    },
+    {
+      "kind": "tool_result",
+      "turn": 1,
+      "id": "call_c45ec1402c014448bf246c26d6e713e5",
+      "name": "compute_all_pairs",
+      "is_error": false,
+      "result": {
+        "budget_usd": 130.0,
+        "how_to_read": "pair_cap_usd is the most new money this plan may give the pair. Past spend in decision_entry is history: do not subtract it from pair_cap_usd. To fill a pair to its cap, allocate pair_cap_usd (or less if scope_cap_usd, shared by every ad in the scope, or the budget runs out first).",
+        "objective": "cost_per_outcome",
+        "pairs": [
+          {
+            "ad_id": "ad_97",
+            "binding": "scope_cap",
+            "blockers": [],
+            "decision_entry": {
+              "ad_variant_id": "ad_97",
+              "primary": {
+                "name": "cost_per_outcome",
+                "status": "confirmed",
+                "unit": "USD",
+                "value": 5.66
+              },
+              "qualifying_outcomes": 168,
+              "scope": {
+                "scope_id": "scope_1287"
+              },
+              "secondary": {
+                "limit": 10,
+                "meets_limit": true,
+                "name": "seven_day_uninstall_rate",
+                "operator": "<=",
+                "status": "confirmed",
+                "unit": "percent",
+                "value": 8.51
+              },
+              "spend_usd": 951.36
+            },
+            "fundable": true,
+            "notes": [],
+            "pair_cap_usd": 130.0,
+            "rank_value": {
+              "exact": 5.662857142857143,
+              "order": "lower is better",
+              "status": "confirmed",
+              "value": 5.66
+            },
+            "result_id": "calc_01",
+            "scope_cap_usd": 130.0,
+            "scope_id": "scope_1287",
+            "upcoming_limits": []
+          },
+          {
+            "ad_id": "ad_98",
+            "binding": "scope_cap",
+            "blockers": [],
+            "decision_entry": {
+              "ad_variant_id": "ad_98",
+              "primary": {
+                "name": "cost_per_outcome",
+                "status": "confirmed",
+                "unit": "USD",
+                "value": 7.93
+              },
+              "qualifying_outcomes": 120,
+              "scope": {
+                "scope_id": "scope_1287"
+              },
+              "secondary": {
+                "limit": 10,
+                "meets_limit": true,
+                "name": "seven_day_uninstall_rate",
+                "operator": "<=",
+                "status": "confirmed",
+                "unit": "percent",
+                "value": 7.84
+              },
+              "spend_usd": 951.36
+            },
+            "fundable": true,
+            "notes": [],
+            "pair_cap_usd": 130.0,
+            "rank_value": {
+              "exact": 7.928,
+              "order": "lower is better",
+              "status": "confirmed",
+              "value": 7.93
+            },
+            "result_id": "calc_02",
+            "scope_cap_usd": 130.0,
+            "scope_id": "scope_1287",
+            "upcoming_limits": []
+          }
+        ]
+      }
+    },
+    {
+      "kind": "tool_result",
+      "turn": 1,
+      "id": "call_611ff2ec1b3949d4862e64d599b7e92b",
+      "name": "get_outcomes",
+      "is_error": false,
+      "result": {
+        "as_of": "2026-10-18",
+        "delivery_id": "delivery_2248",
+        "snapshots": [
+          {
+            "count": 216,
+            "delivery_id": "delivery_2248",
+            "event": "landing_engaged_session",
+            "measurement_definition": "Engaged sessions. The final day is a partial export. Reporting window 2026-09-10 through 2026-09-16.",
+            "report_id": "outcome-report_4724",
+            "reported_on": "2026-09-17",
+            "settles_on": null,
+            "source_id": "outcome-report_4724",
+            "stage": "funnel",
+            "status": "confirmed"
+          },
+          {
+            "count": 8388,
+            "delivery_id": "delivery_2248",
+            "event": "landing_page_session",
+            "measurement_definition": "Session denominator for this dashboard. The final day is incomplete.",
+            "report_id": "outcome-report_4725",
+            "reported_on": "2026-09-17",
+            "settles_on": null,
+            "source_id": "outcome-report_4725",
+            "stage": "funnel",
+            "status": "confirmed"
+          }
+        ]
+      }
+    },
+    {
+      "kind": "tool_result",
+      "turn": 1,
+      "id": "call_b76274d53d3d49cb85de10f2e2cafe18",
+      "name": "get_secondary",
+      "is_error": false,
+      "result": {
+        "as_of": "2026-10-18",
+        "snapshot": {
+          "delivery_id": "delivery_2248",
+          "denominator": null,
+          "metric": "seven_day_uninstall_rate",
+          "numerator": null,
+          "report_id": null,
+          "reported_on": null,
+          "settles_on": null,
+          "source_id": null,
+          "stated_window_days": 7,
+          "status": "unavailable",
+          "window_days": null
+        }
+      }
+    },
+    {
+      "kind": "tool_result",
+      "turn": 1,
+      "id": "call_814776d49bf246a68275746721202020",
+      "name": "list_peer_ads",
+      "is_error": false,
+      "result": {
+        "as_of": "2026-10-18",
+        "peer_ads": []
+      }
+    },
+    {
+      "kind": "tool_result",
+      "turn": 1,
+      "id": "call_2dd49b03df6b4391a19229d04ae58a19",
+      "name": "list_case_scopes",
+      "is_error": false,
+      "result": {
+        "case_id": "case_425",
+        "scopes": [
+          {
+            "age_band": "18+",
+            "audience": "PUMA app users who have yet to place their first order",
+            "case_id": "case_425",
+            "channel": "facebook_feed",
+            "country": "US",
+            "device": "mobile",
+            "eligible": false,
+            "language": "en-US",
+            "max_spend_usd": null,
+            "os": "iOS",
+            "platform": "Facebook",
+            "region": "Colorado",
+            "scope_id": "scope_1286",
+            "source_id": "scope_1286"
+          },
+          {
+            "age_band": "18+",
+            "audience": "PUMA app users who have yet to place their first order",
+            "case_id": "case_425",
+            "channel": "facebook_feed",
+            "country": "US",
+            "device": "mobile",
+            "eligible": true,
+            "language": "en-US",
+            "max_spend_usd": 130.0,
+            "os": "iOS",
+            "platform": "Facebook",
+            "region": "Colorado",
+            "scope_id": "scope_1287",
+            "source_id": "scope_1287"
+          },
+          {
+            "age_band": "18+",
+            "audience": "PUMA app users who have yet to place their first order",
+            "case_id": "case_425",
+            "channel": "facebook_feed",
+            "country": "US",
+            "device": "mobile",
+            "eligible": false,
+            "language": "en-US",
+            "max_spend_usd": null,
+            "os": "Android",
+            "platform": "Facebook",
+            "region": "Texas",
+            "scope_id": "scope_1288",
+            "source_id": "scope_1288"
+          }
+        ]
+      }
+    },
+    {
+      "kind": "tool_result",
+      "turn": 1,
+      "id": "call_8d98319d90e84dabab6a7e47e347d83e",
+      "name": "get_ad_limits",
+      "is_error": false,
+      "result": {
+        "as_of": "2026-10-18",
+        "limits": []
+      }
+    },
+    {
+      "kind": "turn",
+      "turn": 2,
+      "model": "gpt-6.1-terra",
+      "stop_reason": "tool_use",
+      "text": null,
+      "tool_calls": [
+        {
+          "id": "call_0af9490d5563461385e21c6e8db496f2",
+          "name": "compute_metrics",
+          "input": {
+            "delivery_ids": [
+              "delivery_2248"
+            ],
+            "metrics": [
+              "primary",
+              "secondary",
+              "funnel",
+              "ctr"
+            ]
+          }
+        },
+        {
+          "id": "call_a0a7908bc442454b9cedaa9f429aaed7",
+          "name": "get_outcomes",
+          "input": {
+            "delivery_id": "delivery_2245"
+          }
+        },
+        {
+          "id": "call_a4eec4fb81d84613981bd3b4e9d38715",
+          "name": "get_outcomes",
+          "input": {
+            "delivery_id": "delivery_2246"
+          }
+        },
+        {
+          "id": "call_5c02c733079546f2a46bbe46bd6cef81",
+          "name": "list_deliveries",
+          "input": {
+            "ad_id": "ad_97"
+          }
+        },
+        {
+          "id": "call_13d86261eb3c4bed99963b7a2d327e53",
+          "name": "get_brief",
+          "input": {
+            "campaign_id": "campaign_21"
+          }
+        }
+      ]
+    },
+    {
+      "kind": "tool_result",
+      "turn": 2,
+      "id": "call_0af9490d5563461385e21c6e8db496f2",
+      "name": "compute_metrics",
+      "is_error": false,
+      "result": {
+        "cohort": {
+          "pooled": false,
+          "settled_delivery_ids": [],
+          "settled_outcomes": null,
+          "settled_spend_usd": null,
+          "status": "unavailable",
+          "unsettled": [
+            {
+              "delivery_id": "delivery_2248",
+              "spend_usd": 898.44,
+              "status": "unavailable"
+            }
+          ]
+        },
+        "metrics": [
+          {
+            "exact": null,
+            "name": "cost_per_outcome",
+            "role": "primary",
+            "sources": [
+              "delivery_2248"
+            ],
+            "status": "unavailable",
+            "unit": "USD",
+            "value": null
+          },
+          {
+            "exact": null,
+            "limit": 10,
+            "name": "seven_day_uninstall_rate",
+            "operator": "<=",
+            "sources": [
+              "delivery_2248"
+            ],
+            "status": "unavailable",
+            "unit": "percent",
+            "value": null
+          },
+          {
+            "name": "funnel",
+            "steps": [
+              {
+                "count": 8388,
+                "event": "landing_page_session",
+                "sources": [
+                  "outcome-report_4725"
+                ],
+                "stage": "funnel",
+                "status": "confirmed",
+                "step_rate_pct": null
+              },
+              {
+                "count": 216,
+                "event": "landing_engaged_session",
+                "sources": [
+                  "outcome-report_4724"
+                ],
+                "stage": "funnel",
+                "status": "confirmed",
+                "step_rate_pct": 2.58
+              }
+            ]
+          },
+          {
+            "clicks": 2148,
+            "exact": 2.001789308879445,
+            "impressions": 107304,
+            "name": "ctr",
+            "sources": [
+              "delivery_2248"
+            ],
+            "status": "confirmed",
+            "unit": "percent",
+            "value": 2.0
+          }
+        ],
+        "notes": [],
+        "objective": "cost_per_outcome",
+        "result_id": "calc_03",
+        "selection": {
+          "ad_id": null,
+          "delivery_ids": [
+            "delivery_2248"
+          ],
+          "scope_id": null
+        }
+      }
+    },
+    {
+      "kind": "tool_result",
+      "turn": 2,
+      "id": "call_a0a7908bc442454b9cedaa9f429aaed7",
+      "name": "get_outcomes",
+      "is_error": false,
+      "result": {
+        "as_of": "2026-10-18",
+        "delivery_id": "delivery_2245",
+        "snapshots": [
+          {
+            "count": 564,
+            "delivery_id": "delivery_2245",
+            "event": "attributed_new_app_install",
+            "measurement_definition": null,
+            "report_id": "outcome-report_4717",
+            "reported_on": "2026-10-08",
+            "settles_on": null,
+            "source_id": "outcome-report_4717",
+            "stage": "funnel",
+            "status": "confirmed"
+          },
+          {
+            "count": 1860,
+            "delivery_id": "delivery_2245",
+            "event": "outbound_click",
+            "measurement_definition": "Paid outbound clicks. Reporting window 2026-10-01 through 2026-10-07.",
+            "report_id": "outcome-report_4723",
+            "reported_on": "2026-10-08",
+            "settles_on": null,
+            "source_id": "outcome-report_4723",
+            "stage": "funnel",
+            "status": "confirmed"
+          },
+          {
+            "count": 168,
+            "delivery_id": "delivery_2245",
+            "event": "fulfilled_first_app_order_from_new_install",
+            "measurement_definition": null,
+            "report_id": "outcome-report_4718",
+            "reported_on": "2026-10-11",
+            "settles_on": null,
+            "source_id": "outcome-report_4718",
+            "stage": "outcome",
+            "status": "confirmed"
+          }
+        ]
+      }
+    },
+    {
+      "kind": "tool_result",
+      "turn": 2,
+      "id": "call_a4eec4fb81d84613981bd3b4e9d38715",
+      "name": "get_outcomes",
+      "is_error": false,
+      "result": {
+        "as_of": "2026-10-18",
+        "delivery_id": "delivery_2246",
+        "snapshots": [
+          {
+            "count": 612,
+            "delivery_id": "delivery_2246",
+            "event": "attributed_new_app_install",
+            "measurement_definition": null,
+            "report_id": "outcome-report_4719",
+            "reported_on": "2026-10-08",
+            "settles_on": null,
+            "source_id": "outcome-report_4719",
+            "stage": "funnel",
+            "status": "confirmed"
+          },
+          {
+            "count": 120,
+            "delivery_id": "delivery_2246",
+            "event": "fulfilled_first_app_order_from_new_install",
+            "measurement_definition": null,
+            "report_id": "outcome-report_4720",
+            "reported_on": "2026-10-11",
+            "settles_on": null,
+            "source_id": "outcome-report_4720",
+            "stage": "outcome",
+            "status": "confirmed"
+          }
+        ]
+      }
+    },
+    {
+      "kind": "tool_result",
+      "turn": 2,
+      "id": "call_5c02c733079546f2a46bbe46bd6cef81",
+      "name": "list_deliveries",
+      "is_error": false,
+      "result": {
+        "as_of": "2026-10-18",
+        "deliveries": [
+          {
+            "ad_id": "ad_97",
+            "clicks": 1860,
+            "delivery_date": "2026-10-07",
+            "delivery_id": "delivery_2245",
+            "impressions": 83664,
+            "interactions": 2568,
+            "scope_id": "scope_1287",
+            "source_id": "delivery_2245",
+            "spend_usd": 951.36,
+            "video_starts": null
+          },
+          {
+            "ad_id": "ad_97",
+            "clicks": 2148,
+            "delivery_date": "2026-09-16",
+            "delivery_id": "delivery_2248",
+            "impressions": 107304,
+            "interactions": 3600,
+            "scope_id": "scope_1286",
+            "source_id": "delivery_2248",
+            "spend_usd": 898.44,
+            "video_starts": null
+          }
+        ]
+      }
+    },
+    {
+      "kind": "tool_result",
+      "turn": 2,
+      "id": "call_13d86261eb3c4bed99963b7a2d327e53",
+      "name": "get_brief",
+      "is_error": false,
+      "result": {
+        "brief": {
+          "about": "Turn interest in early access and app exclusives into first PUMA app orders. The campaign targets mobile shoppers in Colorado and Texas who have yet to place an order through the app.",
+          "brand": "PUMA",
+          "campaign_id": "campaign_21",
+          "decision_deadline_text": "Within four days of the reporting cutoff and before the featured drop expires.",
+          "headline": "Turn early-access interest into a first PUMA app order",
+          "primary_metric_text": "Cost per fulfilled first app order.",
+          "qualifying_outcome": "One paid, fulfilled first order after an attributed new installation.",
+          "source_id": "campaign_21",
+          "testing_allowance_usd": 370.0,
+          "total_budget_usd": 740.0
+        }
+      }
+    },
+    {
+      "kind": "turn",
+      "turn": 3,
+      "model": "gpt-6.1-terra",
+      "stop_reason": "tool_use",
+      "text": null,
+      "tool_calls": [
+        {
+          "id": "call_c398011b44a14e0287be2f87e3aae7c5",
+          "name": "check_plan",
+          "input": {
+            "plan": {
+              "allocations": [
+                {
+                  "ad_variant_id": "ad_97",
+                  "scope": {
+                    "scope_id": "scope_1287"
+                  },
+                  "allocation_usd": 130
+                }
+              ],
+              "decision_metrics": [
+                {
+                  "ad_variant_id": "ad_97",
+                  "primary": {
+                    "name": "cost_per_outcome",
+                    "status": "confirmed",
+                    "unit": "USD",
+                    "value": 5.66
+                  },
+                  "qualifying_outcomes": 168,
+                  "scope": {
+                    "scope_id": "scope_1287"
+                  },
+                  "secondary": {
+                    "limit": 10,
+                    "meets_limit": true,
+                    "name": "seven_day_uninstall_rate",
+                    "operator": "<=",
+                    "status": "confirmed",
+                    "unit": "percent",
+                    "value": 8.51
+                  },
+                  "spend_usd": 951.36
+                },
+                {
+                  "ad_variant_id": "ad_98",
+                  "primary": {
+                    "name": "cost_per_outcome",
+                    "status": "confirmed",
+                    "unit": "USD",
+                    "value": 7.93
+                  },
+                  "qualifying_outcomes": 120,
+                  "scope": {
+                    "scope_id": "scope_1287"
+                  },
+                  "secondary": {
+                    "limit": 10,
+                    "meets_limit": true,
+                    "name": "seven_day_uninstall_rate",
+                    "operator": "<=",
+                    "status": "confirmed",
+                    "unit": "percent",
+                    "value": 7.84
+                  },
+                  "spend_usd": 951.36
+                }
+              ],
+              "creative_recommendations": [],
+              "comparisons": [],
+              "evidence_refs": [
+                {
+                  "source_id": "case_425",
+                  "detail": "$130 budget, eligible placements, fulfilled first order after attributed new install, and seven-day uninstall rate at most 10%."
+                },
+                {
+                  "source_id": "outcome-report_4718",
+                  "detail": "ad_97 confirmed qualifying orders in scope_1287."
+                },
+                {
+                  "source_id": "secondary-report_2272",
+                  "detail": "ad_97 seven-day uninstall rate in scope_1287."
+                },
+                {
+                  "source_id": "outcome-report_4720",
+                  "detail": "ad_98 confirmed qualifying orders in scope_1287."
+                },
+                {
+                  "source_id": "secondary-report_2273",
+                  "detail": "ad_98 seven-day uninstall rate in scope_1287."
+                },
+                {
+                  "source_id": "delivery_2248",
+                  "detail": "Reference extract in ineligible scope_1286; qualifying orders and uninstall rate unavailable."
+                },
+                {
+                  "source_id": "outcome-report_4724",
+                  "detail": "Reference extract engaged sessions, partial final export day."
+                },
+                {
+                  "source_id": "outcome-report_4725",
+                  "detail": "Reference extract landing-page sessions, incomplete final day."
+                },
+                {
+                  "source_id": "scope_1286",
+                  "detail": "Reference scope is ineligible, despite matching audience and placement dimensions."
+                },
+                {
+                  "source_id": "scope_1287",
+                  "detail": "Eligible Colorado scope and shared cap."
+                }
+              ],
+              "rationale": "Fund ad_97 in scope_1287: its $5.66 per fulfilled first order beats ad_98's $7.93, and both pass the uninstall limit. The $130 budget is fully allocated. delivery_2248 is not a usable benchmark: its engaged-session measure has a partial final day, not fulfilled orders, and its uninstall rate is unavailable; its scope is ineligible. Comparable fulfilled-order and settled uninstall data could change the review.",
+              "calc_result_ids": [
+                "calc_01",
+                "calc_02",
+                "calc_03"
+              ]
+            }
+          }
+        }
+      ]
+    },
+    {
+      "kind": "tool_result",
+      "turn": 3,
+      "id": "call_c398011b44a14e0287be2f87e3aae7c5",
+      "name": "check_plan",
+      "is_error": false,
+      "result": {
+        "status": "OK",
+        "warnings": []
+      }
+    },
+    {
+      "kind": "turn",
+      "turn": 4,
+      "model": "gpt-6.1-terra",
+      "stop_reason": "tool_use",
+      "text": null,
+      "tool_calls": [
+        {
+          "id": "call_2e4f2b9327954d898577e838aefb470c",
+          "name": "submit_plan",
+          "input": {
+            "plan": {
+              "allocations": [
+                {
+                  "ad_variant_id": "ad_97",
+                  "scope": {
+                    "scope_id": "scope_1287"
+                  },
+                  "allocation_usd": 130
+                }
+              ],
+              "decision_metrics": [
+                {
+                  "ad_variant_id": "ad_97",
+                  "primary": {
+                    "name": "cost_per_outcome",
+                    "status": "confirmed",
+                    "unit": "USD",
+                    "value": 5.66
+                  },
+                  "qualifying_outcomes": 168,
+                  "scope": {
+                    "scope_id": "scope_1287"
+                  },
+                  "secondary": {
+                    "limit": 10,
+                    "meets_limit": true,
+                    "name": "seven_day_uninstall_rate",
+                    "operator": "<=",
+                    "status": "confirmed",
+                    "unit": "percent",
+                    "value": 8.51
+                  },
+                  "spend_usd": 951.36
+                },
+                {
+                  "ad_variant_id": "ad_98",
+                  "primary": {
+                    "name": "cost_per_outcome",
+                    "status": "confirmed",
+                    "unit": "USD",
+                    "value": 7.93
+                  },
+                  "qualifying_outcomes": 120,
+                  "scope": {
+                    "scope_id": "scope_1287"
+                  },
+                  "secondary": {
+                    "limit": 10,
+                    "meets_limit": true,
+                    "name": "seven_day_uninstall_rate",
+                    "operator": "<=",
+                    "status": "confirmed",
+                    "unit": "percent",
+                    "value": 7.84
+                  },
+                  "spend_usd": 951.36
+                }
+              ],
+              "creative_recommendations": [],
+              "comparisons": [],
+              "evidence_refs": [
+                {
+                  "source_id": "case_425",
+                  "detail": "$130 budget, eligible placements, fulfilled first order after attributed new install, and seven-day uninstall rate at most 10%."
+                },
+                {
+                  "source_id": "outcome-report_4718",
+                  "detail": "ad_97 confirmed qualifying orders in scope_1287."
+                },
+                {
+                  "source_id": "secondary-report_2272",
+                  "detail": "ad_97 seven-day uninstall rate in scope_1287."
+                },
+                {
+                  "source_id": "outcome-report_4720",
+                  "detail": "ad_98 confirmed qualifying orders in scope_1287."
+                },
+                {
+                  "source_id": "secondary-report_2273",
+                  "detail": "ad_98 seven-day uninstall rate in scope_1287."
+                },
+                {
+                  "source_id": "delivery_2248",
+                  "detail": "Reference extract in ineligible scope_1286; qualifying orders and uninstall rate unavailable."
+                },
+                {
+                  "source_id": "outcome-report_4724",
+                  "detail": "Reference extract engaged sessions, partial final export day."
+                },
+                {
+                  "source_id": "outcome-report_4725",
+                  "detail": "Reference extract landing-page sessions, incomplete final day."
+                },
+                {
+                  "source_id": "scope_1286",
+                  "detail": "Reference scope is ineligible, despite matching audience and placement dimensions."
+                },
+                {
+                  "source_id": "scope_1287",
+                  "detail": "Eligible Colorado scope and shared cap."
+                }
+              ],
+              "rationale": "Fund ad_97 in scope_1287: its $5.66 per fulfilled first order beats ad_98's $7.93, and both pass the uninstall limit. The $130 budget is fully allocated. delivery_2248 is not a usable benchmark: its engaged-session measure has a partial final day, not fulfilled orders, and its uninstall rate is unavailable; its scope is ineligible. Comparable fulfilled-order and settled uninstall data could change the review.",
+              "calc_result_ids": [
+                "calc_01",
+                "calc_02",
+                "calc_03"
+              ]
+            }
+          }
+        }
+      ]
+    },
+    {
+      "kind": "review",
+      "turn": 4,
+      "ok": true,
+      "errors": [],
+      "warnings": [],
+      "round": 0
+    },
+    {
+      "kind": "tool_result",
+      "turn": 4,
+      "id": "call_2e4f2b9327954d898577e838aefb470c",
+      "name": "submit_plan",
+      "is_error": false,
+      "result": {
+        "status": "accepted"
+      }
+    },
+    {
+      "kind": "evidence_completed",
+      "added": [
+        "delivery_2245"
+      ]
+    },
+    {
+      "kind": "final",
+      "status": "accepted",
+      "turns": 4,
+      "validation": []
+    }
+  ],
+  "final_row": {
+    "case_id": "case_425",
+    "allocations_json": "[{\"ad_variant_id\":\"ad_97\",\"scope\":{\"scope_id\":\"scope_1287\"},\"allocation_usd\":130}]",
+    "unallocated_budget_usd": "0",
+    "decision_metrics_json": "[{\"ad_variant_id\":\"ad_97\",\"scope\":{\"scope_id\":\"scope_1287\"},\"primary\":{\"name\":\"cost_per_outcome\",\"value\":5.66,\"unit\":\"USD\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"seven_day_uninstall_rate\",\"value\":8.51,\"unit\":\"percent\",\"status\":\"confirmed\",\"operator\":\"<=\",\"limit\":10,\"meets_limit\":true},\"spend_usd\":951.36,\"qualifying_outcomes\":168.0},{\"ad_variant_id\":\"ad_98\",\"scope\":{\"scope_id\":\"scope_1287\"},\"primary\":{\"name\":\"cost_per_outcome\",\"value\":7.93,\"unit\":\"USD\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"seven_day_uninstall_rate\",\"value\":7.84,\"unit\":\"percent\",\"status\":\"confirmed\",\"operator\":\"<=\",\"limit\":10,\"meets_limit\":true},\"spend_usd\":951.36,\"qualifying_outcomes\":120.0}]",
+    "creative_recommendations_json": "[]",
+    "comparisons_json": "[]",
+    "evidence_refs_json": "[{\"source_id\":\"case_425\",\"detail\":\"$130 budget, eligible placements, fulfilled first order after attributed new install, and seven-day uninstall rate at most 10%.\"},{\"source_id\":\"outcome-report_4718\",\"detail\":\"ad_97 confirmed qualifying orders in scope_1287.\"},{\"source_id\":\"secondary-report_2272\",\"detail\":\"ad_97 seven-day uninstall rate in scope_1287.\"},{\"source_id\":\"outcome-report_4720\",\"detail\":\"ad_98 confirmed qualifying orders in scope_1287.\"},{\"source_id\":\"secondary-report_2273\",\"detail\":\"ad_98 seven-day uninstall rate in scope_1287.\"},{\"source_id\":\"delivery_2248\",\"detail\":\"Reference extract in ineligible scope_1286; qualifying orders and uninstall rate unavailable.\"},{\"source_id\":\"outcome-report_4724\",\"detail\":\"Reference extract engaged sessions, partial final export day.\"},{\"source_id\":\"outcome-report_4725\",\"detail\":\"Reference extract landing-page sessions, incomplete final day.\"},{\"source_id\":\"scope_1286\",\"detail\":\"Reference scope is ineligible, despite matching audience and placement dimensions.\"},{\"source_id\":\"scope_1287\",\"detail\":\"Eligible Colorado scope and shared cap.\"},{\"source_id\":\"delivery_2245\",\"detail\":\"delivery behind the spend and outcomes of ad_97 in scope_1287\"}]",
+    "rationale": "Fund ad_97 in scope_1287: its $5.66 per fulfilled first order beats ad_98's $7.93, and both pass the uninstall limit. The $130 budget is fully allocated. delivery_2248 is not a usable benchmark: its engaged-session measure has a partial final day, not fulfilled orders, and its uninstall rate is unavailable; its scope is ineligible. Comparable fulfilled-order and settled uninstall data could change the review."
+  }
+}

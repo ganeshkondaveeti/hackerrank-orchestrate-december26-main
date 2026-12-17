@@ -1,0 +1,525 @@
+{
+  "case_id": "case_634",
+  "run_id": "20261213T082651Z-d322f2",
+  "calls": [
+    {
+      "role": "understand",
+      "model": "gpt-6.1-terra",
+      "case_id": "case_634",
+      "input_tokens": 263,
+      "output_tokens": 117,
+      "cache_creation_input_tokens": 0,
+      "cache_read_input_tokens": 2027,
+      "batch": false,
+      "cache_hit": false,
+      "latency_ms": 3110,
+      "stop_reason": "end_turn",
+      "prompt_hash": "938d697f868d3bb271189001dd17c391a30e407e82bf4a37b6625b347d6af8d8",
+      "run_id": "20261213T082651Z-d322f2"
+    },
+    {
+      "role": "agent",
+      "model": "gpt-6.1-terra",
+      "case_id": "case_634",
+      "input_tokens": 961,
+      "output_tokens": 25,
+      "cache_creation_input_tokens": 0,
+      "cache_read_input_tokens": 4642,
+      "batch": false,
+      "cache_hit": false,
+      "latency_ms": 1341,
+      "stop_reason": "tool_use",
+      "prompt_hash": "f86a707592b8cc1e9115f095b242ec38ba13086f601ee45a54c3a36dace7378f",
+      "run_id": "20261213T082651Z-d322f2"
+    },
+    {
+      "role": "agent",
+      "model": "gpt-6.1-terra",
+      "case_id": "case_634",
+      "input_tokens": 492,
+      "output_tokens": 62,
+      "cache_creation_input_tokens": 0,
+      "cache_read_input_tokens": 5600,
+      "batch": false,
+      "cache_hit": false,
+      "latency_ms": 1938,
+      "stop_reason": "tool_use",
+      "prompt_hash": "9ed6f5ab928422ce04a0214e02491a8b2e8074051686f0d6355a06d358e547d8",
+      "run_id": "20261213T082651Z-d322f2"
+    },
+    {
+      "role": "agent",
+      "model": "gpt-6.1-terra",
+      "case_id": "case_634",
+      "input_tokens": 58,
+      "output_tokens": 437,
+      "cache_creation_input_tokens": 0,
+      "cache_read_input_tokens": 6089,
+      "batch": false,
+      "cache_hit": false,
+      "latency_ms": 5915,
+      "stop_reason": "tool_use",
+      "prompt_hash": "98482e635fa478550947fc4ae82abd9df54a34501fa7a56a63e1b79ed7e247fd",
+      "run_id": "20261213T082651Z-d322f2"
+    },
+    {
+      "role": "agent",
+      "model": "gpt-6.1-terra",
+      "case_id": "case_634",
+      "input_tokens": 459,
+      "output_tokens": 437,
+      "cache_creation_input_tokens": 0,
+      "cache_read_input_tokens": 6144,
+      "batch": false,
+      "cache_hit": false,
+      "latency_ms": 5918,
+      "stop_reason": "tool_use",
+      "prompt_hash": "00e98fef0293264859c60149f35a833a846963b17a1a0a8cfec0e45702792dc6",
+      "run_id": "20261213T082651Z-d322f2"
+    }
+  ],
+  "notes": [],
+  "request": {
+    "case_id": "case_634",
+    "campaign_id": "campaign_08",
+    "question": "Can we commit the last $155 today? The client needs first completed eligible trade-in estimates and wants a plan before the booking deadline. Require at least 8 confirmed outcomes before funding an unproven option. Count the first completed trade-in estimate for a supported device and condition.",
+    "as_of": "2026-11-04",
+    "decision_deadline": "2026-11-08",
+    "budget_usd": 155.0,
+    "objective": "cost_per_outcome",
+    "success_event": "first_completed_eligible_trade_in_estimate",
+    "outcome_value_usd": null,
+    "incentive_cost_usd": null,
+    "secondary_metric": "invalid_estimate_rate",
+    "secondary_operator": "<=",
+    "secondary_limit_pct": 8.0,
+    "request_set": "scored",
+    "source_id": "case_634"
+  },
+  "facts": {
+    "asks": [
+      {
+        "kind": "allocation",
+        "description": "Plan whether to commit the last $155 today before the booking deadline."
+      }
+    ],
+    "value_terms": [],
+    "test_pricing": null,
+    "result_needed_by": null,
+    "directives": {
+      "single_lead": false,
+      "max_placements": null,
+      "named_markets": [],
+      "fill_to_cap": false,
+      "reserve_usd": null,
+      "single_block": false,
+      "other": [
+        "Require at least 8 confirmed outcomes before funding an unproven option."
+      ]
+    },
+    "block_quotes": [],
+    "projection_rule": null,
+    "counting_rule": "Count the first completed trade-in estimate for a supported device and condition.",
+    "named_ads": [],
+    "named_scopes": [],
+    "stated_secondary_window_days": null
+  },
+  "overview": "# Campaign block\ncampaign_id: campaign_08\nbrand: Apple\nheadline: Get more shoppers to price a phone trade-in\nabout: Encourage owners of eligible iPhones and Android phones in California and New York to complete a trade-in estimate when considering an iPhone 18 Pro upgrade.\nprimary metric: Cost per completed eligible trade-in estimate.\nqualifying outcome: Count the first completed estimate in the campaign’s trade-in flow for a supported device and condition.\ntotal budget usd: 780 | testing allowance usd: 390\ndecision deadline: Within four days of the reporting cutoff and before the modeled trade-in values change.\n\n## Campaign ads (ad_id | media | cta | copy)\n- ad_37 | image | Check trade-in value | Save on a new iPhone 18 Pro by trading in your Android phone.\n- ad_38 | image | Shop Now | Thinking about an upgrade? Check the trade-in estimate for your current iPhone based on its model and condition.\n- ad_39 | image | Shop Now | Save on a new iPhone 18 Pro by trading in your Android phone.\n- ad_40 | image | Shop Now | Save on a new iPhone 18 Pro by trading in your current iPhone.\n- ad_154 | image | Check trade-in value | Check whether your Android model qualifies before starting an estimate.\nSave on a new iPhone 18 Pro by trading in your Android phone.\n- ad_155 | image | Learn More | Check whether your Android model qualifies before starting an estimate.\nSave on a new iPhone 18 Pro by trading in your Android phone.\n- ad_214 | image | Check trade-in value | Check your current phone model and condition for an eligible trade-in estimate.\n- ad_215 | image | Check trade-in value | Check your current phone model and condition for an eligible trade-in estimate.\n\n## Peer ads, benchmarks only, never funded (ad_id | brand | media | cta | copy)\n- none\n\n# Case block\ncase_id: case_634 | as_of: 2026-11-04 | decision_deadline: 2026-11-08\nbudget_usd: 155 | objective: cost_per_outcome | success_event: first_completed_eligible_trade_in_estimate\noutcome_value_usd: - | incentive_cost_usd: -\nsecondary: invalid_estimate_rate <= 8 percent\nquestion: Can we commit the last $155 today? The client needs first completed eligible trade-in estimates and wants a plan before the booking deadline. Require at least 8 confirmed outcomes before funding an unproven option. Count the first completed trade-in estimate for a supported device and condition.\n\n## Request facts (checked against the case)\n{\"asks\":[{\"kind\":\"allocation\",\"description\":\"Plan whether to commit the last $155 today before the booking deadline.\"}],\"directives\":{\"other\":[\"Require at least 8 confirmed outcomes before funding an unproven option.\"]},\"counting_rule\":\"Count the first completed trade-in estimate for a supported device and condition.\"}\n\n## Client scopes (scope_id | eligible | scope cap usd | country | region | audience | platform | channel | device | os | language | age band)\n- scope_653 | yes | - | US | California | iPhone shoppers who opened a trade-in quote | Google Ads | google_display | mobile | iOS | en-US | 45-54\n\n## Deliveries (delivery_id | ad | scope | date | spend usd | impressions | clicks | first_completed_eligible_trade_in_estimate: status count report | invalid_estimate_rate: status numerator/denominator report)\n- delivery_1310 | ad_37 | scope_653 | 2026-10-24 | 94.36 | 10900 | 381 | confirmed 19 outcome-report_2761 | confirmed 6/97 secondary-report_1379\n- delivery_1311 | ad_38 | scope_653 | 2026-10-24 | 94.36 | 8970 | 231 | confirmed 10 outcome-report_2759 | confirmed 5/91 secondary-report_1380\n\n## Ad limits (limit_id | ad | scope | state | max spend usd | remaining capacity | effective | reason)\n- ad-limit_129 | ad_38 | scope_653 | current | 77 | - | 2026-11-03 | Current approved ceiling for this delivery line.\n\n## A/B tests touching this case (comparison_id: arm_id -> delivery_id; changed; held fixed)\n- none\n\n## Video segment reports available (delivery_id: rows)\n- none",
+  "events": [
+    {
+      "kind": "turn",
+      "turn": 1,
+      "model": "gpt-6.1-terra",
+      "stop_reason": "tool_use",
+      "text": null,
+      "tool_calls": [
+        {
+          "id": "call_c764444c35054c988d25e1be08dc0de5",
+          "name": "compute_all_pairs",
+          "input": {}
+        }
+      ]
+    },
+    {
+      "kind": "tool_result",
+      "turn": 1,
+      "id": "call_c764444c35054c988d25e1be08dc0de5",
+      "name": "compute_all_pairs",
+      "is_error": false,
+      "result": {
+        "budget_usd": 155.0,
+        "how_to_read": "pair_cap_usd is the most new money this plan may give the pair. Past spend in decision_entry is history: do not subtract it from pair_cap_usd. To fill a pair to its cap, allocate pair_cap_usd (or less if scope_cap_usd, shared by every ad in the scope, or the budget runs out first).",
+        "objective": "cost_per_outcome",
+        "pairs": [
+          {
+            "ad_id": "ad_37",
+            "binding": null,
+            "blockers": [],
+            "decision_entry": {
+              "ad_variant_id": "ad_37",
+              "primary": {
+                "name": "cost_per_outcome",
+                "status": "confirmed",
+                "unit": "USD",
+                "value": 4.97
+              },
+              "qualifying_outcomes": 19,
+              "scope": {
+                "scope_id": "scope_653"
+              },
+              "secondary": {
+                "limit": 8,
+                "meets_limit": true,
+                "name": "invalid_estimate_rate",
+                "operator": "<=",
+                "status": "confirmed",
+                "unit": "percent",
+                "value": 6.19
+              },
+              "spend_usd": 94.36
+            },
+            "fundable": true,
+            "notes": [],
+            "pair_cap_usd": null,
+            "rank_value": {
+              "exact": 4.9663157894736845,
+              "order": "lower is better",
+              "status": "confirmed",
+              "value": 4.97
+            },
+            "result_id": "calc_01",
+            "scope_cap_usd": null,
+            "scope_id": "scope_653",
+            "upcoming_limits": []
+          },
+          {
+            "ad_id": "ad_38",
+            "binding": "ad_limit",
+            "blockers": [],
+            "decision_entry": {
+              "ad_variant_id": "ad_38",
+              "primary": {
+                "name": "cost_per_outcome",
+                "status": "confirmed",
+                "unit": "USD",
+                "value": 9.44
+              },
+              "qualifying_outcomes": 10,
+              "scope": {
+                "scope_id": "scope_653"
+              },
+              "secondary": {
+                "limit": 8,
+                "meets_limit": true,
+                "name": "invalid_estimate_rate",
+                "operator": "<=",
+                "status": "confirmed",
+                "unit": "percent",
+                "value": 5.49
+              },
+              "spend_usd": 94.36
+            },
+            "fundable": true,
+            "notes": [],
+            "pair_cap_usd": 77.0,
+            "rank_value": {
+              "exact": 9.436,
+              "order": "lower is better",
+              "status": "confirmed",
+              "value": 9.44
+            },
+            "result_id": "calc_02",
+            "scope_cap_usd": null,
+            "scope_id": "scope_653",
+            "upcoming_limits": []
+          }
+        ]
+      }
+    },
+    {
+      "kind": "turn",
+      "turn": 2,
+      "model": "gpt-6.1-terra",
+      "stop_reason": "tool_use",
+      "text": null,
+      "tool_calls": [
+        {
+          "id": "call_5a30f784e9894c49b299e6a0b672ea03",
+          "name": "get_ad_limits",
+          "input": {
+            "scope_id": "scope_653",
+            "ad_id": "ad_37"
+          }
+        }
+      ]
+    },
+    {
+      "kind": "tool_result",
+      "turn": 2,
+      "id": "call_5a30f784e9894c49b299e6a0b672ea03",
+      "name": "get_ad_limits",
+      "is_error": false,
+      "result": {
+        "as_of": "2026-11-04",
+        "limits": []
+      }
+    },
+    {
+      "kind": "turn",
+      "turn": 3,
+      "model": "gpt-6.1-terra",
+      "stop_reason": "tool_use",
+      "text": null,
+      "tool_calls": [
+        {
+          "id": "call_a1e4bece826f4466bf3760186dc2fbc7",
+          "name": "check_plan",
+          "input": {
+            "plan": {
+              "allocations": [
+                {
+                  "ad_variant_id": "ad_37",
+                  "scope": {
+                    "scope_id": "scope_653"
+                  },
+                  "allocation_usd": 155
+                }
+              ],
+              "decision_metrics": [
+                {
+                  "ad_variant_id": "ad_37",
+                  "primary": {
+                    "name": "cost_per_outcome",
+                    "status": "confirmed",
+                    "unit": "USD",
+                    "value": 4.97
+                  },
+                  "qualifying_outcomes": 19,
+                  "scope": {
+                    "scope_id": "scope_653"
+                  },
+                  "secondary": {
+                    "limit": 8,
+                    "meets_limit": true,
+                    "name": "invalid_estimate_rate",
+                    "operator": "<=",
+                    "status": "confirmed",
+                    "unit": "percent",
+                    "value": 6.19
+                  },
+                  "spend_usd": 94.36
+                },
+                {
+                  "ad_variant_id": "ad_38",
+                  "primary": {
+                    "name": "cost_per_outcome",
+                    "status": "confirmed",
+                    "unit": "USD",
+                    "value": 9.44
+                  },
+                  "qualifying_outcomes": 10,
+                  "scope": {
+                    "scope_id": "scope_653"
+                  },
+                  "secondary": {
+                    "limit": 8,
+                    "meets_limit": true,
+                    "name": "invalid_estimate_rate",
+                    "operator": "<=",
+                    "status": "confirmed",
+                    "unit": "percent",
+                    "value": 5.49
+                  },
+                  "spend_usd": 94.36
+                }
+              ],
+              "creative_recommendations": [],
+              "comparisons": [],
+              "evidence_refs": [
+                {
+                  "source_id": "case_634",
+                  "detail": "Budget, eligibility, eight-outcome threshold and invalid-estimate limit."
+                },
+                {
+                  "source_id": "outcome-report_2761",
+                  "detail": "ad_37 confirmed eligible estimates."
+                },
+                {
+                  "source_id": "secondary-report_1379",
+                  "detail": "ad_37 invalid estimate rate."
+                },
+                {
+                  "source_id": "outcome-report_2759",
+                  "detail": "ad_38 confirmed eligible estimates."
+                },
+                {
+                  "source_id": "secondary-report_1380",
+                  "detail": "ad_38 invalid estimate rate."
+                }
+              ],
+              "rationale": "Commit the full $155 to ad_37 in California scope_653: its confirmed $4.97 per estimate beats ad_38's $9.44, and both meet the invalid-rate and eight-outcome requirements. Nothing remains unallocated. Reassess if confirmed performance, eligibility or spending limits change.",
+              "calc_result_ids": [
+                "calc_01",
+                "calc_02"
+              ]
+            }
+          }
+        }
+      ]
+    },
+    {
+      "kind": "tool_result",
+      "turn": 3,
+      "id": "call_a1e4bece826f4466bf3760186dc2fbc7",
+      "name": "check_plan",
+      "is_error": false,
+      "result": {
+        "status": "OK",
+        "warnings": []
+      }
+    },
+    {
+      "kind": "turn",
+      "turn": 4,
+      "model": "gpt-6.1-terra",
+      "stop_reason": "tool_use",
+      "text": null,
+      "tool_calls": [
+        {
+          "id": "call_4f1456db21254d769fd9e96b1c212442",
+          "name": "submit_plan",
+          "input": {
+            "plan": {
+              "allocations": [
+                {
+                  "ad_variant_id": "ad_37",
+                  "scope": {
+                    "scope_id": "scope_653"
+                  },
+                  "allocation_usd": 155
+                }
+              ],
+              "decision_metrics": [
+                {
+                  "ad_variant_id": "ad_37",
+                  "primary": {
+                    "name": "cost_per_outcome",
+                    "status": "confirmed",
+                    "unit": "USD",
+                    "value": 4.97
+                  },
+                  "qualifying_outcomes": 19,
+                  "scope": {
+                    "scope_id": "scope_653"
+                  },
+                  "secondary": {
+                    "limit": 8,
+                    "meets_limit": true,
+                    "name": "invalid_estimate_rate",
+                    "operator": "<=",
+                    "status": "confirmed",
+                    "unit": "percent",
+                    "value": 6.19
+                  },
+                  "spend_usd": 94.36
+                },
+                {
+                  "ad_variant_id": "ad_38",
+                  "primary": {
+                    "name": "cost_per_outcome",
+                    "status": "confirmed",
+                    "unit": "USD",
+                    "value": 9.44
+                  },
+                  "qualifying_outcomes": 10,
+                  "scope": {
+                    "scope_id": "scope_653"
+                  },
+                  "secondary": {
+                    "limit": 8,
+                    "meets_limit": true,
+                    "name": "invalid_estimate_rate",
+                    "operator": "<=",
+                    "status": "confirmed",
+                    "unit": "percent",
+                    "value": 5.49
+                  },
+                  "spend_usd": 94.36
+                }
+              ],
+              "creative_recommendations": [],
+              "comparisons": [],
+              "evidence_refs": [
+                {
+                  "source_id": "case_634",
+                  "detail": "Budget, eligibility, eight-outcome threshold and invalid-estimate limit."
+                },
+                {
+                  "source_id": "outcome-report_2761",
+                  "detail": "ad_37 confirmed eligible estimates."
+                },
+                {
+                  "source_id": "secondary-report_1379",
+                  "detail": "ad_37 invalid estimate rate."
+                },
+                {
+                  "source_id": "outcome-report_2759",
+                  "detail": "ad_38 confirmed eligible estimates."
+                },
+                {
+                  "source_id": "secondary-report_1380",
+                  "detail": "ad_38 invalid estimate rate."
+                }
+              ],
+              "rationale": "Commit the full $155 to ad_37 in California scope_653: its confirmed $4.97 per estimate beats ad_38's $9.44, and both meet the invalid-rate and eight-outcome requirements. Nothing remains unallocated. Reassess if confirmed performance, eligibility or spending limits change.",
+              "calc_result_ids": [
+                "calc_01",
+                "calc_02"
+              ]
+            }
+          }
+        }
+      ]
+    },
+    {
+      "kind": "review",
+      "turn": 4,
+      "ok": true,
+      "errors": [],
+      "warnings": [],
+      "round": 0
+    },
+    {
+      "kind": "tool_result",
+      "turn": 4,
+      "id": "call_4f1456db21254d769fd9e96b1c212442",
+      "name": "submit_plan",
+      "is_error": false,
+      "result": {
+        "status": "accepted"
+      }
+    },
+    {
+      "kind": "evidence_completed",
+      "added": [
+        "delivery_1310"
+      ]
+    },
+    {
+      "kind": "final",
+      "status": "accepted",
+      "turns": 4,
+      "validation": []
+    }
+  ],
+  "final_row": {
+    "case_id": "case_634",
+    "allocations_json": "[{\"ad_variant_id\":\"ad_37\",\"scope\":{\"scope_id\":\"scope_653\"},\"allocation_usd\":155}]",
+    "unallocated_budget_usd": "0",
+    "decision_metrics_json": "[{\"ad_variant_id\":\"ad_37\",\"scope\":{\"scope_id\":\"scope_653\"},\"primary\":{\"name\":\"cost_per_outcome\",\"value\":4.97,\"unit\":\"USD\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"invalid_estimate_rate\",\"value\":6.19,\"unit\":\"percent\",\"status\":\"confirmed\",\"operator\":\"<=\",\"limit\":8,\"meets_limit\":true},\"spend_usd\":94.36,\"qualifying_outcomes\":19.0},{\"ad_variant_id\":\"ad_38\",\"scope\":{\"scope_id\":\"scope_653\"},\"primary\":{\"name\":\"cost_per_outcome\",\"value\":9.44,\"unit\":\"USD\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"invalid_estimate_rate\",\"value\":5.49,\"unit\":\"percent\",\"status\":\"confirmed\",\"operator\":\"<=\",\"limit\":8,\"meets_limit\":true},\"spend_usd\":94.36,\"qualifying_outcomes\":10.0}]",
+    "creative_recommendations_json": "[]",
+    "comparisons_json": "[]",
+    "evidence_refs_json": "[{\"source_id\":\"case_634\",\"detail\":\"Budget, eligibility, eight-outcome threshold and invalid-estimate limit.\"},{\"source_id\":\"outcome-report_2761\",\"detail\":\"ad_37 confirmed eligible estimates.\"},{\"source_id\":\"secondary-report_1379\",\"detail\":\"ad_37 invalid estimate rate.\"},{\"source_id\":\"outcome-report_2759\",\"detail\":\"ad_38 confirmed eligible estimates.\"},{\"source_id\":\"secondary-report_1380\",\"detail\":\"ad_38 invalid estimate rate.\"},{\"source_id\":\"delivery_1310\",\"detail\":\"delivery behind the spend and outcomes of ad_37 in scope_653\"}]",
+    "rationale": "Commit the full $155 to ad_37 in California scope_653: its confirmed $4.97 per estimate beats ad_38's $9.44, and both meet the invalid-rate and eight-outcome requirements. Nothing remains unallocated. Reassess if confirmed performance, eligibility or spending limits change."
+  }
+}

@@ -1,0 +1,1651 @@
+{
+  "case_id": "case_20",
+  "run_id": "20261213T080612Z-1cd521",
+  "calls": [
+    {
+      "role": "understand",
+      "model": "gpt-6.1-terra",
+      "case_id": "case_20",
+      "input_tokens": 480,
+      "output_tokens": 288,
+      "cache_creation_input_tokens": 0,
+      "cache_read_input_tokens": 2027,
+      "batch": false,
+      "cache_hit": false,
+      "latency_ms": 4568,
+      "stop_reason": "end_turn",
+      "prompt_hash": "1f345aa3844db8564e4dc992efc6b84e38f4a3920a990f1565d88bb9db1d0552",
+      "run_id": "20261213T080612Z-1cd521"
+    },
+    {
+      "role": "agent",
+      "model": "gpt-6.1-terra",
+      "case_id": "case_20",
+      "input_tokens": 2329,
+      "output_tokens": 133,
+      "cache_creation_input_tokens": 0,
+      "cache_read_input_tokens": 4642,
+      "batch": false,
+      "cache_hit": false,
+      "latency_ms": 2658,
+      "stop_reason": "tool_use",
+      "prompt_hash": "e95e5615a29a4885f81931706dc588298377642c4c99ded3fd696c33104d4b29",
+      "run_id": "20261213T080612Z-1cd521"
+    },
+    {
+      "role": "agent",
+      "model": "gpt-6.1-terra",
+      "case_id": "case_20",
+      "input_tokens": 2441,
+      "output_tokens": 86,
+      "cache_creation_input_tokens": 0,
+      "cache_read_input_tokens": 6968,
+      "batch": false,
+      "cache_hit": false,
+      "latency_ms": 1925,
+      "stop_reason": "tool_use",
+      "prompt_hash": "310ff57f938b4bce6e03b345155cafbf0b0dd6f0857219902decf9caf9aa5c76",
+      "run_id": "20261213T080612Z-1cd521"
+    },
+    {
+      "role": "agent",
+      "model": "gpt-6.1-terra",
+      "case_id": "case_20",
+      "input_tokens": 437,
+      "output_tokens": 1631,
+      "cache_creation_input_tokens": 0,
+      "cache_read_input_tokens": 9406,
+      "batch": false,
+      "cache_hit": false,
+      "latency_ms": 19040,
+      "stop_reason": "tool_use",
+      "prompt_hash": "8b6120451a54ef564c458c7de446b86c8e9af1aa5cf10029b55a5f528b4effb8",
+      "run_id": "20261213T080612Z-1cd521"
+    },
+    {
+      "role": "agent",
+      "model": "gpt-6.1-terra",
+      "case_id": "case_20",
+      "input_tokens": 1612,
+      "output_tokens": 1590,
+      "cache_creation_input_tokens": 0,
+      "cache_read_input_tokens": 9840,
+      "batch": false,
+      "cache_hit": false,
+      "latency_ms": 18668,
+      "stop_reason": "tool_use",
+      "prompt_hash": "f5cadbe843a328015034baf814294f6c61571109630baf77cc3f22b615d7396f",
+      "run_id": "20261213T080612Z-1cd521"
+    }
+  ],
+  "notes": [],
+  "request": {
+    "case_id": "case_20",
+    "campaign_id": "campaign_19",
+    "question": "Flipkart is deciding whether to extend the payday ads after order starts came in. The same creative may win in Hyderabad and Pune. Show the share of that ad's observed order starts that reached delivery in each approved scope, and build the two bookings from the paid, delivered result. Give the ad credit only when an eligible first app order after the ad click is paid for and delivered.",
+    "as_of": "2026-11-27",
+    "decision_deadline": "2026-11-29",
+    "budget_usd": 191.0,
+    "objective": "cost_per_outcome",
+    "success_event": "first_paid_delivered_eligible_app_order",
+    "outcome_value_usd": null,
+    "incentive_cost_usd": null,
+    "secondary_metric": "first_delivery_failure_rate",
+    "secondary_operator": "<=",
+    "secondary_limit_pct": 11.0,
+    "request_set": "sample",
+    "source_id": "case_20"
+  },
+  "facts": {
+    "asks": [
+      {
+        "kind": "other",
+        "description": "Show the share of the selected ad's observed order starts that reached delivery in each approved scope."
+      },
+      {
+        "kind": "allocation",
+        "description": "Build the 2 bookings from the paid, delivered result."
+      }
+    ],
+    "value_terms": [],
+    "test_pricing": null,
+    "result_needed_by": null,
+    "directives": {
+      "single_lead": false,
+      "max_placements": 2,
+      "named_markets": [
+        "Hyderabad",
+        "Pune"
+      ],
+      "fill_to_cap": false,
+      "reserve_usd": null,
+      "single_block": false,
+      "other": [
+        "The same creative may win in Hyderabad and Pune."
+      ]
+    },
+    "block_quotes": [],
+    "projection_rule": null,
+    "counting_rule": "Give the ad credit only when an eligible first app order after the ad click is paid for and delivered.",
+    "named_ads": [
+      "ad_85",
+      "ad_86",
+      "ad_87",
+      "ad_89",
+      "ad_90"
+    ],
+    "named_scopes": [
+      "scope_09",
+      "scope_18",
+      "scope_34",
+      "scope_78"
+    ],
+    "stated_secondary_window_days": null
+  },
+  "overview": "# Campaign block\ncampaign_id: campaign_19\nbrand: Flipkart\nheadline: Turn a Flipkart app visit into a first order\nabout: Get eligible new Flipkart shoppers in Hyderabad and Pune to complete their first app order. The campaign’s first-order offer applies in serviceable pin codes.\nprimary metric: Cost per completed first app order.\nqualifying outcome: The first paid, delivered eligible app order after an attributed ad click.\ntotal budget usd: 670 | testing allowance usd: 330\ndecision deadline: Within three days of the reporting cutoff and before the app offer changes.\n\n## Campaign ads (ad_id | media | cta | copy)\n- ad_85 | image | Shop Now | New to Flipkart? Check the first-order offer in the app and shop styles that can be delivered to your PIN code.\n- ad_86 | image | Shop Now | Start with something for your home. Check delivery to your PIN code and review the first-order offer in the Flipkart app.\n- ad_87 | image | See first-order offer | New to Flipkart? Check the first-order offer in the app and shop styles that can be delivered to your PIN code.\n- ad_89 | image | Shop Now | Lifestyle Must-Haves from ₹199 New user offer: Get 10% off upto Rs 100 on your first order!\n- ad_90 | image | Shop Now | Must-Haves from ₹199 New user offer: Get 10% off upto Rs 100 on your first\n- ad_171 | image | Shop Now | Check delivery for your PIN code before browsing the first-order offer.\nNew to Flipkart? Check the first-order offer in the app and shop styles that can be delivered to your PIN code.\n- ad_172 | image | Learn More | Check delivery for your PIN code before browsing the first-order offer.\nNew to Flipkart? Check the first-order offer in the app and shop styles that can be delivered to your PIN code.\n- ad_189 | image | Shop Now | ఫ్లిప్‌కార్ట్‌లో కొత్తవారా? యాప్‌లో మొదటి ఆర్డర్ ఆఫర్ చూసి, మీ పిన్‌కోడ్‌కు డెలివరీ అయ్యే స్టైల్స్‌ను ఎంచుకోండి.\n- ad_190 | image | Learn More | ఫ్లిప్‌కార్ట్‌లో కొత్తవారా? యాప్‌లో మొదటి ఆర్డర్ ఆఫర్ చూసి, మీ పిన్‌కోడ్‌కు డెలివరీ అయ్యే స్టైల్స్‌ను ఎంచుకోండి.\n- ad_216 | image | Shop Now | New to Flipkart? Check the first-order offer in the app and shop styles that can be delivered to your PIN code.\n- ad_217 | image | Shop Now | ఫ్లిప్‌కార్ట్‌లో కొత్తవారా? యాప్‌లో మొదటి ఆర్డర్ ఆఫర్ చూసి, మీ పిన్‌కోడ్‌కు డెలివరీ అయ్యే స్టైల్స్‌ను ఎంచుకోండి.\n\n## Peer ads, benchmarks only, never funded (ad_id | brand | media | cta | copy)\n- ad_88 | Meesho | image | Shop Now | Prices too good to scroll away 😎 Come back and shop your favourite items starting at just Rs.99. ✅COD ✅ Easy returns\n- ad_91 | Meesho | image | Shop Now | Another reason to try Meesho? 🤩 Get up to 35% off on your first order! Also enjoy 🚚 Free Delivery 💸 Cash-on-delivery ↩️ Easy returns\n\n# Case block\ncase_id: case_20 | as_of: 2026-11-27 | decision_deadline: 2026-11-29\nbudget_usd: 191 | objective: cost_per_outcome | success_event: first_paid_delivered_eligible_app_order\noutcome_value_usd: - | incentive_cost_usd: -\nsecondary: first_delivery_failure_rate <= 11 percent\nquestion: Flipkart is deciding whether to extend the payday ads after order starts came in. The same creative may win in Hyderabad and Pune. Show the share of that ad's observed order starts that reached delivery in each approved scope, and build the two bookings from the paid, delivered result. Give the ad credit only when an eligible first app order after the ad click is paid for and delivered.\n\n## Request facts (checked against the case)\n{\"asks\":[{\"kind\":\"other\",\"description\":\"Show the share of the selected ad's observed order starts that reached delivery in each approved scope.\"},{\"kind\":\"allocation\",\"description\":\"Build the 2 bookings from the paid, delivered result.\"}],\"directives\":{\"max_placements\":2,\"named_markets\":[\"Hyderabad\",\"Pune\"],\"other\":[\"The same creative may win in Hyderabad and Pune.\"]},\"counting_rule\":\"Give the ad credit only when an eligible first app order after the ad click is paid for and delivered.\",\"named_ads\":[\"ad_85\",\"ad_86\",\"ad_87\",\"ad_89\",\"ad_90\"],\"named_scopes\":[\"scope_09\",\"scope_18\",\"scope_34\",\"scope_78\"]}\n\n## Client scopes (scope_id | eligible | scope cap usd | country | region | audience | platform | channel | device | os | language | age band)\n- scope_09 | yes | 74 | IN | Pune | eligible first-time app shoppers | Facebook | facebook_feed | mobile | Android | en-IN | 18+\n- scope_18 | no | - | IN | Hyderabad | eligible first-time app shoppers | Facebook | facebook_feed | mobile | iOS | hi-IN | 18+\n- scope_34 | yes | 94 | IN | Hyderabad | eligible first-time app shoppers | Facebook | facebook_feed | mobile | iOS | en-IN | 18+\n- scope_78 | no | - | IN | Pune | eligible first-time app shoppers | Facebook | facebook_feed | mobile | Android | hi-IN | 18+\n\n## Deliveries (delivery_id | ad | scope | date | spend usd | impressions | clicks | first_paid_delivered_eligible_app_order: status count report | first_delivery_failure_rate: status numerator/denominator report)\n- delivery_317 | ad_90 | scope_34 | 2026-11-15 | 62 | 5224 | 58 | confirmed 23 outcome-report_634 | confirmed 5/28 secondary-report_354\n- delivery_318 | ad_87 | scope_34 | 2026-11-15 | 56 | 9195 | 97 | confirmed 20 outcome-report_636 | confirmed 1/21 secondary-report_355\n- delivery_319 | ad_85 | scope_34 | 2026-11-15 | 61 | 4411 | 95 | confirmed 17 outcome-report_638 | pending -/18 secondary-report_356\n- delivery_320 | ad_89 | scope_34 | 2026-11-15 | 68 | 8898 | 126 | confirmed 14 outcome-report_640 | confirmed 1/15 secondary-report_358\n- delivery_321 | ad_86 | scope_34 | 2026-11-16 | 52 | 5233 | 124 | confirmed 9 outcome-report_642 | confirmed 1/10 secondary-report_359\n- delivery_322 | ad_87 | scope_18 | 2026-11-14 | 81 | 3690 | 99 | confirmed 32 outcome-report_644 | confirmed 8/40 secondary-report_360\n- delivery_323 | ad_86 | scope_18 | 2026-11-14 | 73 | 7164 | 129 | confirmed 28 outcome-report_646 | confirmed 1/29 secondary-report_361\n- delivery_324 | ad_85 | scope_18 | 2026-11-15 | 76 | 3169 | 186 | confirmed 25 outcome-report_648 | confirmed 1/26 secondary-report_362\n- delivery_325 | ad_89 | scope_18 | 2026-11-15 | 65 | 5935 | 160 | confirmed 24 outcome-report_650 | confirmed 1/25 secondary-report_363\n- delivery_326 | ad_90 | scope_18 | 2026-11-16 | 70 | 4014 | 171 | confirmed 20 outcome-report_652 | confirmed 1/21 secondary-report_364\n- delivery_327 | ad_90 | scope_09 | 2026-11-14 | 62 | 7257 | 72 | confirmed 21 outcome-report_654 | confirmed 5/26 secondary-report_365\n- delivery_328 | ad_87 | scope_09 | 2026-11-15 | 64 | 3468 | 72 | confirmed 18 outcome-report_656 | confirmed 1/19 secondary-report_366\n- delivery_329 | ad_85 | scope_09 | 2026-11-16 | 72 | 8534 | 98 | confirmed 16 outcome-report_658 | pending -/17 secondary-report_367\n- delivery_330 | ad_89 | scope_09 | 2026-11-15 | 56 | 4745 | 57 | confirmed 12 outcome-report_660 | confirmed 1/13 secondary-report_369\n- delivery_331 | ad_86 | scope_09 | 2026-11-15 | 70 | 5311 | 62 | confirmed 9 outcome-report_662 | confirmed 1/10 secondary-report_370\n- delivery_332 | ad_89 | scope_78 | 2026-11-14 | 71 | 3637 | 170 | confirmed 31 outcome-report_664 | confirmed 7/38 secondary-report_371\n- delivery_333 | ad_90 | scope_78 | 2026-11-16 | 77 | 4052 | 172 | confirmed 30 outcome-report_666 | confirmed 1/31 secondary-report_372\n- delivery_334 | ad_86 | scope_78 | 2026-11-14 | 73 | 5334 | 119 | confirmed 26 outcome-report_668 | confirmed 1/27 secondary-report_373\n- delivery_335 | ad_87 | scope_78 | 2026-11-15 | 80 | 3667 | 143 | confirmed 23 outcome-report_670 | confirmed 1/24 secondary-report_374\n- delivery_336 | ad_85 | scope_78 | 2026-11-16 | 70 | 3035 | 138 | confirmed 20 outcome-report_672 | confirmed 1/21 secondary-report_375\n\n## Ad limits (limit_id | ad | scope | state | max spend usd | remaining capacity | effective | reason)\n- none\n\n## A/B tests touching this case (comparison_id: arm_id -> delivery_id; changed; held fixed)\n- none\n\n## Video segment reports available (delivery_id: rows)\n- none",
+  "events": [
+    {
+      "kind": "turn",
+      "turn": 1,
+      "model": "gpt-6.1-terra",
+      "stop_reason": "tool_use",
+      "text": null,
+      "tool_calls": [
+        {
+          "id": "call_739adebfeda441ec95f16acb7026d898",
+          "name": "compute_all_pairs",
+          "input": {}
+        },
+        {
+          "id": "call_773137586c7643288f56912f8ba61817",
+          "name": "get_outcomes",
+          "input": {
+            "delivery_id": "delivery_318"
+          }
+        },
+        {
+          "id": "call_dddb18c541404dd9915e9183039f9fa8",
+          "name": "get_outcomes",
+          "input": {
+            "delivery_id": "delivery_328"
+          }
+        },
+        {
+          "id": "call_22dd110adb834084ad7d6c0805e164f9",
+          "name": "get_ad_limits",
+          "input": {}
+        }
+      ]
+    },
+    {
+      "kind": "tool_result",
+      "turn": 1,
+      "id": "call_739adebfeda441ec95f16acb7026d898",
+      "name": "compute_all_pairs",
+      "is_error": false,
+      "result": {
+        "budget_usd": 191.0,
+        "how_to_read": "pair_cap_usd is the most new money this plan may give the pair. Past spend in decision_entry is history: do not subtract it from pair_cap_usd. To fill a pair to its cap, allocate pair_cap_usd (or less if scope_cap_usd, shared by every ad in the scope, or the budget runs out first).",
+        "objective": "cost_per_outcome",
+        "pairs": [
+          {
+            "ad_id": "ad_85",
+            "binding": "scope_cap",
+            "blockers": [
+              "secondary pending"
+            ],
+            "decision_entry": {
+              "ad_variant_id": "ad_85",
+              "primary": {
+                "name": "cost_per_outcome",
+                "status": "confirmed",
+                "unit": "USD",
+                "value": 4.5
+              },
+              "qualifying_outcomes": 16,
+              "scope": {
+                "scope_id": "scope_09"
+              },
+              "secondary": {
+                "limit": 11,
+                "meets_limit": null,
+                "name": "first_delivery_failure_rate",
+                "operator": "<=",
+                "status": "pending",
+                "unit": "percent",
+                "value": null
+              },
+              "spend_usd": 72.0
+            },
+            "fundable": false,
+            "notes": [],
+            "pair_cap_usd": 74.0,
+            "rank_value": {
+              "exact": 4.5,
+              "order": "lower is better",
+              "status": "confirmed",
+              "value": 4.5
+            },
+            "result_id": "calc_01",
+            "scope_cap_usd": 74.0,
+            "scope_id": "scope_09",
+            "upcoming_limits": []
+          },
+          {
+            "ad_id": "ad_86",
+            "binding": "scope_cap",
+            "blockers": [],
+            "decision_entry": {
+              "ad_variant_id": "ad_86",
+              "primary": {
+                "name": "cost_per_outcome",
+                "status": "confirmed",
+                "unit": "USD",
+                "value": 7.78
+              },
+              "qualifying_outcomes": 9,
+              "scope": {
+                "scope_id": "scope_09"
+              },
+              "secondary": {
+                "limit": 11,
+                "meets_limit": true,
+                "name": "first_delivery_failure_rate",
+                "operator": "<=",
+                "status": "confirmed",
+                "unit": "percent",
+                "value": 10.0
+              },
+              "spend_usd": 70.0
+            },
+            "fundable": true,
+            "notes": [],
+            "pair_cap_usd": 74.0,
+            "rank_value": {
+              "exact": 7.777777777777778,
+              "order": "lower is better",
+              "status": "confirmed",
+              "value": 7.78
+            },
+            "result_id": "calc_02",
+            "scope_cap_usd": 74.0,
+            "scope_id": "scope_09",
+            "upcoming_limits": []
+          },
+          {
+            "ad_id": "ad_87",
+            "binding": "scope_cap",
+            "blockers": [],
+            "decision_entry": {
+              "ad_variant_id": "ad_87",
+              "primary": {
+                "name": "cost_per_outcome",
+                "status": "confirmed",
+                "unit": "USD",
+                "value": 3.56
+              },
+              "qualifying_outcomes": 18,
+              "scope": {
+                "scope_id": "scope_09"
+              },
+              "secondary": {
+                "limit": 11,
+                "meets_limit": true,
+                "name": "first_delivery_failure_rate",
+                "operator": "<=",
+                "status": "confirmed",
+                "unit": "percent",
+                "value": 5.26
+              },
+              "spend_usd": 64.0
+            },
+            "fundable": true,
+            "notes": [],
+            "pair_cap_usd": 74.0,
+            "rank_value": {
+              "exact": 3.5555555555555554,
+              "order": "lower is better",
+              "status": "confirmed",
+              "value": 3.56
+            },
+            "result_id": "calc_03",
+            "scope_cap_usd": 74.0,
+            "scope_id": "scope_09",
+            "upcoming_limits": []
+          },
+          {
+            "ad_id": "ad_89",
+            "binding": "scope_cap",
+            "blockers": [],
+            "decision_entry": {
+              "ad_variant_id": "ad_89",
+              "primary": {
+                "name": "cost_per_outcome",
+                "status": "confirmed",
+                "unit": "USD",
+                "value": 4.67
+              },
+              "qualifying_outcomes": 12,
+              "scope": {
+                "scope_id": "scope_09"
+              },
+              "secondary": {
+                "limit": 11,
+                "meets_limit": true,
+                "name": "first_delivery_failure_rate",
+                "operator": "<=",
+                "status": "confirmed",
+                "unit": "percent",
+                "value": 7.69
+              },
+              "spend_usd": 56.0
+            },
+            "fundable": true,
+            "notes": [],
+            "pair_cap_usd": 74.0,
+            "rank_value": {
+              "exact": 4.666666666666667,
+              "order": "lower is better",
+              "status": "confirmed",
+              "value": 4.67
+            },
+            "result_id": "calc_04",
+            "scope_cap_usd": 74.0,
+            "scope_id": "scope_09",
+            "upcoming_limits": []
+          },
+          {
+            "ad_id": "ad_90",
+            "binding": "scope_cap",
+            "blockers": [
+              "secondary misses the limit"
+            ],
+            "decision_entry": {
+              "ad_variant_id": "ad_90",
+              "primary": {
+                "name": "cost_per_outcome",
+                "status": "confirmed",
+                "unit": "USD",
+                "value": 2.95
+              },
+              "qualifying_outcomes": 21,
+              "scope": {
+                "scope_id": "scope_09"
+              },
+              "secondary": {
+                "limit": 11,
+                "meets_limit": false,
+                "name": "first_delivery_failure_rate",
+                "operator": "<=",
+                "status": "confirmed",
+                "unit": "percent",
+                "value": 19.23
+              },
+              "spend_usd": 62.0
+            },
+            "fundable": false,
+            "notes": [],
+            "pair_cap_usd": 74.0,
+            "rank_value": {
+              "exact": 2.9523809523809526,
+              "order": "lower is better",
+              "status": "confirmed",
+              "value": 2.95
+            },
+            "result_id": "calc_05",
+            "scope_cap_usd": 74.0,
+            "scope_id": "scope_09",
+            "upcoming_limits": []
+          },
+          {
+            "ad_id": "ad_85",
+            "binding": "scope_cap",
+            "blockers": [
+              "secondary pending"
+            ],
+            "decision_entry": {
+              "ad_variant_id": "ad_85",
+              "primary": {
+                "name": "cost_per_outcome",
+                "status": "confirmed",
+                "unit": "USD",
+                "value": 3.59
+              },
+              "qualifying_outcomes": 17,
+              "scope": {
+                "scope_id": "scope_34"
+              },
+              "secondary": {
+                "limit": 11,
+                "meets_limit": null,
+                "name": "first_delivery_failure_rate",
+                "operator": "<=",
+                "status": "pending",
+                "unit": "percent",
+                "value": null
+              },
+              "spend_usd": 61.0
+            },
+            "fundable": false,
+            "notes": [],
+            "pair_cap_usd": 94.0,
+            "rank_value": {
+              "exact": 3.588235294117647,
+              "order": "lower is better",
+              "status": "confirmed",
+              "value": 3.59
+            },
+            "result_id": "calc_06",
+            "scope_cap_usd": 94.0,
+            "scope_id": "scope_34",
+            "upcoming_limits": []
+          },
+          {
+            "ad_id": "ad_86",
+            "binding": "scope_cap",
+            "blockers": [],
+            "decision_entry": {
+              "ad_variant_id": "ad_86",
+              "primary": {
+                "name": "cost_per_outcome",
+                "status": "confirmed",
+                "unit": "USD",
+                "value": 5.78
+              },
+              "qualifying_outcomes": 9,
+              "scope": {
+                "scope_id": "scope_34"
+              },
+              "secondary": {
+                "limit": 11,
+                "meets_limit": true,
+                "name": "first_delivery_failure_rate",
+                "operator": "<=",
+                "status": "confirmed",
+                "unit": "percent",
+                "value": 10.0
+              },
+              "spend_usd": 52.0
+            },
+            "fundable": true,
+            "notes": [],
+            "pair_cap_usd": 94.0,
+            "rank_value": {
+              "exact": 5.777777777777778,
+              "order": "lower is better",
+              "status": "confirmed",
+              "value": 5.78
+            },
+            "result_id": "calc_07",
+            "scope_cap_usd": 94.0,
+            "scope_id": "scope_34",
+            "upcoming_limits": []
+          },
+          {
+            "ad_id": "ad_87",
+            "binding": "scope_cap",
+            "blockers": [],
+            "decision_entry": {
+              "ad_variant_id": "ad_87",
+              "primary": {
+                "name": "cost_per_outcome",
+                "status": "confirmed",
+                "unit": "USD",
+                "value": 2.8
+              },
+              "qualifying_outcomes": 20,
+              "scope": {
+                "scope_id": "scope_34"
+              },
+              "secondary": {
+                "limit": 11,
+                "meets_limit": true,
+                "name": "first_delivery_failure_rate",
+                "operator": "<=",
+                "status": "confirmed",
+                "unit": "percent",
+                "value": 4.76
+              },
+              "spend_usd": 56.0
+            },
+            "fundable": true,
+            "notes": [],
+            "pair_cap_usd": 94.0,
+            "rank_value": {
+              "exact": 2.8,
+              "order": "lower is better",
+              "status": "confirmed",
+              "value": 2.8
+            },
+            "result_id": "calc_08",
+            "scope_cap_usd": 94.0,
+            "scope_id": "scope_34",
+            "upcoming_limits": []
+          },
+          {
+            "ad_id": "ad_89",
+            "binding": "scope_cap",
+            "blockers": [],
+            "decision_entry": {
+              "ad_variant_id": "ad_89",
+              "primary": {
+                "name": "cost_per_outcome",
+                "status": "confirmed",
+                "unit": "USD",
+                "value": 4.86
+              },
+              "qualifying_outcomes": 14,
+              "scope": {
+                "scope_id": "scope_34"
+              },
+              "secondary": {
+                "limit": 11,
+                "meets_limit": true,
+                "name": "first_delivery_failure_rate",
+                "operator": "<=",
+                "status": "confirmed",
+                "unit": "percent",
+                "value": 6.67
+              },
+              "spend_usd": 68.0
+            },
+            "fundable": true,
+            "notes": [],
+            "pair_cap_usd": 94.0,
+            "rank_value": {
+              "exact": 4.857142857142857,
+              "order": "lower is better",
+              "status": "confirmed",
+              "value": 4.86
+            },
+            "result_id": "calc_09",
+            "scope_cap_usd": 94.0,
+            "scope_id": "scope_34",
+            "upcoming_limits": []
+          },
+          {
+            "ad_id": "ad_90",
+            "binding": "scope_cap",
+            "blockers": [
+              "secondary misses the limit"
+            ],
+            "decision_entry": {
+              "ad_variant_id": "ad_90",
+              "primary": {
+                "name": "cost_per_outcome",
+                "status": "confirmed",
+                "unit": "USD",
+                "value": 2.7
+              },
+              "qualifying_outcomes": 23,
+              "scope": {
+                "scope_id": "scope_34"
+              },
+              "secondary": {
+                "limit": 11,
+                "meets_limit": false,
+                "name": "first_delivery_failure_rate",
+                "operator": "<=",
+                "status": "confirmed",
+                "unit": "percent",
+                "value": 17.86
+              },
+              "spend_usd": 62.0
+            },
+            "fundable": false,
+            "notes": [],
+            "pair_cap_usd": 94.0,
+            "rank_value": {
+              "exact": 2.6956521739130435,
+              "order": "lower is better",
+              "status": "confirmed",
+              "value": 2.7
+            },
+            "result_id": "calc_10",
+            "scope_cap_usd": 94.0,
+            "scope_id": "scope_34",
+            "upcoming_limits": []
+          }
+        ]
+      }
+    },
+    {
+      "kind": "tool_result",
+      "turn": 1,
+      "id": "call_773137586c7643288f56912f8ba61817",
+      "name": "get_outcomes",
+      "is_error": false,
+      "result": {
+        "as_of": "2026-11-27",
+        "delivery_id": "delivery_318",
+        "snapshots": [
+          {
+            "count": 37,
+            "delivery_id": "delivery_318",
+            "event": "first_app_order_started",
+            "measurement_definition": null,
+            "report_id": "outcome-report_635",
+            "reported_on": "2026-11-20",
+            "settles_on": null,
+            "source_id": "outcome-report_635",
+            "stage": "funnel",
+            "status": "confirmed"
+          },
+          {
+            "count": 20,
+            "delivery_id": "delivery_318",
+            "event": "first_paid_delivered_eligible_app_order",
+            "measurement_definition": null,
+            "report_id": "outcome-report_636",
+            "reported_on": "2026-11-20",
+            "settles_on": null,
+            "source_id": "outcome-report_636",
+            "stage": "outcome",
+            "status": "confirmed"
+          }
+        ]
+      }
+    },
+    {
+      "kind": "tool_result",
+      "turn": 1,
+      "id": "call_dddb18c541404dd9915e9183039f9fa8",
+      "name": "get_outcomes",
+      "is_error": false,
+      "result": {
+        "as_of": "2026-11-27",
+        "delivery_id": "delivery_328",
+        "snapshots": [
+          {
+            "count": 52,
+            "delivery_id": "delivery_328",
+            "event": "first_app_order_started",
+            "measurement_definition": null,
+            "report_id": "outcome-report_655",
+            "reported_on": "2026-11-20",
+            "settles_on": null,
+            "source_id": "outcome-report_655",
+            "stage": "funnel",
+            "status": "confirmed"
+          },
+          {
+            "count": 18,
+            "delivery_id": "delivery_328",
+            "event": "first_paid_delivered_eligible_app_order",
+            "measurement_definition": null,
+            "report_id": "outcome-report_656",
+            "reported_on": "2026-11-20",
+            "settles_on": null,
+            "source_id": "outcome-report_656",
+            "stage": "outcome",
+            "status": "confirmed"
+          }
+        ]
+      }
+    },
+    {
+      "kind": "tool_result",
+      "turn": 1,
+      "id": "call_22dd110adb834084ad7d6c0805e164f9",
+      "name": "get_ad_limits",
+      "is_error": false,
+      "result": {
+        "as_of": "2026-11-27",
+        "limits": []
+      }
+    },
+    {
+      "kind": "turn",
+      "turn": 2,
+      "model": "gpt-6.1-terra",
+      "stop_reason": "tool_use",
+      "text": null,
+      "tool_calls": [
+        {
+          "id": "call_51893fe3fc7c4489bc72647167a80bb2",
+          "name": "compute_metrics",
+          "input": {
+            "delivery_ids": [
+              "delivery_318"
+            ],
+            "metrics": [
+              "funnel"
+            ]
+          }
+        },
+        {
+          "id": "call_b51aa613fc06495bb93b34a1c3ddce7c",
+          "name": "compute_metrics",
+          "input": {
+            "delivery_ids": [
+              "delivery_328"
+            ],
+            "metrics": [
+              "funnel"
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "kind": "tool_result",
+      "turn": 2,
+      "id": "call_51893fe3fc7c4489bc72647167a80bb2",
+      "name": "compute_metrics",
+      "is_error": false,
+      "result": {
+        "cohort": {
+          "pooled": false,
+          "settled_delivery_ids": [
+            "delivery_318"
+          ],
+          "settled_outcomes": 20,
+          "settled_spend_usd": 56.0,
+          "status": "confirmed",
+          "unsettled": []
+        },
+        "metrics": [
+          {
+            "name": "funnel",
+            "steps": [
+              {
+                "count": 37,
+                "event": "first_app_order_started",
+                "sources": [
+                  "outcome-report_635"
+                ],
+                "stage": "funnel",
+                "status": "confirmed",
+                "step_rate_pct": null
+              },
+              {
+                "count": 20,
+                "event": "first_paid_delivered_eligible_app_order",
+                "sources": [
+                  "outcome-report_636"
+                ],
+                "stage": "outcome",
+                "status": "confirmed",
+                "step_rate_pct": 54.05
+              }
+            ]
+          }
+        ],
+        "notes": [],
+        "objective": "cost_per_outcome",
+        "result_id": "calc_11",
+        "selection": {
+          "ad_id": null,
+          "delivery_ids": [
+            "delivery_318"
+          ],
+          "scope_id": null
+        }
+      }
+    },
+    {
+      "kind": "tool_result",
+      "turn": 2,
+      "id": "call_b51aa613fc06495bb93b34a1c3ddce7c",
+      "name": "compute_metrics",
+      "is_error": false,
+      "result": {
+        "cohort": {
+          "pooled": false,
+          "settled_delivery_ids": [
+            "delivery_328"
+          ],
+          "settled_outcomes": 18,
+          "settled_spend_usd": 64.0,
+          "status": "confirmed",
+          "unsettled": []
+        },
+        "metrics": [
+          {
+            "name": "funnel",
+            "steps": [
+              {
+                "count": 52,
+                "event": "first_app_order_started",
+                "sources": [
+                  "outcome-report_655"
+                ],
+                "stage": "funnel",
+                "status": "confirmed",
+                "step_rate_pct": null
+              },
+              {
+                "count": 18,
+                "event": "first_paid_delivered_eligible_app_order",
+                "sources": [
+                  "outcome-report_656"
+                ],
+                "stage": "outcome",
+                "status": "confirmed",
+                "step_rate_pct": 34.62
+              }
+            ]
+          }
+        ],
+        "notes": [],
+        "objective": "cost_per_outcome",
+        "result_id": "calc_12",
+        "selection": {
+          "ad_id": null,
+          "delivery_ids": [
+            "delivery_328"
+          ],
+          "scope_id": null
+        }
+      }
+    },
+    {
+      "kind": "turn",
+      "turn": 3,
+      "model": "gpt-6.1-terra",
+      "stop_reason": "tool_use",
+      "text": null,
+      "tool_calls": [
+        {
+          "id": "call_fedf612f49784c5c83c803bf23938087",
+          "name": "check_plan",
+          "input": {
+            "plan": {
+              "allocations": [
+                {
+                  "ad_variant_id": "ad_87",
+                  "scope": {
+                    "scope_id": "scope_34"
+                  },
+                  "allocation_usd": 94
+                },
+                {
+                  "ad_variant_id": "ad_87",
+                  "scope": {
+                    "scope_id": "scope_09"
+                  },
+                  "allocation_usd": 74
+                }
+              ],
+              "decision_metrics": [
+                {
+                  "ad_variant_id": "ad_85",
+                  "primary": {
+                    "name": "cost_per_outcome",
+                    "status": "confirmed",
+                    "unit": "USD",
+                    "value": 4.5
+                  },
+                  "qualifying_outcomes": 16,
+                  "scope": {
+                    "scope_id": "scope_09"
+                  },
+                  "secondary": {
+                    "limit": 11,
+                    "meets_limit": null,
+                    "name": "first_delivery_failure_rate",
+                    "operator": "<=",
+                    "status": "pending",
+                    "unit": "percent",
+                    "value": null
+                  },
+                  "spend_usd": 72
+                },
+                {
+                  "ad_variant_id": "ad_86",
+                  "primary": {
+                    "name": "cost_per_outcome",
+                    "status": "confirmed",
+                    "unit": "USD",
+                    "value": 7.78
+                  },
+                  "qualifying_outcomes": 9,
+                  "scope": {
+                    "scope_id": "scope_09"
+                  },
+                  "secondary": {
+                    "limit": 11,
+                    "meets_limit": true,
+                    "name": "first_delivery_failure_rate",
+                    "operator": "<=",
+                    "status": "confirmed",
+                    "unit": "percent",
+                    "value": 10
+                  },
+                  "spend_usd": 70
+                },
+                {
+                  "ad_variant_id": "ad_87",
+                  "primary": {
+                    "name": "cost_per_outcome",
+                    "status": "confirmed",
+                    "unit": "USD",
+                    "value": 3.56
+                  },
+                  "qualifying_outcomes": 18,
+                  "scope": {
+                    "scope_id": "scope_09"
+                  },
+                  "secondary": {
+                    "limit": 11,
+                    "meets_limit": true,
+                    "name": "first_delivery_failure_rate",
+                    "operator": "<=",
+                    "status": "confirmed",
+                    "unit": "percent",
+                    "value": 5.26
+                  },
+                  "spend_usd": 64
+                },
+                {
+                  "ad_variant_id": "ad_89",
+                  "primary": {
+                    "name": "cost_per_outcome",
+                    "status": "confirmed",
+                    "unit": "USD",
+                    "value": 4.67
+                  },
+                  "qualifying_outcomes": 12,
+                  "scope": {
+                    "scope_id": "scope_09"
+                  },
+                  "secondary": {
+                    "limit": 11,
+                    "meets_limit": true,
+                    "name": "first_delivery_failure_rate",
+                    "operator": "<=",
+                    "status": "confirmed",
+                    "unit": "percent",
+                    "value": 7.69
+                  },
+                  "spend_usd": 56
+                },
+                {
+                  "ad_variant_id": "ad_90",
+                  "primary": {
+                    "name": "cost_per_outcome",
+                    "status": "confirmed",
+                    "unit": "USD",
+                    "value": 2.95
+                  },
+                  "qualifying_outcomes": 21,
+                  "scope": {
+                    "scope_id": "scope_09"
+                  },
+                  "secondary": {
+                    "limit": 11,
+                    "meets_limit": false,
+                    "name": "first_delivery_failure_rate",
+                    "operator": "<=",
+                    "status": "confirmed",
+                    "unit": "percent",
+                    "value": 19.23
+                  },
+                  "spend_usd": 62
+                },
+                {
+                  "ad_variant_id": "ad_85",
+                  "primary": {
+                    "name": "cost_per_outcome",
+                    "status": "confirmed",
+                    "unit": "USD",
+                    "value": 3.59
+                  },
+                  "qualifying_outcomes": 17,
+                  "scope": {
+                    "scope_id": "scope_34"
+                  },
+                  "secondary": {
+                    "limit": 11,
+                    "meets_limit": null,
+                    "name": "first_delivery_failure_rate",
+                    "operator": "<=",
+                    "status": "pending",
+                    "unit": "percent",
+                    "value": null
+                  },
+                  "spend_usd": 61
+                },
+                {
+                  "ad_variant_id": "ad_86",
+                  "primary": {
+                    "name": "cost_per_outcome",
+                    "status": "confirmed",
+                    "unit": "USD",
+                    "value": 5.78
+                  },
+                  "qualifying_outcomes": 9,
+                  "scope": {
+                    "scope_id": "scope_34"
+                  },
+                  "secondary": {
+                    "limit": 11,
+                    "meets_limit": true,
+                    "name": "first_delivery_failure_rate",
+                    "operator": "<=",
+                    "status": "confirmed",
+                    "unit": "percent",
+                    "value": 10
+                  },
+                  "spend_usd": 52
+                },
+                {
+                  "ad_variant_id": "ad_87",
+                  "primary": {
+                    "name": "cost_per_outcome",
+                    "status": "confirmed",
+                    "unit": "USD",
+                    "value": 2.8
+                  },
+                  "qualifying_outcomes": 20,
+                  "scope": {
+                    "scope_id": "scope_34"
+                  },
+                  "secondary": {
+                    "limit": 11,
+                    "meets_limit": true,
+                    "name": "first_delivery_failure_rate",
+                    "operator": "<=",
+                    "status": "confirmed",
+                    "unit": "percent",
+                    "value": 4.76
+                  },
+                  "spend_usd": 56
+                },
+                {
+                  "ad_variant_id": "ad_89",
+                  "primary": {
+                    "name": "cost_per_outcome",
+                    "status": "confirmed",
+                    "unit": "USD",
+                    "value": 4.86
+                  },
+                  "qualifying_outcomes": 14,
+                  "scope": {
+                    "scope_id": "scope_34"
+                  },
+                  "secondary": {
+                    "limit": 11,
+                    "meets_limit": true,
+                    "name": "first_delivery_failure_rate",
+                    "operator": "<=",
+                    "status": "confirmed",
+                    "unit": "percent",
+                    "value": 6.67
+                  },
+                  "spend_usd": 68
+                },
+                {
+                  "ad_variant_id": "ad_90",
+                  "primary": {
+                    "name": "cost_per_outcome",
+                    "status": "confirmed",
+                    "unit": "USD",
+                    "value": 2.7
+                  },
+                  "qualifying_outcomes": 23,
+                  "scope": {
+                    "scope_id": "scope_34"
+                  },
+                  "secondary": {
+                    "limit": 11,
+                    "meets_limit": false,
+                    "name": "first_delivery_failure_rate",
+                    "operator": "<=",
+                    "status": "confirmed",
+                    "unit": "percent",
+                    "value": 17.86
+                  },
+                  "spend_usd": 62
+                }
+              ],
+              "creative_recommendations": [],
+              "comparisons": [],
+              "evidence_refs": [
+                {
+                  "source_id": "case_20",
+                  "detail": "Budget, approved scopes, paid delivered eligibility, and failure-rate limit."
+                },
+                {
+                  "source_id": "outcome-report_658",
+                  "detail": "ad_85 Pune qualifying orders"
+                },
+                {
+                  "source_id": "secondary-report_367",
+                  "detail": "ad_85 Pune pending failure rate"
+                },
+                {
+                  "source_id": "outcome-report_662",
+                  "detail": "ad_86 Pune qualifying orders"
+                },
+                {
+                  "source_id": "secondary-report_370",
+                  "detail": "ad_86 Pune failure rate"
+                },
+                {
+                  "source_id": "outcome-report_656",
+                  "detail": "ad_87 Pune qualifying orders"
+                },
+                {
+                  "source_id": "outcome-report_655",
+                  "detail": "ad_87 Pune observed order starts"
+                },
+                {
+                  "source_id": "secondary-report_366",
+                  "detail": "ad_87 Pune failure rate"
+                },
+                {
+                  "source_id": "outcome-report_660",
+                  "detail": "ad_89 Pune qualifying orders"
+                },
+                {
+                  "source_id": "secondary-report_369",
+                  "detail": "ad_89 Pune failure rate"
+                },
+                {
+                  "source_id": "outcome-report_654",
+                  "detail": "ad_90 Pune qualifying orders"
+                },
+                {
+                  "source_id": "secondary-report_365",
+                  "detail": "ad_90 Pune failure rate"
+                },
+                {
+                  "source_id": "outcome-report_638",
+                  "detail": "ad_85 Hyderabad qualifying orders"
+                },
+                {
+                  "source_id": "secondary-report_356",
+                  "detail": "ad_85 Hyderabad pending failure rate"
+                },
+                {
+                  "source_id": "outcome-report_642",
+                  "detail": "ad_86 Hyderabad qualifying orders"
+                },
+                {
+                  "source_id": "secondary-report_359",
+                  "detail": "ad_86 Hyderabad failure rate"
+                },
+                {
+                  "source_id": "outcome-report_636",
+                  "detail": "ad_87 Hyderabad qualifying orders"
+                },
+                {
+                  "source_id": "outcome-report_635",
+                  "detail": "ad_87 Hyderabad observed order starts"
+                },
+                {
+                  "source_id": "secondary-report_355",
+                  "detail": "ad_87 Hyderabad failure rate"
+                },
+                {
+                  "source_id": "outcome-report_640",
+                  "detail": "ad_89 Hyderabad qualifying orders"
+                },
+                {
+                  "source_id": "secondary-report_358",
+                  "detail": "ad_89 Hyderabad failure rate"
+                },
+                {
+                  "source_id": "outcome-report_634",
+                  "detail": "ad_90 Hyderabad qualifying orders"
+                },
+                {
+                  "source_id": "secondary-report_354",
+                  "detail": "ad_90 Hyderabad failure rate"
+                }
+              ],
+              "rationale": "Fund ad_87 in Hyderabad and Pune: 20 of 37 starts (54.05%) and 18 of 52 (34.62%) became qualifying paid delivered orders, respectively; it is the cheapest passing ad in each. Leave $23 unallocated: the $94 Hyderabad and $74 Pune scope caps bind. ad_90 fails the 11% limit; if its failure rate settles or changes to pass, reconsider. ad_85's failure rates are pending, but its costs are higher than ad_87's.",
+              "calc_result_ids": [
+                "calc_01",
+                "calc_02",
+                "calc_03",
+                "calc_04",
+                "calc_05",
+                "calc_06",
+                "calc_07",
+                "calc_08",
+                "calc_09",
+                "calc_10",
+                "calc_11",
+                "calc_12"
+              ]
+            }
+          }
+        }
+      ]
+    },
+    {
+      "kind": "tool_result",
+      "turn": 3,
+      "id": "call_fedf612f49784c5c83c803bf23938087",
+      "name": "check_plan",
+      "is_error": false,
+      "result": {
+        "status": "OK",
+        "warnings": []
+      }
+    },
+    {
+      "kind": "turn",
+      "turn": 4,
+      "model": "gpt-6.1-terra",
+      "stop_reason": "tool_use",
+      "text": null,
+      "tool_calls": [
+        {
+          "id": "call_b8935947cf404590822a6fe306324479",
+          "name": "submit_plan",
+          "input": {
+            "plan": {
+              "allocations": [
+                {
+                  "ad_variant_id": "ad_87",
+                  "scope": {
+                    "scope_id": "scope_34"
+                  },
+                  "allocation_usd": 94
+                },
+                {
+                  "ad_variant_id": "ad_87",
+                  "scope": {
+                    "scope_id": "scope_09"
+                  },
+                  "allocation_usd": 74
+                }
+              ],
+              "decision_metrics": [
+                {
+                  "ad_variant_id": "ad_85",
+                  "primary": {
+                    "name": "cost_per_outcome",
+                    "status": "confirmed",
+                    "unit": "USD",
+                    "value": 4.5
+                  },
+                  "qualifying_outcomes": 16,
+                  "scope": {
+                    "scope_id": "scope_09"
+                  },
+                  "secondary": {
+                    "limit": 11,
+                    "meets_limit": null,
+                    "name": "first_delivery_failure_rate",
+                    "operator": "<=",
+                    "status": "pending",
+                    "unit": "percent",
+                    "value": null
+                  },
+                  "spend_usd": 72
+                },
+                {
+                  "ad_variant_id": "ad_86",
+                  "primary": {
+                    "name": "cost_per_outcome",
+                    "status": "confirmed",
+                    "unit": "USD",
+                    "value": 7.78
+                  },
+                  "qualifying_outcomes": 9,
+                  "scope": {
+                    "scope_id": "scope_09"
+                  },
+                  "secondary": {
+                    "limit": 11,
+                    "meets_limit": true,
+                    "name": "first_delivery_failure_rate",
+                    "operator": "<=",
+                    "status": "confirmed",
+                    "unit": "percent",
+                    "value": 10
+                  },
+                  "spend_usd": 70
+                },
+                {
+                  "ad_variant_id": "ad_87",
+                  "primary": {
+                    "name": "cost_per_outcome",
+                    "status": "confirmed",
+                    "unit": "USD",
+                    "value": 3.56
+                  },
+                  "qualifying_outcomes": 18,
+                  "scope": {
+                    "scope_id": "scope_09"
+                  },
+                  "secondary": {
+                    "limit": 11,
+                    "meets_limit": true,
+                    "name": "first_delivery_failure_rate",
+                    "operator": "<=",
+                    "status": "confirmed",
+                    "unit": "percent",
+                    "value": 5.26
+                  },
+                  "spend_usd": 64
+                },
+                {
+                  "ad_variant_id": "ad_89",
+                  "primary": {
+                    "name": "cost_per_outcome",
+                    "status": "confirmed",
+                    "unit": "USD",
+                    "value": 4.67
+                  },
+                  "qualifying_outcomes": 12,
+                  "scope": {
+                    "scope_id": "scope_09"
+                  },
+                  "secondary": {
+                    "limit": 11,
+                    "meets_limit": true,
+                    "name": "first_delivery_failure_rate",
+                    "operator": "<=",
+                    "status": "confirmed",
+                    "unit": "percent",
+                    "value": 7.69
+                  },
+                  "spend_usd": 56
+                },
+                {
+                  "ad_variant_id": "ad_90",
+                  "primary": {
+                    "name": "cost_per_outcome",
+                    "status": "confirmed",
+                    "unit": "USD",
+                    "value": 2.95
+                  },
+                  "qualifying_outcomes": 21,
+                  "scope": {
+                    "scope_id": "scope_09"
+                  },
+                  "secondary": {
+                    "limit": 11,
+                    "meets_limit": false,
+                    "name": "first_delivery_failure_rate",
+                    "operator": "<=",
+                    "status": "confirmed",
+                    "unit": "percent",
+                    "value": 19.23
+                  },
+                  "spend_usd": 62
+                },
+                {
+                  "ad_variant_id": "ad_85",
+                  "primary": {
+                    "name": "cost_per_outcome",
+                    "status": "confirmed",
+                    "unit": "USD",
+                    "value": 3.59
+                  },
+                  "qualifying_outcomes": 17,
+                  "scope": {
+                    "scope_id": "scope_34"
+                  },
+                  "secondary": {
+                    "limit": 11,
+                    "meets_limit": null,
+                    "name": "first_delivery_failure_rate",
+                    "operator": "<=",
+                    "status": "pending",
+                    "unit": "percent",
+                    "value": null
+                  },
+                  "spend_usd": 61
+                },
+                {
+                  "ad_variant_id": "ad_86",
+                  "primary": {
+                    "name": "cost_per_outcome",
+                    "status": "confirmed",
+                    "unit": "USD",
+                    "value": 5.78
+                  },
+                  "qualifying_outcomes": 9,
+                  "scope": {
+                    "scope_id": "scope_34"
+                  },
+                  "secondary": {
+                    "limit": 11,
+                    "meets_limit": true,
+                    "name": "first_delivery_failure_rate",
+                    "operator": "<=",
+                    "status": "confirmed",
+                    "unit": "percent",
+                    "value": 10
+                  },
+                  "spend_usd": 52
+                },
+                {
+                  "ad_variant_id": "ad_87",
+                  "primary": {
+                    "name": "cost_per_outcome",
+                    "status": "confirmed",
+                    "unit": "USD",
+                    "value": 2.8
+                  },
+                  "qualifying_outcomes": 20,
+                  "scope": {
+                    "scope_id": "scope_34"
+                  },
+                  "secondary": {
+                    "limit": 11,
+                    "meets_limit": true,
+                    "name": "first_delivery_failure_rate",
+                    "operator": "<=",
+                    "status": "confirmed",
+                    "unit": "percent",
+                    "value": 4.76
+                  },
+                  "spend_usd": 56
+                },
+                {
+                  "ad_variant_id": "ad_89",
+                  "primary": {
+                    "name": "cost_per_outcome",
+                    "status": "confirmed",
+                    "unit": "USD",
+                    "value": 4.86
+                  },
+                  "qualifying_outcomes": 14,
+                  "scope": {
+                    "scope_id": "scope_34"
+                  },
+                  "secondary": {
+                    "limit": 11,
+                    "meets_limit": true,
+                    "name": "first_delivery_failure_rate",
+                    "operator": "<=",
+                    "status": "confirmed",
+                    "unit": "percent",
+                    "value": 6.67
+                  },
+                  "spend_usd": 68
+                },
+                {
+                  "ad_variant_id": "ad_90",
+                  "primary": {
+                    "name": "cost_per_outcome",
+                    "status": "confirmed",
+                    "unit": "USD",
+                    "value": 2.7
+                  },
+                  "qualifying_outcomes": 23,
+                  "scope": {
+                    "scope_id": "scope_34"
+                  },
+                  "secondary": {
+                    "limit": 11,
+                    "meets_limit": false,
+                    "name": "first_delivery_failure_rate",
+                    "operator": "<=",
+                    "status": "confirmed",
+                    "unit": "percent",
+                    "value": 17.86
+                  },
+                  "spend_usd": 62
+                }
+              ],
+              "creative_recommendations": [],
+              "comparisons": [],
+              "evidence_refs": [
+                {
+                  "source_id": "case_20",
+                  "detail": "Budget, approved scopes, paid delivered eligibility, and failure-rate limit."
+                },
+                {
+                  "source_id": "outcome-report_658",
+                  "detail": "ad_85 Pune qualifying orders"
+                },
+                {
+                  "source_id": "secondary-report_367",
+                  "detail": "ad_85 Pune pending failure rate"
+                },
+                {
+                  "source_id": "outcome-report_662",
+                  "detail": "ad_86 Pune qualifying orders"
+                },
+                {
+                  "source_id": "secondary-report_370",
+                  "detail": "ad_86 Pune failure rate"
+                },
+                {
+                  "source_id": "outcome-report_656",
+                  "detail": "ad_87 Pune qualifying orders"
+                },
+                {
+                  "source_id": "outcome-report_655",
+                  "detail": "ad_87 Pune observed order starts"
+                },
+                {
+                  "source_id": "secondary-report_366",
+                  "detail": "ad_87 Pune failure rate"
+                },
+                {
+                  "source_id": "outcome-report_660",
+                  "detail": "ad_89 Pune qualifying orders"
+                },
+                {
+                  "source_id": "secondary-report_369",
+                  "detail": "ad_89 Pune failure rate"
+                },
+                {
+                  "source_id": "outcome-report_654",
+                  "detail": "ad_90 Pune qualifying orders"
+                },
+                {
+                  "source_id": "secondary-report_365",
+                  "detail": "ad_90 Pune failure rate"
+                },
+                {
+                  "source_id": "outcome-report_638",
+                  "detail": "ad_85 Hyderabad qualifying orders"
+                },
+                {
+                  "source_id": "secondary-report_356",
+                  "detail": "ad_85 Hyderabad pending failure rate"
+                },
+                {
+                  "source_id": "outcome-report_642",
+                  "detail": "ad_86 Hyderabad qualifying orders"
+                },
+                {
+                  "source_id": "secondary-report_359",
+                  "detail": "ad_86 Hyderabad failure rate"
+                },
+                {
+                  "source_id": "outcome-report_636",
+                  "detail": "ad_87 Hyderabad qualifying orders"
+                },
+                {
+                  "source_id": "outcome-report_635",
+                  "detail": "ad_87 Hyderabad observed order starts"
+                },
+                {
+                  "source_id": "secondary-report_355",
+                  "detail": "ad_87 Hyderabad failure rate"
+                },
+                {
+                  "source_id": "outcome-report_640",
+                  "detail": "ad_89 Hyderabad qualifying orders"
+                },
+                {
+                  "source_id": "secondary-report_358",
+                  "detail": "ad_89 Hyderabad failure rate"
+                },
+                {
+                  "source_id": "outcome-report_634",
+                  "detail": "ad_90 Hyderabad qualifying orders"
+                },
+                {
+                  "source_id": "secondary-report_354",
+                  "detail": "ad_90 Hyderabad failure rate"
+                }
+              ],
+              "rationale": "Fund ad_87 in Hyderabad and Pune: 20 of 37 starts (54.05%) and 18 of 52 (34.62%) became qualifying paid delivered orders, respectively; it is the cheapest passing ad in each. Leave $23 unallocated: the $94 Hyderabad and $74 Pune scope caps bind. ad_90 fails the 11% limit; if its failure rate settles or changes to pass, reconsider. ad_85's failure rates are pending, but its costs are higher than ad_87's.",
+              "calc_result_ids": [
+                "calc_01",
+                "calc_02",
+                "calc_03",
+                "calc_04",
+                "calc_05",
+                "calc_06",
+                "calc_07",
+                "calc_08",
+                "calc_09",
+                "calc_10",
+                "calc_11",
+                "calc_12"
+              ]
+            }
+          }
+        }
+      ]
+    },
+    {
+      "kind": "review",
+      "turn": 4,
+      "ok": true,
+      "errors": [],
+      "warnings": [],
+      "round": 0
+    },
+    {
+      "kind": "tool_result",
+      "turn": 4,
+      "id": "call_b8935947cf404590822a6fe306324479",
+      "name": "submit_plan",
+      "is_error": false,
+      "result": {
+        "status": "accepted"
+      }
+    },
+    {
+      "kind": "evidence_completed",
+      "added": [
+        "delivery_329",
+        "delivery_328",
+        "scope_09",
+        "delivery_319",
+        "delivery_318",
+        "scope_34"
+      ]
+    },
+    {
+      "kind": "final",
+      "status": "accepted",
+      "turns": 4,
+      "validation": []
+    }
+  ],
+  "final_row": {
+    "case_id": "case_20",
+    "allocations_json": "[{\"ad_variant_id\":\"ad_87\",\"scope\":{\"scope_id\":\"scope_34\"},\"allocation_usd\":94},{\"ad_variant_id\":\"ad_87\",\"scope\":{\"scope_id\":\"scope_09\"},\"allocation_usd\":74}]",
+    "unallocated_budget_usd": "23",
+    "decision_metrics_json": "[{\"ad_variant_id\":\"ad_85\",\"scope\":{\"scope_id\":\"scope_09\"},\"primary\":{\"name\":\"cost_per_outcome\",\"value\":4.5,\"unit\":\"USD\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"first_delivery_failure_rate\",\"value\":null,\"unit\":\"percent\",\"status\":\"pending\",\"operator\":\"<=\",\"limit\":11,\"meets_limit\":null},\"spend_usd\":72.0,\"qualifying_outcomes\":16.0},{\"ad_variant_id\":\"ad_86\",\"scope\":{\"scope_id\":\"scope_09\"},\"primary\":{\"name\":\"cost_per_outcome\",\"value\":7.78,\"unit\":\"USD\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"first_delivery_failure_rate\",\"value\":10.0,\"unit\":\"percent\",\"status\":\"confirmed\",\"operator\":\"<=\",\"limit\":11,\"meets_limit\":true},\"spend_usd\":70.0,\"qualifying_outcomes\":9.0},{\"ad_variant_id\":\"ad_87\",\"scope\":{\"scope_id\":\"scope_09\"},\"primary\":{\"name\":\"cost_per_outcome\",\"value\":3.56,\"unit\":\"USD\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"first_delivery_failure_rate\",\"value\":5.26,\"unit\":\"percent\",\"status\":\"confirmed\",\"operator\":\"<=\",\"limit\":11,\"meets_limit\":true},\"spend_usd\":64.0,\"qualifying_outcomes\":18.0},{\"ad_variant_id\":\"ad_89\",\"scope\":{\"scope_id\":\"scope_09\"},\"primary\":{\"name\":\"cost_per_outcome\",\"value\":4.67,\"unit\":\"USD\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"first_delivery_failure_rate\",\"value\":7.69,\"unit\":\"percent\",\"status\":\"confirmed\",\"operator\":\"<=\",\"limit\":11,\"meets_limit\":true},\"spend_usd\":56.0,\"qualifying_outcomes\":12.0},{\"ad_variant_id\":\"ad_90\",\"scope\":{\"scope_id\":\"scope_09\"},\"primary\":{\"name\":\"cost_per_outcome\",\"value\":2.95,\"unit\":\"USD\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"first_delivery_failure_rate\",\"value\":19.23,\"unit\":\"percent\",\"status\":\"confirmed\",\"operator\":\"<=\",\"limit\":11,\"meets_limit\":false},\"spend_usd\":62.0,\"qualifying_outcomes\":21.0},{\"ad_variant_id\":\"ad_85\",\"scope\":{\"scope_id\":\"scope_34\"},\"primary\":{\"name\":\"cost_per_outcome\",\"value\":3.59,\"unit\":\"USD\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"first_delivery_failure_rate\",\"value\":null,\"unit\":\"percent\",\"status\":\"pending\",\"operator\":\"<=\",\"limit\":11,\"meets_limit\":null},\"spend_usd\":61.0,\"qualifying_outcomes\":17.0},{\"ad_variant_id\":\"ad_86\",\"scope\":{\"scope_id\":\"scope_34\"},\"primary\":{\"name\":\"cost_per_outcome\",\"value\":5.78,\"unit\":\"USD\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"first_delivery_failure_rate\",\"value\":10.0,\"unit\":\"percent\",\"status\":\"confirmed\",\"operator\":\"<=\",\"limit\":11,\"meets_limit\":true},\"spend_usd\":52.0,\"qualifying_outcomes\":9.0},{\"ad_variant_id\":\"ad_87\",\"scope\":{\"scope_id\":\"scope_34\"},\"primary\":{\"name\":\"cost_per_outcome\",\"value\":2.8,\"unit\":\"USD\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"first_delivery_failure_rate\",\"value\":4.76,\"unit\":\"percent\",\"status\":\"confirmed\",\"operator\":\"<=\",\"limit\":11,\"meets_limit\":true},\"spend_usd\":56.0,\"qualifying_outcomes\":20.0},{\"ad_variant_id\":\"ad_89\",\"scope\":{\"scope_id\":\"scope_34\"},\"primary\":{\"name\":\"cost_per_outcome\",\"value\":4.86,\"unit\":\"USD\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"first_delivery_failure_rate\",\"value\":6.67,\"unit\":\"percent\",\"status\":\"confirmed\",\"operator\":\"<=\",\"limit\":11,\"meets_limit\":true},\"spend_usd\":68.0,\"qualifying_outcomes\":14.0},{\"ad_variant_id\":\"ad_90\",\"scope\":{\"scope_id\":\"scope_34\"},\"primary\":{\"name\":\"cost_per_outcome\",\"value\":2.7,\"unit\":\"USD\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"first_delivery_failure_rate\",\"value\":17.86,\"unit\":\"percent\",\"status\":\"confirmed\",\"operator\":\"<=\",\"limit\":11,\"meets_limit\":false},\"spend_usd\":62.0,\"qualifying_outcomes\":23.0}]",
+    "creative_recommendations_json": "[]",
+    "comparisons_json": "[]",
+    "evidence_refs_json": "[{\"source_id\":\"case_20\",\"detail\":\"Budget, approved scopes, paid delivered eligibility, and failure-rate limit.\"},{\"source_id\":\"outcome-report_658\",\"detail\":\"ad_85 Pune qualifying orders\"},{\"source_id\":\"secondary-report_367\",\"detail\":\"ad_85 Pune pending failure rate\"},{\"source_id\":\"outcome-report_662\",\"detail\":\"ad_86 Pune qualifying orders\"},{\"source_id\":\"secondary-report_370\",\"detail\":\"ad_86 Pune failure rate\"},{\"source_id\":\"outcome-report_656\",\"detail\":\"ad_87 Pune qualifying orders\"},{\"source_id\":\"outcome-report_655\",\"detail\":\"ad_87 Pune observed order starts\"},{\"source_id\":\"secondary-report_366\",\"detail\":\"ad_87 Pune failure rate\"},{\"source_id\":\"outcome-report_660\",\"detail\":\"ad_89 Pune qualifying orders\"},{\"source_id\":\"secondary-report_369\",\"detail\":\"ad_89 Pune failure rate\"},{\"source_id\":\"outcome-report_654\",\"detail\":\"ad_90 Pune qualifying orders\"},{\"source_id\":\"secondary-report_365\",\"detail\":\"ad_90 Pune failure rate\"},{\"source_id\":\"outcome-report_638\",\"detail\":\"ad_85 Hyderabad qualifying orders\"},{\"source_id\":\"secondary-report_356\",\"detail\":\"ad_85 Hyderabad pending failure rate\"},{\"source_id\":\"outcome-report_642\",\"detail\":\"ad_86 Hyderabad qualifying orders\"},{\"source_id\":\"secondary-report_359\",\"detail\":\"ad_86 Hyderabad failure rate\"},{\"source_id\":\"outcome-report_636\",\"detail\":\"ad_87 Hyderabad qualifying orders\"},{\"source_id\":\"outcome-report_635\",\"detail\":\"ad_87 Hyderabad observed order starts\"},{\"source_id\":\"secondary-report_355\",\"detail\":\"ad_87 Hyderabad failure rate\"},{\"source_id\":\"outcome-report_640\",\"detail\":\"ad_89 Hyderabad qualifying orders\"},{\"source_id\":\"secondary-report_358\",\"detail\":\"ad_89 Hyderabad failure rate\"},{\"source_id\":\"outcome-report_634\",\"detail\":\"ad_90 Hyderabad qualifying orders\"},{\"source_id\":\"secondary-report_354\",\"detail\":\"ad_90 Hyderabad failure rate\"},{\"source_id\":\"delivery_329\",\"detail\":\"ad_85 in scope_09: first_delivery_failure_rate pending on this delivery\"},{\"source_id\":\"delivery_328\",\"detail\":\"delivery behind the spend and outcomes of ad_87 in scope_09\"},{\"source_id\":\"scope_09\",\"detail\":\"shared scope cap for scope_09\"},{\"source_id\":\"delivery_319\",\"detail\":\"ad_85 in scope_34: first_delivery_failure_rate pending on this delivery\"},{\"source_id\":\"delivery_318\",\"detail\":\"delivery behind the spend and outcomes of ad_87 in scope_34\"},{\"source_id\":\"scope_34\",\"detail\":\"shared scope cap for scope_34\"}]",
+    "rationale": "Fund ad_87 in Hyderabad and Pune: 20 of 37 starts (54.05%) and 18 of 52 (34.62%) became qualifying paid delivered orders, respectively; it is the cheapest passing ad in each. Leave $23 unallocated: the $94 Hyderabad and $74 Pune scope caps bind. ad_90 fails the 11% limit; if its failure rate settles or changes to pass, reconsider. ad_85's failure rates are pending, but its costs are higher than ad_87's."
+  }
+}

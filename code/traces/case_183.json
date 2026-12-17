@@ -1,0 +1,849 @@
+{
+  "case_id": "case_183",
+  "run_id": "20261213T082651Z-d322f2",
+  "calls": [
+    {
+      "role": "understand",
+      "model": "gpt-6.1-terra",
+      "case_id": "case_183",
+      "input_tokens": 324,
+      "output_tokens": 190,
+      "cache_creation_input_tokens": 0,
+      "cache_read_input_tokens": 2027,
+      "batch": false,
+      "cache_hit": false,
+      "latency_ms": 3644,
+      "stop_reason": "end_turn",
+      "prompt_hash": "8e426cf94bee600d2cccdf9776e3fabdddc95d9ebad382eceea3048d65ff64ac",
+      "run_id": "20261213T082651Z-d322f2"
+    },
+    {
+      "role": "agent",
+      "model": "gpt-6.1-terra",
+      "case_id": "case_183",
+      "input_tokens": 1190,
+      "output_tokens": 134,
+      "cache_creation_input_tokens": 0,
+      "cache_read_input_tokens": 4642,
+      "batch": false,
+      "cache_hit": false,
+      "latency_ms": 2880,
+      "stop_reason": "tool_use",
+      "prompt_hash": "9d40a210ab58cad3e41ef61298c0152c848730f92699b34dc9af42acb07b4d70",
+      "run_id": "20261213T082651Z-d322f2"
+    },
+    {
+      "role": "agent",
+      "model": "gpt-6.1-terra",
+      "case_id": "case_183",
+      "input_tokens": 1436,
+      "output_tokens": 882,
+      "cache_creation_input_tokens": 0,
+      "cache_read_input_tokens": 5829,
+      "batch": false,
+      "cache_hit": false,
+      "latency_ms": 11058,
+      "stop_reason": "tool_use",
+      "prompt_hash": "364adff8eaadfd4e99ac571fedb4462563e0c1864fb1126f5a63e5816786be9f",
+      "run_id": "20261213T082651Z-d322f2"
+    },
+    {
+      "role": "agent",
+      "model": "gpt-6.1-terra",
+      "case_id": "case_183",
+      "input_tokens": 839,
+      "output_tokens": 817,
+      "cache_creation_input_tokens": 0,
+      "cache_read_input_tokens": 7262,
+      "batch": false,
+      "cache_hit": false,
+      "latency_ms": 10135,
+      "stop_reason": "tool_use",
+      "prompt_hash": "35d5becd6273466532f8a1d20164dbbc95d008077ad9808ce32a9834cf223450",
+      "run_id": "20261213T082651Z-d322f2"
+    }
+  ],
+  "notes": [],
+  "request": {
+    "case_id": "case_183",
+    "campaign_id": "campaign_11",
+    "question": "Where would the next spend be backed by the most efficient qualified delivery for net contribution from retained eligible playsets? Explain which breakdown matters. Count paid, fulfilled orders for eligible playsets that customers keep through the return window.",
+    "as_of": "2026-12-19",
+    "decision_deadline": "2026-12-22",
+    "budget_usd": 125.0,
+    "objective": "net_value",
+    "success_event": "retained_eligible_playset_order",
+    "outcome_value_usd": 26.0,
+    "incentive_cost_usd": null,
+    "secondary_metric": "late_gift_delivery_rate",
+    "secondary_operator": "<=",
+    "secondary_limit_pct": 8.0,
+    "request_set": "scored",
+    "source_id": "case_183"
+  },
+  "facts": {
+    "asks": [
+      {
+        "kind": "allocation",
+        "description": "Where would the next spend be backed by the most efficient qualified delivery for net contribution from retained eligible playsets?"
+      },
+      {
+        "kind": "other",
+        "description": "Explain which breakdown matters."
+      }
+    ],
+    "value_terms": [],
+    "test_pricing": null,
+    "result_needed_by": null,
+    "directives": {
+      "single_lead": false,
+      "max_placements": null,
+      "named_markets": [],
+      "fill_to_cap": false,
+      "reserve_usd": null,
+      "single_block": false,
+      "other": []
+    },
+    "block_quotes": [],
+    "projection_rule": null,
+    "counting_rule": "Count paid, fulfilled orders for eligible playsets that customers keep through the return window.",
+    "named_ads": [],
+    "named_scopes": [],
+    "stated_secondary_window_days": null
+  },
+  "overview": "# Campaign block\ncampaign_id: campaign_11\nbrand: Barnes & Noble\nheadline: Sell Calico Critters playsets through Barnes & Noble\nabout: Sell Calico Critters Cozy Cottage and Country Home playsets through Barnes & Noble during the gift-shopping window. The campaign targets adult gift shoppers in eligible delivery areas in the US Northeast and Midwest.\nprimary metric: Net contribution from fulfilled playset orders after returns and ad spend.\nqualifying outcome: One paid, fulfilled Barnes & Noble order containing an eligible playset after the exercise return window.\ntotal budget usd: 440 | testing allowance usd: 220\ndecision deadline: Within three days of the reporting cutoff and before the last eligible gift-delivery date.\n\n## Campaign ads (ad_id | media | cta | copy)\n- ad_50 | video | Shop now | Shopping for a Calico Critters fan? Take a closer look at the Cozy Cottage playset and check delivery before you order.\n- ad_51 | video | Shop Now | Set the scene for a new story with the Calico Critters Country Home playset. See what comes in the set at Barnes & Noble.\n- ad_52 | video | Shop now | Discover the Calico Critters Red Roof Cozy Cottage—your new home-sweet-home in Calico Village! 🏡✨\n- ad_53 | video | Shop Now | Welcome to imaginative learning! 🏠 The Red Roof Country Home playset inspires creative storytelling, nurturing social skills & emotional intelligence.\n- ad_159 | video | Shop now | Check when the Cozy Cottage playset can arrive before ordering.\nShopping for a Calico Critters fan? Take a closer look at the Cozy Cottage playset and check delivery before you order.\n\n## Peer ads, benchmarks only, never funded (ad_id | brand | media | cta | copy)\n- none\n\n# Case block\ncase_id: case_183 | as_of: 2026-12-19 | decision_deadline: 2026-12-22\nbudget_usd: 125 | objective: net_value | success_event: retained_eligible_playset_order\noutcome_value_usd: 26 | incentive_cost_usd: -\nsecondary: late_gift_delivery_rate <= 8 percent\nquestion: Where would the next spend be backed by the most efficient qualified delivery for net contribution from retained eligible playsets? Explain which breakdown matters. Count paid, fulfilled orders for eligible playsets that customers keep through the return window.\n\n## Request facts (checked against the case)\n{\"asks\":[{\"kind\":\"allocation\",\"description\":\"Where would the next spend be backed by the most efficient qualified delivery for net contribution from retained eligible playsets?\"},{\"kind\":\"other\",\"description\":\"Explain which breakdown matters.\"}],\"counting_rule\":\"Count paid, fulfilled orders for eligible playsets that customers keep through the return window.\"}\n\n## Client scopes (scope_id | eligible | scope cap usd | country | region | audience | platform | channel | device | os | language | age band)\n- scope_749 | yes | 125 | US | Northeast | Gift buyers who saved a Calico Critters playset | Facebook | facebook_feed | mobile | iOS | en-US | 18+\n- scope_750 | yes | 0 | US | Northeast | Gift buyers who saved a Calico Critters playset | Facebook | facebook_feed | desktop | web | en-US | 18+\n- scope_751 | no | - | US | Midwest | Gift buyers who saved a Calico Critters playset | Facebook | facebook_feed | mobile | Android | en-US | 18+\n\n## Deliveries (delivery_id | ad | scope | date | spend usd | impressions | clicks | retained_eligible_playset_order: status count report | late_gift_delivery_rate: status numerator/denominator report)\n- delivery_1461 | ad_50 | scope_749 | 2026-11-30 | 606.42 | 32420 | 1064 | confirmed 132 outcome-report_3074 | confirmed 12/336 secondary-report_1530\n- delivery_1462 | ad_51 | scope_749 | 2026-11-30 | 606.42 | 27127 | 1132 | confirmed 84 outcome-report_3076 | confirmed 18/306 secondary-report_1531\n- delivery_1463 | ad_50 | scope_750 | 2026-11-30 | 606.42 | 44769 | 3016 | confirmed 78 outcome-report_3078 | confirmed 60/996 secondary-report_1532\n- delivery_1464 | ad_51 | scope_750 | 2026-11-30 | 606.42 | 35169 | 1915 | confirmed 156 outcome-report_3080 | confirmed 18/396 secondary-report_1533\n- delivery_1465 | ad_50 | scope_751 | 2026-11-30 | 1617 | 87234 | 1904 | confirmed 150 outcome-report_3082 | confirmed 18/390 secondary-report_1534\n- delivery_1466 | ad_51 | scope_751 | 2026-11-30 | 1145.4 | 69648 | 1487 | confirmed 204 outcome-report_3084 | confirmed 12/258 secondary-report_1535\n\n## Ad limits (limit_id | ad | scope | state | max spend usd | remaining capacity | effective | reason)\n- none\n\n## A/B tests touching this case (comparison_id: arm_id -> delivery_id; changed; held fixed)\n- none\n\n## Video segment reports available (delivery_id: rows)\n- none",
+  "events": [
+    {
+      "kind": "turn",
+      "turn": 1,
+      "model": "gpt-6.1-terra",
+      "stop_reason": "tool_use",
+      "text": null,
+      "tool_calls": [
+        {
+          "id": "call_9a79fc16fa164994b5bf6abef3e7bf0d",
+          "name": "compute_all_pairs",
+          "input": {}
+        },
+        {
+          "id": "call_318c2970a6714fbdb8df2f16aaee51d1",
+          "name": "list_case_scopes",
+          "input": {
+            "case_id": "case_183"
+          }
+        },
+        {
+          "id": "call_3317119a394c4fa7a74d516d8c964790",
+          "name": "get_ad_limits",
+          "input": {}
+        },
+        {
+          "id": "call_b9f331ba79144413b0f09fd69da8e1b4",
+          "name": "get_outcomes",
+          "input": {
+            "delivery_id": "delivery_1461"
+          }
+        }
+      ]
+    },
+    {
+      "kind": "tool_result",
+      "turn": 1,
+      "id": "call_9a79fc16fa164994b5bf6abef3e7bf0d",
+      "name": "compute_all_pairs",
+      "is_error": false,
+      "result": {
+        "budget_usd": 125.0,
+        "how_to_read": "pair_cap_usd is the most new money this plan may give the pair. Past spend in decision_entry is history: do not subtract it from pair_cap_usd. To fill a pair to its cap, allocate pair_cap_usd (or less if scope_cap_usd, shared by every ad in the scope, or the budget runs out first).",
+        "objective": "net_value",
+        "pairs": [
+          {
+            "ad_id": "ad_50",
+            "binding": "scope_cap",
+            "blockers": [],
+            "decision_entry": {
+              "ad_variant_id": "ad_50",
+              "primary": {
+                "name": "net_value",
+                "status": "confirmed",
+                "unit": "USD",
+                "value": 2825.58
+              },
+              "qualifying_outcomes": 132,
+              "scope": {
+                "scope_id": "scope_749"
+              },
+              "secondary": {
+                "limit": 8,
+                "meets_limit": true,
+                "name": "late_gift_delivery_rate",
+                "operator": "<=",
+                "status": "confirmed",
+                "unit": "percent",
+                "value": 3.57
+              },
+              "spend_usd": 606.42
+            },
+            "fundable": true,
+            "notes": [],
+            "pair_cap_usd": 125.0,
+            "rank_value": {
+              "exact": 4.659443949737805,
+              "order": "higher is better",
+              "status": "confirmed",
+              "value": 4.66
+            },
+            "result_id": "calc_01",
+            "scope_cap_usd": 125.0,
+            "scope_id": "scope_749",
+            "upcoming_limits": []
+          },
+          {
+            "ad_id": "ad_51",
+            "binding": "scope_cap",
+            "blockers": [],
+            "decision_entry": {
+              "ad_variant_id": "ad_51",
+              "primary": {
+                "name": "net_value",
+                "status": "confirmed",
+                "unit": "USD",
+                "value": 1577.58
+              },
+              "qualifying_outcomes": 84,
+              "scope": {
+                "scope_id": "scope_749"
+              },
+              "secondary": {
+                "limit": 8,
+                "meets_limit": true,
+                "name": "late_gift_delivery_rate",
+                "operator": "<=",
+                "status": "confirmed",
+                "unit": "percent",
+                "value": 5.88
+              },
+              "spend_usd": 606.42
+            },
+            "fundable": true,
+            "notes": [],
+            "pair_cap_usd": 125.0,
+            "rank_value": {
+              "exact": 2.601464331651331,
+              "order": "higher is better",
+              "status": "confirmed",
+              "value": 2.6
+            },
+            "result_id": "calc_02",
+            "scope_cap_usd": 125.0,
+            "scope_id": "scope_749",
+            "upcoming_limits": []
+          },
+          {
+            "ad_id": "ad_50",
+            "binding": "scope_cap",
+            "blockers": [
+              "hard stop"
+            ],
+            "decision_entry": {
+              "ad_variant_id": "ad_50",
+              "primary": {
+                "name": "net_value",
+                "status": "confirmed",
+                "unit": "USD",
+                "value": 1421.58
+              },
+              "qualifying_outcomes": 78,
+              "scope": {
+                "scope_id": "scope_750"
+              },
+              "secondary": {
+                "limit": 8,
+                "meets_limit": true,
+                "name": "late_gift_delivery_rate",
+                "operator": "<=",
+                "status": "confirmed",
+                "unit": "percent",
+                "value": 6.02
+              },
+              "spend_usd": 606.42
+            },
+            "fundable": false,
+            "notes": [],
+            "pair_cap_usd": 0.0,
+            "rank_value": {
+              "exact": 2.3442168793905216,
+              "order": "higher is better",
+              "status": "confirmed",
+              "value": 2.34
+            },
+            "result_id": "calc_03",
+            "scope_cap_usd": 0.0,
+            "scope_id": "scope_750",
+            "upcoming_limits": []
+          },
+          {
+            "ad_id": "ad_51",
+            "binding": "scope_cap",
+            "blockers": [
+              "hard stop"
+            ],
+            "decision_entry": {
+              "ad_variant_id": "ad_51",
+              "primary": {
+                "name": "net_value",
+                "status": "confirmed",
+                "unit": "USD",
+                "value": 3449.58
+              },
+              "qualifying_outcomes": 156,
+              "scope": {
+                "scope_id": "scope_750"
+              },
+              "secondary": {
+                "limit": 8,
+                "meets_limit": true,
+                "name": "late_gift_delivery_rate",
+                "operator": "<=",
+                "status": "confirmed",
+                "unit": "percent",
+                "value": 4.55
+              },
+              "spend_usd": 606.42
+            },
+            "fundable": false,
+            "notes": [],
+            "pair_cap_usd": 0.0,
+            "rank_value": {
+              "exact": 5.688433758781043,
+              "order": "higher is better",
+              "status": "confirmed",
+              "value": 5.69
+            },
+            "result_id": "calc_04",
+            "scope_cap_usd": 0.0,
+            "scope_id": "scope_750",
+            "upcoming_limits": []
+          }
+        ]
+      }
+    },
+    {
+      "kind": "tool_result",
+      "turn": 1,
+      "id": "call_318c2970a6714fbdb8df2f16aaee51d1",
+      "name": "list_case_scopes",
+      "is_error": false,
+      "result": {
+        "case_id": "case_183",
+        "scopes": [
+          {
+            "age_band": "18+",
+            "audience": "Gift buyers who saved a Calico Critters playset",
+            "case_id": "case_183",
+            "channel": "facebook_feed",
+            "country": "US",
+            "device": "mobile",
+            "eligible": true,
+            "language": "en-US",
+            "max_spend_usd": 125.0,
+            "os": "iOS",
+            "platform": "Facebook",
+            "region": "Northeast",
+            "scope_id": "scope_749",
+            "source_id": "scope_749"
+          },
+          {
+            "age_band": "18+",
+            "audience": "Gift buyers who saved a Calico Critters playset",
+            "case_id": "case_183",
+            "channel": "facebook_feed",
+            "country": "US",
+            "device": "desktop",
+            "eligible": true,
+            "language": "en-US",
+            "max_spend_usd": 0.0,
+            "os": "web",
+            "platform": "Facebook",
+            "region": "Northeast",
+            "scope_id": "scope_750",
+            "source_id": "scope_750"
+          },
+          {
+            "age_band": "18+",
+            "audience": "Gift buyers who saved a Calico Critters playset",
+            "case_id": "case_183",
+            "channel": "facebook_feed",
+            "country": "US",
+            "device": "mobile",
+            "eligible": false,
+            "language": "en-US",
+            "max_spend_usd": null,
+            "os": "Android",
+            "platform": "Facebook",
+            "region": "Midwest",
+            "scope_id": "scope_751",
+            "source_id": "scope_751"
+          }
+        ]
+      }
+    },
+    {
+      "kind": "tool_result",
+      "turn": 1,
+      "id": "call_3317119a394c4fa7a74d516d8c964790",
+      "name": "get_ad_limits",
+      "is_error": false,
+      "result": {
+        "as_of": "2026-12-19",
+        "limits": []
+      }
+    },
+    {
+      "kind": "tool_result",
+      "turn": 1,
+      "id": "call_b9f331ba79144413b0f09fd69da8e1b4",
+      "name": "get_outcomes",
+      "is_error": false,
+      "result": {
+        "as_of": "2026-12-19",
+        "delivery_id": "delivery_1461",
+        "snapshots": [
+          {
+            "count": 336,
+            "delivery_id": "delivery_1461",
+            "event": "playset_order_placed",
+            "measurement_definition": null,
+            "report_id": "outcome-report_3073",
+            "reported_on": "2026-12-02",
+            "settles_on": null,
+            "source_id": "outcome-report_3073",
+            "stage": "funnel",
+            "status": "confirmed"
+          },
+          {
+            "count": 132,
+            "delivery_id": "delivery_1461",
+            "event": "retained_eligible_playset_order",
+            "measurement_definition": null,
+            "report_id": "outcome-report_3074",
+            "reported_on": "2026-12-07",
+            "settles_on": null,
+            "source_id": "outcome-report_3074",
+            "stage": "outcome",
+            "status": "confirmed"
+          }
+        ]
+      }
+    },
+    {
+      "kind": "turn",
+      "turn": 2,
+      "model": "gpt-6.1-terra",
+      "stop_reason": "tool_use",
+      "text": null,
+      "tool_calls": [
+        {
+          "id": "call_5ad0b0de947940e6a8781bfbcf8454e3",
+          "name": "check_plan",
+          "input": {
+            "plan": {
+              "allocations": [
+                {
+                  "ad_variant_id": "ad_50",
+                  "scope": {
+                    "scope_id": "scope_749"
+                  },
+                  "allocation_usd": 125
+                }
+              ],
+              "decision_metrics": [
+                {
+                  "ad_variant_id": "ad_50",
+                  "primary": {
+                    "name": "net_value",
+                    "status": "confirmed",
+                    "unit": "USD",
+                    "value": 2825.58
+                  },
+                  "qualifying_outcomes": 132,
+                  "scope": {
+                    "scope_id": "scope_749"
+                  },
+                  "secondary": {
+                    "limit": 8,
+                    "meets_limit": true,
+                    "name": "late_gift_delivery_rate",
+                    "operator": "<=",
+                    "status": "confirmed",
+                    "unit": "percent",
+                    "value": 3.57
+                  },
+                  "spend_usd": 606.42
+                },
+                {
+                  "ad_variant_id": "ad_51",
+                  "primary": {
+                    "name": "net_value",
+                    "status": "confirmed",
+                    "unit": "USD",
+                    "value": 1577.58
+                  },
+                  "qualifying_outcomes": 84,
+                  "scope": {
+                    "scope_id": "scope_749"
+                  },
+                  "secondary": {
+                    "limit": 8,
+                    "meets_limit": true,
+                    "name": "late_gift_delivery_rate",
+                    "operator": "<=",
+                    "status": "confirmed",
+                    "unit": "percent",
+                    "value": 5.88
+                  },
+                  "spend_usd": 606.42
+                },
+                {
+                  "ad_variant_id": "ad_50",
+                  "primary": {
+                    "name": "net_value",
+                    "status": "confirmed",
+                    "unit": "USD",
+                    "value": 1421.58
+                  },
+                  "qualifying_outcomes": 78,
+                  "scope": {
+                    "scope_id": "scope_750"
+                  },
+                  "secondary": {
+                    "limit": 8,
+                    "meets_limit": true,
+                    "name": "late_gift_delivery_rate",
+                    "operator": "<=",
+                    "status": "confirmed",
+                    "unit": "percent",
+                    "value": 6.02
+                  },
+                  "spend_usd": 606.42
+                },
+                {
+                  "ad_variant_id": "ad_51",
+                  "primary": {
+                    "name": "net_value",
+                    "status": "confirmed",
+                    "unit": "USD",
+                    "value": 3449.58
+                  },
+                  "qualifying_outcomes": 156,
+                  "scope": {
+                    "scope_id": "scope_750"
+                  },
+                  "secondary": {
+                    "limit": 8,
+                    "meets_limit": true,
+                    "name": "late_gift_delivery_rate",
+                    "operator": "<=",
+                    "status": "confirmed",
+                    "unit": "percent",
+                    "value": 4.55
+                  },
+                  "spend_usd": 606.42
+                }
+              ],
+              "creative_recommendations": [],
+              "comparisons": [],
+              "evidence_refs": [
+                {
+                  "source_id": "case_183",
+                  "detail": "Budget, objective, retained-order definition and late delivery limit."
+                },
+                {
+                  "source_id": "scope_749",
+                  "detail": "Eligible Northeast Facebook feed mobile iOS scope and cap."
+                },
+                {
+                  "source_id": "scope_750",
+                  "detail": "Eligible Northeast Facebook feed desktop web scope has zero cap."
+                },
+                {
+                  "source_id": "scope_751",
+                  "detail": "Midwest Android scope is ineligible."
+                },
+                {
+                  "source_id": "outcome-report_3074",
+                  "detail": "ad_50 mobile confirmed retained orders."
+                },
+                {
+                  "source_id": "secondary-report_1530",
+                  "detail": "ad_50 mobile late delivery rate."
+                },
+                {
+                  "source_id": "outcome-report_3076",
+                  "detail": "ad_51 mobile confirmed retained orders."
+                },
+                {
+                  "source_id": "secondary-report_1531",
+                  "detail": "ad_51 mobile late delivery rate."
+                },
+                {
+                  "source_id": "outcome-report_3078",
+                  "detail": "ad_50 desktop confirmed retained orders."
+                },
+                {
+                  "source_id": "secondary-report_1532",
+                  "detail": "ad_50 desktop late delivery rate."
+                },
+                {
+                  "source_id": "outcome-report_3080",
+                  "detail": "ad_51 desktop confirmed retained orders."
+                },
+                {
+                  "source_id": "secondary-report_1533",
+                  "detail": "ad_51 desktop late delivery rate."
+                }
+              ],
+              "rationale": "Allocate $125 to ad_50 in Northeast Facebook feed mobile iOS: net value per dollar is $4.66 versus ad_51's $2.60, and both pass the late-delivery limit. Device and OS breakdown matters: on desktop web ad_51 leads at $5.69 versus ad_50 at $2.34, but the $0 desktop scope cap blocks funding. Nothing remains unallocated; a raised desktop cap could change the plan. Midwest Android is ineligible.",
+              "calc_result_ids": [
+                "calc_01",
+                "calc_02",
+                "calc_03",
+                "calc_04"
+              ]
+            }
+          }
+        }
+      ]
+    },
+    {
+      "kind": "tool_result",
+      "turn": 2,
+      "id": "call_5ad0b0de947940e6a8781bfbcf8454e3",
+      "name": "check_plan",
+      "is_error": false,
+      "result": {
+        "status": "OK",
+        "warnings": []
+      }
+    },
+    {
+      "kind": "turn",
+      "turn": 3,
+      "model": "gpt-6.1-terra",
+      "stop_reason": "tool_use",
+      "text": null,
+      "tool_calls": [
+        {
+          "id": "call_7a775db1ae944a6cbd118b50197cadaf",
+          "name": "submit_plan",
+          "input": {
+            "plan": {
+              "allocations": [
+                {
+                  "ad_variant_id": "ad_50",
+                  "scope": {
+                    "scope_id": "scope_749"
+                  },
+                  "allocation_usd": 125
+                }
+              ],
+              "decision_metrics": [
+                {
+                  "ad_variant_id": "ad_50",
+                  "primary": {
+                    "name": "net_value",
+                    "status": "confirmed",
+                    "unit": "USD",
+                    "value": 2825.58
+                  },
+                  "qualifying_outcomes": 132,
+                  "scope": {
+                    "scope_id": "scope_749"
+                  },
+                  "secondary": {
+                    "limit": 8,
+                    "meets_limit": true,
+                    "name": "late_gift_delivery_rate",
+                    "operator": "<=",
+                    "status": "confirmed",
+                    "unit": "percent",
+                    "value": 3.57
+                  },
+                  "spend_usd": 606.42
+                },
+                {
+                  "ad_variant_id": "ad_51",
+                  "primary": {
+                    "name": "net_value",
+                    "status": "confirmed",
+                    "unit": "USD",
+                    "value": 1577.58
+                  },
+                  "qualifying_outcomes": 84,
+                  "scope": {
+                    "scope_id": "scope_749"
+                  },
+                  "secondary": {
+                    "limit": 8,
+                    "meets_limit": true,
+                    "name": "late_gift_delivery_rate",
+                    "operator": "<=",
+                    "status": "confirmed",
+                    "unit": "percent",
+                    "value": 5.88
+                  },
+                  "spend_usd": 606.42
+                },
+                {
+                  "ad_variant_id": "ad_50",
+                  "primary": {
+                    "name": "net_value",
+                    "status": "confirmed",
+                    "unit": "USD",
+                    "value": 1421.58
+                  },
+                  "qualifying_outcomes": 78,
+                  "scope": {
+                    "scope_id": "scope_750"
+                  },
+                  "secondary": {
+                    "limit": 8,
+                    "meets_limit": true,
+                    "name": "late_gift_delivery_rate",
+                    "operator": "<=",
+                    "status": "confirmed",
+                    "unit": "percent",
+                    "value": 6.02
+                  },
+                  "spend_usd": 606.42
+                },
+                {
+                  "ad_variant_id": "ad_51",
+                  "primary": {
+                    "name": "net_value",
+                    "status": "confirmed",
+                    "unit": "USD",
+                    "value": 3449.58
+                  },
+                  "qualifying_outcomes": 156,
+                  "scope": {
+                    "scope_id": "scope_750"
+                  },
+                  "secondary": {
+                    "limit": 8,
+                    "meets_limit": true,
+                    "name": "late_gift_delivery_rate",
+                    "operator": "<=",
+                    "status": "confirmed",
+                    "unit": "percent",
+                    "value": 4.55
+                  },
+                  "spend_usd": 606.42
+                }
+              ],
+              "creative_recommendations": [],
+              "comparisons": [],
+              "evidence_refs": [
+                {
+                  "source_id": "case_183",
+                  "detail": "Budget, objective, retained-order definition and late delivery limit."
+                },
+                {
+                  "source_id": "scope_749",
+                  "detail": "Eligible Northeast Facebook feed mobile iOS scope and cap."
+                },
+                {
+                  "source_id": "scope_750",
+                  "detail": "Eligible Northeast Facebook feed desktop web scope has zero cap."
+                },
+                {
+                  "source_id": "scope_751",
+                  "detail": "Midwest Android scope is ineligible."
+                },
+                {
+                  "source_id": "outcome-report_3074",
+                  "detail": "ad_50 mobile confirmed retained orders."
+                },
+                {
+                  "source_id": "secondary-report_1530",
+                  "detail": "ad_50 mobile late delivery rate."
+                },
+                {
+                  "source_id": "outcome-report_3076",
+                  "detail": "ad_51 mobile confirmed retained orders."
+                },
+                {
+                  "source_id": "secondary-report_1531",
+                  "detail": "ad_51 mobile late delivery rate."
+                },
+                {
+                  "source_id": "outcome-report_3078",
+                  "detail": "ad_50 desktop confirmed retained orders."
+                },
+                {
+                  "source_id": "secondary-report_1532",
+                  "detail": "ad_50 desktop late delivery rate."
+                },
+                {
+                  "source_id": "outcome-report_3080",
+                  "detail": "ad_51 desktop confirmed retained orders."
+                },
+                {
+                  "source_id": "secondary-report_1533",
+                  "detail": "ad_51 desktop late delivery rate."
+                }
+              ],
+              "rationale": "Allocate $125 to ad_50 in Northeast Facebook feed mobile iOS: net value per dollar is $4.66 versus ad_51's $2.60, and both pass the late-delivery limit. Device and OS breakdown matters: on desktop web ad_51 leads at $5.69 versus ad_50 at $2.34, but the $0 desktop scope cap blocks funding. Nothing remains unallocated; a raised desktop cap could change the plan. Midwest Android is ineligible.",
+              "calc_result_ids": [
+                "calc_01",
+                "calc_02",
+                "calc_03",
+                "calc_04"
+              ]
+            }
+          }
+        }
+      ]
+    },
+    {
+      "kind": "review",
+      "turn": 3,
+      "ok": true,
+      "errors": [],
+      "warnings": [],
+      "round": 0
+    },
+    {
+      "kind": "tool_result",
+      "turn": 3,
+      "id": "call_7a775db1ae944a6cbd118b50197cadaf",
+      "name": "submit_plan",
+      "is_error": false,
+      "result": {
+        "status": "accepted"
+      }
+    },
+    {
+      "kind": "evidence_completed",
+      "added": [
+        "delivery_1461"
+      ]
+    },
+    {
+      "kind": "final",
+      "status": "accepted",
+      "turns": 3,
+      "validation": []
+    }
+  ],
+  "final_row": {
+    "case_id": "case_183",
+    "allocations_json": "[{\"ad_variant_id\":\"ad_50\",\"scope\":{\"scope_id\":\"scope_749\"},\"allocation_usd\":125}]",
+    "unallocated_budget_usd": "0",
+    "decision_metrics_json": "[{\"ad_variant_id\":\"ad_50\",\"scope\":{\"scope_id\":\"scope_749\"},\"primary\":{\"name\":\"net_value\",\"value\":2825.58,\"unit\":\"USD\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"late_gift_delivery_rate\",\"value\":3.57,\"unit\":\"percent\",\"status\":\"confirmed\",\"operator\":\"<=\",\"limit\":8,\"meets_limit\":true},\"spend_usd\":606.42,\"qualifying_outcomes\":132.0},{\"ad_variant_id\":\"ad_51\",\"scope\":{\"scope_id\":\"scope_749\"},\"primary\":{\"name\":\"net_value\",\"value\":1577.58,\"unit\":\"USD\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"late_gift_delivery_rate\",\"value\":5.88,\"unit\":\"percent\",\"status\":\"confirmed\",\"operator\":\"<=\",\"limit\":8,\"meets_limit\":true},\"spend_usd\":606.42,\"qualifying_outcomes\":84.0},{\"ad_variant_id\":\"ad_50\",\"scope\":{\"scope_id\":\"scope_750\"},\"primary\":{\"name\":\"net_value\",\"value\":1421.58,\"unit\":\"USD\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"late_gift_delivery_rate\",\"value\":6.02,\"unit\":\"percent\",\"status\":\"confirmed\",\"operator\":\"<=\",\"limit\":8,\"meets_limit\":true},\"spend_usd\":606.42,\"qualifying_outcomes\":78.0},{\"ad_variant_id\":\"ad_51\",\"scope\":{\"scope_id\":\"scope_750\"},\"primary\":{\"name\":\"net_value\",\"value\":3449.58,\"unit\":\"USD\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"late_gift_delivery_rate\",\"value\":4.55,\"unit\":\"percent\",\"status\":\"confirmed\",\"operator\":\"<=\",\"limit\":8,\"meets_limit\":true},\"spend_usd\":606.42,\"qualifying_outcomes\":156.0}]",
+    "creative_recommendations_json": "[]",
+    "comparisons_json": "[]",
+    "evidence_refs_json": "[{\"source_id\":\"case_183\",\"detail\":\"Budget, objective, retained-order definition and late delivery limit.\"},{\"source_id\":\"scope_749\",\"detail\":\"Eligible Northeast Facebook feed mobile iOS scope and cap.\"},{\"source_id\":\"scope_750\",\"detail\":\"Eligible Northeast Facebook feed desktop web scope has zero cap.\"},{\"source_id\":\"scope_751\",\"detail\":\"Midwest Android scope is ineligible.\"},{\"source_id\":\"outcome-report_3074\",\"detail\":\"ad_50 mobile confirmed retained orders.\"},{\"source_id\":\"secondary-report_1530\",\"detail\":\"ad_50 mobile late delivery rate.\"},{\"source_id\":\"outcome-report_3076\",\"detail\":\"ad_51 mobile confirmed retained orders.\"},{\"source_id\":\"secondary-report_1531\",\"detail\":\"ad_51 mobile late delivery rate.\"},{\"source_id\":\"outcome-report_3078\",\"detail\":\"ad_50 desktop confirmed retained orders.\"},{\"source_id\":\"secondary-report_1532\",\"detail\":\"ad_50 desktop late delivery rate.\"},{\"source_id\":\"outcome-report_3080\",\"detail\":\"ad_51 desktop confirmed retained orders.\"},{\"source_id\":\"secondary-report_1533\",\"detail\":\"ad_51 desktop late delivery rate.\"},{\"source_id\":\"delivery_1461\",\"detail\":\"delivery behind the spend and outcomes of ad_50 in scope_749\"}]",
+    "rationale": "Allocate $125 to ad_50 in Northeast Facebook feed mobile iOS: net value per dollar is $4.66 versus ad_51's $2.60, and both pass the late-delivery limit. Device and OS breakdown matters: on desktop web ad_51 leads at $5.69 versus ad_50 at $2.34, but the $0 desktop scope cap blocks funding. Nothing remains unallocated; a raised desktop cap could change the plan. Midwest Android is ineligible."
+  }
+}

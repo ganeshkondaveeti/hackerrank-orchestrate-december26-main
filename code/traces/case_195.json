@@ -1,0 +1,1064 @@
+{
+  "case_id": "case_195",
+  "run_id": "20261213T082651Z-d322f2",
+  "calls": [
+    {
+      "role": "understand",
+      "model": "gpt-6.1-terra",
+      "case_id": "case_195",
+      "input_tokens": 329,
+      "output_tokens": 295,
+      "cache_creation_input_tokens": 0,
+      "cache_read_input_tokens": 2027,
+      "batch": false,
+      "cache_hit": false,
+      "latency_ms": 4808,
+      "stop_reason": "end_turn",
+      "prompt_hash": "8c044932599a85a022876831f17792de1f2887503250d8d25cf38c5c216c2f67",
+      "run_id": "20261213T082651Z-d322f2"
+    },
+    {
+      "role": "agent",
+      "model": "gpt-6.1-terra",
+      "case_id": "case_195",
+      "input_tokens": 1303,
+      "output_tokens": 217,
+      "cache_creation_input_tokens": 0,
+      "cache_read_input_tokens": 4642,
+      "batch": false,
+      "cache_hit": false,
+      "latency_ms": 3559,
+      "stop_reason": "tool_use",
+      "prompt_hash": "0676dbe70132de47aaf57eb1883d41f6fdcc8496d7eeaad9816c3446a5ad79ac",
+      "run_id": "20261213T082651Z-d322f2"
+    },
+    {
+      "role": "agent",
+      "model": "gpt-6.1-terra",
+      "case_id": "case_195",
+      "input_tokens": 2978,
+      "output_tokens": 1192,
+      "cache_creation_input_tokens": 0,
+      "cache_read_input_tokens": 5942,
+      "batch": false,
+      "cache_hit": false,
+      "latency_ms": 14750,
+      "stop_reason": "tool_use",
+      "prompt_hash": "81170d09727e8e3a8270c53af2dc9625fabc39a9734973881207aca6ed41c401",
+      "run_id": "20261213T082651Z-d322f2"
+    },
+    {
+      "role": "agent",
+      "model": "gpt-6.1-terra",
+      "case_id": "case_195",
+      "input_tokens": 966,
+      "output_tokens": 944,
+      "cache_creation_input_tokens": 0,
+      "cache_read_input_tokens": 8917,
+      "batch": false,
+      "cache_hit": false,
+      "latency_ms": 11723,
+      "stop_reason": "tool_use",
+      "prompt_hash": "61b9bad70e038a39b63d64441a24d459b8f18e5a125316236ebe1f6439e9627b",
+      "run_id": "20261213T082651Z-d322f2"
+    }
+  ],
+  "notes": [],
+  "request": {
+    "case_id": "case_195",
+    "campaign_id": "campaign_27",
+    "question": "How should we split $160 across the two approved markets for retained orders containing a featured Creme Bar? Say whether the proposed creative comparison should affect today’s spend. The draft creative question is ‘could an isolated first-flavor shot improve qualified orders?’ The test is awaiting approval. Give the current rollout allocation and recommend a comparison if it addresses the question. Count a paid and fulfilled order only if it retains a featured Creme Bar after returns and substitutions.",
+    "as_of": "2026-05-05",
+    "decision_deadline": "2026-05-09",
+    "budget_usd": 160.0,
+    "objective": "cost_per_outcome",
+    "success_event": "retained_order_with_featured_creme_bar",
+    "outcome_value_usd": null,
+    "incentive_cost_usd": null,
+    "secondary_metric": "featured_bar_substitution_rate",
+    "secondary_operator": "<=",
+    "secondary_limit_pct": 10.0,
+    "request_set": "scored",
+    "source_id": "case_195"
+  },
+  "facts": {
+    "asks": [
+      {
+        "kind": "allocation",
+        "description": "Split $160 across the two approved markets and give the current rollout allocation for retained orders containing a featured Creme Bar."
+      },
+      {
+        "kind": "pending_candidate",
+        "description": "Say whether the creative comparison awaiting approval should affect today's spend."
+      },
+      {
+        "kind": "opening_test",
+        "description": "Recommend a creative comparison if it addresses whether an isolated first-flavor shot could improve qualified orders."
+      }
+    ],
+    "value_terms": [],
+    "test_pricing": null,
+    "result_needed_by": null,
+    "directives": {
+      "single_lead": false,
+      "max_placements": null,
+      "named_markets": [
+        "Northeast",
+        "Midwest"
+      ],
+      "fill_to_cap": false,
+      "reserve_usd": null,
+      "single_block": false,
+      "other": []
+    },
+    "block_quotes": [],
+    "projection_rule": null,
+    "counting_rule": "Count a paid and fulfilled order only if it retains a featured Creme Bar after returns and substitutions.",
+    "named_ads": [
+      "ad_127",
+      "ad_129",
+      "ad_128"
+    ],
+    "named_scopes": [
+      "scope_1390",
+      "scope_1391"
+    ],
+    "stated_secondary_window_days": null
+  },
+  "overview": "# Campaign block\ncampaign_id: campaign_27\nbrand: Hershey’s\nheadline: Sell the new HERSHEY’S Creme Bars\nabout: Sell the featured Salted Caramel and Affogato HERSHEY’S Creme Bars through participating retailers in eligible delivery ZIP codes in the US Northeast and Midwest.\nprimary metric: Cost per retained order containing a Creme Bar.\nqualifying outcome: Count paid, fulfilled orders with at least one featured Creme Bar after returns and substitutions.\ntotal budget usd: 620 | testing allowance usd: 310\ndecision deadline: Within four days of the reporting cutoff and before the next retailer promotion.\n\n## Campaign ads (ad_id | media | cta | copy)\n- ad_127 | video | Shop Now | Pick up an Affogato HERSHEY’S Creme Bar on your next grocery order. Check availability at a participating retailer.\n- ad_128 | video | Shop Now | Trying the HERSHEY’S Creme Bars? Start with Salted Caramel, or look for Affogato at a participating retailer.\n- ad_129 | video | Shop Now | Salted Caramel or Affogato? Take your pick. New HERSHEY’S Creme Bars, available now.\n- ad_130 | video | Shop Now | Salted Caramel or Affogato? Take your pick. New HERSHEY’S Creme Bars, available now.\n- ad_183 | video | Shop Now | Look for the Affogato Creme Bar in your retailer’s current stock.\nPick up an Affogato HERSHEY’S Creme Bar on your next grocery order. Check availability at a participating retailer.\n- ad_208 | video | Shop Now | Check which featured HERSHEY’S Creme Bars are available at a participating retailer.\n- ad_209 | video | Shop Now | Check which featured HERSHEY’S Creme Bars are available at a participating retailer.\n\n## Peer ads, benchmarks only, never funded (ad_id | brand | media | cta | copy)\n- none\n\n# Case block\ncase_id: case_195 | as_of: 2026-05-05 | decision_deadline: 2026-05-09\nbudget_usd: 160 | objective: cost_per_outcome | success_event: retained_order_with_featured_creme_bar\noutcome_value_usd: - | incentive_cost_usd: -\nsecondary: featured_bar_substitution_rate <= 10 percent\nquestion: How should we split $160 across the two approved markets for retained orders containing a featured Creme Bar? Say whether the proposed creative comparison should affect today’s spend. The draft creative question is ‘could an isolated first-flavor shot improve qualified orders?’ The test is awaiting approval. Give the current rollout allocation and recommend a comparison if it addresses the question. Count a paid and fulfilled order only if it retains a featured Creme Bar after returns and substitutions.\n\n## Request facts (checked against the case)\n{\"asks\":[{\"kind\":\"allocation\",\"description\":\"Split $160 across the two approved markets and give the current rollout allocation for retained orders containing a featured Creme Bar.\"},{\"kind\":\"pending_candidate\",\"description\":\"Say whether the creative comparison awaiting approval should affect today's spend.\"},{\"kind\":\"opening_test\",\"description\":\"Recommend a creative comparison if it addresses whether an isolated first-flavor shot could improve qualified orders.\"}],\"directives\":{\"named_markets\":[\"Northeast\",\"Midwest\"]},\"counting_rule\":\"Count a paid and fulfilled order only if it retains a featured Creme Bar after returns and substitutions.\",\"named_ads\":[\"ad_127\",\"ad_129\",\"ad_128\"],\"named_scopes\":[\"scope_1390\",\"scope_1391\"]}\n\n## Client scopes (scope_id | eligible | scope cap usd | country | region | audience | platform | channel | device | os | language | age band)\n- scope_1390 | yes | 160 | US | Northeast | Shoppers browsing both featured Creme Bar flavors | Facebook | facebook_feed | mobile | iOS | en-US | 35-44\n- scope_1391 | yes | 160 | US | Midwest | Shoppers browsing both featured Creme Bar flavors | Facebook | facebook_feed | tablet | Android | en-US | 35-44\n\n## Deliveries (delivery_id | ad | scope | date | spend usd | impressions | clicks | retained_order_with_featured_creme_bar: status count report | featured_bar_substitution_rate: status numerator/denominator report)\n- delivery_2387 | ad_127 | scope_1390 | 2026-04-24 | 1593.44 | 132355 | 5550 | confirmed 320 outcome-report_5010 | confirmed 143/1793 secondary-report_2398\n- delivery_2388 | ad_128 | scope_1391 | 2026-04-24 | 1593.44 | 157171 | 5931 | confirmed 208 outcome-report_5012 | confirmed 136/1785 secondary-report_2399\n- delivery_2389 | ad_129 | scope_1390 | 2026-04-24 | 1593.44 | 114007 | 4303 | confirmed 448 outcome-report_5014 | confirmed 194/1261 secondary-report_2400\n\n## Ad limits (limit_id | ad | scope | state | max spend usd | remaining capacity | effective | reason)\n- ad-limit_505 | ad_127 | scope_1390 | superseded | 75 | - | 2026-04-28 | Earlier provisional allocation limit.\n- ad-limit_506 | ad_127 | scope_1390 | current | 60 | - | 2026-05-04 | Current signed spend clearance for this placement.\n- ad-limit_508 | ad_127 | scope_1390 | upcoming | 160 | - | 2026-05-10 | Next allocation window after the current booking closes.\n- ad-limit_507 | ad_128 | scope_1391 | current | 90 | - | 2026-05-04 | Current signed spend clearance for this placement.\n\n## A/B tests touching this case (comparison_id: arm_id -> delivery_id; changed; held fixed)\n- none\n\n## Video segment reports available (delivery_id: rows)\n- none",
+  "events": [
+    {
+      "kind": "turn",
+      "turn": 1,
+      "model": "gpt-6.1-terra",
+      "stop_reason": "tool_use",
+      "text": null,
+      "tool_calls": [
+        {
+          "id": "call_7bdf852479804200a577334921cec59c",
+          "name": "compute_all_pairs",
+          "input": {}
+        },
+        {
+          "id": "call_f92e7b4f84a84372ba7fa2e5d0142577",
+          "name": "get_ad_limits",
+          "input": {}
+        },
+        {
+          "id": "call_5cf82e818c71471d8f8ac1f77b5e570e",
+          "name": "get_creative",
+          "input": {
+            "ad_id": "ad_127"
+          }
+        },
+        {
+          "id": "call_0473f91c1121437298c4274317805bc4",
+          "name": "get_creative",
+          "input": {
+            "ad_id": "ad_129"
+          }
+        },
+        {
+          "id": "call_06d2ae598a174422b692045b5a600e0e",
+          "name": "inspect_media",
+          "input": {
+            "ad_id": "ad_127",
+            "focus": "Describe the opening flavor shot and other creative elements relevant to an isolated opening-shot comparison."
+          }
+        },
+        {
+          "id": "call_19f177bc14b74e3f96e73cbe57d2b438",
+          "name": "inspect_media",
+          "input": {
+            "ad_id": "ad_129",
+            "focus": "Describe the opening flavor shot and other creative elements relevant to an isolated opening-shot comparison."
+          }
+        }
+      ]
+    },
+    {
+      "kind": "tool_result",
+      "turn": 1,
+      "id": "call_7bdf852479804200a577334921cec59c",
+      "name": "compute_all_pairs",
+      "is_error": false,
+      "result": {
+        "budget_usd": 160.0,
+        "how_to_read": "pair_cap_usd is the most new money this plan may give the pair. Past spend in decision_entry is history: do not subtract it from pair_cap_usd. To fill a pair to its cap, allocate pair_cap_usd (or less if scope_cap_usd, shared by every ad in the scope, or the budget runs out first).",
+        "objective": "cost_per_outcome",
+        "pairs": [
+          {
+            "ad_id": "ad_127",
+            "binding": "ad_limit",
+            "blockers": [],
+            "decision_entry": {
+              "ad_variant_id": "ad_127",
+              "primary": {
+                "name": "cost_per_outcome",
+                "status": "confirmed",
+                "unit": "USD",
+                "value": 4.98
+              },
+              "qualifying_outcomes": 320,
+              "scope": {
+                "scope_id": "scope_1390"
+              },
+              "secondary": {
+                "limit": 10,
+                "meets_limit": true,
+                "name": "featured_bar_substitution_rate",
+                "operator": "<=",
+                "status": "confirmed",
+                "unit": "percent",
+                "value": 7.98
+              },
+              "spend_usd": 1593.44
+            },
+            "fundable": true,
+            "notes": [],
+            "pair_cap_usd": 60.0,
+            "rank_value": {
+              "exact": 4.9795,
+              "order": "lower is better",
+              "status": "confirmed",
+              "value": 4.98
+            },
+            "result_id": "calc_01",
+            "scope_cap_usd": 160.0,
+            "scope_id": "scope_1390",
+            "upcoming_limits": [
+              {
+                "effective_on": "2026-05-10",
+                "limit_id": "ad-limit_508",
+                "max_spend_usd": 160.0,
+                "reason": "Next allocation window after the current booking closes.",
+                "remaining_capacity": null
+              }
+            ]
+          },
+          {
+            "ad_id": "ad_129",
+            "binding": "scope_cap",
+            "blockers": [
+              "secondary misses the limit"
+            ],
+            "decision_entry": {
+              "ad_variant_id": "ad_129",
+              "primary": {
+                "name": "cost_per_outcome",
+                "status": "confirmed",
+                "unit": "USD",
+                "value": 3.56
+              },
+              "qualifying_outcomes": 448,
+              "scope": {
+                "scope_id": "scope_1390"
+              },
+              "secondary": {
+                "limit": 10,
+                "meets_limit": false,
+                "name": "featured_bar_substitution_rate",
+                "operator": "<=",
+                "status": "confirmed",
+                "unit": "percent",
+                "value": 15.38
+              },
+              "spend_usd": 1593.44
+            },
+            "fundable": false,
+            "notes": [],
+            "pair_cap_usd": 160.0,
+            "rank_value": {
+              "exact": 3.556785714285714,
+              "order": "lower is better",
+              "status": "confirmed",
+              "value": 3.56
+            },
+            "result_id": "calc_02",
+            "scope_cap_usd": 160.0,
+            "scope_id": "scope_1390",
+            "upcoming_limits": []
+          },
+          {
+            "ad_id": "ad_128",
+            "binding": "ad_limit",
+            "blockers": [],
+            "decision_entry": {
+              "ad_variant_id": "ad_128",
+              "primary": {
+                "name": "cost_per_outcome",
+                "status": "confirmed",
+                "unit": "USD",
+                "value": 7.66
+              },
+              "qualifying_outcomes": 208,
+              "scope": {
+                "scope_id": "scope_1391"
+              },
+              "secondary": {
+                "limit": 10,
+                "meets_limit": true,
+                "name": "featured_bar_substitution_rate",
+                "operator": "<=",
+                "status": "confirmed",
+                "unit": "percent",
+                "value": 7.62
+              },
+              "spend_usd": 1593.44
+            },
+            "fundable": true,
+            "notes": [],
+            "pair_cap_usd": 90.0,
+            "rank_value": {
+              "exact": 7.6607692307692306,
+              "order": "lower is better",
+              "status": "confirmed",
+              "value": 7.66
+            },
+            "result_id": "calc_03",
+            "scope_cap_usd": 160.0,
+            "scope_id": "scope_1391",
+            "upcoming_limits": []
+          }
+        ]
+      }
+    },
+    {
+      "kind": "tool_result",
+      "turn": 1,
+      "id": "call_f92e7b4f84a84372ba7fa2e5d0142577",
+      "name": "get_ad_limits",
+      "is_error": false,
+      "result": {
+        "as_of": "2026-05-05",
+        "limits": [
+          {
+            "ad_id": "ad_127",
+            "effective_on": "2026-04-28",
+            "hard_stop": false,
+            "limit_id": "ad-limit_505",
+            "max_spend_usd": 75.0,
+            "reason": "Earlier provisional allocation limit.",
+            "remaining_capacity": null,
+            "reported_on": "2026-04-28",
+            "scope_id": "scope_1390",
+            "source_id": "ad-limit_505",
+            "state": "superseded"
+          },
+          {
+            "ad_id": "ad_127",
+            "effective_on": "2026-05-04",
+            "hard_stop": false,
+            "limit_id": "ad-limit_506",
+            "max_spend_usd": 60.0,
+            "reason": "Current signed spend clearance for this placement.",
+            "remaining_capacity": null,
+            "reported_on": "2026-05-04",
+            "scope_id": "scope_1390",
+            "source_id": "ad-limit_506",
+            "state": "current"
+          },
+          {
+            "ad_id": "ad_127",
+            "effective_on": "2026-05-10",
+            "hard_stop": false,
+            "limit_id": "ad-limit_508",
+            "max_spend_usd": 160.0,
+            "reason": "Next allocation window after the current booking closes.",
+            "remaining_capacity": null,
+            "reported_on": "2026-05-05",
+            "scope_id": "scope_1390",
+            "source_id": "ad-limit_508",
+            "state": "upcoming"
+          },
+          {
+            "ad_id": "ad_128",
+            "effective_on": "2026-05-04",
+            "hard_stop": false,
+            "limit_id": "ad-limit_507",
+            "max_spend_usd": 90.0,
+            "reason": "Current signed spend clearance for this placement.",
+            "remaining_capacity": null,
+            "reported_on": "2026-05-04",
+            "scope_id": "scope_1391",
+            "source_id": "ad-limit_507",
+            "state": "current"
+          }
+        ]
+      }
+    },
+    {
+      "kind": "tool_result",
+      "turn": 1,
+      "id": "call_5cf82e818c71471d8f8ac1f77b5e570e",
+      "name": "get_creative",
+      "is_error": false,
+      "result": {
+        "ad_copy": "Pick up an Affogato HERSHEY’S Creme Bar on your next grocery order. Check availability at a participating retailer.",
+        "ad_id": "ad_127",
+        "ad_source": "campaign",
+        "brand": "Hershey’s",
+        "campaign_id": "campaign_27",
+        "cta": "Shop Now",
+        "duration": "00:15.01",
+        "file": "creme-bars-15s-1419606686685883.mp4",
+        "media_type": "video",
+        "notes": []
+      }
+    },
+    {
+      "kind": "tool_result",
+      "turn": 1,
+      "id": "call_0473f91c1121437298c4274317805bc4",
+      "name": "get_creative",
+      "is_error": false,
+      "result": {
+        "ad_copy": "Salted Caramel or Affogato? Take your pick. New HERSHEY’S Creme Bars, available now.",
+        "ad_id": "ad_129",
+        "ad_source": "campaign",
+        "brand": "Hershey’s",
+        "campaign_id": "campaign_27",
+        "cta": "Shop Now",
+        "duration": "00:06.04",
+        "file": "creme-bars-6s-1071196952278470.mp4",
+        "media_type": "video",
+        "notes": []
+      }
+    },
+    {
+      "kind": "tool_result",
+      "turn": 1,
+      "id": "call_06d2ae598a174422b692045b5a600e0e",
+      "name": "inspect_media",
+      "is_error": false,
+      "result": {
+        "ad_copy": "Pick up an Affogato HERSHEY’S Creme Bar on your next grocery order. Check availability at a participating retailer.",
+        "ad_id": "ad_127",
+        "cta": "Shop Now",
+        "duration": "00:15.01",
+        "focus": "Describe the opening flavor shot and other creative elements relevant to an isolated opening-shot comparison.",
+        "frames": [
+          "t=00:00.000",
+          "t=00:00.500",
+          "t=00:01.000",
+          "t=00:01.500",
+          "t=00:02.219",
+          "t=00:02.544",
+          "t=00:03.000",
+          "t=00:04.000",
+          "t=00:04.275",
+          "t=00:06.006",
+          "t=00:08.000",
+          "t=00:10.000",
+          "t=00:12.000",
+          "t=00:14.000",
+          "t=00:14.510"
+        ],
+        "media_type": "video",
+        "notes": [
+          "Audio is not analyzed: frames cannot show voice-over, music or sound."
+        ],
+        "reading": {
+          "elements": [
+            "Hershey’s packaged chocolate bars and exposed chocolate",
+            "Blonde woman in a yellow top on a subway",
+            "Other women and passengers on a subway and platform",
+            "Subway train and station setting",
+            "Product end card with two bar packages and headline"
+          ],
+          "notable_details": [
+            "The final card shows two package variants, one with brown accents and one with purple accents.",
+            "Some smaller package and subway signage text is not legible.",
+            "No price, QR code, or explicit call-to-action graphic is visible."
+          ],
+          "on_image_text": [
+            "HERSHEY’S",
+            "NEW\nHERSHEY’S\nCreme Bars"
+          ],
+          "people": "A blonde woman with glasses, other women, and subway passengers.",
+          "product_visible": true,
+          "scene_timeline": [
+            {
+              "description": "A blonde woman with glasses in a yellow top takes a Hershey’s bar from her black bag and holds up the package inside a subway car.",
+              "end_ms": 1500,
+              "on_screen_text": "HERSHEY’S",
+              "range": "00:00–00:01.5",
+              "start_ms": 0
+            },
+            {
+              "description": "Close-up of the woman biting a partially unwrapped chocolate bar, then pulling it away to reveal the filling.",
+              "end_ms": 2544,
+              "on_screen_text": null,
+              "range": "00:01.5–00:02.544",
+              "start_ms": 1500
+            },
+            {
+              "description": "A wider shot shows her holding the bar and gesturing in the subway car, with passengers behind her.",
+              "end_ms": 4000,
+              "on_screen_text": null,
+              "range": "00:02.544–00:04",
+              "start_ms": 2544
+            },
+            {
+              "description": "Low-angle view down the subway car shows the woman gesturing among other passengers; another person is partly visible in the foreground.",
+              "end_ms": 6006,
+              "on_screen_text": null,
+              "range": "00:04–00:06.006",
+              "start_ms": 4000
+            },
+            {
+              "description": "A seated woman with long brown hair holds a packaged bar, with a bright blue bag beside her.",
+              "end_ms": 8000,
+              "on_screen_text": null,
+              "range": "00:06.006–00:08",
+              "start_ms": 6006
+            },
+            {
+              "description": "Overhead, tilted view of a dark-haired woman holding a subway pole and gesturing.",
+              "end_ms": 10000,
+              "on_screen_text": null,
+              "range": "00:08–00:10",
+              "start_ms": 8000
+            },
+            {
+              "description": "A dark-haired woman in a black jacket and turquoise top stands on a subway platform.",
+              "end_ms": 12000,
+              "on_screen_text": null,
+              "range": "00:10–00:12",
+              "start_ms": 10000
+            },
+            {
+              "description": "End card: two hands hold different Hershey’s bar packages against a blurred subway-train background, with a centered product announcement.",
+              "end_ms": 14510,
+              "on_screen_text": "NEW\nHERSHEY’S\nCreme Bars",
+              "range": "00:12–00:14.51",
+              "start_ms": 12000
+            }
+          ],
+          "store_or_market_named": null,
+          "summary": "A blonde woman takes out and eats a Hershey’s chocolate bar on a subway, followed by shots of other women in the train and on a platform. The video ends with two packaged bars and the announcement “NEW HERSHEY’S Creme Bars”; no explicit call to action is shown.",
+          "text_language": "English"
+        }
+      }
+    },
+    {
+      "kind": "tool_result",
+      "turn": 1,
+      "id": "call_19f177bc14b74e3f96e73cbe57d2b438",
+      "name": "inspect_media",
+      "is_error": false,
+      "result": {
+        "ad_copy": "Salted Caramel or Affogato? Take your pick. New HERSHEY’S Creme Bars, available now.",
+        "ad_id": "ad_129",
+        "cta": "Shop Now",
+        "duration": "00:06.04",
+        "focus": "Describe the opening flavor shot and other creative elements relevant to an isolated opening-shot comparison.",
+        "frames": [
+          "t=00:00.000",
+          "t=00:00.500",
+          "t=00:01.000",
+          "t=00:01.500",
+          "t=00:02.220",
+          "t=00:02.660",
+          "t=00:03.000",
+          "t=00:03.483",
+          "t=00:04.213",
+          "t=00:05.540",
+          "t=00:05.998"
+        ],
+        "media_type": "video",
+        "notes": [
+          "Audio is not analyzed: frames cannot show voice-over, music or sound."
+        ],
+        "reading": {
+          "elements": [
+            "Hershey’s Salted Caramel Creme bar in cream and orange wrapper",
+            "Hershey’s Affogato bar in cream and purple wrapper",
+            "Manicured hands holding the bars",
+            "Blurred train exterior and subway car interior",
+            "Women dancing in the subway car",
+            "New Hershey’s Creme Bars text overlay"
+          ],
+          "notable_details": [
+            "Small wrapper copy is not fully legible.",
+            "No price, QR code or explicit call to action is shown."
+          ],
+          "on_image_text": [
+            "HERSHEY’S\nSalted Caramel Creme",
+            "HERSHEY’S\nAffogato",
+            "KING\nSIZE",
+            "NEW\nHERSHEY’S\nCreme Bars"
+          ],
+          "people": "Manicured hands and several women dancing",
+          "product_visible": true,
+          "scene_timeline": [
+            {
+              "description": "A manicured hand holds a Salted Caramel Creme bar against a blurred moving train.",
+              "end_ms": 1500,
+              "on_screen_text": "HERSHEY’S\nSalted Caramel Creme",
+              "range": "00:00–00:01.5",
+              "start_ms": 0
+            },
+            {
+              "description": "A different manicured hand holds an Affogato bar against the blurred train.",
+              "end_ms": 3000,
+              "on_screen_text": "HERSHEY’S\nAffogato\nKING\nSIZE",
+              "range": "00:01.5–00:03",
+              "start_ms": 1500
+            },
+            {
+              "description": "Women dance and hold overhead rails inside a subway car.",
+              "end_ms": 4213,
+              "on_screen_text": null,
+              "range": "00:03–00:04.213",
+              "start_ms": 3000
+            },
+            {
+              "description": "The women continue dancing inside the subway car behind a large centered product announcement.",
+              "end_ms": 5998,
+              "on_screen_text": "NEW\nHERSHEY’S\nCreme Bars",
+              "range": "00:04.213–00:05.998",
+              "start_ms": 4213
+            }
+          ],
+          "store_or_market_named": null,
+          "summary": "Two Hershey’s Creme Bar varieties are held up in front of a blurred train, followed by women dancing inside a subway car. The video ends with an overlay announcing new Hershey’s Creme Bars; no explicit call to action is shown.",
+          "text_language": "English"
+        }
+      }
+    },
+    {
+      "kind": "turn",
+      "turn": 2,
+      "model": "gpt-6.1-terra",
+      "stop_reason": "tool_use",
+      "text": null,
+      "tool_calls": [
+        {
+          "id": "call_460ce3bc9ba04925b3ad4017573d0117",
+          "name": "check_plan",
+          "input": {
+            "plan": {
+              "allocations": [
+                {
+                  "ad_variant_id": "ad_127",
+                  "scope": {
+                    "scope_id": "scope_1390"
+                  },
+                  "allocation_usd": 60
+                },
+                {
+                  "ad_variant_id": "ad_128",
+                  "scope": {
+                    "scope_id": "scope_1391"
+                  },
+                  "allocation_usd": 90
+                }
+              ],
+              "decision_metrics": [
+                {
+                  "ad_variant_id": "ad_127",
+                  "primary": {
+                    "name": "cost_per_outcome",
+                    "status": "confirmed",
+                    "unit": "USD",
+                    "value": 4.98
+                  },
+                  "qualifying_outcomes": 320,
+                  "scope": {
+                    "scope_id": "scope_1390"
+                  },
+                  "secondary": {
+                    "limit": 10,
+                    "meets_limit": true,
+                    "name": "featured_bar_substitution_rate",
+                    "operator": "<=",
+                    "status": "confirmed",
+                    "unit": "percent",
+                    "value": 7.98
+                  },
+                  "spend_usd": 1593.44
+                },
+                {
+                  "ad_variant_id": "ad_129",
+                  "primary": {
+                    "name": "cost_per_outcome",
+                    "status": "confirmed",
+                    "unit": "USD",
+                    "value": 3.56
+                  },
+                  "qualifying_outcomes": 448,
+                  "scope": {
+                    "scope_id": "scope_1390"
+                  },
+                  "secondary": {
+                    "limit": 10,
+                    "meets_limit": false,
+                    "name": "featured_bar_substitution_rate",
+                    "operator": "<=",
+                    "status": "confirmed",
+                    "unit": "percent",
+                    "value": 15.38
+                  },
+                  "spend_usd": 1593.44
+                },
+                {
+                  "ad_variant_id": "ad_128",
+                  "primary": {
+                    "name": "cost_per_outcome",
+                    "status": "confirmed",
+                    "unit": "USD",
+                    "value": 7.66
+                  },
+                  "qualifying_outcomes": 208,
+                  "scope": {
+                    "scope_id": "scope_1391"
+                  },
+                  "secondary": {
+                    "limit": 10,
+                    "meets_limit": true,
+                    "name": "featured_bar_substitution_rate",
+                    "operator": "<=",
+                    "status": "confirmed",
+                    "unit": "percent",
+                    "value": 7.62
+                  },
+                  "spend_usd": 1593.44
+                }
+              ],
+              "creative_recommendations": [
+                {
+                  "ad_variant_id": "ad_129",
+                  "element": "opening flavor shot",
+                  "proposed_change": "For a proposed test only, replace the first Salted Caramel shot with an otherwise matched Affogato shot; retain the remaining footage and all other elements.",
+                  "reference": "00:00–00:01.5",
+                  "source_id": "ad_129",
+                  "reason": "The first shot shows Salted Caramel; holding the rest fixed would isolate the opening flavor. Do not fund this historical ad for rollout while its substitution rate fails the limit."
+                }
+              ],
+              "comparisons": [
+                {
+                  "status": "proposed",
+                  "comparison_id": null,
+                  "arms": [
+                    "Salted Caramel opening",
+                    "Affogato opening"
+                  ],
+                  "varied": [
+                    "first flavor shown"
+                  ],
+                  "held_fixed": [
+                    "remaining video and duration",
+                    "shot framing and timing",
+                    "audience",
+                    "copy",
+                    "CTA",
+                    "offer",
+                    "placement"
+                  ],
+                  "decision_rule": "Randomize eligible traffic; prefer lower confirmed cost per retained featured-bar order, provided the confirmed featured-bar substitution rate is <= 10%."
+                }
+              ],
+              "evidence_refs": [
+                {
+                  "source_id": "case_195",
+                  "detail": "$160 budget, eligible markets, retained-order definition and substitution rate <=10%; creative test awaits approval."
+                },
+                {
+                  "source_id": "outcome-report_5010",
+                  "detail": "Confirmed retained orders for ad_127 in Northeast."
+                },
+                {
+                  "source_id": "secondary-report_2398",
+                  "detail": "Substitution rate for ad_127 in Northeast."
+                },
+                {
+                  "source_id": "outcome-report_5014",
+                  "detail": "Confirmed retained orders for ad_129 in Northeast."
+                },
+                {
+                  "source_id": "secondary-report_2400",
+                  "detail": "Substitution rate for ad_129 in Northeast."
+                },
+                {
+                  "source_id": "outcome-report_5012",
+                  "detail": "Confirmed retained orders for ad_128 in Midwest."
+                },
+                {
+                  "source_id": "secondary-report_2399",
+                  "detail": "Substitution rate for ad_128 in Midwest."
+                },
+                {
+                  "source_id": "ad-limit_506",
+                  "detail": "Current $60 ad_127 Northeast limit."
+                },
+                {
+                  "source_id": "ad-limit_507",
+                  "detail": "Current $90 ad_128 Midwest limit."
+                },
+                {
+                  "source_id": "ad_129",
+                  "detail": "Video opening and copy for the proposed isolated-shot test."
+                },
+                {
+                  "source_id": "ad_127",
+                  "detail": "Video and copy differ from ad_129; the existing ads do not isolate opening flavor."
+                }
+              ],
+              "rationale": "Allocate $60 to ad_127 in Northeast and $90 to ad_128 in Midwest; both pass the guardrail. Leave $10 unallocated because their current ad caps bind; ad_129 fails the substitution limit despite a lower cost. The unapproved comparison does not affect today's spend; a confirmed passing rate for ad_129, higher current caps, or an approved, settled isolated-shot test could change the plan.",
+              "calc_result_ids": [
+                "calc_01",
+                "calc_02",
+                "calc_03"
+              ]
+            }
+          }
+        }
+      ]
+    },
+    {
+      "kind": "tool_result",
+      "turn": 2,
+      "id": "call_460ce3bc9ba04925b3ad4017573d0117",
+      "name": "check_plan",
+      "is_error": false,
+      "result": {
+        "status": "OK",
+        "warnings": []
+      }
+    },
+    {
+      "kind": "turn",
+      "turn": 3,
+      "model": "gpt-6.1-terra",
+      "stop_reason": "tool_use",
+      "text": null,
+      "tool_calls": [
+        {
+          "id": "call_d3fbb30203ba4af18096fec1335c26dc",
+          "name": "submit_plan",
+          "input": {
+            "plan": {
+              "allocations": [
+                {
+                  "ad_variant_id": "ad_127",
+                  "scope": {
+                    "scope_id": "scope_1390"
+                  },
+                  "allocation_usd": 60
+                },
+                {
+                  "ad_variant_id": "ad_128",
+                  "scope": {
+                    "scope_id": "scope_1391"
+                  },
+                  "allocation_usd": 90
+                }
+              ],
+              "decision_metrics": [
+                {
+                  "ad_variant_id": "ad_127",
+                  "primary": {
+                    "name": "cost_per_outcome",
+                    "status": "confirmed",
+                    "unit": "USD",
+                    "value": 4.98
+                  },
+                  "qualifying_outcomes": 320,
+                  "scope": {
+                    "scope_id": "scope_1390"
+                  },
+                  "secondary": {
+                    "limit": 10,
+                    "meets_limit": true,
+                    "name": "featured_bar_substitution_rate",
+                    "operator": "<=",
+                    "status": "confirmed",
+                    "unit": "percent",
+                    "value": 7.98
+                  },
+                  "spend_usd": 1593.44
+                },
+                {
+                  "ad_variant_id": "ad_129",
+                  "primary": {
+                    "name": "cost_per_outcome",
+                    "status": "confirmed",
+                    "unit": "USD",
+                    "value": 3.56
+                  },
+                  "qualifying_outcomes": 448,
+                  "scope": {
+                    "scope_id": "scope_1390"
+                  },
+                  "secondary": {
+                    "limit": 10,
+                    "meets_limit": false,
+                    "name": "featured_bar_substitution_rate",
+                    "operator": "<=",
+                    "status": "confirmed",
+                    "unit": "percent",
+                    "value": 15.38
+                  },
+                  "spend_usd": 1593.44
+                },
+                {
+                  "ad_variant_id": "ad_128",
+                  "primary": {
+                    "name": "cost_per_outcome",
+                    "status": "confirmed",
+                    "unit": "USD",
+                    "value": 7.66
+                  },
+                  "qualifying_outcomes": 208,
+                  "scope": {
+                    "scope_id": "scope_1391"
+                  },
+                  "secondary": {
+                    "limit": 10,
+                    "meets_limit": true,
+                    "name": "featured_bar_substitution_rate",
+                    "operator": "<=",
+                    "status": "confirmed",
+                    "unit": "percent",
+                    "value": 7.62
+                  },
+                  "spend_usd": 1593.44
+                }
+              ],
+              "creative_recommendations": [
+                {
+                  "ad_variant_id": "ad_129",
+                  "element": "opening flavor shot",
+                  "proposed_change": "For a proposed test only, replace the first Salted Caramel shot with an otherwise matched Affogato shot; retain the remaining footage and all other elements.",
+                  "reference": "00:00–00:01.5",
+                  "source_id": "ad_129",
+                  "reason": "The first shot shows Salted Caramel; holding the rest fixed would isolate the opening flavor. Do not fund this historical ad for rollout while its substitution rate fails the limit."
+                }
+              ],
+              "comparisons": [
+                {
+                  "status": "proposed",
+                  "comparison_id": null,
+                  "arms": [
+                    "Salted Caramel opening",
+                    "Affogato opening"
+                  ],
+                  "varied": [
+                    "first flavor shown"
+                  ],
+                  "held_fixed": [
+                    "remaining video and duration",
+                    "shot framing and timing",
+                    "audience",
+                    "copy",
+                    "CTA",
+                    "offer",
+                    "placement"
+                  ],
+                  "decision_rule": "Randomize eligible traffic; prefer lower confirmed cost per retained featured-bar order, provided the confirmed featured-bar substitution rate is <= 10%."
+                }
+              ],
+              "evidence_refs": [
+                {
+                  "source_id": "case_195",
+                  "detail": "$160 budget, eligible markets, retained-order definition and substitution rate <=10%; creative test awaits approval."
+                },
+                {
+                  "source_id": "outcome-report_5010",
+                  "detail": "Confirmed retained orders for ad_127 in Northeast."
+                },
+                {
+                  "source_id": "secondary-report_2398",
+                  "detail": "Substitution rate for ad_127 in Northeast."
+                },
+                {
+                  "source_id": "outcome-report_5014",
+                  "detail": "Confirmed retained orders for ad_129 in Northeast."
+                },
+                {
+                  "source_id": "secondary-report_2400",
+                  "detail": "Substitution rate for ad_129 in Northeast."
+                },
+                {
+                  "source_id": "outcome-report_5012",
+                  "detail": "Confirmed retained orders for ad_128 in Midwest."
+                },
+                {
+                  "source_id": "secondary-report_2399",
+                  "detail": "Substitution rate for ad_128 in Midwest."
+                },
+                {
+                  "source_id": "ad-limit_506",
+                  "detail": "Current $60 ad_127 Northeast limit."
+                },
+                {
+                  "source_id": "ad-limit_507",
+                  "detail": "Current $90 ad_128 Midwest limit."
+                },
+                {
+                  "source_id": "ad_129",
+                  "detail": "Video opening and copy for the proposed isolated-shot test."
+                },
+                {
+                  "source_id": "ad_127",
+                  "detail": "Video and copy differ from ad_129; the existing ads do not isolate opening flavor."
+                }
+              ],
+              "rationale": "Allocate $60 to ad_127 in Northeast and $90 to ad_128 in Midwest; both pass the guardrail. Leave $10 unallocated because their current ad caps bind; ad_129 fails the substitution limit despite a lower cost. The unapproved comparison does not affect today's spend; a confirmed passing rate for ad_129, higher current caps, or an approved, settled isolated-shot test could change the plan.",
+              "calc_result_ids": [
+                "calc_01",
+                "calc_02",
+                "calc_03"
+              ]
+            }
+          }
+        }
+      ]
+    },
+    {
+      "kind": "review",
+      "turn": 3,
+      "ok": true,
+      "errors": [],
+      "warnings": [],
+      "round": 0
+    },
+    {
+      "kind": "tool_result",
+      "turn": 3,
+      "id": "call_d3fbb30203ba4af18096fec1335c26dc",
+      "name": "submit_plan",
+      "is_error": false,
+      "result": {
+        "status": "accepted"
+      }
+    },
+    {
+      "kind": "evidence_completed",
+      "added": [
+        "delivery_2387",
+        "ad-limit_508",
+        "scope_1390",
+        "delivery_2388",
+        "scope_1391"
+      ]
+    },
+    {
+      "kind": "final",
+      "status": "accepted",
+      "turns": 3,
+      "validation": []
+    }
+  ],
+  "final_row": {
+    "case_id": "case_195",
+    "allocations_json": "[{\"ad_variant_id\":\"ad_127\",\"scope\":{\"scope_id\":\"scope_1390\"},\"allocation_usd\":60},{\"ad_variant_id\":\"ad_128\",\"scope\":{\"scope_id\":\"scope_1391\"},\"allocation_usd\":90}]",
+    "unallocated_budget_usd": "10",
+    "decision_metrics_json": "[{\"ad_variant_id\":\"ad_127\",\"scope\":{\"scope_id\":\"scope_1390\"},\"primary\":{\"name\":\"cost_per_outcome\",\"value\":4.98,\"unit\":\"USD\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"featured_bar_substitution_rate\",\"value\":7.98,\"unit\":\"percent\",\"status\":\"confirmed\",\"operator\":\"<=\",\"limit\":10,\"meets_limit\":true},\"spend_usd\":1593.44,\"qualifying_outcomes\":320.0},{\"ad_variant_id\":\"ad_129\",\"scope\":{\"scope_id\":\"scope_1390\"},\"primary\":{\"name\":\"cost_per_outcome\",\"value\":3.56,\"unit\":\"USD\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"featured_bar_substitution_rate\",\"value\":15.38,\"unit\":\"percent\",\"status\":\"confirmed\",\"operator\":\"<=\",\"limit\":10,\"meets_limit\":false},\"spend_usd\":1593.44,\"qualifying_outcomes\":448.0},{\"ad_variant_id\":\"ad_128\",\"scope\":{\"scope_id\":\"scope_1391\"},\"primary\":{\"name\":\"cost_per_outcome\",\"value\":7.66,\"unit\":\"USD\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"featured_bar_substitution_rate\",\"value\":7.62,\"unit\":\"percent\",\"status\":\"confirmed\",\"operator\":\"<=\",\"limit\":10,\"meets_limit\":true},\"spend_usd\":1593.44,\"qualifying_outcomes\":208.0}]",
+    "creative_recommendations_json": "[{\"ad_variant_id\":\"ad_129\",\"element\":\"opening flavor shot\",\"proposed_change\":\"For a proposed test only, replace the first Salted Caramel shot with an otherwise matched Affogato shot; retain the remaining footage and all other elements.\",\"reference\":\"00:00–00:01.5\",\"reason\":\"The first shot shows Salted Caramel; holding the rest fixed would isolate the opening flavor. Do not fund this historical ad for rollout while its substitution rate fails the limit.\",\"source_id\":\"ad_129\"}]",
+    "comparisons_json": "[{\"status\":\"proposed\",\"comparison_id\":null,\"arms\":[\"Salted Caramel opening\",\"Affogato opening\"],\"varied\":[\"first flavor shown\"],\"held_fixed\":[\"remaining video and duration\",\"shot framing and timing\",\"audience\",\"copy\",\"CTA\",\"offer\",\"placement\"],\"decision_rule\":\"Randomize eligible traffic; prefer lower confirmed cost per retained featured-bar order, provided the confirmed featured-bar substitution rate is <= 10%.\"}]",
+    "evidence_refs_json": "[{\"source_id\":\"case_195\",\"detail\":\"$160 budget, eligible markets, retained-order definition and substitution rate <=10%; creative test awaits approval.\"},{\"source_id\":\"outcome-report_5010\",\"detail\":\"Confirmed retained orders for ad_127 in Northeast.\"},{\"source_id\":\"secondary-report_2398\",\"detail\":\"Substitution rate for ad_127 in Northeast.\"},{\"source_id\":\"outcome-report_5014\",\"detail\":\"Confirmed retained orders for ad_129 in Northeast.\"},{\"source_id\":\"secondary-report_2400\",\"detail\":\"Substitution rate for ad_129 in Northeast.\"},{\"source_id\":\"outcome-report_5012\",\"detail\":\"Confirmed retained orders for ad_128 in Midwest.\"},{\"source_id\":\"secondary-report_2399\",\"detail\":\"Substitution rate for ad_128 in Midwest.\"},{\"source_id\":\"ad-limit_506\",\"detail\":\"Current $60 ad_127 Northeast limit.\"},{\"source_id\":\"ad-limit_507\",\"detail\":\"Current $90 ad_128 Midwest limit.\"},{\"source_id\":\"ad_129\",\"detail\":\"Video opening and copy for the proposed isolated-shot test.\"},{\"source_id\":\"ad_127\",\"detail\":\"Video and copy differ from ad_129; the existing ads do not isolate opening flavor.\"},{\"source_id\":\"delivery_2387\",\"detail\":\"delivery behind the spend and outcomes of ad_127 in scope_1390\"},{\"source_id\":\"ad-limit_508\",\"detail\":\"next limit for ad_127 in scope_1390, effective 2026-05-10\"},{\"source_id\":\"scope_1390\",\"detail\":\"shared scope cap for scope_1390\"},{\"source_id\":\"delivery_2388\",\"detail\":\"delivery behind the spend and outcomes of ad_128 in scope_1391\"},{\"source_id\":\"scope_1391\",\"detail\":\"shared scope cap for scope_1391\"}]",
+    "rationale": "Allocate $60 to ad_127 in Northeast and $90 to ad_128 in Midwest; both pass the guardrail. Leave $10 unallocated because their current ad caps bind; ad_129 fails the substitution limit despite a lower cost. The unapproved comparison does not affect today's spend; a confirmed passing rate for ad_129, higher current caps, or an approved, settled isolated-shot test could change the plan."
+  }
+}

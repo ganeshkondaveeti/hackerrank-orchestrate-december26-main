@@ -1,0 +1,674 @@
+{
+  "case_id": "case_34",
+  "run_id": "20261213T072218Z-c3b80d",
+  "calls": [
+    {
+      "role": "understand",
+      "model": "gpt-6.1-terra",
+      "case_id": "case_34",
+      "input_tokens": 317,
+      "output_tokens": 243,
+      "cache_creation_input_tokens": 0,
+      "cache_read_input_tokens": 2027,
+      "batch": false,
+      "cache_hit": true,
+      "latency_ms": 6,
+      "stop_reason": "end_turn",
+      "prompt_hash": "9e2e362f749e05eeae8f3d46974f77ef76a562352d4ca46a4cca5882edda5239",
+      "run_id": "20261213T072218Z-c3b80d"
+    },
+    {
+      "role": "agent",
+      "model": "gpt-6.1-terra",
+      "case_id": "case_34",
+      "input_tokens": 1078,
+      "output_tokens": 131,
+      "cache_creation_input_tokens": 0,
+      "cache_read_input_tokens": 4642,
+      "batch": false,
+      "cache_hit": false,
+      "latency_ms": 4689,
+      "stop_reason": "tool_use",
+      "prompt_hash": "47923a0218b613658e63a48f99077fdb853cd7e9cd35018566bb7314fe976dd0",
+      "run_id": "20261213T072218Z-c3b80d"
+    },
+    {
+      "role": "inspect_media",
+      "model": "gpt-6.1-terra",
+      "case_id": "case_34",
+      "input_tokens": 5766,
+      "output_tokens": 641,
+      "cache_creation_input_tokens": 0,
+      "cache_read_input_tokens": 0,
+      "batch": false,
+      "cache_hit": true,
+      "latency_ms": 10,
+      "stop_reason": "end_turn",
+      "prompt_hash": "f435c0b2f6378d97ccf7af0157e57c0c3376d0964cab35c1999e02c6850077d0",
+      "run_id": "20261213T072218Z-c3b80d"
+    },
+    {
+      "role": "agent",
+      "model": "gpt-6.1-terra",
+      "case_id": "case_34",
+      "input_tokens": 1823,
+      "output_tokens": 726,
+      "cache_creation_input_tokens": 0,
+      "cache_read_input_tokens": 5717,
+      "batch": false,
+      "cache_hit": false,
+      "latency_ms": 9055,
+      "stop_reason": "tool_use",
+      "prompt_hash": "50fce503af48261bf9ef05b76f08b37c54c6ec99e24a65ea730dc6cbfbde5b22",
+      "run_id": "20261213T072218Z-c3b80d"
+    },
+    {
+      "role": "agent",
+      "model": "gpt-6.1-terra",
+      "case_id": "case_34",
+      "input_tokens": 626,
+      "output_tokens": 604,
+      "cache_creation_input_tokens": 0,
+      "cache_read_input_tokens": 7537,
+      "batch": false,
+      "cache_hit": false,
+      "latency_ms": 8044,
+      "stop_reason": "tool_use",
+      "prompt_hash": "180f195039bc7f221ba149519dfa61733300548bb710026868570c7d00a1b492",
+      "run_id": "20261213T072218Z-c3b80d"
+    }
+  ],
+  "notes": [],
+  "request": {
+    "case_id": "case_34",
+    "campaign_id": "campaign_03",
+    "question": "Seattle has already assigned the Starbucks spend. Compare CTA clicks per 100 playbacks at the start of the current opening and the later pickup-time selector. Recommend a single opening edit for a future test, give its timestamp, and state how you would evaluate the result once fulfilled orders and uninstalls settle. Judge the edit on fulfilled first paid orders from new customers who installed after clicking the ad.",
+    "as_of": "2026-06-15",
+    "decision_deadline": "2026-06-17",
+    "budget_usd": 0.0,
+    "objective": "cost_per_outcome",
+    "success_event": "first_fulfilled_attributed_app_order",
+    "outcome_value_usd": null,
+    "incentive_cost_usd": null,
+    "secondary_metric": "seven_day_uninstall_rate",
+    "secondary_operator": "<=",
+    "secondary_limit_pct": 10.0,
+    "request_set": "sample",
+    "source_id": "case_34"
+  },
+  "facts": {
+    "asks": [
+      {
+        "kind": "other",
+        "description": "Compare CTA clicks per 100 playbacks at the start of the current opening and at the later pickup-time selector."
+      },
+      {
+        "kind": "creative_brief",
+        "description": "Recommend a single opening edit for a future test and give its timestamp."
+      },
+      {
+        "kind": "opening_test",
+        "description": "Explain how to evaluate the edit once fulfilled orders and uninstalls settle."
+      }
+    ],
+    "value_terms": [],
+    "test_pricing": null,
+    "result_needed_by": null,
+    "directives": {
+      "single_lead": false,
+      "max_placements": null,
+      "named_markets": [
+        "Seattle"
+      ],
+      "fill_to_cap": false,
+      "reserve_usd": null,
+      "single_block": false,
+      "other": []
+    },
+    "block_quotes": [],
+    "projection_rule": null,
+    "counting_rule": "Fulfilled first paid orders from new customers who installed after clicking the ad.",
+    "named_ads": [
+      "ad_13"
+    ],
+    "named_scopes": [
+      "scope_125"
+    ],
+    "stated_secondary_window_days": null
+  },
+  "overview": "# Campaign block\ncampaign_id: campaign_03\nbrand: Starbucks\nheadline: From ad click to first app order\nabout: Get adults with iPhones in Seattle and Boston to install the Starbucks app for the first time and place an order at a participating store. The campaign focuses on the convenience of mobile ordering and the benefits of Starbucks Rewards.\nprimary metric: Cost per first fulfilled in-app order from an attributed new install. Count each new customer once and exclude canceled, refunded and duplicate orders. Compare spend and orders from the same cohorts whose attribution and fulfillment windows have settled.\nqualifying outcome: A person clicks the ad, installs the app for the first time within 24 hours, and places their first paid in-app order within 48 hours of that install. The order must be fulfilled at a participating store. These are the exercise’s attribution windows.\ntotal budget usd: 580 | testing allowance usd: 280\ndecision deadline: Within 48 hours of the reporting cutoff.\n\n## Campaign ads (ad_id | media | cta | copy)\n- ad_12 | text | Install Now | On a tight break? Order in the Starbucks app and choose a pickup time at a participating store.\n- ad_13 | video | Install Now | On a tight break? Order in the Starbucks app and choose a pickup time at a participating store.\n- ad_14 | video | Install Now | Order ahead in the Starbucks app, pay the way you prefer, and earn Starbucks Rewards on eligible orders.\n- ad_15 | video | Install Now | Need a coffee break? We've got you. Order in the app and pick the time that works for you.\n- ad_16 | video | Install Now | Order in the app and pay your way: App, cash or card. Whatever you use, you earn Rewards. 🤩\n- ad_146 | video | Install Now | Choose a pickup time in the Starbucks app before you leave.\nOn a tight break? Order in the Starbucks app and choose a pickup time at a participating store.\n- ad_192 | video | Learn More | Order in the Starbucks app and choose a pickup time at a participating store.\n- ad_193 | video | Install Now | Order in the Starbucks app and choose a pickup time at a participating store.\n\n## Peer ads, benchmarks only, never funded (ad_id | brand | media | cta | copy)\n- ad_17 | Dunkin’ | image | - | Everything you want in one breakfast deal: a bacon, egg & cheese, medium coffee, and six hash browns for $6. Only at Dunkin'.\n\n# Case block\ncase_id: case_34 | as_of: 2026-06-15 | decision_deadline: 2026-06-17\nbudget_usd: 0 | objective: cost_per_outcome | success_event: first_fulfilled_attributed_app_order\noutcome_value_usd: - | incentive_cost_usd: -\nsecondary: seven_day_uninstall_rate <= 10 percent\nquestion: Seattle has already assigned the Starbucks spend. Compare CTA clicks per 100 playbacks at the start of the current opening and the later pickup-time selector. Recommend a single opening edit for a future test, give its timestamp, and state how you would evaluate the result once fulfilled orders and uninstalls settle. Judge the edit on fulfilled first paid orders from new customers who installed after clicking the ad.\n\n## Request facts (checked against the case)\n{\"asks\":[{\"kind\":\"other\",\"description\":\"Compare CTA clicks per 100 playbacks at the start of the current opening and at the later pickup-time selector.\"},{\"kind\":\"creative_brief\",\"description\":\"Recommend a single opening edit for a future test and give its timestamp.\"},{\"kind\":\"opening_test\",\"description\":\"Explain how to evaluate the edit once fulfilled orders and uninstalls settle.\"}],\"directives\":{\"named_markets\":[\"Seattle\"]},\"counting_rule\":\"Fulfilled first paid orders from new customers who installed after clicking the ad.\",\"named_ads\":[\"ad_13\"],\"named_scopes\":[\"scope_125\"]}\n\n## Client scopes (scope_id | eligible | scope cap usd | country | region | audience | platform | channel | device | os | language | age band)\n- scope_125 | yes | 0 | US | Seattle | new eligible iPhone customers | Facebook | facebook_feed | mobile | iOS | en-US | 18+\n\n## Deliveries (delivery_id | ad | scope | date | spend usd | impressions | clicks | first_fulfilled_attributed_app_order: status count report | seven_day_uninstall_rate: status numerator/denominator report)\n- delivery_520 | ad_13 | scope_125 | 2026-06-05 | 54 | 6000 | 150 | confirmed 9 outcome-report_1040 | confirmed 3/42 secondary-report_581\n\n## Ad limits (limit_id | ad | scope | state | max spend usd | remaining capacity | effective | reason)\n- none\n\n## A/B tests touching this case (comparison_id: arm_id -> delivery_id; changed; held fixed)\n- none\n\n## Video segment reports available (delivery_id: rows)\n- delivery_520: 4",
+  "events": [
+    {
+      "kind": "turn",
+      "turn": 1,
+      "model": "gpt-6.1-terra",
+      "stop_reason": "tool_use",
+      "text": null,
+      "tool_calls": [
+        {
+          "id": "call_8b0860a034824ec99c5eca92195c09da",
+          "name": "compute_all_pairs",
+          "input": {}
+        },
+        {
+          "id": "call_97939c005b184e79a3cd7403162f9a35",
+          "name": "get_creative",
+          "input": {
+            "ad_id": "ad_13"
+          }
+        },
+        {
+          "id": "call_09752e7261414baaa335eb6e46c44baf",
+          "name": "inspect_media",
+          "input": {
+            "ad_id": "ad_13",
+            "focus": "Describe the current opening and the later pickup-time selector, including timestamps and exact on-screen text, to identify a single opening edit."
+          }
+        },
+        {
+          "id": "call_c7a41dc2dbcb4fb3878c75da1562d086",
+          "name": "get_video_segments",
+          "input": {
+            "delivery_id": "delivery_520"
+          }
+        }
+      ]
+    },
+    {
+      "kind": "tool_result",
+      "turn": 1,
+      "id": "call_8b0860a034824ec99c5eca92195c09da",
+      "name": "compute_all_pairs",
+      "is_error": false,
+      "result": {
+        "budget_usd": 0.0,
+        "how_to_read": "pair_cap_usd is the most new money this plan may give the pair. Past spend in decision_entry is history: do not subtract it from pair_cap_usd. To fill a pair to its cap, allocate pair_cap_usd (or less if scope_cap_usd, shared by every ad in the scope, or the budget runs out first).",
+        "objective": "cost_per_outcome",
+        "pairs": [
+          {
+            "ad_id": "ad_13",
+            "binding": "scope_cap",
+            "blockers": [
+              "hard stop"
+            ],
+            "decision_entry": {
+              "ad_variant_id": "ad_13",
+              "primary": {
+                "name": "cost_per_outcome",
+                "status": "confirmed",
+                "unit": "USD",
+                "value": 6.0
+              },
+              "qualifying_outcomes": 9,
+              "scope": {
+                "scope_id": "scope_125"
+              },
+              "secondary": {
+                "limit": 10,
+                "meets_limit": true,
+                "name": "seven_day_uninstall_rate",
+                "operator": "<=",
+                "status": "confirmed",
+                "unit": "percent",
+                "value": 7.14
+              },
+              "spend_usd": 54.0
+            },
+            "fundable": false,
+            "notes": [],
+            "pair_cap_usd": 0.0,
+            "rank_value": {
+              "exact": 6.0,
+              "order": "lower is better",
+              "status": "confirmed",
+              "value": 6.0
+            },
+            "result_id": "calc_01",
+            "scope_cap_usd": 0.0,
+            "scope_id": "scope_125",
+            "upcoming_limits": []
+          }
+        ]
+      }
+    },
+    {
+      "kind": "tool_result",
+      "turn": 1,
+      "id": "call_97939c005b184e79a3cd7403162f9a35",
+      "name": "get_creative",
+      "is_error": false,
+      "result": {
+        "ad_copy": "On a tight break? Order in the Starbucks app and choose a pickup time at a participating store.",
+        "ad_id": "ad_13",
+        "ad_source": "campaign",
+        "brand": "Starbucks",
+        "campaign_id": "campaign_03",
+        "cta": "Install Now",
+        "duration": "00:10",
+        "file": "scheduled-pickup-1094349916323568.mp4",
+        "media_type": "video",
+        "notes": []
+      }
+    },
+    {
+      "kind": "tool_result",
+      "turn": 1,
+      "id": "call_09752e7261414baaa335eb6e46c44baf",
+      "name": "inspect_media",
+      "is_error": false,
+      "result": {
+        "ad_copy": "On a tight break? Order in the Starbucks app and choose a pickup time at a participating store.",
+        "ad_id": "ad_13",
+        "cta": "Install Now",
+        "duration": "00:10",
+        "focus": "Describe the current opening and the later pickup-time selector, including timestamps and exact on-screen text, to identify a single opening edit.",
+        "frames": [
+          "t=00:00.000",
+          "t=00:00.623",
+          "t=00:01.247",
+          "t=00:01.500",
+          "t=00:02.033",
+          "t=00:03.000",
+          "t=00:03.334",
+          "t=00:04.033",
+          "t=00:05.151",
+          "t=00:05.900",
+          "t=00:07.102",
+          "t=00:07.800",
+          "t=00:08.553",
+          "t=00:08.902",
+          "t=00:09.500",
+          "t=00:09.934"
+        ],
+        "media_type": "video",
+        "notes": [
+          "Audio is not analyzed: frames cannot show voice-over, music or sound."
+        ],
+        "reading": {
+          "elements": [
+            "Starbucks Rewards wordmark",
+            "Woman holding a green iced Starbucks drink",
+            "Person holding a phone and car keys outdoors",
+            "Close-up of coffee crema",
+            "Pickup-time selection graphic",
+            "Download and join text"
+          ],
+          "notable_details": [
+            "The phone screen itself is not visible; the pickup selector is shown as an overlaid graphic.",
+            "The final screen includes participating-store and restrictions language.",
+            "No price, QR code, or app store badge is shown."
+          ],
+          "on_image_text": [
+            "STARBUCKS® REWARDS",
+            "[FUNKY MUSIC]",
+            "Coffee break?\nWe’ve got you.",
+            "Order ahead\nin the app",
+            "Pick the time that\nworks for you",
+            "Pickup time",
+            "3–6 mins\nor schedule",
+            "ASAP in 3-6 mins",
+            "11:10–11:15",
+            "11:15–11:20",
+            "Download\nthe app\nand join",
+            "At participating stores. Restrictions apply. See Starbucks.com/rewards/terms for details."
+          ],
+          "people": "A smiling woman holding a drink; a partially shown person holding a phone and keys.",
+          "product_visible": true,
+          "scene_timeline": [
+            {
+              "description": "A smiling woman holds a clear Starbucks cup containing a green iced drink toward the camera. The coffee-break headline appears in stages beneath the Starbucks Rewards wordmark.",
+              "end_ms": 2033,
+              "on_screen_text": "STARBUCKS® REWARDS\n[FUNKY MUSIC]\nCoffee break?\nWe’ve got you.",
+              "range": "00:00–00:02.033",
+              "start_ms": 0
+            },
+            {
+              "description": "Outdoors, a person in a denim jacket holds a phone and car keys. An order-ahead headline appears.",
+              "end_ms": 4033,
+              "on_screen_text": "STARBUCKS® REWARDS\n[FUNKY MUSIC]\nOrder ahead\nin the app",
+              "range": "00:02.033–00:04.033",
+              "start_ms": 2033
+            },
+            {
+              "description": "A close-up of coffee crema becomes the background for a pickup-time selector. The selector expands to show ASAP and scheduled options, with 11:10–11:15 highlighted in a later frame.",
+              "end_ms": 7800,
+              "on_screen_text": "STARBUCKS® REWARDS\n[FUNKY MUSIC]\nPick the time that\nworks for you\nPickup time\n3–6 mins\nor schedule\nASAP in 3-6 mins\n11:10–11:15\n11:15–11:20",
+              "range": "00:04.033–00:07.8",
+              "start_ms": 4033
+            },
+            {
+              "description": "The coffee close-up remains behind a large download-and-join call to action and small-print terms.",
+              "end_ms": 9934,
+              "on_screen_text": "STARBUCKS® REWARDS\n[FUNKY MUSIC]\nDownload\nthe app\nand join\nAt participating stores. Restrictions apply. See Starbucks.com/rewards/terms for details.",
+              "range": "00:07.8–00:09.934",
+              "start_ms": 7800
+            }
+          ],
+          "store_or_market_named": "Starbucks",
+          "summary": "A Starbucks Rewards video shows a woman holding a green iced drink, a person holding a phone, and a close-up of coffee with a pickup-time selector. It asks viewers to order ahead in the app, pick a time, and download the app and join.",
+          "text_language": "English"
+        }
+      }
+    },
+    {
+      "kind": "tool_result",
+      "turn": 1,
+      "id": "call_c7a41dc2dbcb4fb3878c75da1562d086",
+      "name": "get_video_segments",
+      "is_error": false,
+      "result": {
+        "ad_id": "ad_13",
+        "as_of": "2026-06-15",
+        "delivery_id": "delivery_520",
+        "notes": [
+          "Ranges are offsets from the start of the original video. Engagement picks what to test; funding follows qualifying outcomes only."
+        ],
+        "segments": [
+          {
+            "cta_clicks": 7,
+            "cta_clicks_per_100_playbacks": 0.71,
+            "end_ms": 3000,
+            "playbacks_at_end": 598,
+            "playbacks_at_start": 980,
+            "range": "00:00–00:03",
+            "reported_on": "2026-06-07",
+            "retention_pct": 61.02,
+            "segment_report_id": "video-segment_443",
+            "start_ms": 0
+          },
+          {
+            "cta_clicks": 11,
+            "cta_clicks_per_100_playbacks": 1.84,
+            "end_ms": 4000,
+            "playbacks_at_end": 549,
+            "playbacks_at_start": 598,
+            "range": "00:03–00:04",
+            "reported_on": "2026-06-07",
+            "retention_pct": 91.81,
+            "segment_report_id": "video-segment_444",
+            "start_ms": 3000
+          },
+          {
+            "cta_clicks": 29,
+            "cta_clicks_per_100_playbacks": 5.28,
+            "end_ms": 7800,
+            "playbacks_at_end": 301,
+            "playbacks_at_start": 549,
+            "range": "00:04–00:07.8",
+            "reported_on": "2026-06-07",
+            "retention_pct": 54.83,
+            "segment_report_id": "video-segment_473",
+            "start_ms": 4000
+          },
+          {
+            "cta_clicks": 6,
+            "cta_clicks_per_100_playbacks": 1.99,
+            "end_ms": 10005,
+            "playbacks_at_end": 244,
+            "playbacks_at_start": 301,
+            "range": "00:07.8–00:10.005",
+            "reported_on": "2026-06-07",
+            "retention_pct": 81.06,
+            "segment_report_id": "video-segment_474",
+            "start_ms": 7800
+          }
+        ]
+      }
+    },
+    {
+      "kind": "turn",
+      "turn": 2,
+      "model": "gpt-6.1-terra",
+      "stop_reason": "tool_use",
+      "text": null,
+      "tool_calls": [
+        {
+          "id": "call_b719cefb80be4dcba9020f31e76857cb",
+          "name": "check_plan",
+          "input": {
+            "plan": {
+              "allocations": [],
+              "decision_metrics": [
+                {
+                  "ad_variant_id": "ad_13",
+                  "primary": {
+                    "name": "cost_per_outcome",
+                    "status": "confirmed",
+                    "unit": "USD",
+                    "value": 6.0
+                  },
+                  "qualifying_outcomes": 9,
+                  "scope": {
+                    "scope_id": "scope_125"
+                  },
+                  "secondary": {
+                    "limit": 10,
+                    "meets_limit": true,
+                    "name": "seven_day_uninstall_rate",
+                    "operator": "<=",
+                    "status": "confirmed",
+                    "unit": "percent",
+                    "value": 7.14
+                  },
+                  "spend_usd": 54.0
+                }
+              ],
+              "creative_recommendations": [
+                {
+                  "ad_variant_id": "ad_13",
+                  "element": "opening visual",
+                  "proposed_change": "Test replacing the opening shot with the later pickup-time selector graphic; retain the existing copy and CTA.",
+                  "reference": "00:04–00:07.8",
+                  "reason": "The selector segment has more CTA clicks per 100 starting playbacks than the current opening; this is a test hypothesis, not proof of causation.",
+                  "source_id": "video-segment_473"
+                }
+              ],
+              "comparisons": [
+                {
+                  "status": "proposed",
+                  "comparison_id": null,
+                  "arms": [
+                    "Current opening",
+                    "Pickup-selector opening"
+                  ],
+                  "varied": [
+                    "opening visual"
+                  ],
+                  "held_fixed": [
+                    "Seattle audience",
+                    "ad copy",
+                    "CTA",
+                    "offer",
+                    "placement",
+                    "remaining creative"
+                  ],
+                  "decision_rule": "Randomly assign audiences and compare settled cost per fulfilled first paid in-app order from attributed new installs, counting each customer once and excluding canceled, refunded and duplicate orders; favor lower cost only if seven-day uninstall rate is confirmed at or below 10%. Apply the 24-hour install and 48-hour order attribution windows and require fulfillment at a participating store."
+                }
+              ],
+              "evidence_refs": [
+                {
+                  "source_id": "case_34",
+                  "detail": "Seattle request, zero budget and seven-day uninstall limit."
+                },
+                {
+                  "source_id": "outcome-report_1040",
+                  "detail": "Settled first fulfilled attributed orders for ad_13 in Seattle."
+                },
+                {
+                  "source_id": "secondary-report_581",
+                  "detail": "Confirmed seven-day uninstall rate for ad_13 in Seattle."
+                },
+                {
+                  "source_id": "ad_13",
+                  "detail": "Exact creative copy, CTA and video scene reading."
+                },
+                {
+                  "source_id": "video-segment_443",
+                  "detail": "Current opening segment CTA clicks per 100 starting playbacks."
+                },
+                {
+                  "source_id": "video-segment_473",
+                  "detail": "Later pickup-time selector segment CTA clicks per 100 starting playbacks."
+                }
+              ],
+              "rationale": "No new Seattle allocation: the budget and scope cap are $0. The current 00:00–00:03 opening gets 0.71 CTA clicks per 100 starting playbacks versus 5.28 for the 00:04–00:07.8 selector; these observational rates do not establish causation. Test moving the selector into the opening, then compare settled cost per qualifying fulfilled order and require uninstalls at or below 10%. Funding would require new budget and scope capacity.",
+              "calc_result_ids": [
+                "calc_01"
+              ]
+            }
+          }
+        }
+      ]
+    },
+    {
+      "kind": "tool_result",
+      "turn": 2,
+      "id": "call_b719cefb80be4dcba9020f31e76857cb",
+      "name": "check_plan",
+      "is_error": false,
+      "result": {
+        "status": "OK",
+        "warnings": []
+      }
+    },
+    {
+      "kind": "turn",
+      "turn": 3,
+      "model": "gpt-6.1-terra",
+      "stop_reason": "tool_use",
+      "text": null,
+      "tool_calls": [
+        {
+          "id": "call_9fe4bf0423a74be999be5337f7afc44a",
+          "name": "submit_plan",
+          "input": {
+            "plan": {
+              "allocations": [],
+              "decision_metrics": [
+                {
+                  "ad_variant_id": "ad_13",
+                  "primary": {
+                    "name": "cost_per_outcome",
+                    "status": "confirmed",
+                    "unit": "USD",
+                    "value": 6.0
+                  },
+                  "qualifying_outcomes": 9,
+                  "scope": {
+                    "scope_id": "scope_125"
+                  },
+                  "secondary": {
+                    "limit": 10,
+                    "meets_limit": true,
+                    "name": "seven_day_uninstall_rate",
+                    "operator": "<=",
+                    "status": "confirmed",
+                    "unit": "percent",
+                    "value": 7.14
+                  },
+                  "spend_usd": 54.0
+                }
+              ],
+              "creative_recommendations": [
+                {
+                  "ad_variant_id": "ad_13",
+                  "element": "opening visual",
+                  "proposed_change": "Test replacing the opening shot with the later pickup-time selector graphic; retain the existing copy and CTA.",
+                  "reference": "00:04–00:07.8",
+                  "reason": "The selector segment has more CTA clicks per 100 starting playbacks than the current opening; this is a test hypothesis, not proof of causation.",
+                  "source_id": "video-segment_473"
+                }
+              ],
+              "comparisons": [
+                {
+                  "status": "proposed",
+                  "comparison_id": null,
+                  "arms": [
+                    "Current opening",
+                    "Pickup-selector opening"
+                  ],
+                  "varied": [
+                    "opening visual"
+                  ],
+                  "held_fixed": [
+                    "Seattle audience",
+                    "ad copy",
+                    "CTA",
+                    "offer",
+                    "placement",
+                    "remaining creative"
+                  ],
+                  "decision_rule": "Randomly assign audiences and compare settled cost per fulfilled first paid in-app order from attributed new installs, counting each customer once and excluding canceled, refunded and duplicate orders; favor lower cost only if seven-day uninstall rate is confirmed at or below 10%. Apply the 24-hour install and 48-hour order attribution windows and require fulfillment at a participating store."
+                }
+              ],
+              "evidence_refs": [
+                {
+                  "source_id": "case_34",
+                  "detail": "Seattle request, zero budget and seven-day uninstall limit."
+                },
+                {
+                  "source_id": "outcome-report_1040",
+                  "detail": "Settled first fulfilled attributed orders for ad_13 in Seattle."
+                },
+                {
+                  "source_id": "secondary-report_581",
+                  "detail": "Confirmed seven-day uninstall rate for ad_13 in Seattle."
+                },
+                {
+                  "source_id": "ad_13",
+                  "detail": "Exact creative copy, CTA and video scene reading."
+                },
+                {
+                  "source_id": "video-segment_443",
+                  "detail": "Current opening segment CTA clicks per 100 starting playbacks."
+                },
+                {
+                  "source_id": "video-segment_473",
+                  "detail": "Later pickup-time selector segment CTA clicks per 100 starting playbacks."
+                }
+              ],
+              "rationale": "No new Seattle allocation: the budget and scope cap are $0. The current 00:00–00:03 opening gets 0.71 CTA clicks per 100 starting playbacks versus 5.28 for the 00:04–00:07.8 selector; these observational rates do not establish causation. Test moving the selector into the opening, then compare settled cost per qualifying fulfilled order and require uninstalls at or below 10%. Funding would require new budget and scope capacity.",
+              "calc_result_ids": [
+                "calc_01"
+              ]
+            }
+          }
+        }
+      ]
+    },
+    {
+      "kind": "review",
+      "turn": 3,
+      "ok": true,
+      "errors": [],
+      "warnings": [],
+      "round": 0
+    },
+    {
+      "kind": "tool_result",
+      "turn": 3,
+      "id": "call_9fe4bf0423a74be999be5337f7afc44a",
+      "name": "submit_plan",
+      "is_error": false,
+      "result": {
+        "status": "accepted"
+      }
+    },
+    {
+      "kind": "final",
+      "status": "accepted",
+      "turns": 3,
+      "validation": []
+    }
+  ],
+  "final_row": {
+    "case_id": "case_34",
+    "allocations_json": "[]",
+    "unallocated_budget_usd": "0",
+    "decision_metrics_json": "[{\"ad_variant_id\":\"ad_13\",\"scope\":{\"scope_id\":\"scope_125\"},\"primary\":{\"name\":\"cost_per_outcome\",\"value\":6.0,\"unit\":\"USD\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"seven_day_uninstall_rate\",\"value\":7.14,\"unit\":\"percent\",\"status\":\"confirmed\",\"operator\":\"<=\",\"limit\":10,\"meets_limit\":true},\"spend_usd\":54.0,\"qualifying_outcomes\":9.0}]",
+    "creative_recommendations_json": "[{\"ad_variant_id\":\"ad_13\",\"element\":\"opening visual\",\"proposed_change\":\"Test replacing the opening shot with the later pickup-time selector graphic; retain the existing copy and CTA.\",\"reference\":\"00:04–00:07.8\",\"reason\":\"The selector segment has more CTA clicks per 100 starting playbacks than the current opening; this is a test hypothesis, not proof of causation.\",\"source_id\":\"video-segment_473\"}]",
+    "comparisons_json": "[{\"status\":\"proposed\",\"comparison_id\":null,\"arms\":[\"Current opening\",\"Pickup-selector opening\"],\"varied\":[\"opening visual\"],\"held_fixed\":[\"Seattle audience\",\"ad copy\",\"CTA\",\"offer\",\"placement\",\"remaining creative\"],\"decision_rule\":\"Randomly assign audiences and compare settled cost per fulfilled first paid in-app order from attributed new installs, counting each customer once and excluding canceled, refunded and duplicate orders; favor lower cost only if seven-day uninstall rate is confirmed at or below 10%. Apply the 24-hour install and 48-hour order attribution windows and require fulfillment at a participating store.\"}]",
+    "evidence_refs_json": "[{\"source_id\":\"case_34\",\"detail\":\"Seattle request, zero budget and seven-day uninstall limit.\"},{\"source_id\":\"outcome-report_1040\",\"detail\":\"Settled first fulfilled attributed orders for ad_13 in Seattle.\"},{\"source_id\":\"secondary-report_581\",\"detail\":\"Confirmed seven-day uninstall rate for ad_13 in Seattle.\"},{\"source_id\":\"ad_13\",\"detail\":\"Exact creative copy, CTA and video scene reading.\"},{\"source_id\":\"video-segment_443\",\"detail\":\"Current opening segment CTA clicks per 100 starting playbacks.\"},{\"source_id\":\"video-segment_473\",\"detail\":\"Later pickup-time selector segment CTA clicks per 100 starting playbacks.\"}]",
+    "rationale": "No new Seattle allocation: the budget and scope cap are $0. The current 00:00–00:03 opening gets 0.71 CTA clicks per 100 starting playbacks versus 5.28 for the 00:04–00:07.8 selector; these observational rates do not establish causation. Test moving the selector into the opening, then compare settled cost per qualifying fulfilled order and require uninstalls at or below 10%. Funding would require new budget and scope capacity."
+  }
+}

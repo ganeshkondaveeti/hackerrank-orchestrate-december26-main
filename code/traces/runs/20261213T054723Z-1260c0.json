@@ -1,0 +1,253 @@
+{
+  "run_id": "20261213T054723Z-1260c0",
+  "started": "2026-12-13T05:47:23.122814+00:00",
+  "finished": "2026-12-13T05:52:04.406302+00:00",
+  "code_sha256": "b4d7c9d2e62c24e2df7b9dbf1baec997cffba24c2fbdc426ace75f4b4de79185",
+  "prompts": {
+    "version": "1",
+    "prompts": [
+      "understand.md",
+      "agent_system.md",
+      "inspect_media.md",
+      "ab_text.md",
+      "judge_rubric.md"
+    ]
+  },
+  "provider": "openai",
+  "roles": {
+    "understand": {
+      "model": "gpt-6.1-terra",
+      "effort": "low",
+      "max_tokens": 4096,
+      "case_models": []
+    },
+    "agent": {
+      "model": "gpt-6.1-terra",
+      "effort": "medium",
+      "max_tokens": 8192,
+      "case_models": [
+        [
+          "gpt-6.1-terra",
+          1
+        ]
+      ]
+    },
+    "inspect_media": {
+      "model": "gpt-6.1-terra",
+      "effort": "low",
+      "max_tokens": 4096,
+      "case_models": []
+    },
+    "ab_text": {
+      "model": "gpt-6.1-terra",
+      "effort": "low",
+      "max_tokens": 2048,
+      "case_models": []
+    },
+    "judge": {
+      "model": "gpt-6.1-terra",
+      "effort": "low",
+      "max_tokens": 4096,
+      "case_models": []
+    }
+  },
+  "settings": {
+    "paths": {
+      "dataset": "/Users/gkondave/Documents/Python/Agents/Antigravity/hackerrank-orchestrate-december26-main/dataset",
+      "output": "/Users/gkondave/Documents/Python/Agents/Antigravity/hackerrank-orchestrate-december26-main/output.csv",
+      "traces": "/Users/gkondave/Documents/Python/Agents/Antigravity/hackerrank-orchestrate-december26-main/code/traces",
+      "cache": "/Users/gkondave/Documents/Python/Agents/Antigravity/hackerrank-orchestrate-december26-main/code/.cache",
+      "notes": "/Users/gkondave/Documents/Python/Agents/Antigravity/hackerrank-orchestrate-december26-main/code/notes"
+    },
+    "llm": {
+      "fallback_beta": "server-side-fallback-2026-07-01",
+      "fallbacks": "default",
+      "cache_ttl": "5m",
+      "response_cache": true,
+      "provider": "openai"
+    },
+    "roles": {
+      "understand": {
+        "model": "gpt-6.1-terra",
+        "effort": "low",
+        "max_tokens": 4096,
+        "case_models": []
+      },
+      "agent": {
+        "model": "gpt-6.1-terra",
+        "effort": "medium",
+        "max_tokens": 8192,
+        "case_models": [
+          [
+            "gpt-6.1-terra",
+            1
+          ]
+        ]
+      },
+      "inspect_media": {
+        "model": "gpt-6.1-terra",
+        "effort": "low",
+        "max_tokens": 4096,
+        "case_models": []
+      },
+      "ab_text": {
+        "model": "gpt-6.1-terra",
+        "effort": "low",
+        "max_tokens": 2048,
+        "case_models": []
+      },
+      "judge": {
+        "model": "gpt-6.1-terra",
+        "effort": "low",
+        "max_tokens": 4096,
+        "case_models": []
+      }
+    },
+    "agent": {
+      "max_turns": 12,
+      "correction_rounds": 2,
+      "max_media_inspections": 4
+    },
+    "run": {
+      "concurrency": 4,
+      "cost_guard_cases": 10,
+      "cost_guard_multiplier": 1.5,
+      "estimate_per_case_usd": 0
+    },
+    "evaluation": {
+      "tie_tolerance": 0.01,
+      "value_tolerance": 0.01,
+      "money_tolerance": 0.005
+    },
+    "pricing": {
+      "checked_on": "2026-12-12",
+      "source": "claude-api skill model table (cached 2026-11-03); verify at the live pricing page",
+      "cache_write_5m_multiplier": 1.25,
+      "cache_write_1h_multiplier": 2.0,
+      "batch_discount": 0.5,
+      "models": {
+        "claude-opus-5-5": {
+          "input": 4.0,
+          "output": 20.0,
+          "cache_read": 0.2
+        },
+        "claude-sonnet-5-5": {
+          "input": 2.0,
+          "output": 10.0,
+          "cache_read": 0.1
+        },
+        "gemini-3.5-flash-lite": {
+          "input": 0,
+          "output": 0,
+          "cache_read": 0
+        },
+        "gemini-3.1-flash-lite": {
+          "input": 0,
+          "output": 0,
+          "cache_read": 0
+        },
+        "gemini-3.8-flash": {
+          "input": 0,
+          "output": 0,
+          "cache_read": 0
+        },
+        "gemini-3.6-flash": {
+          "input": 0,
+          "output": 0,
+          "cache_read": 0
+        },
+        "qwen/qwen3.8-27b": {
+          "input": 0,
+          "output": 0,
+          "cache_read": 0
+        },
+        "openai/gpt-oss-120b": {
+          "input": 0,
+          "output": 0,
+          "cache_read": 0
+        },
+        "openai/gpt-oss-20b": {
+          "input": 0,
+          "output": 0,
+          "cache_read": 0
+        },
+        "claude-haiku-5-5": {
+          "input": 0.1,
+          "output": 0.5,
+          "cache_read": 0.01
+        },
+        "gpt-6.1-terra": {
+          "input": 1.0,
+          "output": 5.0,
+          "cache_read": 0.05
+        }
+      }
+    },
+    "sources": [
+      "/Users/gkondave/Documents/Python/Agents/Antigravity/hackerrank-orchestrate-december26-main/code/settings.example.toml",
+      "environment",
+      "LLM_PROVIDER"
+    ]
+  },
+  "pricing_checked_on": "2026-12-12",
+  "requests": "/private/tmp/claude-501/s/385494384723/scratchpad/tuning_requests.csv",
+  "output": "/private/tmp/claude-501/s/385494384723/scratchpad/round4b_output.csv",
+  "output_sha256": "c184375ec6fd939ceba0bc8ee1882669f0c633288da958f99b2131119afda122",
+  "written": [
+    "case_34",
+    "case_01",
+    "case_02",
+    "case_05",
+    "case_06",
+    "case_07",
+    "case_10",
+    "case_12",
+    "case_13",
+    "case_09",
+    "case_15",
+    "case_16",
+    "case_18",
+    "case_17",
+    "case_32",
+    "case_33",
+    "case_22",
+    "case_24",
+    "case_25",
+    "case_26",
+    "case_28",
+    "case_29",
+    "case_637",
+    "case_30",
+    "case_636"
+  ],
+  "skipped": 0,
+  "failed": {},
+  "statuses": {
+    "case_34": "accepted",
+    "case_01": "accepted",
+    "case_02": "accepted",
+    "case_05": "accepted",
+    "case_06": "accepted",
+    "case_07": "accepted",
+    "case_10": "accepted",
+    "case_12": "accepted",
+    "case_13": "accepted",
+    "case_09": "accepted",
+    "case_15": "accepted",
+    "case_16": "accepted",
+    "case_18": "accepted",
+    "case_17": "accepted",
+    "case_32": "accepted",
+    "case_33": "accepted",
+    "case_22": "accepted",
+    "case_24": "accepted",
+    "case_25": "accepted",
+    "case_26": "accepted",
+    "case_28": "accepted",
+    "case_29": "accepted",
+    "case_637": "accepted",
+    "case_30": "accepted",
+    "case_636": "accepted"
+  },
+  "stopped": null
+}

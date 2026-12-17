@@ -1,0 +1,750 @@
+{
+  "case_id": "case_350",
+  "run_id": "20261213T082651Z-d322f2",
+  "calls": [
+    {
+      "role": "understand",
+      "model": "gpt-6.1-terra",
+      "case_id": "case_350",
+      "input_tokens": 325,
+      "output_tokens": 188,
+      "cache_creation_input_tokens": 0,
+      "cache_read_input_tokens": 2027,
+      "batch": false,
+      "cache_hit": false,
+      "latency_ms": 5446,
+      "stop_reason": "end_turn",
+      "prompt_hash": "6495e5efcac354fb1bf362647b29322f53c7be12a11a0a3e370ff23017691f38",
+      "run_id": "20261213T082651Z-d322f2"
+    },
+    {
+      "role": "agent",
+      "model": "gpt-6.1-terra",
+      "case_id": "case_350",
+      "input_tokens": 1113,
+      "output_tokens": 203,
+      "cache_creation_input_tokens": 0,
+      "cache_read_input_tokens": 4642,
+      "batch": false,
+      "cache_hit": false,
+      "latency_ms": 7655,
+      "stop_reason": "tool_use",
+      "prompt_hash": "ba099a6f6a4e9970abf66ecbc25113d3a463a114b056ee0430a11366636bc51c",
+      "run_id": "20261213T082651Z-d322f2"
+    },
+    {
+      "role": "agent",
+      "model": "gpt-6.1-terra",
+      "case_id": "case_350",
+      "input_tokens": 1429,
+      "output_tokens": 695,
+      "cache_creation_input_tokens": 0,
+      "cache_read_input_tokens": 5752,
+      "batch": false,
+      "cache_hit": false,
+      "latency_ms": 9517,
+      "stop_reason": "tool_use",
+      "prompt_hash": "3629800913f587edd610e50cc3b0de28448e4cdecc29951389d1eab1dd4472f4",
+      "run_id": "20261213T082651Z-d322f2"
+    },
+    {
+      "role": "agent",
+      "model": "gpt-6.1-terra",
+      "case_id": "case_350",
+      "input_tokens": 629,
+      "output_tokens": 607,
+      "cache_creation_input_tokens": 0,
+      "cache_read_input_tokens": 7178,
+      "batch": false,
+      "cache_hit": false,
+      "latency_ms": 8007,
+      "stop_reason": "tool_use",
+      "prompt_hash": "7461638274f4dc5f5deb8e38d01e8ae8d2d2a5a586a89c61f4bf54e42bdb3040",
+      "run_id": "20261213T082651Z-d322f2"
+    }
+  ],
+  "notes": [],
+  "request": {
+    "case_id": "case_350",
+    "campaign_id": "campaign_18",
+    "question": "A past campaign report looks stronger. Does it give us a usable benchmark for this client, and where should we spend for fulfilled first grocery orders? Use delivery_2195 as the reference extract for this review. Count one paid and fulfilled first grocery order per eligible customer.",
+    "as_of": "2026-07-05",
+    "decision_deadline": "2026-07-09",
+    "budget_usd": 160.0,
+    "objective": "cost_per_outcome",
+    "success_event": "fulfilled_eligible_first_grocery_order",
+    "outcome_value_usd": null,
+    "incentive_cost_usd": null,
+    "secondary_metric": "substitution_rate",
+    "secondary_operator": "<=",
+    "secondary_limit_pct": 10.0,
+    "request_set": "scored",
+    "source_id": "case_350"
+  },
+  "facts": {
+    "asks": [
+      {
+        "kind": "peer_benchmark_check",
+        "description": "Determine whether the past campaign report provides a usable benchmark for this client."
+      },
+      {
+        "kind": "allocation",
+        "description": "Recommend where to spend for fulfilled first grocery orders."
+      }
+    ],
+    "value_terms": [],
+    "test_pricing": null,
+    "result_needed_by": null,
+    "directives": {
+      "single_lead": false,
+      "max_placements": null,
+      "named_markets": [],
+      "fill_to_cap": false,
+      "reserve_usd": null,
+      "single_block": false,
+      "other": [
+        "Use delivery_2195 as the reference extract for the review."
+      ]
+    },
+    "block_quotes": [],
+    "projection_rule": null,
+    "counting_rule": "One paid and fulfilled first grocery order per eligible customer.",
+    "named_ads": [],
+    "named_scopes": [],
+    "stated_secondary_window_days": null
+  },
+  "overview": "# Campaign block\ncampaign_id: campaign_18\nbrand: Amazon\nheadline: Win the first Amazon Grocery basket\nabout: Get shoppers who are new to Amazon Grocery to place and receive their first grocery order in eligible delivery ZIP codes in Atlanta and Chicago.\nprimary metric: Cost per fulfilled first grocery order.\nqualifying outcome: One paid, fulfilled first grocery order per eligible customer.\ntotal budget usd: 640 | testing allowance usd: 320\ndecision deadline: Within four days of the reporting cutoff and after orders from the comparison window settle.\n\n## Campaign ads (ad_id | media | cta | copy)\n- ad_81 | video | Shop Now | Planning dinners for the week? Build your first Amazon Grocery basket and check delivery for your ZIP code.\n- ad_82 | video | Shop Now | Restock the pantry with your first Amazon Grocery order. See which grocery staples are available for delivery where you live.\n- ad_83 | video | Shop Now | Spend less on the many, many, many mouths you feed on Amazon Grocery. 🥪🥪🥪 Spend Less. Amazon Grocery. Shop 1000+ items under $5\n- ad_84 | video | Shop Now | Fibermaxxing leading to walletmaxxing? Spend less on your latest health trends on Amazon Grocery. 🥬🍎🥕 Spend Less. Amazon Grocery. Shop 1000+ items under $5\n- ad_170 | video | Shop Now | Check grocery delivery for your ZIP code before building a basket.\nPlanning dinners for the week? Build your first Amazon Grocery basket and check delivery for your ZIP code.\n- ad_220 | video | Shop Now | Check delivery for your ZIP code before building your first Amazon Grocery basket.\n- ad_221 | video | Shop Now | Check delivery for your ZIP code before building your first Amazon Grocery basket.\n\n## Peer ads, benchmarks only, never funded (ad_id | brand | media | cta | copy)\n- none\n\n# Case block\ncase_id: case_350 | as_of: 2026-07-05 | decision_deadline: 2026-07-09\nbudget_usd: 160 | objective: cost_per_outcome | success_event: fulfilled_eligible_first_grocery_order\noutcome_value_usd: - | incentive_cost_usd: -\nsecondary: substitution_rate <= 10 percent\nquestion: A past campaign report looks stronger. Does it give us a usable benchmark for this client, and where should we spend for fulfilled first grocery orders? Use delivery_2195 as the reference extract for this review. Count one paid and fulfilled first grocery order per eligible customer.\n\n## Request facts (checked against the case)\n{\"asks\":[{\"kind\":\"peer_benchmark_check\",\"description\":\"Determine whether the past campaign report provides a usable benchmark for this client.\"},{\"kind\":\"allocation\",\"description\":\"Recommend where to spend for fulfilled first grocery orders.\"}],\"directives\":{\"other\":[\"Use delivery_2195 as the reference extract for the review.\"]},\"counting_rule\":\"One paid and fulfilled first grocery order per eligible customer.\"}\n\n## Client scopes (scope_id | eligible | scope cap usd | country | region | audience | platform | channel | device | os | language | age band)\n- scope_1248 | no | - | US | Atlanta | First-time shoppers pricing their weekly grocery basket | Facebook | facebook_feed | mobile | iOS | en-US | 18+\n- scope_1249 | yes | 160 | US | Atlanta | First-time shoppers pricing their weekly grocery basket | Facebook | facebook_feed | mobile | iOS | en-US | 18+\n- scope_1250 | no | - | US | Chicago | First-time shoppers pricing their weekly grocery basket | Facebook | facebook_feed | mobile | Android | en-US | 18+\n\n## Deliveries (delivery_id | ad | scope | date | spend usd | impressions | clicks | fulfilled_eligible_first_grocery_order: status count report | substitution_rate: status numerator/denominator report)\n- delivery_2192 | ad_81 | scope_1249 | 2026-06-24 | 960.57 | 88153 | 2093 | confirmed 273 outcome-report_4606 | confirmed 26/416 secondary-report_2227\n- delivery_2193 | ad_82 | scope_1249 | 2026-06-24 | 960.57 | 65677 | 2126 | confirmed 221 outcome-report_4608 | confirmed 65/819 secondary-report_2228\n- delivery_2194 | ad_82 | scope_1250 | 2026-05-27 | 1131.26 | 105460 | 4433 | confirmed 403 outcome-report_4610 | confirmed 117/1547 secondary-report_2229\n- delivery_2195 | ad_81 | scope_1248 | 2026-06-03 | 907.14 | 94575 | 3770 | unavailable - - | unavailable -/- -\n\n## Ad limits (limit_id | ad | scope | state | max spend usd | remaining capacity | effective | reason)\n- none\n\n## A/B tests touching this case (comparison_id: arm_id -> delivery_id; changed; held fixed)\n- none\n\n## Video segment reports available (delivery_id: rows)\n- none",
+  "events": [
+    {
+      "kind": "turn",
+      "turn": 1,
+      "model": "gpt-6.1-terra",
+      "stop_reason": "tool_use",
+      "text": null,
+      "tool_calls": [
+        {
+          "id": "call_4d5fe388b3524abebba50c5761516974",
+          "name": "compute_all_pairs",
+          "input": {}
+        },
+        {
+          "id": "call_a5393af6fc484c08ab63a4cf850d7cbf",
+          "name": "get_outcomes",
+          "input": {
+            "delivery_id": "delivery_2195"
+          }
+        },
+        {
+          "id": "call_ae693af763e64f0390bb3202dd4a6764",
+          "name": "get_secondary",
+          "input": {
+            "delivery_id": "delivery_2195",
+            "metric": "substitution_rate"
+          }
+        },
+        {
+          "id": "call_8be4efc6db224151a720add75573f871",
+          "name": "list_peer_ads",
+          "input": {
+            "campaign_id": "campaign_18"
+          }
+        },
+        {
+          "id": "call_55b30006fcee4527b54f65d774628461",
+          "name": "list_case_scopes",
+          "input": {
+            "case_id": "case_350"
+          }
+        },
+        {
+          "id": "call_15804284374043a2b8269e525140dc73",
+          "name": "get_brief",
+          "input": {
+            "campaign_id": "campaign_18"
+          }
+        },
+        {
+          "id": "call_2ad2fcd7e763480bb444ce78a1c3ad5f",
+          "name": "get_ad_limits",
+          "input": {}
+        },
+        {
+          "id": "call_50d5e6f5ca454a648ef5f3910a196143",
+          "name": "list_deliveries",
+          "input": {
+            "scope_id": "scope_1248",
+            "ad_id": "ad_81"
+          }
+        }
+      ]
+    },
+    {
+      "kind": "tool_result",
+      "turn": 1,
+      "id": "call_4d5fe388b3524abebba50c5761516974",
+      "name": "compute_all_pairs",
+      "is_error": false,
+      "result": {
+        "budget_usd": 160.0,
+        "how_to_read": "pair_cap_usd is the most new money this plan may give the pair. Past spend in decision_entry is history: do not subtract it from pair_cap_usd. To fill a pair to its cap, allocate pair_cap_usd (or less if scope_cap_usd, shared by every ad in the scope, or the budget runs out first).",
+        "objective": "cost_per_outcome",
+        "pairs": [
+          {
+            "ad_id": "ad_81",
+            "binding": "scope_cap",
+            "blockers": [],
+            "decision_entry": {
+              "ad_variant_id": "ad_81",
+              "primary": {
+                "name": "cost_per_outcome",
+                "status": "confirmed",
+                "unit": "USD",
+                "value": 3.52
+              },
+              "qualifying_outcomes": 273,
+              "scope": {
+                "scope_id": "scope_1249"
+              },
+              "secondary": {
+                "limit": 10,
+                "meets_limit": true,
+                "name": "substitution_rate",
+                "operator": "<=",
+                "status": "confirmed",
+                "unit": "percent",
+                "value": 6.25
+              },
+              "spend_usd": 960.57
+            },
+            "fundable": true,
+            "notes": [],
+            "pair_cap_usd": 160.0,
+            "rank_value": {
+              "exact": 3.5185714285714287,
+              "order": "lower is better",
+              "status": "confirmed",
+              "value": 3.52
+            },
+            "result_id": "calc_01",
+            "scope_cap_usd": 160.0,
+            "scope_id": "scope_1249",
+            "upcoming_limits": []
+          },
+          {
+            "ad_id": "ad_82",
+            "binding": "scope_cap",
+            "blockers": [],
+            "decision_entry": {
+              "ad_variant_id": "ad_82",
+              "primary": {
+                "name": "cost_per_outcome",
+                "status": "confirmed",
+                "unit": "USD",
+                "value": 4.35
+              },
+              "qualifying_outcomes": 221,
+              "scope": {
+                "scope_id": "scope_1249"
+              },
+              "secondary": {
+                "limit": 10,
+                "meets_limit": true,
+                "name": "substitution_rate",
+                "operator": "<=",
+                "status": "confirmed",
+                "unit": "percent",
+                "value": 7.94
+              },
+              "spend_usd": 960.57
+            },
+            "fundable": true,
+            "notes": [],
+            "pair_cap_usd": 160.0,
+            "rank_value": {
+              "exact": 4.346470588235294,
+              "order": "lower is better",
+              "status": "confirmed",
+              "value": 4.35
+            },
+            "result_id": "calc_02",
+            "scope_cap_usd": 160.0,
+            "scope_id": "scope_1249",
+            "upcoming_limits": []
+          }
+        ]
+      }
+    },
+    {
+      "kind": "tool_result",
+      "turn": 1,
+      "id": "call_a5393af6fc484c08ab63a4cf850d7cbf",
+      "name": "get_outcomes",
+      "is_error": false,
+      "result": {
+        "as_of": "2026-07-05",
+        "delivery_id": "delivery_2195",
+        "snapshots": [
+          {
+            "count": 3770,
+            "delivery_id": "delivery_2195",
+            "event": "outbound_click",
+            "measurement_definition": "Paid outbound clicks. Reporting window 2026-05-28 through 2026-06-03.",
+            "report_id": "outcome-report_4612",
+            "reported_on": "2026-06-04",
+            "settles_on": null,
+            "source_id": "outcome-report_4612",
+            "stage": "funnel",
+            "status": "confirmed"
+          }
+        ]
+      }
+    },
+    {
+      "kind": "tool_result",
+      "turn": 1,
+      "id": "call_ae693af763e64f0390bb3202dd4a6764",
+      "name": "get_secondary",
+      "is_error": false,
+      "result": {
+        "as_of": "2026-07-05",
+        "snapshot": {
+          "delivery_id": "delivery_2195",
+          "denominator": null,
+          "metric": "substitution_rate",
+          "numerator": null,
+          "report_id": null,
+          "reported_on": null,
+          "settles_on": null,
+          "source_id": null,
+          "stated_window_days": null,
+          "status": "unavailable",
+          "window_days": null
+        }
+      }
+    },
+    {
+      "kind": "tool_result",
+      "turn": 1,
+      "id": "call_8be4efc6db224151a720add75573f871",
+      "name": "list_peer_ads",
+      "is_error": false,
+      "result": {
+        "as_of": "2026-07-05",
+        "peer_ads": []
+      }
+    },
+    {
+      "kind": "tool_result",
+      "turn": 1,
+      "id": "call_55b30006fcee4527b54f65d774628461",
+      "name": "list_case_scopes",
+      "is_error": false,
+      "result": {
+        "case_id": "case_350",
+        "scopes": [
+          {
+            "age_band": "18+",
+            "audience": "First-time shoppers pricing their weekly grocery basket",
+            "case_id": "case_350",
+            "channel": "facebook_feed",
+            "country": "US",
+            "device": "mobile",
+            "eligible": false,
+            "language": "en-US",
+            "max_spend_usd": null,
+            "os": "iOS",
+            "platform": "Facebook",
+            "region": "Atlanta",
+            "scope_id": "scope_1248",
+            "source_id": "scope_1248"
+          },
+          {
+            "age_band": "18+",
+            "audience": "First-time shoppers pricing their weekly grocery basket",
+            "case_id": "case_350",
+            "channel": "facebook_feed",
+            "country": "US",
+            "device": "mobile",
+            "eligible": true,
+            "language": "en-US",
+            "max_spend_usd": 160.0,
+            "os": "iOS",
+            "platform": "Facebook",
+            "region": "Atlanta",
+            "scope_id": "scope_1249",
+            "source_id": "scope_1249"
+          },
+          {
+            "age_band": "18+",
+            "audience": "First-time shoppers pricing their weekly grocery basket",
+            "case_id": "case_350",
+            "channel": "facebook_feed",
+            "country": "US",
+            "device": "mobile",
+            "eligible": false,
+            "language": "en-US",
+            "max_spend_usd": null,
+            "os": "Android",
+            "platform": "Facebook",
+            "region": "Chicago",
+            "scope_id": "scope_1250",
+            "source_id": "scope_1250"
+          }
+        ]
+      }
+    },
+    {
+      "kind": "tool_result",
+      "turn": 1,
+      "id": "call_15804284374043a2b8269e525140dc73",
+      "name": "get_brief",
+      "is_error": false,
+      "result": {
+        "brief": {
+          "about": "Get shoppers who are new to Amazon Grocery to place and receive their first grocery order in eligible delivery ZIP codes in Atlanta and Chicago.",
+          "brand": "Amazon",
+          "campaign_id": "campaign_18",
+          "decision_deadline_text": "Within four days of the reporting cutoff and after orders from the comparison window settle.",
+          "headline": "Win the first Amazon Grocery basket",
+          "primary_metric_text": "Cost per fulfilled first grocery order.",
+          "qualifying_outcome": "One paid, fulfilled first grocery order per eligible customer.",
+          "source_id": "campaign_18",
+          "testing_allowance_usd": 320.0,
+          "total_budget_usd": 640.0
+        }
+      }
+    },
+    {
+      "kind": "tool_result",
+      "turn": 1,
+      "id": "call_2ad2fcd7e763480bb444ce78a1c3ad5f",
+      "name": "get_ad_limits",
+      "is_error": false,
+      "result": {
+        "as_of": "2026-07-05",
+        "limits": []
+      }
+    },
+    {
+      "kind": "tool_result",
+      "turn": 1,
+      "id": "call_50d5e6f5ca454a648ef5f3910a196143",
+      "name": "list_deliveries",
+      "is_error": false,
+      "result": {
+        "as_of": "2026-07-05",
+        "deliveries": [
+          {
+            "ad_id": "ad_81",
+            "clicks": 3770,
+            "delivery_date": "2026-06-03",
+            "delivery_id": "delivery_2195",
+            "impressions": 94575,
+            "interactions": 4381,
+            "scope_id": "scope_1248",
+            "source_id": "delivery_2195",
+            "spend_usd": 907.14,
+            "video_starts": 26429
+          }
+        ]
+      }
+    },
+    {
+      "kind": "turn",
+      "turn": 2,
+      "model": "gpt-6.1-terra",
+      "stop_reason": "tool_use",
+      "text": null,
+      "tool_calls": [
+        {
+          "id": "call_6500b9ba0e2a41b8aff73bfd9b308319",
+          "name": "check_plan",
+          "input": {
+            "plan": {
+              "allocations": [
+                {
+                  "ad_variant_id": "ad_81",
+                  "scope": {
+                    "scope_id": "scope_1249"
+                  },
+                  "allocation_usd": 160
+                }
+              ],
+              "decision_metrics": [
+                {
+                  "ad_variant_id": "ad_81",
+                  "primary": {
+                    "name": "cost_per_outcome",
+                    "status": "confirmed",
+                    "unit": "USD",
+                    "value": 3.52
+                  },
+                  "qualifying_outcomes": 273,
+                  "scope": {
+                    "scope_id": "scope_1249"
+                  },
+                  "secondary": {
+                    "limit": 10,
+                    "meets_limit": true,
+                    "name": "substitution_rate",
+                    "operator": "<=",
+                    "status": "confirmed",
+                    "unit": "percent",
+                    "value": 6.25
+                  },
+                  "spend_usd": 960.57
+                },
+                {
+                  "ad_variant_id": "ad_82",
+                  "primary": {
+                    "name": "cost_per_outcome",
+                    "status": "confirmed",
+                    "unit": "USD",
+                    "value": 4.35
+                  },
+                  "qualifying_outcomes": 221,
+                  "scope": {
+                    "scope_id": "scope_1249"
+                  },
+                  "secondary": {
+                    "limit": 10,
+                    "meets_limit": true,
+                    "name": "substitution_rate",
+                    "operator": "<=",
+                    "status": "confirmed",
+                    "unit": "percent",
+                    "value": 7.94
+                  },
+                  "spend_usd": 960.57
+                }
+              ],
+              "creative_recommendations": [],
+              "comparisons": [],
+              "evidence_refs": [
+                {
+                  "source_id": "case_350",
+                  "detail": "$160 budget, fulfilled first-order objective and substitution rate at most 10%."
+                },
+                {
+                  "source_id": "campaign_18",
+                  "detail": "One paid and fulfilled first grocery order per eligible customer."
+                },
+                {
+                  "source_id": "scope_1249",
+                  "detail": "Eligible Atlanta Facebook feed placement; $160 shared scope cap."
+                },
+                {
+                  "source_id": "scope_1248",
+                  "detail": "Reference extract's Atlanta scope is ineligible despite matching displayed dimensions."
+                },
+                {
+                  "source_id": "delivery_2195",
+                  "detail": "Requested reference extract from an earlier window."
+                },
+                {
+                  "source_id": "outcome-report_4612",
+                  "detail": "Reference extract reports outbound clicks, not qualifying fulfilled orders; substitution data are unavailable."
+                },
+                {
+                  "source_id": "outcome-report_4606",
+                  "detail": "Confirmed eligible first orders for ad_81 in scope_1249."
+                },
+                {
+                  "source_id": "secondary-report_2227",
+                  "detail": "Confirmed substitution rate for ad_81 in scope_1249."
+                },
+                {
+                  "source_id": "outcome-report_4608",
+                  "detail": "Confirmed eligible first orders for ad_82 in scope_1249."
+                },
+                {
+                  "source_id": "secondary-report_2228",
+                  "detail": "Confirmed substitution rate for ad_82 in scope_1249."
+                }
+              ],
+              "rationale": "Fund ad_81 in eligible Atlanta scope_1249: $3.52 per fulfilled order versus ad_82's $4.35; both pass the substitution limit. The entire $160 budget is allocated. The delivery_2195 past extract is not a usable order benchmark: its scope is ineligible and it reports clicks, not fulfilled orders or substitution; comparable confirmed outcomes and substitution data could change that assessment or the allocation.",
+              "calc_result_ids": [
+                "calc_01",
+                "calc_02"
+              ]
+            }
+          }
+        }
+      ]
+    },
+    {
+      "kind": "tool_result",
+      "turn": 2,
+      "id": "call_6500b9ba0e2a41b8aff73bfd9b308319",
+      "name": "check_plan",
+      "is_error": false,
+      "result": {
+        "status": "OK",
+        "warnings": []
+      }
+    },
+    {
+      "kind": "turn",
+      "turn": 3,
+      "model": "gpt-6.1-terra",
+      "stop_reason": "tool_use",
+      "text": null,
+      "tool_calls": [
+        {
+          "id": "call_3fc45dc79d574943b43a7ab3c133f91d",
+          "name": "submit_plan",
+          "input": {
+            "plan": {
+              "allocations": [
+                {
+                  "ad_variant_id": "ad_81",
+                  "scope": {
+                    "scope_id": "scope_1249"
+                  },
+                  "allocation_usd": 160
+                }
+              ],
+              "decision_metrics": [
+                {
+                  "ad_variant_id": "ad_81",
+                  "primary": {
+                    "name": "cost_per_outcome",
+                    "status": "confirmed",
+                    "unit": "USD",
+                    "value": 3.52
+                  },
+                  "qualifying_outcomes": 273,
+                  "scope": {
+                    "scope_id": "scope_1249"
+                  },
+                  "secondary": {
+                    "limit": 10,
+                    "meets_limit": true,
+                    "name": "substitution_rate",
+                    "operator": "<=",
+                    "status": "confirmed",
+                    "unit": "percent",
+                    "value": 6.25
+                  },
+                  "spend_usd": 960.57
+                },
+                {
+                  "ad_variant_id": "ad_82",
+                  "primary": {
+                    "name": "cost_per_outcome",
+                    "status": "confirmed",
+                    "unit": "USD",
+                    "value": 4.35
+                  },
+                  "qualifying_outcomes": 221,
+                  "scope": {
+                    "scope_id": "scope_1249"
+                  },
+                  "secondary": {
+                    "limit": 10,
+                    "meets_limit": true,
+                    "name": "substitution_rate",
+                    "operator": "<=",
+                    "status": "confirmed",
+                    "unit": "percent",
+                    "value": 7.94
+                  },
+                  "spend_usd": 960.57
+                }
+              ],
+              "creative_recommendations": [],
+              "comparisons": [],
+              "evidence_refs": [
+                {
+                  "source_id": "case_350",
+                  "detail": "$160 budget, fulfilled first-order objective and substitution rate at most 10%."
+                },
+                {
+                  "source_id": "campaign_18",
+                  "detail": "One paid and fulfilled first grocery order per eligible customer."
+                },
+                {
+                  "source_id": "scope_1249",
+                  "detail": "Eligible Atlanta Facebook feed placement; $160 shared scope cap."
+                },
+                {
+                  "source_id": "scope_1248",
+                  "detail": "Reference extract's Atlanta scope is ineligible despite matching displayed dimensions."
+                },
+                {
+                  "source_id": "delivery_2195",
+                  "detail": "Requested reference extract from an earlier window."
+                },
+                {
+                  "source_id": "outcome-report_4612",
+                  "detail": "Reference extract reports outbound clicks, not qualifying fulfilled orders; substitution data are unavailable."
+                },
+                {
+                  "source_id": "outcome-report_4606",
+                  "detail": "Confirmed eligible first orders for ad_81 in scope_1249."
+                },
+                {
+                  "source_id": "secondary-report_2227",
+                  "detail": "Confirmed substitution rate for ad_81 in scope_1249."
+                },
+                {
+                  "source_id": "outcome-report_4608",
+                  "detail": "Confirmed eligible first orders for ad_82 in scope_1249."
+                },
+                {
+                  "source_id": "secondary-report_2228",
+                  "detail": "Confirmed substitution rate for ad_82 in scope_1249."
+                }
+              ],
+              "rationale": "Fund ad_81 in eligible Atlanta scope_1249: $3.52 per fulfilled order versus ad_82's $4.35; both pass the substitution limit. The entire $160 budget is allocated. The delivery_2195 past extract is not a usable order benchmark: its scope is ineligible and it reports clicks, not fulfilled orders or substitution; comparable confirmed outcomes and substitution data could change that assessment or the allocation.",
+              "calc_result_ids": [
+                "calc_01",
+                "calc_02"
+              ]
+            }
+          }
+        }
+      ]
+    },
+    {
+      "kind": "review",
+      "turn": 3,
+      "ok": true,
+      "errors": [],
+      "warnings": [],
+      "round": 0
+    },
+    {
+      "kind": "tool_result",
+      "turn": 3,
+      "id": "call_3fc45dc79d574943b43a7ab3c133f91d",
+      "name": "submit_plan",
+      "is_error": false,
+      "result": {
+        "status": "accepted"
+      }
+    },
+    {
+      "kind": "evidence_completed",
+      "added": [
+        "delivery_2192"
+      ]
+    },
+    {
+      "kind": "final",
+      "status": "accepted",
+      "turns": 3,
+      "validation": []
+    }
+  ],
+  "final_row": {
+    "case_id": "case_350",
+    "allocations_json": "[{\"ad_variant_id\":\"ad_81\",\"scope\":{\"scope_id\":\"scope_1249\"},\"allocation_usd\":160}]",
+    "unallocated_budget_usd": "0",
+    "decision_metrics_json": "[{\"ad_variant_id\":\"ad_81\",\"scope\":{\"scope_id\":\"scope_1249\"},\"primary\":{\"name\":\"cost_per_outcome\",\"value\":3.52,\"unit\":\"USD\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"substitution_rate\",\"value\":6.25,\"unit\":\"percent\",\"status\":\"confirmed\",\"operator\":\"<=\",\"limit\":10,\"meets_limit\":true},\"spend_usd\":960.57,\"qualifying_outcomes\":273.0},{\"ad_variant_id\":\"ad_82\",\"scope\":{\"scope_id\":\"scope_1249\"},\"primary\":{\"name\":\"cost_per_outcome\",\"value\":4.35,\"unit\":\"USD\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"substitution_rate\",\"value\":7.94,\"unit\":\"percent\",\"status\":\"confirmed\",\"operator\":\"<=\",\"limit\":10,\"meets_limit\":true},\"spend_usd\":960.57,\"qualifying_outcomes\":221.0}]",
+    "creative_recommendations_json": "[]",
+    "comparisons_json": "[]",
+    "evidence_refs_json": "[{\"source_id\":\"case_350\",\"detail\":\"$160 budget, fulfilled first-order objective and substitution rate at most 10%.\"},{\"source_id\":\"campaign_18\",\"detail\":\"One paid and fulfilled first grocery order per eligible customer.\"},{\"source_id\":\"scope_1249\",\"detail\":\"Eligible Atlanta Facebook feed placement; $160 shared scope cap.\"},{\"source_id\":\"scope_1248\",\"detail\":\"Reference extract's Atlanta scope is ineligible despite matching displayed dimensions.\"},{\"source_id\":\"delivery_2195\",\"detail\":\"Requested reference extract from an earlier window.\"},{\"source_id\":\"outcome-report_4612\",\"detail\":\"Reference extract reports outbound clicks, not qualifying fulfilled orders; substitution data are unavailable.\"},{\"source_id\":\"outcome-report_4606\",\"detail\":\"Confirmed eligible first orders for ad_81 in scope_1249.\"},{\"source_id\":\"secondary-report_2227\",\"detail\":\"Confirmed substitution rate for ad_81 in scope_1249.\"},{\"source_id\":\"outcome-report_4608\",\"detail\":\"Confirmed eligible first orders for ad_82 in scope_1249.\"},{\"source_id\":\"secondary-report_2228\",\"detail\":\"Confirmed substitution rate for ad_82 in scope_1249.\"},{\"source_id\":\"delivery_2192\",\"detail\":\"delivery behind the spend and outcomes of ad_81 in scope_1249\"}]",
+    "rationale": "Fund ad_81 in eligible Atlanta scope_1249: $3.52 per fulfilled order versus ad_82's $4.35; both pass the substitution limit. The entire $160 budget is allocated. The delivery_2195 past extract is not a usable order benchmark: its scope is ineligible and it reports clicks, not fulfilled orders or substitution; comparable confirmed outcomes and substitution data could change that assessment or the allocation."
+  }
+}

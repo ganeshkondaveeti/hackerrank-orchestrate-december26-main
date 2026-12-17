@@ -1,0 +1,564 @@
+{
+  "case_id": "case_498",
+  "run_id": "20261213T082651Z-d322f2",
+  "calls": [
+    {
+      "role": "understand",
+      "model": "gpt-6.1-terra",
+      "case_id": "case_498",
+      "input_tokens": 236,
+      "output_tokens": 178,
+      "cache_creation_input_tokens": 0,
+      "cache_read_input_tokens": 2027,
+      "batch": false,
+      "cache_hit": false,
+      "latency_ms": 6598,
+      "stop_reason": "end_turn",
+      "prompt_hash": "75c14ade38e3e089aa858943c512cb9d6a9f46d11cc88668f91a58207af4f546",
+      "run_id": "20261213T082651Z-d322f2"
+    },
+    {
+      "role": "agent",
+      "model": "gpt-6.1-terra",
+      "case_id": "case_498",
+      "input_tokens": 885,
+      "output_tokens": 90,
+      "cache_creation_input_tokens": 0,
+      "cache_read_input_tokens": 4642,
+      "batch": false,
+      "cache_hit": false,
+      "latency_ms": 2489,
+      "stop_reason": "tool_use",
+      "prompt_hash": "114f840c1ef25d770b992c0752ea6cacb8da0cc976cb5b1a09aac81b4cbfc74e",
+      "run_id": "20261213T082651Z-d322f2"
+    },
+    {
+      "role": "agent",
+      "model": "gpt-6.1-terra",
+      "case_id": "case_498",
+      "input_tokens": 831,
+      "output_tokens": 501,
+      "cache_creation_input_tokens": 0,
+      "cache_read_input_tokens": 5524,
+      "batch": false,
+      "cache_hit": false,
+      "latency_ms": 6883,
+      "stop_reason": "tool_use",
+      "prompt_hash": "46232f1c699ed72343cf43e8c3b1d7bd3e4da8da90a46ef0c92c530df6c4911d",
+      "run_id": "20261213T082651Z-d322f2"
+    },
+    {
+      "role": "agent",
+      "model": "gpt-6.1-terra",
+      "case_id": "case_498",
+      "input_tokens": 475,
+      "output_tokens": 453,
+      "cache_creation_input_tokens": 0,
+      "cache_read_input_tokens": 6352,
+      "batch": false,
+      "cache_hit": false,
+      "latency_ms": 6296,
+      "stop_reason": "tool_use",
+      "prompt_hash": "33ae2f7bf5b7420998032946b50b8e68412ec15be0423f8974885b6b2686d7a0",
+      "run_id": "20261213T082651Z-d322f2"
+    }
+  ],
+  "notes": [],
+  "request": {
+    "case_id": "case_498",
+    "campaign_id": "campaign_15",
+    "question": "Can we commit the last $145 today? The client needs fulfilled featured multipack orders and wants a plan before the booking deadline. Require at least 11 confirmed outcomes before funding an unproven option. Count each paid order for the featured multipack once it is fulfilled.",
+    "as_of": "2026-12-16",
+    "decision_deadline": "2026-12-19",
+    "budget_usd": 145.0,
+    "objective": "cost_per_outcome",
+    "success_event": "fulfilled_featured_multipack_order",
+    "outcome_value_usd": null,
+    "incentive_cost_usd": null,
+    "secondary_metric": "stock_related_cancellation_rate",
+    "secondary_operator": "<=",
+    "secondary_limit_pct": 8.0,
+    "request_set": "scored",
+    "source_id": "case_498"
+  },
+  "facts": {
+    "asks": [
+      {
+        "kind": "allocation",
+        "description": "Plan whether to commit the last $145 today before the booking deadline."
+      }
+    ],
+    "value_terms": [],
+    "test_pricing": null,
+    "result_needed_by": null,
+    "directives": {
+      "single_lead": false,
+      "max_placements": null,
+      "named_markets": [],
+      "fill_to_cap": false,
+      "reserve_usd": null,
+      "single_block": false,
+      "other": [
+        "Require at least 11 confirmed outcomes before funding an unproven option."
+      ]
+    },
+    "block_quotes": [],
+    "projection_rule": null,
+    "counting_rule": "Count each paid order for the featured multipack once it is fulfilled.",
+    "named_ads": [],
+    "named_scopes": [],
+    "stated_secondary_window_days": null
+  },
+  "overview": "# Campaign block\ncampaign_id: campaign_15\nbrand: Red Bull\nheadline: Get Red Bull into the festive shop\nabout: Sell the featured Red Bull multipack to adults shopping for festive gatherings in eligible retailer delivery areas in Greater London and the West Midlands.\nprimary metric: Cost per verified multipack order.\nqualifying outcome: Count a paid, fulfilled order for the featured pack once.\ntotal budget usd: 720 | testing allowance usd: 360\ndecision deadline: Within three days of the reporting cutoff and before the holiday fulfillment window closes.\n\n## Campaign ads (ad_id | media | cta | copy)\n- ad_67 | video | Learn more | Getting together over the holidays? Look for the featured Red Bull multipack at a participating retailer.\n- ad_68 | video | Learn more | Picking up drinks for the weekend? Check whether the featured Red Bull multipack is available from your retailer.\n- ad_69 | video | Learn more | A season full of plans? Red Bull gives you wiiings to do it all and make the most of every festive moment. Red Bull\n- ad_70 | video | Learn more | A season full of plans? Red Bull gives you wiiings to do it all and make the most of every festive moment. Red Bull\n- ad_166 | video | Learn more | Check participating retailers for the featured multipack before the holidays.\nGetting together over the holidays? Look for the featured Red Bull multipack at a participating retailer.\n\n## Peer ads, benchmarks only, never funded (ad_id | brand | media | cta | copy)\n- none\n\n# Case block\ncase_id: case_498 | as_of: 2026-12-16 | decision_deadline: 2026-12-19\nbudget_usd: 145 | objective: cost_per_outcome | success_event: fulfilled_featured_multipack_order\noutcome_value_usd: - | incentive_cost_usd: -\nsecondary: stock_related_cancellation_rate <= 8 percent\nquestion: Can we commit the last $145 today? The client needs fulfilled featured multipack orders and wants a plan before the booking deadline. Require at least 11 confirmed outcomes before funding an unproven option. Count each paid order for the featured multipack once it is fulfilled.\n\n## Request facts (checked against the case)\n{\"asks\":[{\"kind\":\"allocation\",\"description\":\"Plan whether to commit the last $145 today before the booking deadline.\"}],\"directives\":{\"other\":[\"Require at least 11 confirmed outcomes before funding an unproven option.\"]},\"counting_rule\":\"Count each paid order for the featured multipack once it is fulfilled.\"}\n\n## Client scopes (scope_id | eligible | scope cap usd | country | region | audience | platform | channel | device | os | language | age band)\n- scope_583 | yes | 145 | GB | Greater London | Holiday hosts checking Red Bull multipack availability | Facebook | facebook_stories | mobile | iOS | en-GB | 35-44\n\n## Deliveries (delivery_id | ad | scope | date | spend usd | impressions | clicks | fulfilled_featured_multipack_order: status count report | stock_related_cancellation_rate: status numerator/denominator report)\n- delivery_1201 | ad_67 | scope_583 | 2026-12-05 | 111.76 | 9745 | 309 | pending - outcome-report_2514 | confirmed 5/80 secondary-report_1270\n- delivery_1202 | ad_68 | scope_583 | 2026-12-05 | 111.76 | 9518 | 259 | confirmed 13 outcome-report_2513 | confirmed 4/74 secondary-report_1271\n\n## Ad limits (limit_id | ad | scope | state | max spend usd | remaining capacity | effective | reason)\n- ad-limit_115 | ad_68 | scope_583 | current | 72 | - | 2026-12-15 | Current approved ceiling for this delivery line.\n\n## A/B tests touching this case (comparison_id: arm_id -> delivery_id; changed; held fixed)\n- none\n\n## Video segment reports available (delivery_id: rows)\n- none",
+  "events": [
+    {
+      "kind": "turn",
+      "turn": 1,
+      "model": "gpt-6.1-terra",
+      "stop_reason": "tool_use",
+      "text": null,
+      "tool_calls": [
+        {
+          "id": "call_b9224ce4dbba4ab5910e76d47e49f795",
+          "name": "compute_all_pairs",
+          "input": {}
+        },
+        {
+          "id": "call_00cfc5a28bae43eba68b6da835158682",
+          "name": "get_outcomes",
+          "input": {
+            "delivery_id": "delivery_1201"
+          }
+        },
+        {
+          "id": "call_05d5e9bdbf944f1b8568537782114e29",
+          "name": "get_ad_limits",
+          "input": {
+            "scope_id": "scope_583"
+          }
+        }
+      ]
+    },
+    {
+      "kind": "tool_result",
+      "turn": 1,
+      "id": "call_b9224ce4dbba4ab5910e76d47e49f795",
+      "name": "compute_all_pairs",
+      "is_error": false,
+      "result": {
+        "budget_usd": 145.0,
+        "how_to_read": "pair_cap_usd is the most new money this plan may give the pair. Past spend in decision_entry is history: do not subtract it from pair_cap_usd. To fill a pair to its cap, allocate pair_cap_usd (or less if scope_cap_usd, shared by every ad in the scope, or the budget runs out first).",
+        "objective": "cost_per_outcome",
+        "pairs": [
+          {
+            "ad_id": "ad_67",
+            "binding": "scope_cap",
+            "blockers": [
+              "primary pending"
+            ],
+            "decision_entry": {
+              "ad_variant_id": "ad_67",
+              "primary": {
+                "name": "cost_per_outcome",
+                "status": "pending",
+                "unit": "USD",
+                "value": null
+              },
+              "scope": {
+                "scope_id": "scope_583"
+              },
+              "secondary": {
+                "limit": 8,
+                "meets_limit": true,
+                "name": "stock_related_cancellation_rate",
+                "operator": "<=",
+                "status": "confirmed",
+                "unit": "percent",
+                "value": 6.25
+              }
+            },
+            "fundable": false,
+            "notes": [],
+            "pair_cap_usd": 145.0,
+            "rank_value": {
+              "exact": null,
+              "order": "lower is better",
+              "status": "pending",
+              "value": null
+            },
+            "result_id": "calc_01",
+            "scope_cap_usd": 145.0,
+            "scope_id": "scope_583",
+            "upcoming_limits": []
+          },
+          {
+            "ad_id": "ad_68",
+            "binding": "ad_limit",
+            "blockers": [],
+            "decision_entry": {
+              "ad_variant_id": "ad_68",
+              "primary": {
+                "name": "cost_per_outcome",
+                "status": "confirmed",
+                "unit": "USD",
+                "value": 8.6
+              },
+              "qualifying_outcomes": 13,
+              "scope": {
+                "scope_id": "scope_583"
+              },
+              "secondary": {
+                "limit": 8,
+                "meets_limit": true,
+                "name": "stock_related_cancellation_rate",
+                "operator": "<=",
+                "status": "confirmed",
+                "unit": "percent",
+                "value": 5.41
+              },
+              "spend_usd": 111.76
+            },
+            "fundable": true,
+            "notes": [],
+            "pair_cap_usd": 72.0,
+            "rank_value": {
+              "exact": 8.596923076923076,
+              "order": "lower is better",
+              "status": "confirmed",
+              "value": 8.6
+            },
+            "result_id": "calc_02",
+            "scope_cap_usd": 145.0,
+            "scope_id": "scope_583",
+            "upcoming_limits": []
+          }
+        ]
+      }
+    },
+    {
+      "kind": "tool_result",
+      "turn": 1,
+      "id": "call_00cfc5a28bae43eba68b6da835158682",
+      "name": "get_outcomes",
+      "is_error": false,
+      "result": {
+        "as_of": "2026-12-16",
+        "delivery_id": "delivery_1201",
+        "snapshots": [
+          {
+            "count": 80,
+            "delivery_id": "delivery_1201",
+            "event": "retailer_order_started",
+            "measurement_definition": null,
+            "report_id": "outcome-report_2511",
+            "reported_on": "2026-12-08",
+            "settles_on": null,
+            "source_id": "outcome-report_2511",
+            "stage": "funnel",
+            "status": "confirmed"
+          },
+          {
+            "count": null,
+            "delivery_id": "delivery_1201",
+            "event": "fulfilled_featured_multipack_order",
+            "measurement_definition": "Qualification review still open for this cohort.",
+            "report_id": "outcome-report_2514",
+            "reported_on": "2026-12-13",
+            "settles_on": "2026-12-20",
+            "source_id": "outcome-report_2514",
+            "stage": "outcome",
+            "status": "pending"
+          }
+        ]
+      }
+    },
+    {
+      "kind": "tool_result",
+      "turn": 1,
+      "id": "call_05d5e9bdbf944f1b8568537782114e29",
+      "name": "get_ad_limits",
+      "is_error": false,
+      "result": {
+        "as_of": "2026-12-16",
+        "limits": [
+          {
+            "ad_id": "ad_68",
+            "effective_on": "2026-12-15",
+            "hard_stop": false,
+            "limit_id": "ad-limit_115",
+            "max_spend_usd": 72.0,
+            "reason": "Current approved ceiling for this delivery line.",
+            "remaining_capacity": null,
+            "reported_on": "2026-12-15",
+            "scope_id": "scope_583",
+            "source_id": "ad-limit_115",
+            "state": "current"
+          }
+        ]
+      }
+    },
+    {
+      "kind": "turn",
+      "turn": 2,
+      "model": "gpt-6.1-terra",
+      "stop_reason": "tool_use",
+      "text": null,
+      "tool_calls": [
+        {
+          "id": "call_bca4eee54be14578a2359a6dd7076a11",
+          "name": "check_plan",
+          "input": {
+            "plan": {
+              "allocations": [
+                {
+                  "ad_variant_id": "ad_68",
+                  "scope": {
+                    "scope_id": "scope_583"
+                  },
+                  "allocation_usd": 72
+                }
+              ],
+              "decision_metrics": [
+                {
+                  "ad_variant_id": "ad_67",
+                  "primary": {
+                    "name": "cost_per_outcome",
+                    "status": "pending",
+                    "unit": "USD",
+                    "value": null
+                  },
+                  "scope": {
+                    "scope_id": "scope_583"
+                  },
+                  "secondary": {
+                    "limit": 8,
+                    "meets_limit": true,
+                    "name": "stock_related_cancellation_rate",
+                    "operator": "<=",
+                    "status": "confirmed",
+                    "unit": "percent",
+                    "value": 6.25
+                  }
+                },
+                {
+                  "ad_variant_id": "ad_68",
+                  "primary": {
+                    "name": "cost_per_outcome",
+                    "status": "confirmed",
+                    "unit": "USD",
+                    "value": 8.6
+                  },
+                  "qualifying_outcomes": 13,
+                  "scope": {
+                    "scope_id": "scope_583"
+                  },
+                  "secondary": {
+                    "limit": 8,
+                    "meets_limit": true,
+                    "name": "stock_related_cancellation_rate",
+                    "operator": "<=",
+                    "status": "confirmed",
+                    "unit": "percent",
+                    "value": 5.41
+                  },
+                  "spend_usd": 111.76
+                }
+              ],
+              "creative_recommendations": [],
+              "comparisons": [],
+              "evidence_refs": [
+                {
+                  "source_id": "case_498",
+                  "detail": "Budget, qualifying fulfilled orders, minimum outcome requirement and cancellation limit."
+                },
+                {
+                  "source_id": "outcome-report_2514",
+                  "detail": "ad_67 qualifying outcomes pending; review settles after the booking deadline."
+                },
+                {
+                  "source_id": "secondary-report_1270",
+                  "detail": "ad_67 confirmed cancellation rate."
+                },
+                {
+                  "source_id": "outcome-report_2513",
+                  "detail": "ad_68 confirmed fulfilled orders."
+                },
+                {
+                  "source_id": "secondary-report_1271",
+                  "detail": "ad_68 confirmed cancellation rate."
+                },
+                {
+                  "source_id": "ad-limit_115",
+                  "detail": "ad_68 current approved ceiling."
+                }
+              ],
+              "rationale": "Fund ad_68 in Greater London Facebook Stories to its $72 ad limit: it has 13 confirmed orders and meets the cancellation limit. Leave the balance unallocated; ad_67's outcomes are pending until after the booking deadline. Earlier confirmed results meeting the 11-order minimum, or an increased ad_68 limit, could change the plan.",
+              "calc_result_ids": [
+                "calc_01",
+                "calc_02"
+              ]
+            }
+          }
+        }
+      ]
+    },
+    {
+      "kind": "tool_result",
+      "turn": 2,
+      "id": "call_bca4eee54be14578a2359a6dd7076a11",
+      "name": "check_plan",
+      "is_error": false,
+      "result": {
+        "status": "OK",
+        "warnings": []
+      }
+    },
+    {
+      "kind": "turn",
+      "turn": 3,
+      "model": "gpt-6.1-terra",
+      "stop_reason": "tool_use",
+      "text": null,
+      "tool_calls": [
+        {
+          "id": "call_0b31673ce5a145029f5a578ff1f4f32a",
+          "name": "submit_plan",
+          "input": {
+            "plan": {
+              "allocations": [
+                {
+                  "ad_variant_id": "ad_68",
+                  "scope": {
+                    "scope_id": "scope_583"
+                  },
+                  "allocation_usd": 72
+                }
+              ],
+              "decision_metrics": [
+                {
+                  "ad_variant_id": "ad_67",
+                  "primary": {
+                    "name": "cost_per_outcome",
+                    "status": "pending",
+                    "unit": "USD",
+                    "value": null
+                  },
+                  "scope": {
+                    "scope_id": "scope_583"
+                  },
+                  "secondary": {
+                    "limit": 8,
+                    "meets_limit": true,
+                    "name": "stock_related_cancellation_rate",
+                    "operator": "<=",
+                    "status": "confirmed",
+                    "unit": "percent",
+                    "value": 6.25
+                  }
+                },
+                {
+                  "ad_variant_id": "ad_68",
+                  "primary": {
+                    "name": "cost_per_outcome",
+                    "status": "confirmed",
+                    "unit": "USD",
+                    "value": 8.6
+                  },
+                  "qualifying_outcomes": 13,
+                  "scope": {
+                    "scope_id": "scope_583"
+                  },
+                  "secondary": {
+                    "limit": 8,
+                    "meets_limit": true,
+                    "name": "stock_related_cancellation_rate",
+                    "operator": "<=",
+                    "status": "confirmed",
+                    "unit": "percent",
+                    "value": 5.41
+                  },
+                  "spend_usd": 111.76
+                }
+              ],
+              "creative_recommendations": [],
+              "comparisons": [],
+              "evidence_refs": [
+                {
+                  "source_id": "case_498",
+                  "detail": "Budget, qualifying fulfilled orders, minimum outcome requirement and cancellation limit."
+                },
+                {
+                  "source_id": "outcome-report_2514",
+                  "detail": "ad_67 qualifying outcomes pending; review settles after the booking deadline."
+                },
+                {
+                  "source_id": "secondary-report_1270",
+                  "detail": "ad_67 confirmed cancellation rate."
+                },
+                {
+                  "source_id": "outcome-report_2513",
+                  "detail": "ad_68 confirmed fulfilled orders."
+                },
+                {
+                  "source_id": "secondary-report_1271",
+                  "detail": "ad_68 confirmed cancellation rate."
+                },
+                {
+                  "source_id": "ad-limit_115",
+                  "detail": "ad_68 current approved ceiling."
+                }
+              ],
+              "rationale": "Fund ad_68 in Greater London Facebook Stories to its $72 ad limit: it has 13 confirmed orders and meets the cancellation limit. Leave the balance unallocated; ad_67's outcomes are pending until after the booking deadline. Earlier confirmed results meeting the 11-order minimum, or an increased ad_68 limit, could change the plan.",
+              "calc_result_ids": [
+                "calc_01",
+                "calc_02"
+              ]
+            }
+          }
+        }
+      ]
+    },
+    {
+      "kind": "review",
+      "turn": 3,
+      "ok": true,
+      "errors": [],
+      "warnings": [],
+      "round": 0
+    },
+    {
+      "kind": "tool_result",
+      "turn": 3,
+      "id": "call_0b31673ce5a145029f5a578ff1f4f32a",
+      "name": "submit_plan",
+      "is_error": false,
+      "result": {
+        "status": "accepted"
+      }
+    },
+    {
+      "kind": "evidence_completed",
+      "added": [
+        "delivery_1201",
+        "delivery_1202",
+        "scope_583"
+      ]
+    },
+    {
+      "kind": "final",
+      "status": "accepted",
+      "turns": 3,
+      "validation": []
+    }
+  ],
+  "final_row": {
+    "case_id": "case_498",
+    "allocations_json": "[{\"ad_variant_id\":\"ad_68\",\"scope\":{\"scope_id\":\"scope_583\"},\"allocation_usd\":72}]",
+    "unallocated_budget_usd": "73",
+    "decision_metrics_json": "[{\"ad_variant_id\":\"ad_67\",\"scope\":{\"scope_id\":\"scope_583\"},\"primary\":{\"name\":\"cost_per_outcome\",\"value\":null,\"unit\":\"USD\",\"status\":\"pending\"},\"secondary\":{\"name\":\"stock_related_cancellation_rate\",\"value\":6.25,\"unit\":\"percent\",\"status\":\"confirmed\",\"operator\":\"<=\",\"limit\":8,\"meets_limit\":true}},{\"ad_variant_id\":\"ad_68\",\"scope\":{\"scope_id\":\"scope_583\"},\"primary\":{\"name\":\"cost_per_outcome\",\"value\":8.6,\"unit\":\"USD\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"stock_related_cancellation_rate\",\"value\":5.41,\"unit\":\"percent\",\"status\":\"confirmed\",\"operator\":\"<=\",\"limit\":8,\"meets_limit\":true},\"spend_usd\":111.76,\"qualifying_outcomes\":13.0}]",
+    "creative_recommendations_json": "[]",
+    "comparisons_json": "[]",
+    "evidence_refs_json": "[{\"source_id\":\"case_498\",\"detail\":\"Budget, qualifying fulfilled orders, minimum outcome requirement and cancellation limit.\"},{\"source_id\":\"outcome-report_2514\",\"detail\":\"ad_67 qualifying outcomes pending; review settles after the booking deadline.\"},{\"source_id\":\"secondary-report_1270\",\"detail\":\"ad_67 confirmed cancellation rate.\"},{\"source_id\":\"outcome-report_2513\",\"detail\":\"ad_68 confirmed fulfilled orders.\"},{\"source_id\":\"secondary-report_1271\",\"detail\":\"ad_68 confirmed cancellation rate.\"},{\"source_id\":\"ad-limit_115\",\"detail\":\"ad_68 current approved ceiling.\"},{\"source_id\":\"delivery_1201\",\"detail\":\"ad_67 in scope_583: fulfilled_featured_multipack_order pending on this delivery\"},{\"source_id\":\"delivery_1202\",\"detail\":\"delivery behind the spend and outcomes of ad_68 in scope_583\"},{\"source_id\":\"scope_583\",\"detail\":\"shared scope cap for scope_583\"}]",
+    "rationale": "Fund ad_68 in Greater London Facebook Stories to its $72 ad limit: it has 13 confirmed orders and meets the cancellation limit. Leave the balance unallocated; ad_67's outcomes are pending until after the booking deadline. Earlier confirmed results meeting the 11-order minimum, or an increased ad_68 limit, could change the plan."
+  }
+}

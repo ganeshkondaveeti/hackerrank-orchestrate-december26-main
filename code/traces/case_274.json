@@ -1,0 +1,904 @@
+{
+  "case_id": "case_274",
+  "run_id": "20261213T082651Z-d322f2",
+  "calls": [
+    {
+      "role": "understand",
+      "model": "gpt-6.1-terra",
+      "case_id": "case_274",
+      "input_tokens": 354,
+      "output_tokens": 217,
+      "cache_creation_input_tokens": 0,
+      "cache_read_input_tokens": 2027,
+      "batch": false,
+      "cache_hit": false,
+      "latency_ms": 3925,
+      "stop_reason": "end_turn",
+      "prompt_hash": "71fc287c9455660ab6d4af945583b135dd7451fdc78281c6ffa335a5e1c50277",
+      "run_id": "20261213T082651Z-d322f2"
+    },
+    {
+      "role": "agent",
+      "model": "gpt-6.1-terra",
+      "case_id": "case_274",
+      "input_tokens": 1173,
+      "output_tokens": 124,
+      "cache_creation_input_tokens": 0,
+      "cache_read_input_tokens": 4642,
+      "batch": false,
+      "cache_hit": false,
+      "latency_ms": 3039,
+      "stop_reason": "tool_use",
+      "prompt_hash": "f6c1e0cfd88063505f6107961a43ee60d4278b62d906ec79a9aaf92958b6780c",
+      "run_id": "20261213T082651Z-d322f2"
+    },
+    {
+      "role": "agent",
+      "model": "gpt-6.1-terra",
+      "case_id": "case_274",
+      "input_tokens": 1170,
+      "output_tokens": 158,
+      "cache_creation_input_tokens": 0,
+      "cache_read_input_tokens": 5812,
+      "batch": false,
+      "cache_hit": false,
+      "latency_ms": 3004,
+      "stop_reason": "tool_use",
+      "prompt_hash": "a24e77c2b10545447276e1bda2be277894fb14af281435254203ca5b6c01f965",
+      "run_id": "20261213T082651Z-d322f2"
+    },
+    {
+      "role": "agent",
+      "model": "gpt-6.1-terra",
+      "case_id": "case_274",
+      "input_tokens": 886,
+      "output_tokens": 605,
+      "cache_creation_input_tokens": 0,
+      "cache_read_input_tokens": 6979,
+      "batch": false,
+      "cache_hit": false,
+      "latency_ms": 7875,
+      "stop_reason": "tool_use",
+      "prompt_hash": "4899238c2ae0c54d070d906a0ca83416e032091482909869b0183252eac03bc7",
+      "run_id": "20261213T082651Z-d322f2"
+    },
+    {
+      "role": "agent",
+      "model": "gpt-6.1-terra",
+      "case_id": "case_274",
+      "input_tokens": 587,
+      "output_tokens": 565,
+      "cache_creation_input_tokens": 0,
+      "cache_read_input_tokens": 7862,
+      "batch": false,
+      "cache_hit": false,
+      "latency_ms": 7738,
+      "stop_reason": "tool_use",
+      "prompt_hash": "cba132bff79ee6a4068021166457f08feb464ac80db5a731e15c2ef92eabab6b",
+      "run_id": "20261213T082651Z-d322f2"
+    }
+  ],
+  "notes": [],
+  "request": {
+    "case_id": "case_274",
+    "campaign_id": "campaign_01",
+    "question": "A past campaign report looks stronger. Does it give us a usable benchmark for this client, and where should we spend for verified eligible kit requests? Use delivery_2132 as the reference extract for this review. Count each eligible wall-anchoring kit request once, after fulfillment confirms it.",
+    "as_of": "2026-01-31",
+    "decision_deadline": "2026-02-03",
+    "budget_usd": 120.0,
+    "objective": "cost_per_outcome",
+    "success_event": "confirmed_eligible_kit_request",
+    "outcome_value_usd": null,
+    "incentive_cost_usd": null,
+    "secondary_metric": "kit_eligibility_rejection_rate",
+    "secondary_operator": "<=",
+    "secondary_limit_pct": 12.0,
+    "request_set": "scored",
+    "source_id": "case_274"
+  },
+  "facts": {
+    "asks": [
+      {
+        "kind": "peer_benchmark_check",
+        "description": "Determine whether the past campaign report provides a usable benchmark for this client, using delivery_2132 as the reference extract."
+      },
+      {
+        "kind": "allocation",
+        "description": "Recommend where to spend for verified eligible kit requests."
+      }
+    ],
+    "value_terms": [],
+    "test_pricing": null,
+    "result_needed_by": null,
+    "directives": {
+      "single_lead": false,
+      "max_placements": null,
+      "named_markets": [],
+      "fill_to_cap": false,
+      "reserve_usd": null,
+      "single_block": false,
+      "other": [
+        "Use delivery_2132 as the reference extract for this review."
+      ]
+    },
+    "block_quotes": [],
+    "projection_rule": null,
+    "counting_rule": "Count each eligible wall-anchoring kit request once, after fulfillment confirms it.",
+    "named_ads": [],
+    "named_scopes": [],
+    "stated_secondary_window_days": null
+  },
+  "overview": "# Campaign block\ncampaign_id: campaign_01\nbrand: IKEA\nheadline: Get the free wall-anchoring kit\nabout: Encourage adults in New York City and Chicago who own an eligible IKEA chest of drawers or dresser to request a free wall-anchoring kit for missing or replacement hardware.\nprimary metric: Cost per unique, eligible, confirmed kit request.\nqualifying outcome: The exercise’s fulfillment log confirms an eligible kit request. Count each request once.\ntotal budget usd: 600 | testing allowance usd: 300\ndecision deadline: Within 72 hours of the reporting cutoff.\n\n## Campaign ads (ad_id | media | cta | copy)\n- ad_01 | image | Learn More | Own an eligible IKEA dresser and need a replacement wall anchor? Check your model and request the free anchoring kit.\n- ad_02 | image | Learn More | Get your free kit Safer homes start here\n- ad_03 | image | Learn More | Looking after little ones also means keeping them safe. Anchoring helps. Safer homes start here\n- ad_04 | image | Learn More | Looking after little ones also means keeping them safe. Anchoring helps. Safer homes start here\n- ad_05 | image | Learn More | Anchoring furniture keeps homes safer Make your home safer Safer homes start here\n- ad_143 | image | Learn More | Check your dresser model before requesting the free anchoring kit.\nOwn an eligible IKEA dresser and need a replacement wall anchor? Check your model and request the free anchoring kit.\n- ad_144 | image | See Details | Check your dresser model before requesting the free anchoring kit.\nOwn an eligible IKEA dresser and need a replacement wall anchor? Check your model and request the free anchoring kit.\n- ad_212 | image | Learn More | Check your dresser model before you request IKEA’s free wall-anchoring kit.\n- ad_213 | image | Learn More | Check your dresser model before you request IKEA’s free wall-anchoring kit.\n\n## Peer ads, benchmarks only, never funded (ad_id | brand | media | cta | copy)\n- none\n\n# Case block\ncase_id: case_274 | as_of: 2026-01-31 | decision_deadline: 2026-02-03\nbudget_usd: 120 | objective: cost_per_outcome | success_event: confirmed_eligible_kit_request\noutcome_value_usd: - | incentive_cost_usd: -\nsecondary: kit_eligibility_rejection_rate <= 12 percent\nquestion: A past campaign report looks stronger. Does it give us a usable benchmark for this client, and where should we spend for verified eligible kit requests? Use delivery_2132 as the reference extract for this review. Count each eligible wall-anchoring kit request once, after fulfillment confirms it.\n\n## Request facts (checked against the case)\n{\"asks\":[{\"kind\":\"peer_benchmark_check\",\"description\":\"Determine whether the past campaign report provides a usable benchmark for this client, using delivery_2132 as the reference extract.\"},{\"kind\":\"allocation\",\"description\":\"Recommend where to spend for verified eligible kit requests.\"}],\"directives\":{\"other\":[\"Use delivery_2132 as the reference extract for this review.\"]},\"counting_rule\":\"Count each eligible wall-anchoring kit request once, after fulfillment confirms it.\"}\n\n## Client scopes (scope_id | eligible | scope cap usd | country | region | audience | platform | channel | device | os | language | age band)\n- scope_1201 | no | - | US | New York City | Households replacing missing IKEA wall anchors | Facebook | facebook_feed | mobile | iOS | en-US | 18+\n- scope_1202 | yes | 120 | US | New York City | Households replacing missing IKEA wall anchors | Facebook | facebook_feed | mobile | iOS | en-US | 18+\n- scope_1203 | no | - | US | Chicago | Households replacing missing IKEA wall anchors | Facebook | facebook_feed | mobile | Android | en-US | 18+\n\n## Deliveries (delivery_id | ad | scope | date | spend usd | impressions | clicks | confirmed_eligible_kit_request: status count report | kit_eligibility_rejection_rate: status numerator/denominator report)\n- delivery_2129 | ad_01 | scope_1202 | 2026-01-20 | 504.15 | 37035 | 645 | confirmed 80 outcome-report_4472 | confirmed 20/220 secondary-report_2176\n- delivery_2130 | ad_05 | scope_1202 | 2026-01-20 | 504.15 | 29982 | 753 | confirmed 60 outcome-report_4474 | confirmed 30/325 secondary-report_2177\n- delivery_2131 | ad_05 | scope_1203 | 2025-12-23 | 593.75 | 46358 | 1060 | confirmed 130 outcome-report_4476 | confirmed 60/635 secondary-report_2178\n- delivery_2132 | ad_01 | scope_1201 | 2025-12-30 | 476.15 | 40165 | 1180 | unavailable - - | unavailable -/- -\n\n## Ad limits (limit_id | ad | scope | state | max spend usd | remaining capacity | effective | reason)\n- none\n\n## A/B tests touching this case (comparison_id: arm_id -> delivery_id; changed; held fixed)\n- none\n\n## Video segment reports available (delivery_id: rows)\n- none",
+  "events": [
+    {
+      "kind": "turn",
+      "turn": 1,
+      "model": "gpt-6.1-terra",
+      "stop_reason": "tool_use",
+      "text": null,
+      "tool_calls": [
+        {
+          "id": "call_d1059ae14b0a4d3695c52a1e4aed7144",
+          "name": "compute_all_pairs",
+          "input": {}
+        },
+        {
+          "id": "call_856b8c644a42423f87228f69a4b65c4a",
+          "name": "get_outcomes",
+          "input": {
+            "delivery_id": "delivery_2132"
+          }
+        },
+        {
+          "id": "call_205b6c77d6c14b209b3378c14857a7fd",
+          "name": "list_peer_ads",
+          "input": {
+            "campaign_id": "campaign_01"
+          }
+        },
+        {
+          "id": "call_5b47cc8260014c6da8a95c7d615b5d1d",
+          "name": "list_case_scopes",
+          "input": {
+            "case_id": "case_274"
+          }
+        },
+        {
+          "id": "call_d5c12faf5fc84eb6b93ba46c93a977dd",
+          "name": "get_brief",
+          "input": {
+            "campaign_id": "campaign_01"
+          }
+        }
+      ]
+    },
+    {
+      "kind": "tool_result",
+      "turn": 1,
+      "id": "call_d1059ae14b0a4d3695c52a1e4aed7144",
+      "name": "compute_all_pairs",
+      "is_error": false,
+      "result": {
+        "budget_usd": 120.0,
+        "how_to_read": "pair_cap_usd is the most new money this plan may give the pair. Past spend in decision_entry is history: do not subtract it from pair_cap_usd. To fill a pair to its cap, allocate pair_cap_usd (or less if scope_cap_usd, shared by every ad in the scope, or the budget runs out first).",
+        "objective": "cost_per_outcome",
+        "pairs": [
+          {
+            "ad_id": "ad_01",
+            "binding": "scope_cap",
+            "blockers": [],
+            "decision_entry": {
+              "ad_variant_id": "ad_01",
+              "primary": {
+                "name": "cost_per_outcome",
+                "status": "confirmed",
+                "unit": "USD",
+                "value": 6.3
+              },
+              "qualifying_outcomes": 80,
+              "scope": {
+                "scope_id": "scope_1202"
+              },
+              "secondary": {
+                "limit": 12,
+                "meets_limit": true,
+                "name": "kit_eligibility_rejection_rate",
+                "operator": "<=",
+                "status": "confirmed",
+                "unit": "percent",
+                "value": 9.09
+              },
+              "spend_usd": 504.15
+            },
+            "fundable": true,
+            "notes": [],
+            "pair_cap_usd": 120.0,
+            "rank_value": {
+              "exact": 6.301875,
+              "order": "lower is better",
+              "status": "confirmed",
+              "value": 6.3
+            },
+            "result_id": "calc_01",
+            "scope_cap_usd": 120.0,
+            "scope_id": "scope_1202",
+            "upcoming_limits": []
+          },
+          {
+            "ad_id": "ad_05",
+            "binding": "scope_cap",
+            "blockers": [],
+            "decision_entry": {
+              "ad_variant_id": "ad_05",
+              "primary": {
+                "name": "cost_per_outcome",
+                "status": "confirmed",
+                "unit": "USD",
+                "value": 8.4
+              },
+              "qualifying_outcomes": 60,
+              "scope": {
+                "scope_id": "scope_1202"
+              },
+              "secondary": {
+                "limit": 12,
+                "meets_limit": true,
+                "name": "kit_eligibility_rejection_rate",
+                "operator": "<=",
+                "status": "confirmed",
+                "unit": "percent",
+                "value": 9.23
+              },
+              "spend_usd": 504.15
+            },
+            "fundable": true,
+            "notes": [],
+            "pair_cap_usd": 120.0,
+            "rank_value": {
+              "exact": 8.4025,
+              "order": "lower is better",
+              "status": "confirmed",
+              "value": 8.4
+            },
+            "result_id": "calc_02",
+            "scope_cap_usd": 120.0,
+            "scope_id": "scope_1202",
+            "upcoming_limits": []
+          }
+        ]
+      }
+    },
+    {
+      "kind": "tool_result",
+      "turn": 1,
+      "id": "call_856b8c644a42423f87228f69a4b65c4a",
+      "name": "get_outcomes",
+      "is_error": false,
+      "result": {
+        "as_of": "2026-01-31",
+        "delivery_id": "delivery_2132",
+        "snapshots": [
+          {
+            "count": 1180,
+            "delivery_id": "delivery_2132",
+            "event": "outbound_click",
+            "measurement_definition": "Paid outbound clicks. Reporting window 2025-12-24 through 2025-12-30.",
+            "report_id": "outcome-report_4478",
+            "reported_on": "2025-12-31",
+            "settles_on": null,
+            "source_id": "outcome-report_4478",
+            "stage": "funnel",
+            "status": "confirmed"
+          }
+        ]
+      }
+    },
+    {
+      "kind": "tool_result",
+      "turn": 1,
+      "id": "call_205b6c77d6c14b209b3378c14857a7fd",
+      "name": "list_peer_ads",
+      "is_error": false,
+      "result": {
+        "as_of": "2026-01-31",
+        "peer_ads": []
+      }
+    },
+    {
+      "kind": "tool_result",
+      "turn": 1,
+      "id": "call_5b47cc8260014c6da8a95c7d615b5d1d",
+      "name": "list_case_scopes",
+      "is_error": false,
+      "result": {
+        "case_id": "case_274",
+        "scopes": [
+          {
+            "age_band": "18+",
+            "audience": "Households replacing missing IKEA wall anchors",
+            "case_id": "case_274",
+            "channel": "facebook_feed",
+            "country": "US",
+            "device": "mobile",
+            "eligible": false,
+            "language": "en-US",
+            "max_spend_usd": null,
+            "os": "iOS",
+            "platform": "Facebook",
+            "region": "New York City",
+            "scope_id": "scope_1201",
+            "source_id": "scope_1201"
+          },
+          {
+            "age_band": "18+",
+            "audience": "Households replacing missing IKEA wall anchors",
+            "case_id": "case_274",
+            "channel": "facebook_feed",
+            "country": "US",
+            "device": "mobile",
+            "eligible": true,
+            "language": "en-US",
+            "max_spend_usd": 120.0,
+            "os": "iOS",
+            "platform": "Facebook",
+            "region": "New York City",
+            "scope_id": "scope_1202",
+            "source_id": "scope_1202"
+          },
+          {
+            "age_band": "18+",
+            "audience": "Households replacing missing IKEA wall anchors",
+            "case_id": "case_274",
+            "channel": "facebook_feed",
+            "country": "US",
+            "device": "mobile",
+            "eligible": false,
+            "language": "en-US",
+            "max_spend_usd": null,
+            "os": "Android",
+            "platform": "Facebook",
+            "region": "Chicago",
+            "scope_id": "scope_1203",
+            "source_id": "scope_1203"
+          }
+        ]
+      }
+    },
+    {
+      "kind": "tool_result",
+      "turn": 1,
+      "id": "call_d5c12faf5fc84eb6b93ba46c93a977dd",
+      "name": "get_brief",
+      "is_error": false,
+      "result": {
+        "brief": {
+          "about": "Encourage adults in New York City and Chicago who own an eligible IKEA chest of drawers or dresser to request a free wall-anchoring kit for missing or replacement hardware.",
+          "brand": "IKEA",
+          "campaign_id": "campaign_01",
+          "decision_deadline_text": "Within 72 hours of the reporting cutoff.",
+          "headline": "Get the free wall-anchoring kit",
+          "primary_metric_text": "Cost per unique, eligible, confirmed kit request.",
+          "qualifying_outcome": "The exercise’s fulfillment log confirms an eligible kit request. Count each request once.",
+          "source_id": "campaign_01",
+          "testing_allowance_usd": 300.0,
+          "total_budget_usd": 600.0
+        }
+      }
+    },
+    {
+      "kind": "turn",
+      "turn": 2,
+      "model": "gpt-6.1-terra",
+      "stop_reason": "tool_use",
+      "text": null,
+      "tool_calls": [
+        {
+          "id": "call_2e8b1542b0e4445788b175e4f5bec90d",
+          "name": "get_secondary",
+          "input": {
+            "delivery_id": "delivery_2132",
+            "metric": "kit_eligibility_rejection_rate"
+          }
+        },
+        {
+          "id": "call_f340b8f756e64b11ac638f1901be5ef8",
+          "name": "compute_metrics",
+          "input": {
+            "delivery_ids": [
+              "delivery_2132"
+            ],
+            "metrics": [
+              "ctr",
+              "primary",
+              "secondary"
+            ]
+          }
+        },
+        {
+          "id": "call_6f77606438c341b4b3626cfffbb263fe",
+          "name": "get_outcomes",
+          "input": {
+            "delivery_id": "delivery_2129"
+          }
+        },
+        {
+          "id": "call_b6d9b1f5d8ad4e1bbf1da07aa9ffd8a5",
+          "name": "get_outcomes",
+          "input": {
+            "delivery_id": "delivery_2130"
+          }
+        }
+      ]
+    },
+    {
+      "kind": "tool_result",
+      "turn": 2,
+      "id": "call_2e8b1542b0e4445788b175e4f5bec90d",
+      "name": "get_secondary",
+      "is_error": false,
+      "result": {
+        "as_of": "2026-01-31",
+        "snapshot": {
+          "delivery_id": "delivery_2132",
+          "denominator": null,
+          "metric": "kit_eligibility_rejection_rate",
+          "numerator": null,
+          "report_id": null,
+          "reported_on": null,
+          "settles_on": null,
+          "source_id": null,
+          "stated_window_days": null,
+          "status": "unavailable",
+          "window_days": null
+        }
+      }
+    },
+    {
+      "kind": "tool_result",
+      "turn": 2,
+      "id": "call_f340b8f756e64b11ac638f1901be5ef8",
+      "name": "compute_metrics",
+      "is_error": false,
+      "result": {
+        "cohort": {
+          "pooled": false,
+          "settled_delivery_ids": [],
+          "settled_outcomes": null,
+          "settled_spend_usd": null,
+          "status": "unavailable",
+          "unsettled": [
+            {
+              "delivery_id": "delivery_2132",
+              "spend_usd": 476.15,
+              "status": "unavailable"
+            }
+          ]
+        },
+        "metrics": [
+          {
+            "clicks": 1180,
+            "exact": 2.9378812398854723,
+            "impressions": 40165,
+            "name": "ctr",
+            "sources": [
+              "delivery_2132"
+            ],
+            "status": "confirmed",
+            "unit": "percent",
+            "value": 2.94
+          },
+          {
+            "exact": null,
+            "name": "cost_per_outcome",
+            "role": "primary",
+            "sources": [
+              "delivery_2132"
+            ],
+            "status": "unavailable",
+            "unit": "USD",
+            "value": null
+          },
+          {
+            "exact": null,
+            "limit": 12,
+            "name": "kit_eligibility_rejection_rate",
+            "operator": "<=",
+            "sources": [
+              "delivery_2132"
+            ],
+            "status": "unavailable",
+            "unit": "percent",
+            "value": null
+          }
+        ],
+        "notes": [],
+        "objective": "cost_per_outcome",
+        "result_id": "calc_03",
+        "selection": {
+          "ad_id": null,
+          "delivery_ids": [
+            "delivery_2132"
+          ],
+          "scope_id": null
+        }
+      }
+    },
+    {
+      "kind": "tool_result",
+      "turn": 2,
+      "id": "call_6f77606438c341b4b3626cfffbb263fe",
+      "name": "get_outcomes",
+      "is_error": false,
+      "result": {
+        "as_of": "2026-01-31",
+        "delivery_id": "delivery_2129",
+        "snapshots": [
+          {
+            "count": 220,
+            "delivery_id": "delivery_2129",
+            "event": "kit_request_started",
+            "measurement_definition": null,
+            "report_id": "outcome-report_4471",
+            "reported_on": "2026-01-23",
+            "settles_on": null,
+            "source_id": "outcome-report_4471",
+            "stage": "funnel",
+            "status": "confirmed"
+          },
+          {
+            "count": 645,
+            "delivery_id": "delivery_2129",
+            "event": "outbound_click",
+            "measurement_definition": "Paid outbound clicks. Reporting window 2026-01-14 through 2026-01-20.",
+            "report_id": "outcome-report_4477",
+            "reported_on": "2026-01-21",
+            "settles_on": null,
+            "source_id": "outcome-report_4477",
+            "stage": "funnel",
+            "status": "confirmed"
+          },
+          {
+            "count": 80,
+            "delivery_id": "delivery_2129",
+            "event": "confirmed_eligible_kit_request",
+            "measurement_definition": null,
+            "report_id": "outcome-report_4472",
+            "reported_on": "2026-01-23",
+            "settles_on": null,
+            "source_id": "outcome-report_4472",
+            "stage": "outcome",
+            "status": "confirmed"
+          }
+        ]
+      }
+    },
+    {
+      "kind": "tool_result",
+      "turn": 2,
+      "id": "call_b6d9b1f5d8ad4e1bbf1da07aa9ffd8a5",
+      "name": "get_outcomes",
+      "is_error": false,
+      "result": {
+        "as_of": "2026-01-31",
+        "delivery_id": "delivery_2130",
+        "snapshots": [
+          {
+            "count": 325,
+            "delivery_id": "delivery_2130",
+            "event": "kit_request_started",
+            "measurement_definition": null,
+            "report_id": "outcome-report_4473",
+            "reported_on": "2026-01-21",
+            "settles_on": null,
+            "source_id": "outcome-report_4473",
+            "stage": "funnel",
+            "status": "confirmed"
+          },
+          {
+            "count": 60,
+            "delivery_id": "delivery_2130",
+            "event": "confirmed_eligible_kit_request",
+            "measurement_definition": null,
+            "report_id": "outcome-report_4474",
+            "reported_on": "2026-01-23",
+            "settles_on": null,
+            "source_id": "outcome-report_4474",
+            "stage": "outcome",
+            "status": "confirmed"
+          }
+        ]
+      }
+    },
+    {
+      "kind": "turn",
+      "turn": 3,
+      "model": "gpt-6.1-terra",
+      "stop_reason": "tool_use",
+      "text": null,
+      "tool_calls": [
+        {
+          "id": "call_544115811a1c4000bc0edebdfef3dad3",
+          "name": "check_plan",
+          "input": {
+            "plan": {
+              "allocations": [
+                {
+                  "ad_variant_id": "ad_01",
+                  "scope": {
+                    "scope_id": "scope_1202"
+                  },
+                  "allocation_usd": 120
+                }
+              ],
+              "decision_metrics": [
+                {
+                  "ad_variant_id": "ad_01",
+                  "primary": {
+                    "name": "cost_per_outcome",
+                    "status": "confirmed",
+                    "unit": "USD",
+                    "value": 6.3
+                  },
+                  "qualifying_outcomes": 80,
+                  "scope": {
+                    "scope_id": "scope_1202"
+                  },
+                  "secondary": {
+                    "limit": 12,
+                    "meets_limit": true,
+                    "name": "kit_eligibility_rejection_rate",
+                    "operator": "<=",
+                    "status": "confirmed",
+                    "unit": "percent",
+                    "value": 9.09
+                  },
+                  "spend_usd": 504.15
+                },
+                {
+                  "ad_variant_id": "ad_05",
+                  "primary": {
+                    "name": "cost_per_outcome",
+                    "status": "confirmed",
+                    "unit": "USD",
+                    "value": 8.4
+                  },
+                  "qualifying_outcomes": 60,
+                  "scope": {
+                    "scope_id": "scope_1202"
+                  },
+                  "secondary": {
+                    "limit": 12,
+                    "meets_limit": true,
+                    "name": "kit_eligibility_rejection_rate",
+                    "operator": "<=",
+                    "status": "confirmed",
+                    "unit": "percent",
+                    "value": 9.23
+                  },
+                  "spend_usd": 504.15
+                }
+              ],
+              "creative_recommendations": [],
+              "comparisons": [],
+              "evidence_refs": [
+                {
+                  "source_id": "case_274",
+                  "detail": "Budget, eligible scopes, confirmed unique request objective and 12% rejection limit."
+                },
+                {
+                  "source_id": "scope_1201",
+                  "detail": "Reference extract scope is ineligible, despite matching eligible scope dimensions."
+                },
+                {
+                  "source_id": "scope_1202",
+                  "detail": "Eligible NYC placement and scope cap."
+                },
+                {
+                  "source_id": "delivery_2132",
+                  "detail": "Past extract; click data but unavailable qualifying outcomes and rejection metric."
+                },
+                {
+                  "source_id": "outcome-report_4478",
+                  "detail": "Reference extract reports outbound clicks over an earlier window, not confirmed kit requests."
+                },
+                {
+                  "source_id": "outcome-report_4472",
+                  "detail": "ad_01 confirmed eligible requests."
+                },
+                {
+                  "source_id": "secondary-report_2176",
+                  "detail": "ad_01 rejection rate."
+                },
+                {
+                  "source_id": "outcome-report_4474",
+                  "detail": "ad_05 confirmed eligible requests."
+                },
+                {
+                  "source_id": "secondary-report_2177",
+                  "detail": "ad_05 rejection rate."
+                }
+              ],
+              "rationale": "Fund ad_01 in scope_1202: its $6.30 per confirmed request beats ad_05's $8.40, and both pass the rejection limit. No budget remains. delivery_2132 is not a usable outcome benchmark: it reports clicks, not confirmed requests or rejection, and its scope is ineligible despite matching dimensions. Comparable confirmed fulfillment and rejection data could change the benchmark assessment or allocation.",
+              "calc_result_ids": [
+                "calc_01",
+                "calc_02",
+                "calc_03"
+              ]
+            }
+          }
+        }
+      ]
+    },
+    {
+      "kind": "tool_result",
+      "turn": 3,
+      "id": "call_544115811a1c4000bc0edebdfef3dad3",
+      "name": "check_plan",
+      "is_error": false,
+      "result": {
+        "status": "OK",
+        "warnings": []
+      }
+    },
+    {
+      "kind": "turn",
+      "turn": 4,
+      "model": "gpt-6.1-terra",
+      "stop_reason": "tool_use",
+      "text": null,
+      "tool_calls": [
+        {
+          "id": "call_6eb4853d147b4a2eab5acf2b3622b278",
+          "name": "submit_plan",
+          "input": {
+            "plan": {
+              "allocations": [
+                {
+                  "ad_variant_id": "ad_01",
+                  "scope": {
+                    "scope_id": "scope_1202"
+                  },
+                  "allocation_usd": 120
+                }
+              ],
+              "decision_metrics": [
+                {
+                  "ad_variant_id": "ad_01",
+                  "primary": {
+                    "name": "cost_per_outcome",
+                    "status": "confirmed",
+                    "unit": "USD",
+                    "value": 6.3
+                  },
+                  "qualifying_outcomes": 80,
+                  "scope": {
+                    "scope_id": "scope_1202"
+                  },
+                  "secondary": {
+                    "limit": 12,
+                    "meets_limit": true,
+                    "name": "kit_eligibility_rejection_rate",
+                    "operator": "<=",
+                    "status": "confirmed",
+                    "unit": "percent",
+                    "value": 9.09
+                  },
+                  "spend_usd": 504.15
+                },
+                {
+                  "ad_variant_id": "ad_05",
+                  "primary": {
+                    "name": "cost_per_outcome",
+                    "status": "confirmed",
+                    "unit": "USD",
+                    "value": 8.4
+                  },
+                  "qualifying_outcomes": 60,
+                  "scope": {
+                    "scope_id": "scope_1202"
+                  },
+                  "secondary": {
+                    "limit": 12,
+                    "meets_limit": true,
+                    "name": "kit_eligibility_rejection_rate",
+                    "operator": "<=",
+                    "status": "confirmed",
+                    "unit": "percent",
+                    "value": 9.23
+                  },
+                  "spend_usd": 504.15
+                }
+              ],
+              "creative_recommendations": [],
+              "comparisons": [],
+              "evidence_refs": [
+                {
+                  "source_id": "case_274",
+                  "detail": "Budget, eligible scopes, confirmed unique request objective and 12% rejection limit."
+                },
+                {
+                  "source_id": "scope_1201",
+                  "detail": "Reference extract scope is ineligible, despite matching eligible scope dimensions."
+                },
+                {
+                  "source_id": "scope_1202",
+                  "detail": "Eligible NYC placement and scope cap."
+                },
+                {
+                  "source_id": "delivery_2132",
+                  "detail": "Past extract; click data but unavailable qualifying outcomes and rejection metric."
+                },
+                {
+                  "source_id": "outcome-report_4478",
+                  "detail": "Reference extract reports outbound clicks over an earlier window, not confirmed kit requests."
+                },
+                {
+                  "source_id": "outcome-report_4472",
+                  "detail": "ad_01 confirmed eligible requests."
+                },
+                {
+                  "source_id": "secondary-report_2176",
+                  "detail": "ad_01 rejection rate."
+                },
+                {
+                  "source_id": "outcome-report_4474",
+                  "detail": "ad_05 confirmed eligible requests."
+                },
+                {
+                  "source_id": "secondary-report_2177",
+                  "detail": "ad_05 rejection rate."
+                }
+              ],
+              "rationale": "Fund ad_01 in scope_1202: its $6.30 per confirmed request beats ad_05's $8.40, and both pass the rejection limit. No budget remains. delivery_2132 is not a usable outcome benchmark: it reports clicks, not confirmed requests or rejection, and its scope is ineligible despite matching dimensions. Comparable confirmed fulfillment and rejection data could change the benchmark assessment or allocation.",
+              "calc_result_ids": [
+                "calc_01",
+                "calc_02",
+                "calc_03"
+              ]
+            }
+          }
+        }
+      ]
+    },
+    {
+      "kind": "review",
+      "turn": 4,
+      "ok": true,
+      "errors": [],
+      "warnings": [],
+      "round": 0
+    },
+    {
+      "kind": "tool_result",
+      "turn": 4,
+      "id": "call_6eb4853d147b4a2eab5acf2b3622b278",
+      "name": "submit_plan",
+      "is_error": false,
+      "result": {
+        "status": "accepted"
+      }
+    },
+    {
+      "kind": "evidence_completed",
+      "added": [
+        "delivery_2129"
+      ]
+    },
+    {
+      "kind": "final",
+      "status": "accepted",
+      "turns": 4,
+      "validation": []
+    }
+  ],
+  "final_row": {
+    "case_id": "case_274",
+    "allocations_json": "[{\"ad_variant_id\":\"ad_01\",\"scope\":{\"scope_id\":\"scope_1202\"},\"allocation_usd\":120}]",
+    "unallocated_budget_usd": "0",
+    "decision_metrics_json": "[{\"ad_variant_id\":\"ad_01\",\"scope\":{\"scope_id\":\"scope_1202\"},\"primary\":{\"name\":\"cost_per_outcome\",\"value\":6.3,\"unit\":\"USD\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"kit_eligibility_rejection_rate\",\"value\":9.09,\"unit\":\"percent\",\"status\":\"confirmed\",\"operator\":\"<=\",\"limit\":12,\"meets_limit\":true},\"spend_usd\":504.15,\"qualifying_outcomes\":80.0},{\"ad_variant_id\":\"ad_05\",\"scope\":{\"scope_id\":\"scope_1202\"},\"primary\":{\"name\":\"cost_per_outcome\",\"value\":8.4,\"unit\":\"USD\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"kit_eligibility_rejection_rate\",\"value\":9.23,\"unit\":\"percent\",\"status\":\"confirmed\",\"operator\":\"<=\",\"limit\":12,\"meets_limit\":true},\"spend_usd\":504.15,\"qualifying_outcomes\":60.0}]",
+    "creative_recommendations_json": "[]",
+    "comparisons_json": "[]",
+    "evidence_refs_json": "[{\"source_id\":\"case_274\",\"detail\":\"Budget, eligible scopes, confirmed unique request objective and 12% rejection limit.\"},{\"source_id\":\"scope_1201\",\"detail\":\"Reference extract scope is ineligible, despite matching eligible scope dimensions.\"},{\"source_id\":\"scope_1202\",\"detail\":\"Eligible NYC placement and scope cap.\"},{\"source_id\":\"delivery_2132\",\"detail\":\"Past extract; click data but unavailable qualifying outcomes and rejection metric.\"},{\"source_id\":\"outcome-report_4478\",\"detail\":\"Reference extract reports outbound clicks over an earlier window, not confirmed kit requests.\"},{\"source_id\":\"outcome-report_4472\",\"detail\":\"ad_01 confirmed eligible requests.\"},{\"source_id\":\"secondary-report_2176\",\"detail\":\"ad_01 rejection rate.\"},{\"source_id\":\"outcome-report_4474\",\"detail\":\"ad_05 confirmed eligible requests.\"},{\"source_id\":\"secondary-report_2177\",\"detail\":\"ad_05 rejection rate.\"},{\"source_id\":\"delivery_2129\",\"detail\":\"delivery behind the spend and outcomes of ad_01 in scope_1202\"}]",
+    "rationale": "Fund ad_01 in scope_1202: its $6.30 per confirmed request beats ad_05's $8.40, and both pass the rejection limit. No budget remains. delivery_2132 is not a usable outcome benchmark: it reports clicks, not confirmed requests or rejection, and its scope is ineligible despite matching dimensions. Comparable confirmed fulfillment and rejection data could change the benchmark assessment or allocation."
+  }
+}

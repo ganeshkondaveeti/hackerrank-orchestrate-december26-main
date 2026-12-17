@@ -1,0 +1,562 @@
+{
+  "case_id": "case_225",
+  "run_id": "20261213T082651Z-d322f2",
+  "calls": [
+    {
+      "role": "understand",
+      "model": "gpt-6.1-terra",
+      "case_id": "case_225",
+      "input_tokens": 292,
+      "output_tokens": 174,
+      "cache_creation_input_tokens": 0,
+      "cache_read_input_tokens": 2027,
+      "batch": false,
+      "cache_hit": false,
+      "latency_ms": 3339,
+      "stop_reason": "end_turn",
+      "prompt_hash": "1b17fc2fc90a691ee6dde543669692bcc12ad966586b6dc894f21597e9d8e306",
+      "run_id": "20261213T082651Z-d322f2"
+    },
+    {
+      "role": "agent",
+      "model": "gpt-6.1-terra",
+      "case_id": "case_225",
+      "input_tokens": 1015,
+      "output_tokens": 83,
+      "cache_creation_input_tokens": 0,
+      "cache_read_input_tokens": 4642,
+      "batch": false,
+      "cache_hit": false,
+      "latency_ms": 2183,
+      "stop_reason": "tool_use",
+      "prompt_hash": "c3896d0fc3cca0971f7672e295b277e685d2e166213759433017dc978e5ee996",
+      "run_id": "20261213T082651Z-d322f2"
+    },
+    {
+      "role": "agent",
+      "model": "gpt-6.1-terra",
+      "case_id": "case_225",
+      "input_tokens": 818,
+      "output_tokens": 530,
+      "cache_creation_input_tokens": 0,
+      "cache_read_input_tokens": 5654,
+      "batch": false,
+      "cache_hit": false,
+      "latency_ms": 7357,
+      "stop_reason": "tool_use",
+      "prompt_hash": "8084635211a7454ca06f049d67f36b5e24550a92a35ca7d8e3991fb6d521652b",
+      "run_id": "20261213T082651Z-d322f2"
+    },
+    {
+      "role": "agent",
+      "model": "gpt-6.1-terra",
+      "case_id": "case_225",
+      "input_tokens": 516,
+      "output_tokens": 494,
+      "cache_creation_input_tokens": 0,
+      "cache_read_input_tokens": 6469,
+      "batch": false,
+      "cache_hit": false,
+      "latency_ms": 6794,
+      "stop_reason": "tool_use",
+      "prompt_hash": "581c3aea57ec21979c4b943f92c62955ee920e9a13eeede9eb1c31736c2ab456",
+      "run_id": "20261213T082651Z-d322f2"
+    }
+  ],
+  "notes": [],
+  "request": {
+    "case_id": "case_225",
+    "campaign_id": "campaign_16",
+    "question": "Can we commit the last $150 today? The client needs receipt-verified eligible in-store purchases and wants a plan before the booking deadline. Require at least 8 confirmed outcomes before funding an unproven option. Count one eligible paid parlour purchase per campaign code, verified by the store receipt.",
+    "as_of": "2026-05-19",
+    "decision_deadline": "2026-05-21",
+    "budget_usd": 150.0,
+    "objective": "cost_per_outcome",
+    "success_event": "verified_eligible_in_store_purchase",
+    "outcome_value_usd": null,
+    "incentive_cost_usd": null,
+    "secondary_metric": "invalid_campaign_code_rate",
+    "secondary_operator": "<=",
+    "secondary_limit_pct": 10.0,
+    "request_set": "scored",
+    "source_id": "case_225"
+  },
+  "facts": {
+    "asks": [
+      {
+        "kind": "allocation",
+        "description": "Recommend whether and how to commit the last $150 today before the booking deadline."
+      }
+    ],
+    "value_terms": [],
+    "test_pricing": null,
+    "result_needed_by": null,
+    "directives": {
+      "single_lead": false,
+      "max_placements": null,
+      "named_markets": [],
+      "fill_to_cap": false,
+      "reserve_usd": null,
+      "single_block": false,
+      "other": [
+        "Require at least 8 confirmed outcomes before funding an unproven option."
+      ]
+    },
+    "block_quotes": [],
+    "projection_rule": null,
+    "counting_rule": "One eligible paid in-store parlour purchase per campaign code, verified by the store receipt.",
+    "named_ads": [],
+    "named_scopes": [],
+    "stated_secondary_window_days": null
+  },
+  "overview": "# Campaign block\ncampaign_id: campaign_16\nbrand: Amul\nheadline: Bring people to a new Amul parlour\nabout: Bring nearby shoppers into participating Amul parlours in Parbhani and Nashik, Maharashtra, and turn those visits into paid in-store purchases.\nprimary metric: Cost per verified in-store purchase.\nqualifying outcome: One eligible paid purchase per campaign code confirmed by a synthetic store receipt.\ntotal budget usd: 450 | testing allowance usd: 220\ndecision deadline: Within two days of the reporting cutoff and before the next weekend promotion.\n\n## Campaign ads (ad_id | media | cta | copy)\n- ad_71 | image | Learn more | In Panchvati, Nashik? Visit the Amul Scooping Parlour and pick a flavour at the counter.\n- ad_72 | image | Learn more | Near a participating Amul parlour in Parbhani? Drop in to see the scoops and treats available in store.\n- ad_73 | image | Learn more | Milky Goodness. Creamy Treats. Have it all at Amul Parlour near you. Visit us to add a wide range of Amul Products to your cart.\n- ad_74 | image | Learn more | A feast for all ice cream lovers at Panchvati, Nashik Scoop up your joys. Amul Scooping Parlour makes it's way to your next door.\n- ad_167 | image | Learn more | Visit the Panchvati parlour in Nashik for this campaign.\nIn Panchvati, Nashik? Visit the Amul Scooping Parlour and pick a flavour at the counter.\n- ad_188 | image | Learn more | पंचवटी, नाशिकमध्ये आहात? अमूल स्कूपिंग पार्लरला भेट द्या आणि काउंटरवर तुमच्या आवडीचा फ्लेवर निवडा.\n\n## Peer ads, benchmarks only, never funded (ad_id | brand | media | cta | copy)\n- none\n\n# Case block\ncase_id: case_225 | as_of: 2026-05-19 | decision_deadline: 2026-05-21\nbudget_usd: 150 | objective: cost_per_outcome | success_event: verified_eligible_in_store_purchase\noutcome_value_usd: - | incentive_cost_usd: -\nsecondary: invalid_campaign_code_rate <= 10 percent\nquestion: Can we commit the last $150 today? The client needs receipt-verified eligible in-store purchases and wants a plan before the booking deadline. Require at least 8 confirmed outcomes before funding an unproven option. Count one eligible paid parlour purchase per campaign code, verified by the store receipt.\n\n## Request facts (checked against the case)\n{\"asks\":[{\"kind\":\"allocation\",\"description\":\"Recommend whether and how to commit the last $150 today before the booking deadline.\"}],\"directives\":{\"other\":[\"Require at least 8 confirmed outcomes before funding an unproven option.\"]},\"counting_rule\":\"One eligible paid in-store parlour purchase per campaign code, verified by the store receipt.\"}\n\n## Client scopes (scope_id | eligible | scope cap usd | country | region | audience | platform | channel | device | os | language | age band)\n- scope_431 | yes | 150 | IN | Parbhani | Nearby customers who opened the Amul parlour menu | Google Ads | google_display | mobile | iOS | en-IN | 35-44\n- scope_432 | yes | 150 | IN | Nashik | Nearby customers who opened the Amul parlour menu | Google Ads | google_display | mobile | Android | en-IN | 35-44\n\n## Deliveries (delivery_id | ad | scope | date | spend usd | impressions | clicks | verified_eligible_in_store_purchase: status count report | invalid_campaign_code_rate: status numerator/denominator report)\n- delivery_970 | ad_72 | scope_431 | 2026-05-08 | 67.94 | 14694 | 364 | pending - outcome-report_1989 | confirmed 9/119 secondary-report_1039\n- delivery_971 | ad_71 | scope_432 | 2026-05-08 | 67.94 | 19667 | 612 | confirmed 10 outcome-report_1988 | confirmed 9/113 secondary-report_1040\n\n## Ad limits (limit_id | ad | scope | state | max spend usd | remaining capacity | effective | reason)\n- ad-limit_91 | ad_71 | scope_432 | current | 75 | - | 2026-05-18 | Current approved ceiling for this delivery line.\n\n## A/B tests touching this case (comparison_id: arm_id -> delivery_id; changed; held fixed)\n- none\n\n## Video segment reports available (delivery_id: rows)\n- none",
+  "events": [
+    {
+      "kind": "turn",
+      "turn": 1,
+      "model": "gpt-6.1-terra",
+      "stop_reason": "tool_use",
+      "text": null,
+      "tool_calls": [
+        {
+          "id": "call_0b0be17404df4910ae12ac4b2be66f7c",
+          "name": "compute_all_pairs",
+          "input": {}
+        },
+        {
+          "id": "call_039a91102f0a49c883a8cce71f733080",
+          "name": "get_outcomes",
+          "input": {
+            "delivery_id": "delivery_970"
+          }
+        },
+        {
+          "id": "call_1f81b446fee741cbb375c5ae834d16d4",
+          "name": "get_ad_limits",
+          "input": {}
+        }
+      ]
+    },
+    {
+      "kind": "tool_result",
+      "turn": 1,
+      "id": "call_0b0be17404df4910ae12ac4b2be66f7c",
+      "name": "compute_all_pairs",
+      "is_error": false,
+      "result": {
+        "budget_usd": 150.0,
+        "how_to_read": "pair_cap_usd is the most new money this plan may give the pair. Past spend in decision_entry is history: do not subtract it from pair_cap_usd. To fill a pair to its cap, allocate pair_cap_usd (or less if scope_cap_usd, shared by every ad in the scope, or the budget runs out first).",
+        "objective": "cost_per_outcome",
+        "pairs": [
+          {
+            "ad_id": "ad_72",
+            "binding": "scope_cap",
+            "blockers": [
+              "primary pending"
+            ],
+            "decision_entry": {
+              "ad_variant_id": "ad_72",
+              "primary": {
+                "name": "cost_per_outcome",
+                "status": "pending",
+                "unit": "USD",
+                "value": null
+              },
+              "scope": {
+                "scope_id": "scope_431"
+              },
+              "secondary": {
+                "limit": 10,
+                "meets_limit": true,
+                "name": "invalid_campaign_code_rate",
+                "operator": "<=",
+                "status": "confirmed",
+                "unit": "percent",
+                "value": 7.56
+              }
+            },
+            "fundable": false,
+            "notes": [],
+            "pair_cap_usd": 150.0,
+            "rank_value": {
+              "exact": null,
+              "order": "lower is better",
+              "status": "pending",
+              "value": null
+            },
+            "result_id": "calc_01",
+            "scope_cap_usd": 150.0,
+            "scope_id": "scope_431",
+            "upcoming_limits": []
+          },
+          {
+            "ad_id": "ad_71",
+            "binding": "ad_limit",
+            "blockers": [],
+            "decision_entry": {
+              "ad_variant_id": "ad_71",
+              "primary": {
+                "name": "cost_per_outcome",
+                "status": "confirmed",
+                "unit": "USD",
+                "value": 6.79
+              },
+              "qualifying_outcomes": 10,
+              "scope": {
+                "scope_id": "scope_432"
+              },
+              "secondary": {
+                "limit": 10,
+                "meets_limit": true,
+                "name": "invalid_campaign_code_rate",
+                "operator": "<=",
+                "status": "confirmed",
+                "unit": "percent",
+                "value": 7.96
+              },
+              "spend_usd": 67.94
+            },
+            "fundable": true,
+            "notes": [],
+            "pair_cap_usd": 75.0,
+            "rank_value": {
+              "exact": 6.794,
+              "order": "lower is better",
+              "status": "confirmed",
+              "value": 6.79
+            },
+            "result_id": "calc_02",
+            "scope_cap_usd": 150.0,
+            "scope_id": "scope_432",
+            "upcoming_limits": []
+          }
+        ]
+      }
+    },
+    {
+      "kind": "tool_result",
+      "turn": 1,
+      "id": "call_039a91102f0a49c883a8cce71f733080",
+      "name": "get_outcomes",
+      "is_error": false,
+      "result": {
+        "as_of": "2026-05-19",
+        "delivery_id": "delivery_970",
+        "snapshots": [
+          {
+            "count": 119,
+            "delivery_id": "delivery_970",
+            "event": "parlour_directions_tap",
+            "measurement_definition": null,
+            "report_id": "outcome-report_1986",
+            "reported_on": "2026-05-10",
+            "settles_on": null,
+            "source_id": "outcome-report_1986",
+            "stage": "funnel",
+            "status": "confirmed"
+          },
+          {
+            "count": null,
+            "delivery_id": "delivery_970",
+            "event": "verified_eligible_in_store_purchase",
+            "measurement_definition": "Qualification review still open for this cohort.",
+            "report_id": "outcome-report_1989",
+            "reported_on": "2026-05-16",
+            "settles_on": "2026-05-22",
+            "source_id": "outcome-report_1989",
+            "stage": "outcome",
+            "status": "pending"
+          }
+        ]
+      }
+    },
+    {
+      "kind": "tool_result",
+      "turn": 1,
+      "id": "call_1f81b446fee741cbb375c5ae834d16d4",
+      "name": "get_ad_limits",
+      "is_error": false,
+      "result": {
+        "as_of": "2026-05-19",
+        "limits": [
+          {
+            "ad_id": "ad_71",
+            "effective_on": "2026-05-18",
+            "hard_stop": false,
+            "limit_id": "ad-limit_91",
+            "max_spend_usd": 75.0,
+            "reason": "Current approved ceiling for this delivery line.",
+            "remaining_capacity": null,
+            "reported_on": "2026-05-18",
+            "scope_id": "scope_432",
+            "source_id": "ad-limit_91",
+            "state": "current"
+          }
+        ]
+      }
+    },
+    {
+      "kind": "turn",
+      "turn": 2,
+      "model": "gpt-6.1-terra",
+      "stop_reason": "tool_use",
+      "text": null,
+      "tool_calls": [
+        {
+          "id": "call_352101d9fda24bbb9b69b7e27540b3be",
+          "name": "check_plan",
+          "input": {
+            "plan": {
+              "allocations": [
+                {
+                  "ad_variant_id": "ad_71",
+                  "scope": {
+                    "scope_id": "scope_432"
+                  },
+                  "allocation_usd": 75
+                }
+              ],
+              "decision_metrics": [
+                {
+                  "ad_variant_id": "ad_72",
+                  "primary": {
+                    "name": "cost_per_outcome",
+                    "status": "pending",
+                    "unit": "USD",
+                    "value": null
+                  },
+                  "scope": {
+                    "scope_id": "scope_431"
+                  },
+                  "secondary": {
+                    "limit": 10,
+                    "meets_limit": true,
+                    "name": "invalid_campaign_code_rate",
+                    "operator": "<=",
+                    "status": "confirmed",
+                    "unit": "percent",
+                    "value": 7.56
+                  }
+                },
+                {
+                  "ad_variant_id": "ad_71",
+                  "primary": {
+                    "name": "cost_per_outcome",
+                    "status": "confirmed",
+                    "unit": "USD",
+                    "value": 6.79
+                  },
+                  "qualifying_outcomes": 10,
+                  "scope": {
+                    "scope_id": "scope_432"
+                  },
+                  "secondary": {
+                    "limit": 10,
+                    "meets_limit": true,
+                    "name": "invalid_campaign_code_rate",
+                    "operator": "<=",
+                    "status": "confirmed",
+                    "unit": "percent",
+                    "value": 7.96
+                  },
+                  "spend_usd": 67.94
+                }
+              ],
+              "creative_recommendations": [],
+              "comparisons": [],
+              "evidence_refs": [
+                {
+                  "source_id": "case_225",
+                  "detail": "$150 budget, 10% invalid-code limit, minimum 8 confirmed outcomes and receipt-verified purchase definition."
+                },
+                {
+                  "source_id": "outcome-report_1989",
+                  "detail": "Parbhani ad_72 qualifying outcomes are pending, with settlement on May 22."
+                },
+                {
+                  "source_id": "secondary-report_1039",
+                  "detail": "Parbhani ad_72 invalid campaign code rate."
+                },
+                {
+                  "source_id": "outcome-report_1988",
+                  "detail": "Nashik ad_71 confirmed qualifying purchases."
+                },
+                {
+                  "source_id": "secondary-report_1040",
+                  "detail": "Nashik ad_71 invalid campaign code rate."
+                },
+                {
+                  "source_id": "ad-limit_91",
+                  "detail": "Current $75 ad limit for ad_71 in scope_432."
+                }
+              ],
+              "rationale": "Commit $75 to ad_71 in Nashik, the only eligible pair with confirmed purchases meeting the minimum and invalid-code limit. Leave $75 unallocated because its $75 ad limit binds and ad_72 in Parbhani is pending. Parbhani could be reconsidered if at least 8 purchases are confirmed and its secondary metric passes; settlement is May 22, after the booking deadline.",
+              "calc_result_ids": [
+                "calc_01",
+                "calc_02"
+              ]
+            }
+          }
+        }
+      ]
+    },
+    {
+      "kind": "tool_result",
+      "turn": 2,
+      "id": "call_352101d9fda24bbb9b69b7e27540b3be",
+      "name": "check_plan",
+      "is_error": false,
+      "result": {
+        "status": "OK",
+        "warnings": []
+      }
+    },
+    {
+      "kind": "turn",
+      "turn": 3,
+      "model": "gpt-6.1-terra",
+      "stop_reason": "tool_use",
+      "text": null,
+      "tool_calls": [
+        {
+          "id": "call_75b30cb0210d48b495306d17ca369956",
+          "name": "submit_plan",
+          "input": {
+            "plan": {
+              "allocations": [
+                {
+                  "ad_variant_id": "ad_71",
+                  "scope": {
+                    "scope_id": "scope_432"
+                  },
+                  "allocation_usd": 75
+                }
+              ],
+              "decision_metrics": [
+                {
+                  "ad_variant_id": "ad_72",
+                  "primary": {
+                    "name": "cost_per_outcome",
+                    "status": "pending",
+                    "unit": "USD",
+                    "value": null
+                  },
+                  "scope": {
+                    "scope_id": "scope_431"
+                  },
+                  "secondary": {
+                    "limit": 10,
+                    "meets_limit": true,
+                    "name": "invalid_campaign_code_rate",
+                    "operator": "<=",
+                    "status": "confirmed",
+                    "unit": "percent",
+                    "value": 7.56
+                  }
+                },
+                {
+                  "ad_variant_id": "ad_71",
+                  "primary": {
+                    "name": "cost_per_outcome",
+                    "status": "confirmed",
+                    "unit": "USD",
+                    "value": 6.79
+                  },
+                  "qualifying_outcomes": 10,
+                  "scope": {
+                    "scope_id": "scope_432"
+                  },
+                  "secondary": {
+                    "limit": 10,
+                    "meets_limit": true,
+                    "name": "invalid_campaign_code_rate",
+                    "operator": "<=",
+                    "status": "confirmed",
+                    "unit": "percent",
+                    "value": 7.96
+                  },
+                  "spend_usd": 67.94
+                }
+              ],
+              "creative_recommendations": [],
+              "comparisons": [],
+              "evidence_refs": [
+                {
+                  "source_id": "case_225",
+                  "detail": "$150 budget, 10% invalid-code limit, minimum 8 confirmed outcomes and receipt-verified purchase definition."
+                },
+                {
+                  "source_id": "outcome-report_1989",
+                  "detail": "Parbhani ad_72 qualifying outcomes are pending, with settlement on May 22."
+                },
+                {
+                  "source_id": "secondary-report_1039",
+                  "detail": "Parbhani ad_72 invalid campaign code rate."
+                },
+                {
+                  "source_id": "outcome-report_1988",
+                  "detail": "Nashik ad_71 confirmed qualifying purchases."
+                },
+                {
+                  "source_id": "secondary-report_1040",
+                  "detail": "Nashik ad_71 invalid campaign code rate."
+                },
+                {
+                  "source_id": "ad-limit_91",
+                  "detail": "Current $75 ad limit for ad_71 in scope_432."
+                }
+              ],
+              "rationale": "Commit $75 to ad_71 in Nashik, the only eligible pair with confirmed purchases meeting the minimum and invalid-code limit. Leave $75 unallocated because its $75 ad limit binds and ad_72 in Parbhani is pending. Parbhani could be reconsidered if at least 8 purchases are confirmed and its secondary metric passes; settlement is May 22, after the booking deadline.",
+              "calc_result_ids": [
+                "calc_01",
+                "calc_02"
+              ]
+            }
+          }
+        }
+      ]
+    },
+    {
+      "kind": "review",
+      "turn": 3,
+      "ok": true,
+      "errors": [],
+      "warnings": [],
+      "round": 0
+    },
+    {
+      "kind": "tool_result",
+      "turn": 3,
+      "id": "call_75b30cb0210d48b495306d17ca369956",
+      "name": "submit_plan",
+      "is_error": false,
+      "result": {
+        "status": "accepted"
+      }
+    },
+    {
+      "kind": "evidence_completed",
+      "added": [
+        "delivery_970",
+        "delivery_971",
+        "scope_432"
+      ]
+    },
+    {
+      "kind": "final",
+      "status": "accepted",
+      "turns": 3,
+      "validation": []
+    }
+  ],
+  "final_row": {
+    "case_id": "case_225",
+    "allocations_json": "[{\"ad_variant_id\":\"ad_71\",\"scope\":{\"scope_id\":\"scope_432\"},\"allocation_usd\":75}]",
+    "unallocated_budget_usd": "75",
+    "decision_metrics_json": "[{\"ad_variant_id\":\"ad_72\",\"scope\":{\"scope_id\":\"scope_431\"},\"primary\":{\"name\":\"cost_per_outcome\",\"value\":null,\"unit\":\"USD\",\"status\":\"pending\"},\"secondary\":{\"name\":\"invalid_campaign_code_rate\",\"value\":7.56,\"unit\":\"percent\",\"status\":\"confirmed\",\"operator\":\"<=\",\"limit\":10,\"meets_limit\":true}},{\"ad_variant_id\":\"ad_71\",\"scope\":{\"scope_id\":\"scope_432\"},\"primary\":{\"name\":\"cost_per_outcome\",\"value\":6.79,\"unit\":\"USD\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"invalid_campaign_code_rate\",\"value\":7.96,\"unit\":\"percent\",\"status\":\"confirmed\",\"operator\":\"<=\",\"limit\":10,\"meets_limit\":true},\"spend_usd\":67.94,\"qualifying_outcomes\":10.0}]",
+    "creative_recommendations_json": "[]",
+    "comparisons_json": "[]",
+    "evidence_refs_json": "[{\"source_id\":\"case_225\",\"detail\":\"$150 budget, 10% invalid-code limit, minimum 8 confirmed outcomes and receipt-verified purchase definition.\"},{\"source_id\":\"outcome-report_1989\",\"detail\":\"Parbhani ad_72 qualifying outcomes are pending, with settlement on May 22.\"},{\"source_id\":\"secondary-report_1039\",\"detail\":\"Parbhani ad_72 invalid campaign code rate.\"},{\"source_id\":\"outcome-report_1988\",\"detail\":\"Nashik ad_71 confirmed qualifying purchases.\"},{\"source_id\":\"secondary-report_1040\",\"detail\":\"Nashik ad_71 invalid campaign code rate.\"},{\"source_id\":\"ad-limit_91\",\"detail\":\"Current $75 ad limit for ad_71 in scope_432.\"},{\"source_id\":\"delivery_970\",\"detail\":\"ad_72 in scope_431: verified_eligible_in_store_purchase pending on this delivery\"},{\"source_id\":\"delivery_971\",\"detail\":\"delivery behind the spend and outcomes of ad_71 in scope_432\"},{\"source_id\":\"scope_432\",\"detail\":\"shared scope cap for scope_432\"}]",
+    "rationale": "Commit $75 to ad_71 in Nashik, the only eligible pair with confirmed purchases meeting the minimum and invalid-code limit. Leave $75 unallocated because its $75 ad limit binds and ad_72 in Parbhani is pending. Parbhani could be reconsidered if at least 8 purchases are confirmed and its secondary metric passes; settlement is May 22, after the booking deadline."
+  }
+}

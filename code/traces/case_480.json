@@ -1,0 +1,606 @@
+{
+  "case_id": "case_480",
+  "run_id": "20261213T082651Z-d322f2",
+  "calls": [
+    {
+      "role": "understand",
+      "model": "gpt-6.1-terra",
+      "case_id": "case_480",
+      "input_tokens": 282,
+      "output_tokens": 194,
+      "cache_creation_input_tokens": 0,
+      "cache_read_input_tokens": 2027,
+      "batch": false,
+      "cache_hit": false,
+      "latency_ms": 3558,
+      "stop_reason": "end_turn",
+      "prompt_hash": "3867b7cfaf3be130486ae934c825af033f7c4d5f2531a5f56f720dec4410052f",
+      "run_id": "20261213T082651Z-d322f2"
+    },
+    {
+      "role": "agent",
+      "model": "gpt-6.1-terra",
+      "case_id": "case_480",
+      "input_tokens": 1055,
+      "output_tokens": 15,
+      "cache_creation_input_tokens": 0,
+      "cache_read_input_tokens": 4642,
+      "batch": false,
+      "cache_hit": false,
+      "latency_ms": 1375,
+      "stop_reason": "tool_use",
+      "prompt_hash": "70ecbc7c6be9fb8cf5330582fddcb4b709060e31d04d81e20744a05b83b58829",
+      "run_id": "20261213T082651Z-d322f2"
+    },
+    {
+      "role": "agent",
+      "model": "gpt-6.1-terra",
+      "case_id": "case_480",
+      "input_tokens": 555,
+      "output_tokens": 62,
+      "cache_creation_input_tokens": 0,
+      "cache_read_input_tokens": 5694,
+      "batch": false,
+      "cache_hit": false,
+      "latency_ms": 2139,
+      "stop_reason": "tool_use",
+      "prompt_hash": "a55be1ce2978db071f4afe83a65d283fd7bde3138537215efe13a501a713fc64",
+      "run_id": "20261213T082651Z-d322f2"
+    },
+    {
+      "role": "agent",
+      "model": "gpt-6.1-terra",
+      "case_id": "case_480",
+      "input_tokens": 408,
+      "output_tokens": 571,
+      "cache_creation_input_tokens": 0,
+      "cache_read_input_tokens": 6246,
+      "batch": false,
+      "cache_hit": false,
+      "latency_ms": 7471,
+      "stop_reason": "tool_use",
+      "prompt_hash": "fa67de79954b7a760435393119d829483aed726791653f7d94faccba9109b1d9",
+      "run_id": "20261213T082651Z-d322f2"
+    },
+    {
+      "role": "agent",
+      "model": "gpt-6.1-terra",
+      "case_id": "case_480",
+      "input_tokens": 563,
+      "output_tokens": 541,
+      "cache_creation_input_tokens": 0,
+      "cache_read_input_tokens": 6651,
+      "batch": false,
+      "cache_hit": false,
+      "latency_ms": 7230,
+      "stop_reason": "tool_use",
+      "prompt_hash": "95542d6660e764aead47577caf717459f46951bfd9c3b56a769fbcbc53633164",
+      "run_id": "20261213T082651Z-d322f2"
+    }
+  ],
+  "notes": [],
+  "request": {
+    "case_id": "case_480",
+    "campaign_id": "campaign_13",
+    "question": "Which additional spend can we actually use for first verified two-channel cross-posts before the next operating cutoff? A workspace counts once its first announcement is confirmed live on both assigned channels.",
+    "as_of": "2026-04-08",
+    "decision_deadline": "2026-04-11",
+    "budget_usd": 135.0,
+    "objective": "cost_per_outcome",
+    "success_event": "first_confirmed_two_channel_cross_post",
+    "outcome_value_usd": null,
+    "incentive_cost_usd": null,
+    "secondary_metric": "two_channel_publication_failure_rate",
+    "secondary_operator": "<=",
+    "secondary_limit_pct": 12.0,
+    "request_set": "scored",
+    "source_id": "case_480"
+  },
+  "facts": {
+    "asks": [
+      {
+        "kind": "allocation",
+        "description": "Determine the additional spend usable for first verified two-channel cross-posts before the next operating cutoff."
+      }
+    ],
+    "value_terms": [],
+    "test_pricing": null,
+    "result_needed_by": null,
+    "directives": {
+      "single_lead": false,
+      "max_placements": null,
+      "named_markets": [],
+      "fill_to_cap": false,
+      "reserve_usd": null,
+      "single_block": false,
+      "other": []
+    },
+    "block_quotes": [],
+    "projection_rule": null,
+    "counting_rule": "Count each workspace once its first announcement is confirmed live on both assigned channels.",
+    "named_ads": [],
+    "named_scopes": [],
+    "stated_secondary_window_days": null
+  },
+  "overview": "# Campaign block\ncampaign_id: campaign_13\nbrand: Fanout\nheadline: Publish the first cross-post\nabout: Help small marketing teams in the US Eastern and Pacific time zones schedule and publish their first launch announcement on two test channels using Fanout.\nprimary metric: Cost per first confirmed cross-post.\nqualifying outcome: One scheduled launch post reaches confirmed publication on both assigned test channels. Count each eligible workspace once.\ntotal budget usd: 560 | testing allowance usd: 280\ndecision deadline: Within three days of the reporting cutoff and after the scheduled posts have had time to settle.\n\n## Campaign ads (ad_id | media | cta | copy)\n- ad_58 | text | Schedule a test post | Schedule a test post\nOpen on the calendar\n- ad_59 | text | Schedule a test post | Schedule a test post\nOpen on the calendar\nScheduling checklist\n- ad_60 | text | Schedule a test post | Schedule a test post\nOpen on the scheduled post preview\n- ad_61 | text | Schedule a test post | Schedule a test post\nOpen on the scheduled post preview\nScheduling checklist\n- ad_62 | text | Schedule a test post | Schedule your launch announcement once. Then check that it has gone live on both of your assigned channels.\n- ad_162 | text | Schedule a test post | Open the preview and check both publishing destinations.\nSchedule a test post\nOpen on the calendar\n- ad_163 | text | Learn More | Open the preview and check both publishing destinations.\nSchedule a test post\nOpen on the calendar\n\n## Peer ads, benchmarks only, never funded (ad_id | brand | media | cta | copy)\n- none\n\n# Case block\ncase_id: case_480 | as_of: 2026-04-08 | decision_deadline: 2026-04-11\nbudget_usd: 135 | objective: cost_per_outcome | success_event: first_confirmed_two_channel_cross_post\noutcome_value_usd: - | incentive_cost_usd: -\nsecondary: two_channel_publication_failure_rate <= 12 percent\nquestion: Which additional spend can we actually use for first verified two-channel cross-posts before the next operating cutoff? A workspace counts once its first announcement is confirmed live on both assigned channels.\n\n## Request facts (checked against the case)\n{\"asks\":[{\"kind\":\"allocation\",\"description\":\"Determine the additional spend usable for first verified two-channel cross-posts before the next operating cutoff.\"}],\"counting_rule\":\"Count each workspace once its first announcement is confirmed live on both assigned channels.\"}\n\n## Client scopes (scope_id | eligible | scope cap usd | country | region | audience | platform | channel | device | os | language | age band)\n- scope_955 | yes | 135 | US | US Eastern | Workspace admins preparing to publish the same update in two channels | Fanout | composer_setup_prompt | desktop | web | en-US | 18+\n- scope_956 | yes | 135 | US | US Pacific | Workspace admins preparing to publish the same update in two channels | Fanout | composer_setup_prompt | desktop | web | en-US | 18+\n\n## Deliveries (delivery_id | ad | scope | date | spend usd | impressions | clicks | first_confirmed_two_channel_cross_post: status count report | two_channel_publication_failure_rate: status numerator/denominator report)\n- delivery_1773 | ad_58 | scope_955 | 2025-07-31 | 392.72 | 32536 | 1113 | confirmed 76 outcome-report_3726 | confirmed 28/320 secondary-report_1842\n- delivery_1774 | ad_61 | scope_956 | 2025-07-31 | 392.72 | 38986 | 1030 | confirmed 52 outcome-report_3728 | confirmed 28/304 secondary-report_1843\n\n## Ad limits (limit_id | ad | scope | state | max spend usd | remaining capacity | effective | reason)\n- ad-limit_378 | ad_58 | scope_955 | superseded | 135 | - | 2026-04-02 | Provisional allocation before review of workspaces that can connect both assigned test channels.\n- ad-limit_379 | ad_58 | scope_955 | current | 135 | - | 2026-04-07 | Updated operations approval for workspaces that can connect both assigned test channels. Availability is local and cannot be transferred.\n- ad-limit_380 | ad_58 | scope_955 | upcoming | 135 | - | 2026-04-12 | Next release for workspaces that can connect both assigned test channels.\n- ad-limit_381 | ad_61 | scope_956 | current | 67 | - | 2026-04-07 | Approved local backup capacity.\n\n## A/B tests touching this case (comparison_id: arm_id -> delivery_id; changed; held fixed)\n- none\n\n## Video segment reports available (delivery_id: rows)\n- none",
+  "events": [
+    {
+      "kind": "turn",
+      "turn": 1,
+      "model": "gpt-6.1-terra",
+      "stop_reason": "tool_use",
+      "text": null,
+      "tool_calls": [
+        {
+          "id": "call_3006e663f8714fa29e861cc40fb8bb32",
+          "name": "compute_all_pairs",
+          "input": {}
+        }
+      ]
+    },
+    {
+      "kind": "tool_result",
+      "turn": 1,
+      "id": "call_3006e663f8714fa29e861cc40fb8bb32",
+      "name": "compute_all_pairs",
+      "is_error": false,
+      "result": {
+        "budget_usd": 135.0,
+        "how_to_read": "pair_cap_usd is the most new money this plan may give the pair. Past spend in decision_entry is history: do not subtract it from pair_cap_usd. To fill a pair to its cap, allocate pair_cap_usd (or less if scope_cap_usd, shared by every ad in the scope, or the budget runs out first).",
+        "objective": "cost_per_outcome",
+        "pairs": [
+          {
+            "ad_id": "ad_58",
+            "binding": "scope_cap",
+            "blockers": [],
+            "decision_entry": {
+              "ad_variant_id": "ad_58",
+              "primary": {
+                "name": "cost_per_outcome",
+                "status": "confirmed",
+                "unit": "USD",
+                "value": 5.17
+              },
+              "qualifying_outcomes": 76,
+              "scope": {
+                "scope_id": "scope_955"
+              },
+              "secondary": {
+                "limit": 12,
+                "meets_limit": true,
+                "name": "two_channel_publication_failure_rate",
+                "operator": "<=",
+                "status": "confirmed",
+                "unit": "percent",
+                "value": 8.75
+              },
+              "spend_usd": 392.72
+            },
+            "fundable": true,
+            "notes": [],
+            "pair_cap_usd": 135.0,
+            "rank_value": {
+              "exact": 5.167368421052632,
+              "order": "lower is better",
+              "status": "confirmed",
+              "value": 5.17
+            },
+            "result_id": "calc_01",
+            "scope_cap_usd": 135.0,
+            "scope_id": "scope_955",
+            "upcoming_limits": [
+              {
+                "effective_on": "2026-04-12",
+                "limit_id": "ad-limit_380",
+                "max_spend_usd": 135.0,
+                "reason": "Next release for workspaces that can connect both assigned test channels.",
+                "remaining_capacity": null
+              }
+            ]
+          },
+          {
+            "ad_id": "ad_61",
+            "binding": "ad_limit",
+            "blockers": [],
+            "decision_entry": {
+              "ad_variant_id": "ad_61",
+              "primary": {
+                "name": "cost_per_outcome",
+                "status": "confirmed",
+                "unit": "USD",
+                "value": 7.55
+              },
+              "qualifying_outcomes": 52,
+              "scope": {
+                "scope_id": "scope_956"
+              },
+              "secondary": {
+                "limit": 12,
+                "meets_limit": true,
+                "name": "two_channel_publication_failure_rate",
+                "operator": "<=",
+                "status": "confirmed",
+                "unit": "percent",
+                "value": 9.21
+              },
+              "spend_usd": 392.72
+            },
+            "fundable": true,
+            "notes": [],
+            "pair_cap_usd": 67.0,
+            "rank_value": {
+              "exact": 7.552307692307692,
+              "order": "lower is better",
+              "status": "confirmed",
+              "value": 7.55
+            },
+            "result_id": "calc_02",
+            "scope_cap_usd": 135.0,
+            "scope_id": "scope_956",
+            "upcoming_limits": []
+          }
+        ]
+      }
+    },
+    {
+      "kind": "turn",
+      "turn": 2,
+      "model": "gpt-6.1-terra",
+      "stop_reason": "tool_use",
+      "text": null,
+      "tool_calls": [
+        {
+          "id": "call_b077b01db1e04b2c9d0be28d42a2406d",
+          "name": "get_ad_limits",
+          "input": {}
+        }
+      ]
+    },
+    {
+      "kind": "tool_result",
+      "turn": 2,
+      "id": "call_b077b01db1e04b2c9d0be28d42a2406d",
+      "name": "get_ad_limits",
+      "is_error": false,
+      "result": {
+        "as_of": "2026-04-08",
+        "limits": [
+          {
+            "ad_id": "ad_58",
+            "effective_on": "2026-04-02",
+            "hard_stop": false,
+            "limit_id": "ad-limit_378",
+            "max_spend_usd": 135.0,
+            "reason": "Provisional allocation before review of workspaces that can connect both assigned test channels.",
+            "remaining_capacity": null,
+            "reported_on": "2026-04-02",
+            "scope_id": "scope_955",
+            "source_id": "ad-limit_378",
+            "state": "superseded"
+          },
+          {
+            "ad_id": "ad_58",
+            "effective_on": "2026-04-07",
+            "hard_stop": false,
+            "limit_id": "ad-limit_379",
+            "max_spend_usd": 135.0,
+            "reason": "Updated operations approval for workspaces that can connect both assigned test channels. Availability is local and cannot be transferred.",
+            "remaining_capacity": null,
+            "reported_on": "2026-04-07",
+            "scope_id": "scope_955",
+            "source_id": "ad-limit_379",
+            "state": "current"
+          },
+          {
+            "ad_id": "ad_58",
+            "effective_on": "2026-04-12",
+            "hard_stop": false,
+            "limit_id": "ad-limit_380",
+            "max_spend_usd": 135.0,
+            "reason": "Next release for workspaces that can connect both assigned test channels.",
+            "remaining_capacity": null,
+            "reported_on": "2026-04-08",
+            "scope_id": "scope_955",
+            "source_id": "ad-limit_380",
+            "state": "upcoming"
+          },
+          {
+            "ad_id": "ad_61",
+            "effective_on": "2026-04-07",
+            "hard_stop": false,
+            "limit_id": "ad-limit_381",
+            "max_spend_usd": 67.0,
+            "reason": "Approved local backup capacity.",
+            "remaining_capacity": null,
+            "reported_on": "2026-04-07",
+            "scope_id": "scope_956",
+            "source_id": "ad-limit_381",
+            "state": "current"
+          }
+        ]
+      }
+    },
+    {
+      "kind": "turn",
+      "turn": 3,
+      "model": "gpt-6.1-terra",
+      "stop_reason": "tool_use",
+      "text": null,
+      "tool_calls": [
+        {
+          "id": "call_6e5c1d5dea21486d8e90b36eeda235ac",
+          "name": "check_plan",
+          "input": {
+            "plan": {
+              "allocations": [
+                {
+                  "ad_variant_id": "ad_58",
+                  "scope": {
+                    "scope_id": "scope_955"
+                  },
+                  "allocation_usd": 135
+                }
+              ],
+              "decision_metrics": [
+                {
+                  "ad_variant_id": "ad_58",
+                  "primary": {
+                    "name": "cost_per_outcome",
+                    "status": "confirmed",
+                    "unit": "USD",
+                    "value": 5.17
+                  },
+                  "qualifying_outcomes": 76,
+                  "scope": {
+                    "scope_id": "scope_955"
+                  },
+                  "secondary": {
+                    "limit": 12,
+                    "meets_limit": true,
+                    "name": "two_channel_publication_failure_rate",
+                    "operator": "<=",
+                    "status": "confirmed",
+                    "unit": "percent",
+                    "value": 8.75
+                  },
+                  "spend_usd": 392.72
+                },
+                {
+                  "ad_variant_id": "ad_61",
+                  "primary": {
+                    "name": "cost_per_outcome",
+                    "status": "confirmed",
+                    "unit": "USD",
+                    "value": 7.55
+                  },
+                  "qualifying_outcomes": 52,
+                  "scope": {
+                    "scope_id": "scope_956"
+                  },
+                  "secondary": {
+                    "limit": 12,
+                    "meets_limit": true,
+                    "name": "two_channel_publication_failure_rate",
+                    "operator": "<=",
+                    "status": "confirmed",
+                    "unit": "percent",
+                    "value": 9.21
+                  },
+                  "spend_usd": 392.72
+                }
+              ],
+              "creative_recommendations": [],
+              "comparisons": [],
+              "evidence_refs": [
+                {
+                  "source_id": "case_480",
+                  "detail": "Budget, qualifying outcome, 12% failure limit, scopes and decision deadline."
+                },
+                {
+                  "source_id": "outcome-report_3726",
+                  "detail": "Confirmed cross-posts for ad_58 in scope_955."
+                },
+                {
+                  "source_id": "secondary-report_1842",
+                  "detail": "Publication failures for ad_58 in scope_955."
+                },
+                {
+                  "source_id": "outcome-report_3728",
+                  "detail": "Confirmed cross-posts for ad_61 in scope_956."
+                },
+                {
+                  "source_id": "secondary-report_1843",
+                  "detail": "Publication failures for ad_61 in scope_956."
+                },
+                {
+                  "source_id": "ad-limit_379",
+                  "detail": "Current local approval for ad_58 in scope_955."
+                },
+                {
+                  "source_id": "ad-limit_381",
+                  "detail": "Current local backup limit for ad_61 in scope_956."
+                },
+                {
+                  "source_id": "ad-limit_380",
+                  "detail": "Upcoming release begins after the decision deadline."
+                }
+              ],
+              "rationale": "Fund ad_58 in Eastern scope_955 with $135: its confirmed cost per cross-post is lower and its failure rate passes. Pacific ad_61 also passes but is a costlier backup, with a $67 local limit; no budget remains unallocated. Changed confirmed outcomes, failures or local capacity could change the plan; the next Eastern release starts after the deadline.",
+              "calc_result_ids": [
+                "calc_01",
+                "calc_02"
+              ]
+            }
+          }
+        }
+      ]
+    },
+    {
+      "kind": "tool_result",
+      "turn": 3,
+      "id": "call_6e5c1d5dea21486d8e90b36eeda235ac",
+      "name": "check_plan",
+      "is_error": false,
+      "result": {
+        "status": "OK",
+        "warnings": []
+      }
+    },
+    {
+      "kind": "turn",
+      "turn": 4,
+      "model": "gpt-6.1-terra",
+      "stop_reason": "tool_use",
+      "text": null,
+      "tool_calls": [
+        {
+          "id": "call_044bc0b664d042ebaf305406c3bfd621",
+          "name": "submit_plan",
+          "input": {
+            "plan": {
+              "allocations": [
+                {
+                  "ad_variant_id": "ad_58",
+                  "scope": {
+                    "scope_id": "scope_955"
+                  },
+                  "allocation_usd": 135
+                }
+              ],
+              "decision_metrics": [
+                {
+                  "ad_variant_id": "ad_58",
+                  "primary": {
+                    "name": "cost_per_outcome",
+                    "status": "confirmed",
+                    "unit": "USD",
+                    "value": 5.17
+                  },
+                  "qualifying_outcomes": 76,
+                  "scope": {
+                    "scope_id": "scope_955"
+                  },
+                  "secondary": {
+                    "limit": 12,
+                    "meets_limit": true,
+                    "name": "two_channel_publication_failure_rate",
+                    "operator": "<=",
+                    "status": "confirmed",
+                    "unit": "percent",
+                    "value": 8.75
+                  },
+                  "spend_usd": 392.72
+                },
+                {
+                  "ad_variant_id": "ad_61",
+                  "primary": {
+                    "name": "cost_per_outcome",
+                    "status": "confirmed",
+                    "unit": "USD",
+                    "value": 7.55
+                  },
+                  "qualifying_outcomes": 52,
+                  "scope": {
+                    "scope_id": "scope_956"
+                  },
+                  "secondary": {
+                    "limit": 12,
+                    "meets_limit": true,
+                    "name": "two_channel_publication_failure_rate",
+                    "operator": "<=",
+                    "status": "confirmed",
+                    "unit": "percent",
+                    "value": 9.21
+                  },
+                  "spend_usd": 392.72
+                }
+              ],
+              "creative_recommendations": [],
+              "comparisons": [],
+              "evidence_refs": [
+                {
+                  "source_id": "case_480",
+                  "detail": "Budget, qualifying outcome, 12% failure limit, scopes and decision deadline."
+                },
+                {
+                  "source_id": "outcome-report_3726",
+                  "detail": "Confirmed cross-posts for ad_58 in scope_955."
+                },
+                {
+                  "source_id": "secondary-report_1842",
+                  "detail": "Publication failures for ad_58 in scope_955."
+                },
+                {
+                  "source_id": "outcome-report_3728",
+                  "detail": "Confirmed cross-posts for ad_61 in scope_956."
+                },
+                {
+                  "source_id": "secondary-report_1843",
+                  "detail": "Publication failures for ad_61 in scope_956."
+                },
+                {
+                  "source_id": "ad-limit_379",
+                  "detail": "Current local approval for ad_58 in scope_955."
+                },
+                {
+                  "source_id": "ad-limit_381",
+                  "detail": "Current local backup limit for ad_61 in scope_956."
+                },
+                {
+                  "source_id": "ad-limit_380",
+                  "detail": "Upcoming release begins after the decision deadline."
+                }
+              ],
+              "rationale": "Fund ad_58 in Eastern scope_955 with $135: its confirmed cost per cross-post is lower and its failure rate passes. Pacific ad_61 also passes but is a costlier backup, with a $67 local limit; no budget remains unallocated. Changed confirmed outcomes, failures or local capacity could change the plan; the next Eastern release starts after the deadline.",
+              "calc_result_ids": [
+                "calc_01",
+                "calc_02"
+              ]
+            }
+          }
+        }
+      ]
+    },
+    {
+      "kind": "review",
+      "turn": 4,
+      "ok": true,
+      "errors": [],
+      "warnings": [],
+      "round": 0
+    },
+    {
+      "kind": "tool_result",
+      "turn": 4,
+      "id": "call_044bc0b664d042ebaf305406c3bfd621",
+      "name": "submit_plan",
+      "is_error": false,
+      "result": {
+        "status": "accepted"
+      }
+    },
+    {
+      "kind": "evidence_completed",
+      "added": [
+        "delivery_1773",
+        "scope_955"
+      ]
+    },
+    {
+      "kind": "final",
+      "status": "accepted",
+      "turns": 4,
+      "validation": []
+    }
+  ],
+  "final_row": {
+    "case_id": "case_480",
+    "allocations_json": "[{\"ad_variant_id\":\"ad_58\",\"scope\":{\"scope_id\":\"scope_955\"},\"allocation_usd\":135}]",
+    "unallocated_budget_usd": "0",
+    "decision_metrics_json": "[{\"ad_variant_id\":\"ad_58\",\"scope\":{\"scope_id\":\"scope_955\"},\"primary\":{\"name\":\"cost_per_outcome\",\"value\":5.17,\"unit\":\"USD\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"two_channel_publication_failure_rate\",\"value\":8.75,\"unit\":\"percent\",\"status\":\"confirmed\",\"operator\":\"<=\",\"limit\":12,\"meets_limit\":true},\"spend_usd\":392.72,\"qualifying_outcomes\":76.0},{\"ad_variant_id\":\"ad_61\",\"scope\":{\"scope_id\":\"scope_956\"},\"primary\":{\"name\":\"cost_per_outcome\",\"value\":7.55,\"unit\":\"USD\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"two_channel_publication_failure_rate\",\"value\":9.21,\"unit\":\"percent\",\"status\":\"confirmed\",\"operator\":\"<=\",\"limit\":12,\"meets_limit\":true},\"spend_usd\":392.72,\"qualifying_outcomes\":52.0}]",
+    "creative_recommendations_json": "[]",
+    "comparisons_json": "[]",
+    "evidence_refs_json": "[{\"source_id\":\"case_480\",\"detail\":\"Budget, qualifying outcome, 12% failure limit, scopes and decision deadline.\"},{\"source_id\":\"outcome-report_3726\",\"detail\":\"Confirmed cross-posts for ad_58 in scope_955.\"},{\"source_id\":\"secondary-report_1842\",\"detail\":\"Publication failures for ad_58 in scope_955.\"},{\"source_id\":\"outcome-report_3728\",\"detail\":\"Confirmed cross-posts for ad_61 in scope_956.\"},{\"source_id\":\"secondary-report_1843\",\"detail\":\"Publication failures for ad_61 in scope_956.\"},{\"source_id\":\"ad-limit_379\",\"detail\":\"Current local approval for ad_58 in scope_955.\"},{\"source_id\":\"ad-limit_381\",\"detail\":\"Current local backup limit for ad_61 in scope_956.\"},{\"source_id\":\"ad-limit_380\",\"detail\":\"Upcoming release begins after the decision deadline.\"},{\"source_id\":\"delivery_1773\",\"detail\":\"delivery behind the spend and outcomes of ad_58 in scope_955\"},{\"source_id\":\"scope_955\",\"detail\":\"shared scope cap for scope_955\"}]",
+    "rationale": "Fund ad_58 in Eastern scope_955 with $135: its confirmed cost per cross-post is lower and its failure rate passes. Pacific ad_61 also passes but is a costlier backup, with a $67 local limit; no budget remains unallocated. Changed confirmed outcomes, failures or local capacity could change the plan; the next Eastern release starts after the deadline."
+  }
+}

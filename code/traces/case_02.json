@@ -1,0 +1,1820 @@
+{
+  "case_id": "case_02",
+  "run_id": "20261213T072718Z-d7c131",
+  "calls": [
+    {
+      "role": "understand",
+      "model": "gpt-6.1-terra",
+      "case_id": "case_02",
+      "input_tokens": 449,
+      "output_tokens": 261,
+      "cache_creation_input_tokens": 0,
+      "cache_read_input_tokens": 2027,
+      "batch": false,
+      "cache_hit": true,
+      "latency_ms": 6,
+      "stop_reason": "end_turn",
+      "prompt_hash": "1d674b7f8304b0131b7f0af3c4f59ec49cc246286cbbd551ccb7f2939c8a9286",
+      "run_id": "20261213T072718Z-d7c131"
+    },
+    {
+      "role": "agent",
+      "model": "gpt-6.1-terra",
+      "case_id": "case_02",
+      "input_tokens": 2024,
+      "output_tokens": 116,
+      "cache_creation_input_tokens": 0,
+      "cache_read_input_tokens": 4642,
+      "batch": false,
+      "cache_hit": true,
+      "latency_ms": 0,
+      "stop_reason": "tool_use",
+      "prompt_hash": "acf74855402372dca37870898a182f39d59766f5f4c2c7c8c9cad95d34c5c2ff",
+      "run_id": "20261213T072718Z-d7c131"
+    },
+    {
+      "role": "agent",
+      "model": "gpt-6.1-terra",
+      "case_id": "case_02",
+      "input_tokens": 2697,
+      "output_tokens": 125,
+      "cache_creation_input_tokens": 0,
+      "cache_read_input_tokens": 6663,
+      "batch": false,
+      "cache_hit": true,
+      "latency_ms": 0,
+      "stop_reason": "tool_use",
+      "prompt_hash": "b20f0e42c46808cbccf60e44937237a67203a335e2ad910d98f4998284e20e59",
+      "run_id": "20261213T072718Z-d7c131"
+    },
+    {
+      "role": "agent",
+      "model": "gpt-6.1-terra",
+      "case_id": "case_02",
+      "input_tokens": 788,
+      "output_tokens": 1768,
+      "cache_creation_input_tokens": 0,
+      "cache_read_input_tokens": 9357,
+      "batch": false,
+      "cache_hit": true,
+      "latency_ms": 0,
+      "stop_reason": "tool_use",
+      "prompt_hash": "504ab51f9fabea127f8380a1a3da12e54063cc570850ec215d2932d44159554b",
+      "run_id": "20261213T072718Z-d7c131"
+    },
+    {
+      "role": "agent",
+      "model": "gpt-6.1-terra",
+      "case_id": "case_02",
+      "input_tokens": 1725,
+      "output_tokens": 1703,
+      "cache_creation_input_tokens": 0,
+      "cache_read_input_tokens": 10142,
+      "batch": false,
+      "cache_hit": false,
+      "latency_ms": 21422,
+      "stop_reason": "tool_use",
+      "prompt_hash": "17e7ccff86ec7ed4de3718cef0f8b9825892688d974c44852b9dcf5f57695a61",
+      "run_id": "20261213T072718Z-d7c131"
+    }
+  ],
+  "notes": [],
+  "request": {
+    "case_id": "case_02",
+    "campaign_id": "campaign_01",
+    "question": "An IKEA reviewer copied the 30 Chicago kit requests into the approval sheet. Find the delivery those requests came from and check whether that audience can be booked. Put together the New York and Chicago allocation with the $171 on hand and show why the city name alone gives the wrong answer. Count each eligible wall-anchoring kit request once, after fulfillment confirms it.",
+    "as_of": "2026-01-17",
+    "decision_deadline": "2026-01-20",
+    "budget_usd": 171.0,
+    "objective": "cost_per_outcome",
+    "success_event": "confirmed_eligible_kit_request",
+    "outcome_value_usd": null,
+    "incentive_cost_usd": null,
+    "secondary_metric": "kit_request_rejection_rate",
+    "secondary_operator": "<=",
+    "secondary_limit_pct": 8.0,
+    "request_set": "sample",
+    "source_id": "case_02"
+  },
+  "facts": {
+    "asks": [
+      {
+        "kind": "other",
+        "description": "Find the delivery that produced the 30 Chicago kit requests and check whether its audience can be booked."
+      },
+      {
+        "kind": "allocation",
+        "description": "Allocate the $171 on hand across New York City and Chicago."
+      },
+      {
+        "kind": "explain_block",
+        "description": "Show why the city name alone gives the wrong answer."
+      }
+    ],
+    "value_terms": [],
+    "test_pricing": null,
+    "result_needed_by": null,
+    "directives": {
+      "single_lead": false,
+      "max_placements": null,
+      "named_markets": [
+        "New York City",
+        "Chicago"
+      ],
+      "fill_to_cap": false,
+      "reserve_usd": null,
+      "single_block": false,
+      "other": []
+    },
+    "block_quotes": [],
+    "projection_rule": null,
+    "counting_rule": "Count each eligible wall-anchoring kit request once, after fulfillment confirms it.",
+    "named_ads": [
+      "ad_01",
+      "ad_02",
+      "ad_03",
+      "ad_04",
+      "ad_05"
+    ],
+    "named_scopes": [
+      "scope_35",
+      "scope_40",
+      "scope_54"
+    ],
+    "stated_secondary_window_days": null
+  },
+  "overview": "# Campaign block\ncampaign_id: campaign_01\nbrand: IKEA\nheadline: Get the free wall-anchoring kit\nabout: Encourage adults in New York City and Chicago who own an eligible IKEA chest of drawers or dresser to request a free wall-anchoring kit for missing or replacement hardware.\nprimary metric: Cost per unique, eligible, confirmed kit request.\nqualifying outcome: The exercise’s fulfillment log confirms an eligible kit request. Count each request once.\ntotal budget usd: 600 | testing allowance usd: 300\ndecision deadline: Within 72 hours of the reporting cutoff.\n\n## Campaign ads (ad_id | media | cta | copy)\n- ad_01 | image | Learn More | Own an eligible IKEA dresser and need a replacement wall anchor? Check your model and request the free anchoring kit.\n- ad_02 | image | Learn More | Get your free kit Safer homes start here\n- ad_03 | image | Learn More | Looking after little ones also means keeping them safe. Anchoring helps. Safer homes start here\n- ad_04 | image | Learn More | Looking after little ones also means keeping them safe. Anchoring helps. Safer homes start here\n- ad_05 | image | Learn More | Anchoring furniture keeps homes safer Make your home safer Safer homes start here\n- ad_143 | image | Learn More | Check your dresser model before requesting the free anchoring kit.\nOwn an eligible IKEA dresser and need a replacement wall anchor? Check your model and request the free anchoring kit.\n- ad_144 | image | See Details | Check your dresser model before requesting the free anchoring kit.\nOwn an eligible IKEA dresser and need a replacement wall anchor? Check your model and request the free anchoring kit.\n- ad_212 | image | Learn More | Check your dresser model before you request IKEA’s free wall-anchoring kit.\n- ad_213 | image | Learn More | Check your dresser model before you request IKEA’s free wall-anchoring kit.\n\n## Peer ads, benchmarks only, never funded (ad_id | brand | media | cta | copy)\n- none\n\n# Case block\ncase_id: case_02 | as_of: 2026-01-17 | decision_deadline: 2026-01-20\nbudget_usd: 171 | objective: cost_per_outcome | success_event: confirmed_eligible_kit_request\noutcome_value_usd: - | incentive_cost_usd: -\nsecondary: kit_request_rejection_rate <= 8 percent\nquestion: An IKEA reviewer copied the 30 Chicago kit requests into the approval sheet. Find the delivery those requests came from and check whether that audience can be booked. Put together the New York and Chicago allocation with the $171 on hand and show why the city name alone gives the wrong answer. Count each eligible wall-anchoring kit request once, after fulfillment confirms it.\n\n## Request facts (checked against the case)\n{\"asks\":[{\"kind\":\"other\",\"description\":\"Find the delivery that produced the 30 Chicago kit requests and check whether its audience can be booked.\"},{\"kind\":\"allocation\",\"description\":\"Allocate the $171 on hand across New York City and Chicago.\"},{\"kind\":\"explain_block\",\"description\":\"Show why the city name alone gives the wrong answer.\"}],\"directives\":{\"named_markets\":[\"New York City\",\"Chicago\"]},\"counting_rule\":\"Count each eligible wall-anchoring kit request once, after fulfillment confirms it.\",\"named_ads\":[\"ad_01\",\"ad_02\",\"ad_03\",\"ad_04\",\"ad_05\"],\"named_scopes\":[\"scope_35\",\"scope_40\",\"scope_54\"]}\n\n## Client scopes (scope_id | eligible | scope cap usd | country | region | audience | platform | channel | device | os | language | age band)\n- scope_35 | no | - | US | Chicago | eligible dresser owners | Facebook | facebook_feed | mobile | Android | en-US | 18–24\n- scope_40 | yes | 77 | US | Chicago | eligible dresser owners | Facebook | facebook_feed | mobile | Android | en-US | 18+\n- scope_54 | yes | 77 | US | New York City | eligible dresser owners | Facebook | facebook_feed | mobile | iOS | en-US | 18+\n- scope_64 | no | - | SE | Stockholm | apartment residents researching furniture installation | Facebook | facebook_feed | mobile | iOS | sv-SE | 25–44\n\n## Deliveries (delivery_id | ad | scope | date | spend usd | impressions | clicks | confirmed_eligible_kit_request: status count report | kit_request_rejection_rate: status numerator/denominator report)\n- delivery_05 | ad_02 | scope_54 | 2026-01-06 | 68 | 6611 | 108 | confirmed 21 outcome-report_10 | confirmed 5/26 secondary-report_06\n- delivery_06 | ad_05 | scope_54 | 2026-01-06 | 52 | 5020 | 129 | confirmed 19 outcome-report_12 | confirmed 1/20 secondary-report_07\n- delivery_07 | ad_04 | scope_54 | 2026-01-06 | 82 | 5987 | 95 | confirmed 16 outcome-report_14 | pending -/17 secondary-report_08\n- delivery_08 | ad_03 | scope_54 | 2026-01-04 | 65 | 8339 | 131 | confirmed 13 outcome-report_16 | confirmed 1/14 secondary-report_10\n- delivery_09 | ad_01 | scope_54 | 2026-01-06 | 79 | 8754 | 118 | confirmed 8 outcome-report_18 | confirmed 1/9 secondary-report_11\n- delivery_10 | ad_01 | scope_64 | 2026-01-06 | 70 | 3945 | 179 | confirmed 30 outcome-report_20 | confirmed 7/37 secondary-report_12\n- delivery_11 | ad_05 | scope_64 | 2026-01-06 | 57 | 7064 | 171 | confirmed 27 outcome-report_22 | confirmed 1/28 secondary-report_13\n- delivery_12 | ad_02 | scope_64 | 2026-01-04 | 53 | 7701 | 149 | confirmed 26 outcome-report_24 | confirmed 1/27 secondary-report_14\n- delivery_13 | ad_04 | scope_64 | 2026-01-04 | 60 | 5073 | 146 | confirmed 23 outcome-report_26 | confirmed 1/24 secondary-report_15\n- delivery_14 | ad_03 | scope_64 | 2026-01-06 | 50 | 9095 | 141 | confirmed 19 outcome-report_28 | confirmed 1/20 secondary-report_16\n- delivery_15 | ad_05 | scope_40 | 2026-01-06 | 72 | 8619 | 143 | confirmed 20 outcome-report_30 | confirmed 5/25 secondary-report_17\n- delivery_16 | ad_04 | scope_40 | 2026-01-06 | 75 | 8601 | 98 | confirmed 19 outcome-report_32 | confirmed 1/20 secondary-report_18\n- delivery_17 | ad_02 | scope_40 | 2026-01-05 | 82 | 4254 | 133 | confirmed 16 outcome-report_34 | pending -/17 secondary-report_19\n- delivery_18 | ad_01 | scope_40 | 2026-01-04 | 62 | 7340 | 100 | confirmed 13 outcome-report_36 | confirmed 1/14 secondary-report_21\n- delivery_19 | ad_03 | scope_40 | 2026-01-04 | 58 | 9217 | 137 | confirmed 10 outcome-report_38 | confirmed 1/11 secondary-report_22\n- delivery_20 | ad_03 | scope_35 | 2026-01-05 | 63 | 3964 | 106 | confirmed 30 outcome-report_40 | confirmed 7/37 secondary-report_23\n- delivery_21 | ad_02 | scope_35 | 2026-01-06 | 75 | 5361 | 133 | confirmed 27 outcome-report_42 | confirmed 1/28 secondary-report_24\n- delivery_22 | ad_05 | scope_35 | 2026-01-05 | 68 | 6247 | 133 | confirmed 24 outcome-report_44 | confirmed 1/25 secondary-report_25\n- delivery_23 | ad_01 | scope_35 | 2026-01-05 | 68 | 3827 | 107 | confirmed 21 outcome-report_46 | confirmed 1/22 secondary-report_26\n- delivery_24 | ad_04 | scope_35 | 2026-01-05 | 59 | 3041 | 157 | confirmed 19 outcome-report_48 | confirmed 1/20 secondary-report_27\n\n## Ad limits (limit_id | ad | scope | state | max spend usd | remaining capacity | effective | reason)\n- none\n\n## A/B tests touching this case (comparison_id: arm_id -> delivery_id; changed; held fixed)\n- none\n\n## Video segment reports available (delivery_id: rows)\n- none",
+  "events": [
+    {
+      "kind": "turn",
+      "turn": 1,
+      "model": "gpt-6.1-terra",
+      "stop_reason": "tool_use",
+      "text": null,
+      "tool_calls": [
+        {
+          "id": "call_57bc0372839c4065aa930f4f8f1e6546",
+          "name": "compute_all_pairs",
+          "input": {}
+        },
+        {
+          "id": "call_1f2c471ed2bb4316bb98b29466ca084b",
+          "name": "list_case_scopes",
+          "input": {
+            "case_id": "case_02"
+          }
+        },
+        {
+          "id": "call_680a5d022acb4a24beea992363dc529b",
+          "name": "get_outcomes",
+          "input": {
+            "delivery_id": "delivery_20"
+          }
+        },
+        {
+          "id": "call_fe4416c3f59d45d096fd70c467b58582",
+          "name": "get_secondary",
+          "input": {
+            "delivery_id": "delivery_20",
+            "metric": "kit_request_rejection_rate"
+          }
+        }
+      ]
+    },
+    {
+      "kind": "tool_result",
+      "turn": 1,
+      "id": "call_57bc0372839c4065aa930f4f8f1e6546",
+      "name": "compute_all_pairs",
+      "is_error": false,
+      "result": {
+        "budget_usd": 171.0,
+        "how_to_read": "pair_cap_usd is the most new money this plan may give the pair. Past spend in decision_entry is history: do not subtract it from pair_cap_usd. To fill a pair to its cap, allocate pair_cap_usd (or less if scope_cap_usd, shared by every ad in the scope, or the budget runs out first).",
+        "objective": "cost_per_outcome",
+        "pairs": [
+          {
+            "ad_id": "ad_01",
+            "binding": "scope_cap",
+            "blockers": [],
+            "decision_entry": {
+              "ad_variant_id": "ad_01",
+              "primary": {
+                "name": "cost_per_outcome",
+                "status": "confirmed",
+                "unit": "USD",
+                "value": 4.77
+              },
+              "qualifying_outcomes": 13,
+              "scope": {
+                "scope_id": "scope_40"
+              },
+              "secondary": {
+                "limit": 8,
+                "meets_limit": true,
+                "name": "kit_request_rejection_rate",
+                "operator": "<=",
+                "status": "confirmed",
+                "unit": "percent",
+                "value": 7.14
+              },
+              "spend_usd": 62.0
+            },
+            "fundable": true,
+            "notes": [],
+            "pair_cap_usd": 77.0,
+            "rank_value": {
+              "exact": 4.769230769230769,
+              "order": "lower is better",
+              "status": "confirmed",
+              "value": 4.77
+            },
+            "result_id": "calc_01",
+            "scope_cap_usd": 77.0,
+            "scope_id": "scope_40",
+            "upcoming_limits": []
+          },
+          {
+            "ad_id": "ad_02",
+            "binding": "scope_cap",
+            "blockers": [
+              "secondary pending"
+            ],
+            "decision_entry": {
+              "ad_variant_id": "ad_02",
+              "primary": {
+                "name": "cost_per_outcome",
+                "status": "confirmed",
+                "unit": "USD",
+                "value": 5.12
+              },
+              "qualifying_outcomes": 16,
+              "scope": {
+                "scope_id": "scope_40"
+              },
+              "secondary": {
+                "limit": 8,
+                "meets_limit": null,
+                "name": "kit_request_rejection_rate",
+                "operator": "<=",
+                "status": "pending",
+                "unit": "percent",
+                "value": null
+              },
+              "spend_usd": 82.0
+            },
+            "fundable": false,
+            "notes": [],
+            "pair_cap_usd": 77.0,
+            "rank_value": {
+              "exact": 5.125,
+              "order": "lower is better",
+              "status": "confirmed",
+              "value": 5.12
+            },
+            "result_id": "calc_02",
+            "scope_cap_usd": 77.0,
+            "scope_id": "scope_40",
+            "upcoming_limits": []
+          },
+          {
+            "ad_id": "ad_03",
+            "binding": "scope_cap",
+            "blockers": [
+              "secondary misses the limit"
+            ],
+            "decision_entry": {
+              "ad_variant_id": "ad_03",
+              "primary": {
+                "name": "cost_per_outcome",
+                "status": "confirmed",
+                "unit": "USD",
+                "value": 5.8
+              },
+              "qualifying_outcomes": 10,
+              "scope": {
+                "scope_id": "scope_40"
+              },
+              "secondary": {
+                "limit": 8,
+                "meets_limit": false,
+                "name": "kit_request_rejection_rate",
+                "operator": "<=",
+                "status": "confirmed",
+                "unit": "percent",
+                "value": 9.09
+              },
+              "spend_usd": 58.0
+            },
+            "fundable": false,
+            "notes": [],
+            "pair_cap_usd": 77.0,
+            "rank_value": {
+              "exact": 5.8,
+              "order": "lower is better",
+              "status": "confirmed",
+              "value": 5.8
+            },
+            "result_id": "calc_03",
+            "scope_cap_usd": 77.0,
+            "scope_id": "scope_40",
+            "upcoming_limits": []
+          },
+          {
+            "ad_id": "ad_04",
+            "binding": "scope_cap",
+            "blockers": [],
+            "decision_entry": {
+              "ad_variant_id": "ad_04",
+              "primary": {
+                "name": "cost_per_outcome",
+                "status": "confirmed",
+                "unit": "USD",
+                "value": 3.95
+              },
+              "qualifying_outcomes": 19,
+              "scope": {
+                "scope_id": "scope_40"
+              },
+              "secondary": {
+                "limit": 8,
+                "meets_limit": true,
+                "name": "kit_request_rejection_rate",
+                "operator": "<=",
+                "status": "confirmed",
+                "unit": "percent",
+                "value": 5.0
+              },
+              "spend_usd": 75.0
+            },
+            "fundable": true,
+            "notes": [],
+            "pair_cap_usd": 77.0,
+            "rank_value": {
+              "exact": 3.9473684210526314,
+              "order": "lower is better",
+              "status": "confirmed",
+              "value": 3.95
+            },
+            "result_id": "calc_04",
+            "scope_cap_usd": 77.0,
+            "scope_id": "scope_40",
+            "upcoming_limits": []
+          },
+          {
+            "ad_id": "ad_05",
+            "binding": "scope_cap",
+            "blockers": [
+              "secondary misses the limit"
+            ],
+            "decision_entry": {
+              "ad_variant_id": "ad_05",
+              "primary": {
+                "name": "cost_per_outcome",
+                "status": "confirmed",
+                "unit": "USD",
+                "value": 3.6
+              },
+              "qualifying_outcomes": 20,
+              "scope": {
+                "scope_id": "scope_40"
+              },
+              "secondary": {
+                "limit": 8,
+                "meets_limit": false,
+                "name": "kit_request_rejection_rate",
+                "operator": "<=",
+                "status": "confirmed",
+                "unit": "percent",
+                "value": 20.0
+              },
+              "spend_usd": 72.0
+            },
+            "fundable": false,
+            "notes": [],
+            "pair_cap_usd": 77.0,
+            "rank_value": {
+              "exact": 3.6,
+              "order": "lower is better",
+              "status": "confirmed",
+              "value": 3.6
+            },
+            "result_id": "calc_05",
+            "scope_cap_usd": 77.0,
+            "scope_id": "scope_40",
+            "upcoming_limits": []
+          },
+          {
+            "ad_id": "ad_01",
+            "binding": "scope_cap",
+            "blockers": [
+              "secondary misses the limit"
+            ],
+            "decision_entry": {
+              "ad_variant_id": "ad_01",
+              "primary": {
+                "name": "cost_per_outcome",
+                "status": "confirmed",
+                "unit": "USD",
+                "value": 9.88
+              },
+              "qualifying_outcomes": 8,
+              "scope": {
+                "scope_id": "scope_54"
+              },
+              "secondary": {
+                "limit": 8,
+                "meets_limit": false,
+                "name": "kit_request_rejection_rate",
+                "operator": "<=",
+                "status": "confirmed",
+                "unit": "percent",
+                "value": 11.11
+              },
+              "spend_usd": 79.0
+            },
+            "fundable": false,
+            "notes": [],
+            "pair_cap_usd": 77.0,
+            "rank_value": {
+              "exact": 9.875,
+              "order": "lower is better",
+              "status": "confirmed",
+              "value": 9.88
+            },
+            "result_id": "calc_06",
+            "scope_cap_usd": 77.0,
+            "scope_id": "scope_54",
+            "upcoming_limits": []
+          },
+          {
+            "ad_id": "ad_02",
+            "binding": "scope_cap",
+            "blockers": [
+              "secondary misses the limit"
+            ],
+            "decision_entry": {
+              "ad_variant_id": "ad_02",
+              "primary": {
+                "name": "cost_per_outcome",
+                "status": "confirmed",
+                "unit": "USD",
+                "value": 3.24
+              },
+              "qualifying_outcomes": 21,
+              "scope": {
+                "scope_id": "scope_54"
+              },
+              "secondary": {
+                "limit": 8,
+                "meets_limit": false,
+                "name": "kit_request_rejection_rate",
+                "operator": "<=",
+                "status": "confirmed",
+                "unit": "percent",
+                "value": 19.23
+              },
+              "spend_usd": 68.0
+            },
+            "fundable": false,
+            "notes": [],
+            "pair_cap_usd": 77.0,
+            "rank_value": {
+              "exact": 3.238095238095238,
+              "order": "lower is better",
+              "status": "confirmed",
+              "value": 3.24
+            },
+            "result_id": "calc_07",
+            "scope_cap_usd": 77.0,
+            "scope_id": "scope_54",
+            "upcoming_limits": []
+          },
+          {
+            "ad_id": "ad_03",
+            "binding": "scope_cap",
+            "blockers": [],
+            "decision_entry": {
+              "ad_variant_id": "ad_03",
+              "primary": {
+                "name": "cost_per_outcome",
+                "status": "confirmed",
+                "unit": "USD",
+                "value": 5.0
+              },
+              "qualifying_outcomes": 13,
+              "scope": {
+                "scope_id": "scope_54"
+              },
+              "secondary": {
+                "limit": 8,
+                "meets_limit": true,
+                "name": "kit_request_rejection_rate",
+                "operator": "<=",
+                "status": "confirmed",
+                "unit": "percent",
+                "value": 7.14
+              },
+              "spend_usd": 65.0
+            },
+            "fundable": true,
+            "notes": [],
+            "pair_cap_usd": 77.0,
+            "rank_value": {
+              "exact": 5.0,
+              "order": "lower is better",
+              "status": "confirmed",
+              "value": 5.0
+            },
+            "result_id": "calc_08",
+            "scope_cap_usd": 77.0,
+            "scope_id": "scope_54",
+            "upcoming_limits": []
+          },
+          {
+            "ad_id": "ad_04",
+            "binding": "scope_cap",
+            "blockers": [
+              "secondary pending"
+            ],
+            "decision_entry": {
+              "ad_variant_id": "ad_04",
+              "primary": {
+                "name": "cost_per_outcome",
+                "status": "confirmed",
+                "unit": "USD",
+                "value": 5.12
+              },
+              "qualifying_outcomes": 16,
+              "scope": {
+                "scope_id": "scope_54"
+              },
+              "secondary": {
+                "limit": 8,
+                "meets_limit": null,
+                "name": "kit_request_rejection_rate",
+                "operator": "<=",
+                "status": "pending",
+                "unit": "percent",
+                "value": null
+              },
+              "spend_usd": 82.0
+            },
+            "fundable": false,
+            "notes": [],
+            "pair_cap_usd": 77.0,
+            "rank_value": {
+              "exact": 5.125,
+              "order": "lower is better",
+              "status": "confirmed",
+              "value": 5.12
+            },
+            "result_id": "calc_09",
+            "scope_cap_usd": 77.0,
+            "scope_id": "scope_54",
+            "upcoming_limits": []
+          },
+          {
+            "ad_id": "ad_05",
+            "binding": "scope_cap",
+            "blockers": [],
+            "decision_entry": {
+              "ad_variant_id": "ad_05",
+              "primary": {
+                "name": "cost_per_outcome",
+                "status": "confirmed",
+                "unit": "USD",
+                "value": 2.74
+              },
+              "qualifying_outcomes": 19,
+              "scope": {
+                "scope_id": "scope_54"
+              },
+              "secondary": {
+                "limit": 8,
+                "meets_limit": true,
+                "name": "kit_request_rejection_rate",
+                "operator": "<=",
+                "status": "confirmed",
+                "unit": "percent",
+                "value": 5.0
+              },
+              "spend_usd": 52.0
+            },
+            "fundable": true,
+            "notes": [],
+            "pair_cap_usd": 77.0,
+            "rank_value": {
+              "exact": 2.736842105263158,
+              "order": "lower is better",
+              "status": "confirmed",
+              "value": 2.74
+            },
+            "result_id": "calc_10",
+            "scope_cap_usd": 77.0,
+            "scope_id": "scope_54",
+            "upcoming_limits": []
+          }
+        ]
+      }
+    },
+    {
+      "kind": "tool_result",
+      "turn": 1,
+      "id": "call_1f2c471ed2bb4316bb98b29466ca084b",
+      "name": "list_case_scopes",
+      "is_error": false,
+      "result": {
+        "case_id": "case_02",
+        "scopes": [
+          {
+            "age_band": "18–24",
+            "audience": "eligible dresser owners",
+            "case_id": "case_02",
+            "channel": "facebook_feed",
+            "country": "US",
+            "device": "mobile",
+            "eligible": false,
+            "language": "en-US",
+            "max_spend_usd": null,
+            "os": "Android",
+            "platform": "Facebook",
+            "region": "Chicago",
+            "scope_id": "scope_35",
+            "source_id": "scope_35"
+          },
+          {
+            "age_band": "18+",
+            "audience": "eligible dresser owners",
+            "case_id": "case_02",
+            "channel": "facebook_feed",
+            "country": "US",
+            "device": "mobile",
+            "eligible": true,
+            "language": "en-US",
+            "max_spend_usd": 77.0,
+            "os": "Android",
+            "platform": "Facebook",
+            "region": "Chicago",
+            "scope_id": "scope_40",
+            "source_id": "scope_40"
+          },
+          {
+            "age_band": "18+",
+            "audience": "eligible dresser owners",
+            "case_id": "case_02",
+            "channel": "facebook_feed",
+            "country": "US",
+            "device": "mobile",
+            "eligible": true,
+            "language": "en-US",
+            "max_spend_usd": 77.0,
+            "os": "iOS",
+            "platform": "Facebook",
+            "region": "New York City",
+            "scope_id": "scope_54",
+            "source_id": "scope_54"
+          },
+          {
+            "age_band": "25–44",
+            "audience": "apartment residents researching furniture installation",
+            "case_id": "case_02",
+            "channel": "facebook_feed",
+            "country": "SE",
+            "device": "mobile",
+            "eligible": false,
+            "language": "sv-SE",
+            "max_spend_usd": null,
+            "os": "iOS",
+            "platform": "Facebook",
+            "region": "Stockholm",
+            "scope_id": "scope_64",
+            "source_id": "scope_64"
+          }
+        ]
+      }
+    },
+    {
+      "kind": "tool_result",
+      "turn": 1,
+      "id": "call_680a5d022acb4a24beea992363dc529b",
+      "name": "get_outcomes",
+      "is_error": false,
+      "result": {
+        "as_of": "2026-01-17",
+        "delivery_id": "delivery_20",
+        "snapshots": [
+          {
+            "count": 36,
+            "delivery_id": "delivery_20",
+            "event": "kit_request_started",
+            "measurement_definition": null,
+            "report_id": "outcome-report_39",
+            "reported_on": "2026-01-08",
+            "settles_on": null,
+            "source_id": "outcome-report_39",
+            "stage": "funnel",
+            "status": "confirmed"
+          },
+          {
+            "count": 30,
+            "delivery_id": "delivery_20",
+            "event": "confirmed_eligible_kit_request",
+            "measurement_definition": null,
+            "report_id": "outcome-report_40",
+            "reported_on": "2026-01-08",
+            "settles_on": null,
+            "source_id": "outcome-report_40",
+            "stage": "outcome",
+            "status": "confirmed"
+          }
+        ]
+      }
+    },
+    {
+      "kind": "tool_result",
+      "turn": 1,
+      "id": "call_fe4416c3f59d45d096fd70c467b58582",
+      "name": "get_secondary",
+      "is_error": false,
+      "result": {
+        "as_of": "2026-01-17",
+        "snapshot": {
+          "delivery_id": "delivery_20",
+          "denominator": 37,
+          "metric": "kit_request_rejection_rate",
+          "numerator": 7,
+          "report_id": "secondary-report_23",
+          "reported_on": "2026-01-13",
+          "settles_on": null,
+          "source_id": "secondary-report_23",
+          "stated_window_days": null,
+          "status": "confirmed",
+          "window_days": 3
+        }
+      }
+    },
+    {
+      "kind": "turn",
+      "turn": 2,
+      "model": "gpt-6.1-terra",
+      "stop_reason": "tool_use",
+      "text": null,
+      "tool_calls": [
+        {
+          "id": "call_c7f1e79018af4e50bea00b684241ccae",
+          "name": "compute_metrics",
+          "input": {
+            "delivery_ids": [
+              "delivery_20"
+            ]
+          }
+        },
+        {
+          "id": "call_6e4575daea004e80b44a52744b37b008",
+          "name": "get_ad_limits",
+          "input": {
+            "scope_id": "scope_40",
+            "ad_id": "ad_04"
+          }
+        },
+        {
+          "id": "call_1fc15585a8e14f95885e71d4c006c177",
+          "name": "get_ad_limits",
+          "input": {
+            "scope_id": "scope_54",
+            "ad_id": "ad_05"
+          }
+        }
+      ]
+    },
+    {
+      "kind": "tool_result",
+      "turn": 2,
+      "id": "call_c7f1e79018af4e50bea00b684241ccae",
+      "name": "compute_metrics",
+      "is_error": false,
+      "result": {
+        "cohort": {
+          "pooled": false,
+          "settled_delivery_ids": [
+            "delivery_20"
+          ],
+          "settled_outcomes": 30,
+          "settled_spend_usd": 63.0,
+          "status": "confirmed",
+          "unsettled": []
+        },
+        "metrics": [
+          {
+            "exact": 2.1,
+            "name": "cost_per_outcome",
+            "role": "primary",
+            "sources": [
+              "delivery_20",
+              "outcome-report_40"
+            ],
+            "status": "confirmed",
+            "unit": "USD",
+            "value": 2.1
+          },
+          {
+            "exact": 2.1,
+            "name": "cost_per_outcome",
+            "sources": [
+              "delivery_20",
+              "outcome-report_40"
+            ],
+            "status": "confirmed",
+            "unit": "USD",
+            "value": 2.1
+          },
+          {
+            "exact": 0.47619047619047616,
+            "name": "outcomes_per_dollar",
+            "sources": [
+              "delivery_20",
+              "outcome-report_40"
+            ],
+            "status": "confirmed",
+            "unit": "outcomes per USD",
+            "value": 0.48
+          },
+          {
+            "exact": 47.61904761904762,
+            "name": "per_100_spend",
+            "sources": [
+              "delivery_20",
+              "outcome-report_40"
+            ],
+            "status": "confirmed",
+            "unit": "outcomes per 100 USD",
+            "value": 47.62
+          },
+          {
+            "exact": 30.0,
+            "name": "confirmed_outcomes",
+            "sources": [
+              "delivery_20",
+              "outcome-report_40"
+            ],
+            "status": "confirmed",
+            "unit": "count",
+            "value": 30.0
+          },
+          {
+            "exact": null,
+            "incentive_usd": 0.0,
+            "name": "net_value",
+            "note": "no visible value per qualifying outcome",
+            "sources": [
+              "delivery_20",
+              "outcome-report_40"
+            ],
+            "status": "unavailable",
+            "unit": "USD",
+            "value": null,
+            "value_source": "none"
+          },
+          {
+            "exact": null,
+            "name": "net_value_per_dollar",
+            "note": "no visible value per qualifying outcome",
+            "sources": [
+              "delivery_20",
+              "outcome-report_40"
+            ],
+            "status": "unavailable",
+            "unit": "USD per USD",
+            "value": null
+          },
+          {
+            "cushion_pp": -10.92,
+            "denominator": 37,
+            "exact": 18.91891891891892,
+            "limit": 8,
+            "meets_limit": false,
+            "name": "kit_request_rejection_rate",
+            "numerator": 7,
+            "operator": "<=",
+            "sources": [
+              "delivery_20",
+              "secondary-report_23"
+            ],
+            "status": "confirmed",
+            "tolerance_numerator": 2,
+            "unit": "percent",
+            "value": 18.92,
+            "window_days": [
+              3
+            ]
+          },
+          {
+            "clicks": 106,
+            "exact": 2.674066599394551,
+            "impressions": 3964,
+            "name": "ctr",
+            "sources": [
+              "delivery_20"
+            ],
+            "status": "confirmed",
+            "unit": "percent",
+            "value": 2.67
+          },
+          {
+            "name": "funnel",
+            "steps": [
+              {
+                "count": 36,
+                "event": "kit_request_started",
+                "sources": [
+                  "outcome-report_39"
+                ],
+                "stage": "funnel",
+                "status": "confirmed",
+                "step_rate_pct": null
+              },
+              {
+                "count": 30,
+                "event": "confirmed_eligible_kit_request",
+                "sources": [
+                  "outcome-report_40"
+                ],
+                "stage": "outcome",
+                "status": "confirmed",
+                "step_rate_pct": 83.33
+              }
+            ]
+          }
+        ],
+        "notes": [],
+        "objective": "cost_per_outcome",
+        "result_id": "calc_11",
+        "selection": {
+          "ad_id": null,
+          "delivery_ids": [
+            "delivery_20"
+          ],
+          "scope_id": null
+        }
+      }
+    },
+    {
+      "kind": "tool_result",
+      "turn": 2,
+      "id": "call_6e4575daea004e80b44a52744b37b008",
+      "name": "get_ad_limits",
+      "is_error": false,
+      "result": {
+        "as_of": "2026-01-17",
+        "limits": []
+      }
+    },
+    {
+      "kind": "tool_result",
+      "turn": 2,
+      "id": "call_1fc15585a8e14f95885e71d4c006c177",
+      "name": "get_ad_limits",
+      "is_error": false,
+      "result": {
+        "as_of": "2026-01-17",
+        "limits": []
+      }
+    },
+    {
+      "kind": "turn",
+      "turn": 3,
+      "model": "gpt-6.1-terra",
+      "stop_reason": "tool_use",
+      "text": null,
+      "tool_calls": [
+        {
+          "id": "call_fa1a609ac30343f388b88e3d194884dc",
+          "name": "check_plan",
+          "input": {
+            "plan": {
+              "allocations": [
+                {
+                  "ad_variant_id": "ad_05",
+                  "scope": {
+                    "scope_id": "scope_54"
+                  },
+                  "allocation_usd": 77
+                },
+                {
+                  "ad_variant_id": "ad_04",
+                  "scope": {
+                    "scope_id": "scope_40"
+                  },
+                  "allocation_usd": 77
+                }
+              ],
+              "decision_metrics": [
+                {
+                  "ad_variant_id": "ad_01",
+                  "primary": {
+                    "name": "cost_per_outcome",
+                    "status": "confirmed",
+                    "unit": "USD",
+                    "value": 4.77
+                  },
+                  "qualifying_outcomes": 13,
+                  "scope": {
+                    "scope_id": "scope_40"
+                  },
+                  "secondary": {
+                    "limit": 8,
+                    "meets_limit": true,
+                    "name": "kit_request_rejection_rate",
+                    "operator": "<=",
+                    "status": "confirmed",
+                    "unit": "percent",
+                    "value": 7.14
+                  },
+                  "spend_usd": 62
+                },
+                {
+                  "ad_variant_id": "ad_02",
+                  "primary": {
+                    "name": "cost_per_outcome",
+                    "status": "confirmed",
+                    "unit": "USD",
+                    "value": 5.12
+                  },
+                  "qualifying_outcomes": 16,
+                  "scope": {
+                    "scope_id": "scope_40"
+                  },
+                  "secondary": {
+                    "limit": 8,
+                    "meets_limit": null,
+                    "name": "kit_request_rejection_rate",
+                    "operator": "<=",
+                    "status": "pending",
+                    "unit": "percent",
+                    "value": null
+                  },
+                  "spend_usd": 82
+                },
+                {
+                  "ad_variant_id": "ad_03",
+                  "primary": {
+                    "name": "cost_per_outcome",
+                    "status": "confirmed",
+                    "unit": "USD",
+                    "value": 5.8
+                  },
+                  "qualifying_outcomes": 10,
+                  "scope": {
+                    "scope_id": "scope_40"
+                  },
+                  "secondary": {
+                    "limit": 8,
+                    "meets_limit": false,
+                    "name": "kit_request_rejection_rate",
+                    "operator": "<=",
+                    "status": "confirmed",
+                    "unit": "percent",
+                    "value": 9.09
+                  },
+                  "spend_usd": 58
+                },
+                {
+                  "ad_variant_id": "ad_04",
+                  "primary": {
+                    "name": "cost_per_outcome",
+                    "status": "confirmed",
+                    "unit": "USD",
+                    "value": 3.95
+                  },
+                  "qualifying_outcomes": 19,
+                  "scope": {
+                    "scope_id": "scope_40"
+                  },
+                  "secondary": {
+                    "limit": 8,
+                    "meets_limit": true,
+                    "name": "kit_request_rejection_rate",
+                    "operator": "<=",
+                    "status": "confirmed",
+                    "unit": "percent",
+                    "value": 5
+                  },
+                  "spend_usd": 75
+                },
+                {
+                  "ad_variant_id": "ad_05",
+                  "primary": {
+                    "name": "cost_per_outcome",
+                    "status": "confirmed",
+                    "unit": "USD",
+                    "value": 3.6
+                  },
+                  "qualifying_outcomes": 20,
+                  "scope": {
+                    "scope_id": "scope_40"
+                  },
+                  "secondary": {
+                    "limit": 8,
+                    "meets_limit": false,
+                    "name": "kit_request_rejection_rate",
+                    "operator": "<=",
+                    "status": "confirmed",
+                    "unit": "percent",
+                    "value": 20
+                  },
+                  "spend_usd": 72
+                },
+                {
+                  "ad_variant_id": "ad_01",
+                  "primary": {
+                    "name": "cost_per_outcome",
+                    "status": "confirmed",
+                    "unit": "USD",
+                    "value": 9.88
+                  },
+                  "qualifying_outcomes": 8,
+                  "scope": {
+                    "scope_id": "scope_54"
+                  },
+                  "secondary": {
+                    "limit": 8,
+                    "meets_limit": false,
+                    "name": "kit_request_rejection_rate",
+                    "operator": "<=",
+                    "status": "confirmed",
+                    "unit": "percent",
+                    "value": 11.11
+                  },
+                  "spend_usd": 79
+                },
+                {
+                  "ad_variant_id": "ad_02",
+                  "primary": {
+                    "name": "cost_per_outcome",
+                    "status": "confirmed",
+                    "unit": "USD",
+                    "value": 3.24
+                  },
+                  "qualifying_outcomes": 21,
+                  "scope": {
+                    "scope_id": "scope_54"
+                  },
+                  "secondary": {
+                    "limit": 8,
+                    "meets_limit": false,
+                    "name": "kit_request_rejection_rate",
+                    "operator": "<=",
+                    "status": "confirmed",
+                    "unit": "percent",
+                    "value": 19.23
+                  },
+                  "spend_usd": 68
+                },
+                {
+                  "ad_variant_id": "ad_03",
+                  "primary": {
+                    "name": "cost_per_outcome",
+                    "status": "confirmed",
+                    "unit": "USD",
+                    "value": 5
+                  },
+                  "qualifying_outcomes": 13,
+                  "scope": {
+                    "scope_id": "scope_54"
+                  },
+                  "secondary": {
+                    "limit": 8,
+                    "meets_limit": true,
+                    "name": "kit_request_rejection_rate",
+                    "operator": "<=",
+                    "status": "confirmed",
+                    "unit": "percent",
+                    "value": 7.14
+                  },
+                  "spend_usd": 65
+                },
+                {
+                  "ad_variant_id": "ad_04",
+                  "primary": {
+                    "name": "cost_per_outcome",
+                    "status": "confirmed",
+                    "unit": "USD",
+                    "value": 5.12
+                  },
+                  "qualifying_outcomes": 16,
+                  "scope": {
+                    "scope_id": "scope_54"
+                  },
+                  "secondary": {
+                    "limit": 8,
+                    "meets_limit": null,
+                    "name": "kit_request_rejection_rate",
+                    "operator": "<=",
+                    "status": "pending",
+                    "unit": "percent",
+                    "value": null
+                  },
+                  "spend_usd": 82
+                },
+                {
+                  "ad_variant_id": "ad_05",
+                  "primary": {
+                    "name": "cost_per_outcome",
+                    "status": "confirmed",
+                    "unit": "USD",
+                    "value": 2.74
+                  },
+                  "qualifying_outcomes": 19,
+                  "scope": {
+                    "scope_id": "scope_54"
+                  },
+                  "secondary": {
+                    "limit": 8,
+                    "meets_limit": true,
+                    "name": "kit_request_rejection_rate",
+                    "operator": "<=",
+                    "status": "confirmed",
+                    "unit": "percent",
+                    "value": 5
+                  },
+                  "spend_usd": 52
+                }
+              ],
+              "creative_recommendations": [],
+              "comparisons": [],
+              "evidence_refs": [
+                {
+                  "source_id": "case_02",
+                  "detail": "$171 budget, confirmed unique eligible requests and 8% rejection limit."
+                },
+                {
+                  "source_id": "scope_35",
+                  "detail": "Chicago 18–24 audience is ineligible."
+                },
+                {
+                  "source_id": "scope_40",
+                  "detail": "Eligible Chicago 18+ Android audience and $77 shared cap."
+                },
+                {
+                  "source_id": "scope_54",
+                  "detail": "Eligible New York 18+ iOS audience and $77 shared cap."
+                },
+                {
+                  "source_id": "delivery_20",
+                  "detail": "ad_03 Chicago 18–24 delivery with 30 confirmed requests."
+                },
+                {
+                  "source_id": "outcome-report_40",
+                  "detail": "Confirms 30 qualifying requests on delivery_20."
+                },
+                {
+                  "source_id": "secondary-report_23",
+                  "detail": "Seven rejections of 37 for delivery_20."
+                },
+                {
+                  "source_id": "outcome-report_36",
+                  "detail": "Chicago ad_01 outcomes."
+                },
+                {
+                  "source_id": "secondary-report_21",
+                  "detail": "Chicago ad_01 rejection rate."
+                },
+                {
+                  "source_id": "outcome-report_34",
+                  "detail": "Chicago ad_02 outcomes."
+                },
+                {
+                  "source_id": "secondary-report_19",
+                  "detail": "Chicago ad_02 pending rejection rate."
+                },
+                {
+                  "source_id": "outcome-report_38",
+                  "detail": "Chicago ad_03 outcomes."
+                },
+                {
+                  "source_id": "secondary-report_22",
+                  "detail": "Chicago ad_03 rejection rate."
+                },
+                {
+                  "source_id": "outcome-report_32",
+                  "detail": "Chicago ad_04 outcomes."
+                },
+                {
+                  "source_id": "secondary-report_18",
+                  "detail": "Chicago ad_04 rejection rate."
+                },
+                {
+                  "source_id": "outcome-report_30",
+                  "detail": "Chicago ad_05 outcomes."
+                },
+                {
+                  "source_id": "secondary-report_17",
+                  "detail": "Chicago ad_05 rejection rate."
+                },
+                {
+                  "source_id": "outcome-report_18",
+                  "detail": "New York ad_01 outcomes."
+                },
+                {
+                  "source_id": "secondary-report_11",
+                  "detail": "New York ad_01 rejection rate."
+                },
+                {
+                  "source_id": "outcome-report_10",
+                  "detail": "New York ad_02 outcomes."
+                },
+                {
+                  "source_id": "secondary-report_06",
+                  "detail": "New York ad_02 rejection rate."
+                },
+                {
+                  "source_id": "outcome-report_16",
+                  "detail": "New York ad_03 outcomes."
+                },
+                {
+                  "source_id": "secondary-report_10",
+                  "detail": "New York ad_03 rejection rate."
+                },
+                {
+                  "source_id": "outcome-report_14",
+                  "detail": "New York ad_04 outcomes."
+                },
+                {
+                  "source_id": "secondary-report_08",
+                  "detail": "New York ad_04 pending rejection rate."
+                },
+                {
+                  "source_id": "outcome-report_12",
+                  "detail": "New York ad_05 outcomes."
+                },
+                {
+                  "source_id": "secondary-report_07",
+                  "detail": "New York ad_05 rejection rate."
+                }
+              ],
+              "rationale": "Fund NYC ad_05 and Chicago ad_04: lowest eligible passing costs in their scopes. Delivery_20's 30 requests came from Chicago ad_03 in ineligible 18–24 scope_35, not bookable 18+ scope_40; its 18.92% rejection also fails 8%. Leave $17 unallocated: each scope has a $77 cap. Changed caps, eligibility or confirmed results could change the plan; pending rejection results cannot yet qualify.",
+              "calc_result_ids": [
+                "calc_01",
+                "calc_02",
+                "calc_03",
+                "calc_04",
+                "calc_05",
+                "calc_06",
+                "calc_07",
+                "calc_08",
+                "calc_09",
+                "calc_10",
+                "calc_11"
+              ]
+            }
+          }
+        }
+      ]
+    },
+    {
+      "kind": "tool_result",
+      "turn": 3,
+      "id": "call_fa1a609ac30343f388b88e3d194884dc",
+      "name": "check_plan",
+      "is_error": false,
+      "result": {
+        "status": "OK",
+        "warnings": []
+      }
+    },
+    {
+      "kind": "turn",
+      "turn": 4,
+      "model": "gpt-6.1-terra",
+      "stop_reason": "tool_use",
+      "text": null,
+      "tool_calls": [
+        {
+          "id": "call_537ba078aadd433a8863af224365b359",
+          "name": "submit_plan",
+          "input": {
+            "plan": {
+              "allocations": [
+                {
+                  "ad_variant_id": "ad_05",
+                  "scope": {
+                    "scope_id": "scope_54"
+                  },
+                  "allocation_usd": 77
+                },
+                {
+                  "ad_variant_id": "ad_04",
+                  "scope": {
+                    "scope_id": "scope_40"
+                  },
+                  "allocation_usd": 77
+                }
+              ],
+              "decision_metrics": [
+                {
+                  "ad_variant_id": "ad_01",
+                  "primary": {
+                    "name": "cost_per_outcome",
+                    "status": "confirmed",
+                    "unit": "USD",
+                    "value": 4.77
+                  },
+                  "qualifying_outcomes": 13,
+                  "scope": {
+                    "scope_id": "scope_40"
+                  },
+                  "secondary": {
+                    "limit": 8,
+                    "meets_limit": true,
+                    "name": "kit_request_rejection_rate",
+                    "operator": "<=",
+                    "status": "confirmed",
+                    "unit": "percent",
+                    "value": 7.14
+                  },
+                  "spend_usd": 62
+                },
+                {
+                  "ad_variant_id": "ad_02",
+                  "primary": {
+                    "name": "cost_per_outcome",
+                    "status": "confirmed",
+                    "unit": "USD",
+                    "value": 5.12
+                  },
+                  "qualifying_outcomes": 16,
+                  "scope": {
+                    "scope_id": "scope_40"
+                  },
+                  "secondary": {
+                    "limit": 8,
+                    "meets_limit": null,
+                    "name": "kit_request_rejection_rate",
+                    "operator": "<=",
+                    "status": "pending",
+                    "unit": "percent",
+                    "value": null
+                  },
+                  "spend_usd": 82
+                },
+                {
+                  "ad_variant_id": "ad_03",
+                  "primary": {
+                    "name": "cost_per_outcome",
+                    "status": "confirmed",
+                    "unit": "USD",
+                    "value": 5.8
+                  },
+                  "qualifying_outcomes": 10,
+                  "scope": {
+                    "scope_id": "scope_40"
+                  },
+                  "secondary": {
+                    "limit": 8,
+                    "meets_limit": false,
+                    "name": "kit_request_rejection_rate",
+                    "operator": "<=",
+                    "status": "confirmed",
+                    "unit": "percent",
+                    "value": 9.09
+                  },
+                  "spend_usd": 58
+                },
+                {
+                  "ad_variant_id": "ad_04",
+                  "primary": {
+                    "name": "cost_per_outcome",
+                    "status": "confirmed",
+                    "unit": "USD",
+                    "value": 3.95
+                  },
+                  "qualifying_outcomes": 19,
+                  "scope": {
+                    "scope_id": "scope_40"
+                  },
+                  "secondary": {
+                    "limit": 8,
+                    "meets_limit": true,
+                    "name": "kit_request_rejection_rate",
+                    "operator": "<=",
+                    "status": "confirmed",
+                    "unit": "percent",
+                    "value": 5
+                  },
+                  "spend_usd": 75
+                },
+                {
+                  "ad_variant_id": "ad_05",
+                  "primary": {
+                    "name": "cost_per_outcome",
+                    "status": "confirmed",
+                    "unit": "USD",
+                    "value": 3.6
+                  },
+                  "qualifying_outcomes": 20,
+                  "scope": {
+                    "scope_id": "scope_40"
+                  },
+                  "secondary": {
+                    "limit": 8,
+                    "meets_limit": false,
+                    "name": "kit_request_rejection_rate",
+                    "operator": "<=",
+                    "status": "confirmed",
+                    "unit": "percent",
+                    "value": 20
+                  },
+                  "spend_usd": 72
+                },
+                {
+                  "ad_variant_id": "ad_01",
+                  "primary": {
+                    "name": "cost_per_outcome",
+                    "status": "confirmed",
+                    "unit": "USD",
+                    "value": 9.88
+                  },
+                  "qualifying_outcomes": 8,
+                  "scope": {
+                    "scope_id": "scope_54"
+                  },
+                  "secondary": {
+                    "limit": 8,
+                    "meets_limit": false,
+                    "name": "kit_request_rejection_rate",
+                    "operator": "<=",
+                    "status": "confirmed",
+                    "unit": "percent",
+                    "value": 11.11
+                  },
+                  "spend_usd": 79
+                },
+                {
+                  "ad_variant_id": "ad_02",
+                  "primary": {
+                    "name": "cost_per_outcome",
+                    "status": "confirmed",
+                    "unit": "USD",
+                    "value": 3.24
+                  },
+                  "qualifying_outcomes": 21,
+                  "scope": {
+                    "scope_id": "scope_54"
+                  },
+                  "secondary": {
+                    "limit": 8,
+                    "meets_limit": false,
+                    "name": "kit_request_rejection_rate",
+                    "operator": "<=",
+                    "status": "confirmed",
+                    "unit": "percent",
+                    "value": 19.23
+                  },
+                  "spend_usd": 68
+                },
+                {
+                  "ad_variant_id": "ad_03",
+                  "primary": {
+                    "name": "cost_per_outcome",
+                    "status": "confirmed",
+                    "unit": "USD",
+                    "value": 5
+                  },
+                  "qualifying_outcomes": 13,
+                  "scope": {
+                    "scope_id": "scope_54"
+                  },
+                  "secondary": {
+                    "limit": 8,
+                    "meets_limit": true,
+                    "name": "kit_request_rejection_rate",
+                    "operator": "<=",
+                    "status": "confirmed",
+                    "unit": "percent",
+                    "value": 7.14
+                  },
+                  "spend_usd": 65
+                },
+                {
+                  "ad_variant_id": "ad_04",
+                  "primary": {
+                    "name": "cost_per_outcome",
+                    "status": "confirmed",
+                    "unit": "USD",
+                    "value": 5.12
+                  },
+                  "qualifying_outcomes": 16,
+                  "scope": {
+                    "scope_id": "scope_54"
+                  },
+                  "secondary": {
+                    "limit": 8,
+                    "meets_limit": null,
+                    "name": "kit_request_rejection_rate",
+                    "operator": "<=",
+                    "status": "pending",
+                    "unit": "percent",
+                    "value": null
+                  },
+                  "spend_usd": 82
+                },
+                {
+                  "ad_variant_id": "ad_05",
+                  "primary": {
+                    "name": "cost_per_outcome",
+                    "status": "confirmed",
+                    "unit": "USD",
+                    "value": 2.74
+                  },
+                  "qualifying_outcomes": 19,
+                  "scope": {
+                    "scope_id": "scope_54"
+                  },
+                  "secondary": {
+                    "limit": 8,
+                    "meets_limit": true,
+                    "name": "kit_request_rejection_rate",
+                    "operator": "<=",
+                    "status": "confirmed",
+                    "unit": "percent",
+                    "value": 5
+                  },
+                  "spend_usd": 52
+                }
+              ],
+              "creative_recommendations": [],
+              "comparisons": [],
+              "evidence_refs": [
+                {
+                  "source_id": "case_02",
+                  "detail": "$171 budget, confirmed unique eligible requests and 8% rejection limit."
+                },
+                {
+                  "source_id": "scope_35",
+                  "detail": "Chicago 18–24 audience is ineligible."
+                },
+                {
+                  "source_id": "scope_40",
+                  "detail": "Eligible Chicago 18+ Android audience and $77 shared cap."
+                },
+                {
+                  "source_id": "scope_54",
+                  "detail": "Eligible New York 18+ iOS audience and $77 shared cap."
+                },
+                {
+                  "source_id": "delivery_20",
+                  "detail": "ad_03 Chicago 18–24 delivery with 30 confirmed requests."
+                },
+                {
+                  "source_id": "outcome-report_40",
+                  "detail": "Confirms 30 qualifying requests on delivery_20."
+                },
+                {
+                  "source_id": "secondary-report_23",
+                  "detail": "Seven rejections of 37 for delivery_20."
+                },
+                {
+                  "source_id": "outcome-report_36",
+                  "detail": "Chicago ad_01 outcomes."
+                },
+                {
+                  "source_id": "secondary-report_21",
+                  "detail": "Chicago ad_01 rejection rate."
+                },
+                {
+                  "source_id": "outcome-report_34",
+                  "detail": "Chicago ad_02 outcomes."
+                },
+                {
+                  "source_id": "secondary-report_19",
+                  "detail": "Chicago ad_02 pending rejection rate."
+                },
+                {
+                  "source_id": "outcome-report_38",
+                  "detail": "Chicago ad_03 outcomes."
+                },
+                {
+                  "source_id": "secondary-report_22",
+                  "detail": "Chicago ad_03 rejection rate."
+                },
+                {
+                  "source_id": "outcome-report_32",
+                  "detail": "Chicago ad_04 outcomes."
+                },
+                {
+                  "source_id": "secondary-report_18",
+                  "detail": "Chicago ad_04 rejection rate."
+                },
+                {
+                  "source_id": "outcome-report_30",
+                  "detail": "Chicago ad_05 outcomes."
+                },
+                {
+                  "source_id": "secondary-report_17",
+                  "detail": "Chicago ad_05 rejection rate."
+                },
+                {
+                  "source_id": "outcome-report_18",
+                  "detail": "New York ad_01 outcomes."
+                },
+                {
+                  "source_id": "secondary-report_11",
+                  "detail": "New York ad_01 rejection rate."
+                },
+                {
+                  "source_id": "outcome-report_10",
+                  "detail": "New York ad_02 outcomes."
+                },
+                {
+                  "source_id": "secondary-report_06",
+                  "detail": "New York ad_02 rejection rate."
+                },
+                {
+                  "source_id": "outcome-report_16",
+                  "detail": "New York ad_03 outcomes."
+                },
+                {
+                  "source_id": "secondary-report_10",
+                  "detail": "New York ad_03 rejection rate."
+                },
+                {
+                  "source_id": "outcome-report_14",
+                  "detail": "New York ad_04 outcomes."
+                },
+                {
+                  "source_id": "secondary-report_08",
+                  "detail": "New York ad_04 pending rejection rate."
+                },
+                {
+                  "source_id": "outcome-report_12",
+                  "detail": "New York ad_05 outcomes."
+                },
+                {
+                  "source_id": "secondary-report_07",
+                  "detail": "New York ad_05 rejection rate."
+                }
+              ],
+              "rationale": "Fund NYC ad_05 and Chicago ad_04: lowest eligible passing costs in their scopes. Delivery_20's 30 requests came from Chicago ad_03 in ineligible 18–24 scope_35, not bookable 18+ scope_40; its 18.92% rejection also fails 8%. Leave $17 unallocated: each scope has a $77 cap. Changed caps, eligibility or confirmed results could change the plan; pending rejection results cannot yet qualify.",
+              "calc_result_ids": [
+                "calc_01",
+                "calc_02",
+                "calc_03",
+                "calc_04",
+                "calc_05",
+                "calc_06",
+                "calc_07",
+                "calc_08",
+                "calc_09",
+                "calc_10",
+                "calc_11"
+              ]
+            }
+          }
+        }
+      ]
+    },
+    {
+      "kind": "review",
+      "turn": 4,
+      "ok": true,
+      "errors": [],
+      "warnings": [],
+      "round": 0
+    },
+    {
+      "kind": "tool_result",
+      "turn": 4,
+      "id": "call_537ba078aadd433a8863af224365b359",
+      "name": "submit_plan",
+      "is_error": false,
+      "result": {
+        "status": "accepted"
+      }
+    },
+    {
+      "kind": "evidence_completed",
+      "added": [
+        "delivery_17",
+        "delivery_16",
+        "delivery_07",
+        "delivery_06"
+      ]
+    },
+    {
+      "kind": "final",
+      "status": "accepted",
+      "turns": 4,
+      "validation": []
+    }
+  ],
+  "final_row": {
+    "case_id": "case_02",
+    "allocations_json": "[{\"ad_variant_id\":\"ad_05\",\"scope\":{\"scope_id\":\"scope_54\"},\"allocation_usd\":77},{\"ad_variant_id\":\"ad_04\",\"scope\":{\"scope_id\":\"scope_40\"},\"allocation_usd\":77}]",
+    "unallocated_budget_usd": "17",
+    "decision_metrics_json": "[{\"ad_variant_id\":\"ad_01\",\"scope\":{\"scope_id\":\"scope_40\"},\"primary\":{\"name\":\"cost_per_outcome\",\"value\":4.77,\"unit\":\"USD\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"kit_request_rejection_rate\",\"value\":7.14,\"unit\":\"percent\",\"status\":\"confirmed\",\"operator\":\"<=\",\"limit\":8,\"meets_limit\":true},\"spend_usd\":62.0,\"qualifying_outcomes\":13.0},{\"ad_variant_id\":\"ad_02\",\"scope\":{\"scope_id\":\"scope_40\"},\"primary\":{\"name\":\"cost_per_outcome\",\"value\":5.12,\"unit\":\"USD\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"kit_request_rejection_rate\",\"value\":null,\"unit\":\"percent\",\"status\":\"pending\",\"operator\":\"<=\",\"limit\":8,\"meets_limit\":null},\"spend_usd\":82.0,\"qualifying_outcomes\":16.0},{\"ad_variant_id\":\"ad_03\",\"scope\":{\"scope_id\":\"scope_40\"},\"primary\":{\"name\":\"cost_per_outcome\",\"value\":5.8,\"unit\":\"USD\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"kit_request_rejection_rate\",\"value\":9.09,\"unit\":\"percent\",\"status\":\"confirmed\",\"operator\":\"<=\",\"limit\":8,\"meets_limit\":false},\"spend_usd\":58.0,\"qualifying_outcomes\":10.0},{\"ad_variant_id\":\"ad_04\",\"scope\":{\"scope_id\":\"scope_40\"},\"primary\":{\"name\":\"cost_per_outcome\",\"value\":3.95,\"unit\":\"USD\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"kit_request_rejection_rate\",\"value\":5.0,\"unit\":\"percent\",\"status\":\"confirmed\",\"operator\":\"<=\",\"limit\":8,\"meets_limit\":true},\"spend_usd\":75.0,\"qualifying_outcomes\":19.0},{\"ad_variant_id\":\"ad_05\",\"scope\":{\"scope_id\":\"scope_40\"},\"primary\":{\"name\":\"cost_per_outcome\",\"value\":3.6,\"unit\":\"USD\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"kit_request_rejection_rate\",\"value\":20.0,\"unit\":\"percent\",\"status\":\"confirmed\",\"operator\":\"<=\",\"limit\":8,\"meets_limit\":false},\"spend_usd\":72.0,\"qualifying_outcomes\":20.0},{\"ad_variant_id\":\"ad_01\",\"scope\":{\"scope_id\":\"scope_54\"},\"primary\":{\"name\":\"cost_per_outcome\",\"value\":9.88,\"unit\":\"USD\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"kit_request_rejection_rate\",\"value\":11.11,\"unit\":\"percent\",\"status\":\"confirmed\",\"operator\":\"<=\",\"limit\":8,\"meets_limit\":false},\"spend_usd\":79.0,\"qualifying_outcomes\":8.0},{\"ad_variant_id\":\"ad_02\",\"scope\":{\"scope_id\":\"scope_54\"},\"primary\":{\"name\":\"cost_per_outcome\",\"value\":3.24,\"unit\":\"USD\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"kit_request_rejection_rate\",\"value\":19.23,\"unit\":\"percent\",\"status\":\"confirmed\",\"operator\":\"<=\",\"limit\":8,\"meets_limit\":false},\"spend_usd\":68.0,\"qualifying_outcomes\":21.0},{\"ad_variant_id\":\"ad_03\",\"scope\":{\"scope_id\":\"scope_54\"},\"primary\":{\"name\":\"cost_per_outcome\",\"value\":5.0,\"unit\":\"USD\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"kit_request_rejection_rate\",\"value\":7.14,\"unit\":\"percent\",\"status\":\"confirmed\",\"operator\":\"<=\",\"limit\":8,\"meets_limit\":true},\"spend_usd\":65.0,\"qualifying_outcomes\":13.0},{\"ad_variant_id\":\"ad_04\",\"scope\":{\"scope_id\":\"scope_54\"},\"primary\":{\"name\":\"cost_per_outcome\",\"value\":5.12,\"unit\":\"USD\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"kit_request_rejection_rate\",\"value\":null,\"unit\":\"percent\",\"status\":\"pending\",\"operator\":\"<=\",\"limit\":8,\"meets_limit\":null},\"spend_usd\":82.0,\"qualifying_outcomes\":16.0},{\"ad_variant_id\":\"ad_05\",\"scope\":{\"scope_id\":\"scope_54\"},\"primary\":{\"name\":\"cost_per_outcome\",\"value\":2.74,\"unit\":\"USD\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"kit_request_rejection_rate\",\"value\":5.0,\"unit\":\"percent\",\"status\":\"confirmed\",\"operator\":\"<=\",\"limit\":8,\"meets_limit\":true},\"spend_usd\":52.0,\"qualifying_outcomes\":19.0}]",
+    "creative_recommendations_json": "[]",
+    "comparisons_json": "[]",
+    "evidence_refs_json": "[{\"source_id\":\"case_02\",\"detail\":\"$171 budget, confirmed unique eligible requests and 8% rejection limit.\"},{\"source_id\":\"scope_35\",\"detail\":\"Chicago 18–24 audience is ineligible.\"},{\"source_id\":\"scope_40\",\"detail\":\"Eligible Chicago 18+ Android audience and $77 shared cap.\"},{\"source_id\":\"scope_54\",\"detail\":\"Eligible New York 18+ iOS audience and $77 shared cap.\"},{\"source_id\":\"delivery_20\",\"detail\":\"ad_03 Chicago 18–24 delivery with 30 confirmed requests.\"},{\"source_id\":\"outcome-report_40\",\"detail\":\"Confirms 30 qualifying requests on delivery_20.\"},{\"source_id\":\"secondary-report_23\",\"detail\":\"Seven rejections of 37 for delivery_20.\"},{\"source_id\":\"outcome-report_36\",\"detail\":\"Chicago ad_01 outcomes.\"},{\"source_id\":\"secondary-report_21\",\"detail\":\"Chicago ad_01 rejection rate.\"},{\"source_id\":\"outcome-report_34\",\"detail\":\"Chicago ad_02 outcomes.\"},{\"source_id\":\"secondary-report_19\",\"detail\":\"Chicago ad_02 pending rejection rate.\"},{\"source_id\":\"outcome-report_38\",\"detail\":\"Chicago ad_03 outcomes.\"},{\"source_id\":\"secondary-report_22\",\"detail\":\"Chicago ad_03 rejection rate.\"},{\"source_id\":\"outcome-report_32\",\"detail\":\"Chicago ad_04 outcomes.\"},{\"source_id\":\"secondary-report_18\",\"detail\":\"Chicago ad_04 rejection rate.\"},{\"source_id\":\"outcome-report_30\",\"detail\":\"Chicago ad_05 outcomes.\"},{\"source_id\":\"secondary-report_17\",\"detail\":\"Chicago ad_05 rejection rate.\"},{\"source_id\":\"outcome-report_18\",\"detail\":\"New York ad_01 outcomes.\"},{\"source_id\":\"secondary-report_11\",\"detail\":\"New York ad_01 rejection rate.\"},{\"source_id\":\"outcome-report_10\",\"detail\":\"New York ad_02 outcomes.\"},{\"source_id\":\"secondary-report_06\",\"detail\":\"New York ad_02 rejection rate.\"},{\"source_id\":\"outcome-report_16\",\"detail\":\"New York ad_03 outcomes.\"},{\"source_id\":\"secondary-report_10\",\"detail\":\"New York ad_03 rejection rate.\"},{\"source_id\":\"outcome-report_14\",\"detail\":\"New York ad_04 outcomes.\"},{\"source_id\":\"secondary-report_08\",\"detail\":\"New York ad_04 pending rejection rate.\"},{\"source_id\":\"outcome-report_12\",\"detail\":\"New York ad_05 outcomes.\"},{\"source_id\":\"secondary-report_07\",\"detail\":\"New York ad_05 rejection rate.\"},{\"source_id\":\"delivery_17\",\"detail\":\"ad_02 in scope_40: kit_request_rejection_rate pending on this delivery\"},{\"source_id\":\"delivery_16\",\"detail\":\"delivery behind the spend and outcomes of ad_04 in scope_40\"},{\"source_id\":\"delivery_07\",\"detail\":\"ad_04 in scope_54: kit_request_rejection_rate pending on this delivery\"},{\"source_id\":\"delivery_06\",\"detail\":\"delivery behind the spend and outcomes of ad_05 in scope_54\"}]",
+    "rationale": "Fund NYC ad_05 and Chicago ad_04: lowest eligible passing costs in their scopes. Delivery_20's 30 requests came from Chicago ad_03 in ineligible 18–24 scope_35, not bookable 18+ scope_40; its 18.92% rejection also fails 8%. Leave $17 unallocated: each scope has a $77 cap. Changed caps, eligibility or confirmed results could change the plan; pending rejection results cannot yet qualify."
+  }
+}

@@ -1,0 +1,1215 @@
+{
+  "case_id": "case_639",
+  "run_id": "20261213T082651Z-d322f2",
+  "calls": [
+    {
+      "role": "understand",
+      "model": "gpt-6.1-terra",
+      "case_id": "case_639",
+      "input_tokens": 404,
+      "output_tokens": 287,
+      "cache_creation_input_tokens": 0,
+      "cache_read_input_tokens": 2027,
+      "batch": false,
+      "cache_hit": false,
+      "latency_ms": 4641,
+      "stop_reason": "end_turn",
+      "prompt_hash": "5c0d7967955388c62a383814ced47418ddd1ef18d6c5ad2c0fe67ba75bf50fa1",
+      "run_id": "20261213T082651Z-d322f2"
+    },
+    {
+      "role": "agent",
+      "model": "gpt-6.1-terra",
+      "case_id": "case_639",
+      "input_tokens": 1429,
+      "output_tokens": 265,
+      "cache_creation_input_tokens": 0,
+      "cache_read_input_tokens": 4642,
+      "batch": false,
+      "cache_hit": false,
+      "latency_ms": 4498,
+      "stop_reason": "tool_use",
+      "prompt_hash": "00aaa7688568c32731bd0fd6e355e73fd9a4c3e1ef57c8755799947fda9e5393",
+      "run_id": "20261213T082651Z-d322f2"
+    },
+    {
+      "role": "ab_text",
+      "model": "gpt-6.1-terra",
+      "case_id": "case_639",
+      "input_tokens": 837,
+      "output_tokens": 100,
+      "cache_creation_input_tokens": 0,
+      "cache_read_input_tokens": 0,
+      "batch": false,
+      "cache_hit": false,
+      "latency_ms": 2537,
+      "stop_reason": "end_turn",
+      "prompt_hash": "b3f526e95d9276961bcab9f48fcb509b6d6ffb0de1031fb931c9f7f2de953ede",
+      "run_id": "20261213T082651Z-d322f2"
+    },
+    {
+      "role": "agent",
+      "model": "gpt-6.1-terra",
+      "case_id": "case_639",
+      "input_tokens": 3952,
+      "output_tokens": 1148,
+      "cache_creation_input_tokens": 0,
+      "cache_read_input_tokens": 6068,
+      "batch": false,
+      "cache_hit": false,
+      "latency_ms": 14025,
+      "stop_reason": "tool_use",
+      "prompt_hash": "a3f984c1b3d73bd7fd7a00822b0ff8d53f9070a9aab8480196b606ff86565fff",
+      "run_id": "20261213T082651Z-d322f2"
+    },
+    {
+      "role": "agent",
+      "model": "gpt-6.1-terra",
+      "case_id": "case_639",
+      "input_tokens": 1011,
+      "output_tokens": 989,
+      "cache_creation_input_tokens": 0,
+      "cache_read_input_tokens": 10017,
+      "batch": false,
+      "cache_hit": false,
+      "latency_ms": 12430,
+      "stop_reason": "tool_use",
+      "prompt_hash": "8bd807d90844e72e088706f2ab773e09abe33aba6202606b775ba204fe79d0d2",
+      "run_id": "20261213T082651Z-d322f2"
+    }
+  ],
+  "notes": [],
+  "request": {
+    "case_id": "case_639",
+    "campaign_id": "campaign_16",
+    "question": "The Panchvati, Nashik Amul parlour needs a rollout decision. Both arms use the same storefront image. Check the address visible in the asset and the account’s production rule before authorizing spend. A rollout ad can use confirmed Panchvati copy with a creative that shows the correct location or displays no other store address. The storefront image must run in full because production is locked until after the deadline. No alternate artwork, crop, or text-only version is approved for this flight. What can go live, and what did the historical test isolate? Count one eligible paid parlour purchase per campaign code, verified by the store receipt.",
+    "as_of": "2026-05-22",
+    "decision_deadline": "2026-05-24",
+    "budget_usd": 150.0,
+    "objective": "cost_per_outcome",
+    "success_event": "verified_eligible_in_store_purchase",
+    "outcome_value_usd": null,
+    "incentive_cost_usd": null,
+    "secondary_metric": "invalid_campaign_code_rate",
+    "secondary_operator": "<=",
+    "secondary_limit_pct": 10.0,
+    "request_set": "scored",
+    "source_id": "case_639"
+  },
+  "facts": {
+    "asks": [
+      {
+        "kind": "other",
+        "description": "Determine what can go live after checking the address visible in the asset and the account’s production rule."
+      },
+      {
+        "kind": "other",
+        "description": "Explain what the historical test isolated when both arms used the same storefront image."
+      }
+    ],
+    "value_terms": [],
+    "test_pricing": null,
+    "result_needed_by": null,
+    "directives": {
+      "single_lead": false,
+      "max_placements": null,
+      "named_markets": [
+        "Nashik"
+      ],
+      "fill_to_cap": false,
+      "reserve_usd": null,
+      "single_block": false,
+      "other": [
+        "A rollout ad must use confirmed Panchvati copy and show the correct location or no other store address.",
+        "The storefront image must run in full; no alternate artwork, crop, or text-only version is approved for this flight."
+      ]
+    },
+    "block_quotes": [],
+    "projection_rule": null,
+    "counting_rule": "One eligible paid parlour purchase per campaign code, verified by the store receipt.",
+    "named_ads": [
+      "ad_71",
+      "ad_188"
+    ],
+    "named_scopes": [
+      "scope_1455",
+      "scope_1457"
+    ],
+    "stated_secondary_window_days": null
+  },
+  "overview": "# Campaign block\ncampaign_id: campaign_16\nbrand: Amul\nheadline: Bring people to a new Amul parlour\nabout: Bring nearby shoppers into participating Amul parlours in Parbhani and Nashik, Maharashtra, and turn those visits into paid in-store purchases.\nprimary metric: Cost per verified in-store purchase.\nqualifying outcome: One eligible paid purchase per campaign code confirmed by a synthetic store receipt.\ntotal budget usd: 450 | testing allowance usd: 220\ndecision deadline: Within two days of the reporting cutoff and before the next weekend promotion.\n\n## Campaign ads (ad_id | media | cta | copy)\n- ad_71 | image | Learn more | In Panchvati, Nashik? Visit the Amul Scooping Parlour and pick a flavour at the counter.\n- ad_72 | image | Learn more | Near a participating Amul parlour in Parbhani? Drop in to see the scoops and treats available in store.\n- ad_73 | image | Learn more | Milky Goodness. Creamy Treats. Have it all at Amul Parlour near you. Visit us to add a wide range of Amul Products to your cart.\n- ad_74 | image | Learn more | A feast for all ice cream lovers at Panchvati, Nashik Scoop up your joys. Amul Scooping Parlour makes it's way to your next door.\n- ad_167 | image | Learn more | Visit the Panchvati parlour in Nashik for this campaign.\nIn Panchvati, Nashik? Visit the Amul Scooping Parlour and pick a flavour at the counter.\n- ad_188 | image | Learn more | पंचवटी, नाशिकमध्ये आहात? अमूल स्कूपिंग पार्लरला भेट द्या आणि काउंटरवर तुमच्या आवडीचा फ्लेवर निवडा.\n\n## Peer ads, benchmarks only, never funded (ad_id | brand | media | cta | copy)\n- none\n\n# Case block\ncase_id: case_639 | as_of: 2026-05-22 | decision_deadline: 2026-05-24\nbudget_usd: 150 | objective: cost_per_outcome | success_event: verified_eligible_in_store_purchase\noutcome_value_usd: - | incentive_cost_usd: -\nsecondary: invalid_campaign_code_rate <= 10 percent\nquestion: The Panchvati, Nashik Amul parlour needs a rollout decision. Both arms use the same storefront image. Check the address visible in the asset and the account’s production rule before authorizing spend. A rollout ad can use confirmed Panchvati copy with a creative that shows the correct location or displays no other store address. The storefront image must run in full because production is locked until after the deadline. No alternate artwork, crop, or text-only version is approved for this flight. What can go live, and what did the historical test isolate? Count one eligible paid parlour purchase per campaign code, verified by the store receipt.\n\n## Request facts (checked against the case)\n{\"asks\":[{\"kind\":\"other\",\"description\":\"Determine what can go live after checking the address visible in the asset and the account’s production rule.\"},{\"kind\":\"other\",\"description\":\"Explain what the historical test isolated when both arms used the same storefront image.\"}],\"directives\":{\"named_markets\":[\"Nashik\"],\"other\":[\"A rollout ad must use confirmed Panchvati copy and show the correct location or no other store address.\",\"The storefront image must run in full; no alternate artwork, crop, or text-only version is approved for this flight.\"]},\"counting_rule\":\"One eligible paid parlour purchase per campaign code, verified by the store receipt.\",\"named_ads\":[\"ad_71\",\"ad_188\"],\"named_scopes\":[\"scope_1455\",\"scope_1457\"]}\n\n## Client scopes (scope_id | eligible | scope cap usd | country | region | audience | platform | channel | device | os | language | age band)\n- scope_1455 | yes | 150 | IN | Nashik | shoppers near participating parlours. Preferred language: Marathi | Facebook | facebook_feed | mobile | Android | mr-IN | 18+\n- scope_1456 | no | - | IN | Parbhani | shoppers near participating parlours | Facebook | facebook_feed | mobile | iOS | en-IN | 18+\n- scope_1457 | no | - | IN | Nashik | Open prospecting outside the assigned eligibility cohort. Preferred language: Marathi | Facebook | facebook_feed | mobile | Android | mr-IN | 18+\n\n## Deliveries (delivery_id | ad | scope | date | spend usd | impressions | clicks | verified_eligible_in_store_purchase: status count report | invalid_campaign_code_rate: status numerator/denominator report)\n- delivery_2472 | ad_71 | scope_1455 | 2026-05-11 | 115.62 | 14790 | 689 | confirmed 16 outcome-report_5180 | confirmed 10/109 secondary-report_2483\n- delivery_2473 | ad_188 | scope_1455 | 2026-05-11 | 69.37 | 8874 | 488 | confirmed 8 outcome-report_5182 | confirmed 5/60 secondary-report_2484\n- delivery_2474 | ad_72 | scope_1456 | 2026-05-11 | 98.27 | 15785 | 812 | confirmed 32 outcome-report_5184 | confirmed 11/124 secondary-report_2485\n- delivery_2475 | ad_188 | scope_1455 | 2026-05-11 | 46.25 | 5916 | 407 | confirmed 19 outcome-report_5186 | confirmed 4/47 secondary-report_2486\n\n## Ad limits (limit_id | ad | scope | state | max spend usd | remaining capacity | effective | reason)\n- none\n\n## A/B tests touching this case (comparison_id: arm_id -> delivery_id; changed; held fixed)\n- ab-test_639: arm_01 -> delivery_2472, arm_02 -> delivery_2473, arm_02 -> delivery_2475; changed: This is the Amul control in Nashik. Arm B contains the change. Primary ad copy language from English to Marathi. The caption opens with “In Panchvati, Nashik? Visit the Amul Scooping Parlour and pick a flavour at the counter.” The button reads “Learn more”.; held fixed: The Amul control ran on Facebook feed in Nashik on 2026-05-11. Both arms shared audience eligibility, platform and placement, delivery dates, media asset, offer, destination, CTA label, and total arm spend.\n\n## Video segment reports available (delivery_id: rows)\n- none",
+  "events": [
+    {
+      "kind": "turn",
+      "turn": 1,
+      "model": "gpt-6.1-terra",
+      "stop_reason": "tool_use",
+      "text": null,
+      "tool_calls": [
+        {
+          "id": "call_11a643e52fa54cc1a12e1b2495081b04",
+          "name": "compute_all_pairs",
+          "input": {}
+        },
+        {
+          "id": "call_ad7417ebf1ab415fad9c8382907116f2",
+          "name": "analyze_ab_test",
+          "input": {
+            "comparison_id": "ab-test_639"
+          }
+        },
+        {
+          "id": "call_f2d1cbd6269b4fe7a890736390de5d89",
+          "name": "get_ab_test",
+          "input": {
+            "comparison_id": "ab-test_639"
+          }
+        },
+        {
+          "id": "call_7378562df69a4cb8ba3abd901524db99",
+          "name": "get_creative",
+          "input": {
+            "ad_id": "ad_71"
+          }
+        },
+        {
+          "id": "call_6e81d5eb9b814ceb9271eb7ec5d69045",
+          "name": "get_creative",
+          "input": {
+            "ad_id": "ad_188"
+          }
+        },
+        {
+          "id": "call_18e0e6775b5b4922b97d92254b015ec1",
+          "name": "inspect_media",
+          "input": {
+            "ad_id": "ad_71",
+            "focus": "Read the full storefront image and the exact visible store address, and identify any production rules or constraints."
+          }
+        },
+        {
+          "id": "call_50e6f924ab114b1791ed3acf255f106e",
+          "name": "inspect_media",
+          "input": {
+            "ad_id": "ad_188",
+            "focus": "Read the full storefront image and the exact visible store address, and identify any production rules or constraints."
+          }
+        },
+        {
+          "id": "call_ab48286ab0734823b6b42b992ee6d6fc",
+          "name": "get_brief",
+          "input": {
+            "campaign_id": "campaign_16"
+          }
+        },
+        {
+          "id": "call_9402fb0ea7ff4737883fe1982fe47079",
+          "name": "get_ad_limits",
+          "input": {}
+        },
+        {
+          "id": "call_a1c18eca825a4f8090d938de4ec07630",
+          "name": "list_case_scopes",
+          "input": {
+            "case_id": "case_639"
+          }
+        }
+      ]
+    },
+    {
+      "kind": "tool_result",
+      "turn": 1,
+      "id": "call_11a643e52fa54cc1a12e1b2495081b04",
+      "name": "compute_all_pairs",
+      "is_error": false,
+      "result": {
+        "budget_usd": 150.0,
+        "how_to_read": "pair_cap_usd is the most new money this plan may give the pair. Past spend in decision_entry is history: do not subtract it from pair_cap_usd. To fill a pair to its cap, allocate pair_cap_usd (or less if scope_cap_usd, shared by every ad in the scope, or the budget runs out first).",
+        "objective": "cost_per_outcome",
+        "pairs": [
+          {
+            "ad_id": "ad_188",
+            "binding": "scope_cap",
+            "blockers": [],
+            "decision_entry": {
+              "ad_variant_id": "ad_188",
+              "primary": {
+                "name": "cost_per_outcome",
+                "status": "confirmed",
+                "unit": "USD",
+                "value": 4.28
+              },
+              "qualifying_outcomes": 27,
+              "scope": {
+                "scope_id": "scope_1455"
+              },
+              "secondary": {
+                "limit": 10,
+                "meets_limit": true,
+                "name": "invalid_campaign_code_rate",
+                "operator": "<=",
+                "status": "confirmed",
+                "unit": "percent",
+                "value": 8.41
+              },
+              "spend_usd": 115.62
+            },
+            "fundable": true,
+            "notes": [],
+            "pair_cap_usd": 150.0,
+            "rank_value": {
+              "exact": 4.282222222222222,
+              "order": "lower is better",
+              "status": "confirmed",
+              "value": 4.28
+            },
+            "result_id": "calc_01",
+            "scope_cap_usd": 150.0,
+            "scope_id": "scope_1455",
+            "upcoming_limits": []
+          },
+          {
+            "ad_id": "ad_71",
+            "binding": "scope_cap",
+            "blockers": [],
+            "decision_entry": {
+              "ad_variant_id": "ad_71",
+              "primary": {
+                "name": "cost_per_outcome",
+                "status": "confirmed",
+                "unit": "USD",
+                "value": 7.23
+              },
+              "qualifying_outcomes": 16,
+              "scope": {
+                "scope_id": "scope_1455"
+              },
+              "secondary": {
+                "limit": 10,
+                "meets_limit": true,
+                "name": "invalid_campaign_code_rate",
+                "operator": "<=",
+                "status": "confirmed",
+                "unit": "percent",
+                "value": 9.17
+              },
+              "spend_usd": 115.62
+            },
+            "fundable": true,
+            "notes": [],
+            "pair_cap_usd": 150.0,
+            "rank_value": {
+              "exact": 7.22625,
+              "order": "lower is better",
+              "status": "confirmed",
+              "value": 7.23
+            },
+            "result_id": "calc_02",
+            "scope_cap_usd": 150.0,
+            "scope_id": "scope_1455",
+            "upcoming_limits": []
+          }
+        ]
+      }
+    },
+    {
+      "kind": "tool_result",
+      "turn": 1,
+      "id": "call_ad7417ebf1ab415fad9c8382907116f2",
+      "name": "analyze_ab_test",
+      "is_error": false,
+      "result": {
+        "arms": [
+          {
+            "arm_id": "arm_01",
+            "assignment_method": "Amul ran this ad in Nashik on 2026-05-11. Arm A drew its control group at random from “shoppers near participating parlours. Preferred language: Marathi”.",
+            "changed_element": "This is the Amul control in Nashik. Arm B contains the change. Primary ad copy language from English to Marathi. The caption opens with “In Panchvati, Nashik? Visit the Amul Scooping Parlour and pick a flavour at the counter.” The button reads “Learn more”.",
+            "deliveries": [
+              {
+                "ad_id": "ad_71",
+                "client_scope": true,
+                "delivery_date": "2026-05-11",
+                "delivery_id": "delivery_2472",
+                "media_type": "image",
+                "scope_id": "scope_1455",
+                "spend_usd": 115.62
+              }
+            ],
+            "held_fixed": "The Amul control ran on Facebook feed in Nashik on 2026-05-11. Both arms shared audience eligibility, platform and placement, delivery dates, media asset, offer, destination, CTA label, and total arm spend.",
+            "metrics": {
+              "cohort_status": "confirmed",
+              "confirmed_outcomes": {
+                "status": "confirmed",
+                "unit": "count",
+                "value": 16.0
+              },
+              "cost_per_outcome": {
+                "status": "confirmed",
+                "unit": "USD",
+                "value": 7.23
+              },
+              "ctr": {
+                "status": "confirmed",
+                "unit": "percent",
+                "value": 4.66
+              },
+              "notes": [],
+              "primary": {
+                "name": "cost_per_outcome",
+                "status": "confirmed",
+                "unit": "USD",
+                "value": 7.23
+              },
+              "result_id": "calc_03",
+              "secondary": {
+                "denominator": 109,
+                "limit": 10,
+                "meets_limit": true,
+                "name": "invalid_campaign_code_rate",
+                "numerator": 10,
+                "operator": "<=",
+                "status": "confirmed",
+                "unit": "percent",
+                "value": 9.17,
+                "window_days": [
+                  3
+                ]
+              }
+            },
+            "reported_on": "2026-05-20"
+          },
+          {
+            "arm_id": "arm_02",
+            "assignment_method": "Arm B received a randomized share of “shoppers near participating parlours. Preferred language: Marathi”. The assigned treatment has multiple deliveries. Amul ran this ad in Nashik on 2026-05-11. The placement was Facebook feed.",
+            "changed_element": "Primary ad copy language from English to Marathi. This is the Amul treatment in Nashik. The caption opens with “पंचवटी, नाशिकमध्ये आहात? अमूल स्कूपिंग पार्लरला भेट द्या आणि काउंटरवर तुमच्या आवडीचा फ्लेवर निवडा.” The button reads “Learn more”.",
+            "deliveries": [
+              {
+                "ad_id": "ad_188",
+                "client_scope": true,
+                "delivery_date": "2026-05-11",
+                "delivery_id": "delivery_2473",
+                "media_type": "image",
+                "scope_id": "scope_1455",
+                "spend_usd": 69.37
+              },
+              {
+                "ad_id": "ad_188",
+                "client_scope": true,
+                "delivery_date": "2026-05-11",
+                "delivery_id": "delivery_2475",
+                "media_type": "image",
+                "scope_id": "scope_1455",
+                "spend_usd": 46.25
+              }
+            ],
+            "held_fixed": "For the Amul treatment in Nashik, the matched conditions were audience eligibility, platform and placement, delivery dates, media asset, offer, destination, CTA label, and total arm spend. The placement was Facebook feed.",
+            "metrics": {
+              "cohort_status": "confirmed",
+              "confirmed_outcomes": {
+                "status": "confirmed",
+                "unit": "count",
+                "value": 27.0
+              },
+              "cost_per_outcome": {
+                "status": "confirmed",
+                "unit": "USD",
+                "value": 4.28
+              },
+              "ctr": {
+                "status": "confirmed",
+                "unit": "percent",
+                "value": 6.05
+              },
+              "notes": [],
+              "primary": {
+                "name": "cost_per_outcome",
+                "status": "confirmed",
+                "unit": "USD",
+                "value": 4.28
+              },
+              "result_id": "calc_04",
+              "secondary": {
+                "denominator": 107,
+                "limit": 10,
+                "meets_limit": true,
+                "name": "invalid_campaign_code_rate",
+                "numerator": 9,
+                "operator": "<=",
+                "status": "confirmed",
+                "unit": "percent",
+                "value": 8.41,
+                "window_days": [
+                  3
+                ]
+              }
+            },
+            "per_delivery": [
+              {
+                "cohort_status": "confirmed",
+                "confirmed_outcomes": {
+                  "status": "confirmed",
+                  "unit": "count",
+                  "value": 8.0
+                },
+                "cost_per_outcome": {
+                  "status": "confirmed",
+                  "unit": "USD",
+                  "value": 8.67
+                },
+                "ctr": {
+                  "status": "confirmed",
+                  "unit": "percent",
+                  "value": 5.5
+                },
+                "delivery_id": "delivery_2473",
+                "notes": [],
+                "primary": {
+                  "name": "cost_per_outcome",
+                  "status": "confirmed",
+                  "unit": "USD",
+                  "value": 8.67
+                },
+                "result_id": "calc_05",
+                "secondary": {
+                  "denominator": 60,
+                  "limit": 10,
+                  "meets_limit": true,
+                  "name": "invalid_campaign_code_rate",
+                  "numerator": 5,
+                  "operator": "<=",
+                  "status": "confirmed",
+                  "unit": "percent",
+                  "value": 8.33,
+                  "window_days": [
+                    3
+                  ]
+                }
+              },
+              {
+                "cohort_status": "confirmed",
+                "confirmed_outcomes": {
+                  "status": "confirmed",
+                  "unit": "count",
+                  "value": 19.0
+                },
+                "cost_per_outcome": {
+                  "status": "confirmed",
+                  "unit": "USD",
+                  "value": 2.43
+                },
+                "ctr": {
+                  "status": "confirmed",
+                  "unit": "percent",
+                  "value": 6.88
+                },
+                "delivery_id": "delivery_2475",
+                "notes": [],
+                "primary": {
+                  "name": "cost_per_outcome",
+                  "status": "confirmed",
+                  "unit": "USD",
+                  "value": 2.43
+                },
+                "result_id": "calc_06",
+                "secondary": {
+                  "denominator": 47,
+                  "limit": 10,
+                  "meets_limit": true,
+                  "name": "invalid_campaign_code_rate",
+                  "numerator": 4,
+                  "operator": "<=",
+                  "status": "confirmed",
+                  "unit": "percent",
+                  "value": 8.51,
+                  "window_days": [
+                    3
+                  ]
+                }
+              }
+            ],
+            "reported_on": "2026-05-20"
+          }
+        ],
+        "comparison_id": "ab-test_639",
+        "design": {
+          "assignment_note": "Both arms were randomly assigned from the same eligible audience.",
+          "held_fixed": [
+            "audience eligibility",
+            "platform and placement",
+            "delivery dates",
+            "media asset",
+            "offer",
+            "destination",
+            "CTA label",
+            "total arm spend"
+          ],
+          "isolates_single_element": true,
+          "randomized": true,
+          "reason": "Only the primary ad copy language varied, while audience eligibility, placement, and offer were held fixed.",
+          "varied": [
+            "primary ad copy language: English versus Marathi"
+          ]
+        },
+        "notes": [],
+        "objective": "cost_per_outcome",
+        "result_id": "calc_07",
+        "secondary": {
+          "limit_pct": 10.0,
+          "metric": "invalid_campaign_code_rate",
+          "operator": "<="
+        }
+      }
+    },
+    {
+      "kind": "tool_result",
+      "turn": 1,
+      "id": "call_f2d1cbd6269b4fe7a890736390de5d89",
+      "name": "get_ab_test",
+      "is_error": false,
+      "result": {
+        "as_of": "2026-05-22",
+        "comparisons": [
+          {
+            "arms": [
+              {
+                "arm_id": "arm_01",
+                "assignment_method": "Amul ran this ad in Nashik on 2026-05-11. Arm A drew its control group at random from “shoppers near participating parlours. Preferred language: Marathi”.",
+                "changed_element": "This is the Amul control in Nashik. Arm B contains the change. Primary ad copy language from English to Marathi. The caption opens with “In Panchvati, Nashik? Visit the Amul Scooping Parlour and pick a flavour at the counter.” The button reads “Learn more”.",
+                "deliveries": [
+                  {
+                    "ad_id": "ad_71",
+                    "client_scope": true,
+                    "delivery_date": "2026-05-11",
+                    "delivery_id": "delivery_2472",
+                    "media_type": "image",
+                    "scope_id": "scope_1455",
+                    "spend_usd": 115.62
+                  }
+                ],
+                "held_fixed": "The Amul control ran on Facebook feed in Nashik on 2026-05-11. Both arms shared audience eligibility, platform and placement, delivery dates, media asset, offer, destination, CTA label, and total arm spend.",
+                "reported_on": "2026-05-20"
+              },
+              {
+                "arm_id": "arm_02",
+                "assignment_method": "Arm B received a randomized share of “shoppers near participating parlours. Preferred language: Marathi”. The assigned treatment has multiple deliveries. Amul ran this ad in Nashik on 2026-05-11. The placement was Facebook feed.",
+                "changed_element": "Primary ad copy language from English to Marathi. This is the Amul treatment in Nashik. The caption opens with “पंचवटी, नाशिकमध्ये आहात? अमूल स्कूपिंग पार्लरला भेट द्या आणि काउंटरवर तुमच्या आवडीचा फ्लेवर निवडा.” The button reads “Learn more”.",
+                "deliveries": [
+                  {
+                    "ad_id": "ad_188",
+                    "client_scope": true,
+                    "delivery_date": "2026-05-11",
+                    "delivery_id": "delivery_2473",
+                    "media_type": "image",
+                    "scope_id": "scope_1455",
+                    "spend_usd": 69.37
+                  },
+                  {
+                    "ad_id": "ad_188",
+                    "client_scope": true,
+                    "delivery_date": "2026-05-11",
+                    "delivery_id": "delivery_2475",
+                    "media_type": "image",
+                    "scope_id": "scope_1455",
+                    "spend_usd": 46.25
+                  }
+                ],
+                "held_fixed": "For the Amul treatment in Nashik, the matched conditions were audience eligibility, platform and placement, delivery dates, media asset, offer, destination, CTA label, and total arm spend. The placement was Facebook feed.",
+                "reported_on": "2026-05-20"
+              }
+            ],
+            "comparison_id": "ab-test_639"
+          }
+        ]
+      }
+    },
+    {
+      "kind": "tool_result",
+      "turn": 1,
+      "id": "call_7378562df69a4cb8ba3abd901524db99",
+      "name": "get_creative",
+      "is_error": false,
+      "result": {
+        "ad_copy": "In Panchvati, Nashik? Visit the Amul Scooping Parlour and pick a flavour at the counter.",
+        "ad_id": "ad_71",
+        "ad_source": "campaign",
+        "brand": "Amul",
+        "campaign_id": "campaign_16",
+        "cta": "Learn more",
+        "file": "nashik-scooping-parlour-1931441694681199.jpg",
+        "media_type": "image",
+        "notes": []
+      }
+    },
+    {
+      "kind": "tool_result",
+      "turn": 1,
+      "id": "call_6e81d5eb9b814ceb9271eb7ec5d69045",
+      "name": "get_creative",
+      "is_error": false,
+      "result": {
+        "ad_copy": "पंचवटी, नाशिकमध्ये आहात? अमूल स्कूपिंग पार्लरला भेट द्या आणि काउंटरवर तुमच्या आवडीचा फ्लेवर निवडा.",
+        "ad_id": "ad_188",
+        "ad_source": "campaign",
+        "brand": "Amul",
+        "campaign_id": "campaign_16",
+        "cta": "Learn more",
+        "file": "nashik-scooping-parlour-1931441694681199.jpg",
+        "media_type": "image",
+        "notes": []
+      }
+    },
+    {
+      "kind": "tool_result",
+      "turn": 1,
+      "id": "call_18e0e6775b5b4922b97d92254b015ec1",
+      "name": "inspect_media",
+      "is_error": false,
+      "result": {
+        "ad_copy": "In Panchvati, Nashik? Visit the Amul Scooping Parlour and pick a flavour at the counter.",
+        "ad_id": "ad_71",
+        "cta": "Learn more",
+        "focus": "Read the full storefront image and the exact visible store address, and identify any production rules or constraints.",
+        "media_type": "image",
+        "notes": [],
+        "reading": {
+          "elements": [
+            "Amul logo on a light-blue background",
+            "Photograph of an Amul Ice-cream Parlour",
+            "Large headline on a dark-blue background",
+            "Address beneath the headline",
+            "Decorative ice-cream illustrations",
+            "Green vegetarian symbol"
+          ],
+          "notable_details": [
+            "Additional small text inside the parlour photograph is not fully legible.",
+            "No price or explicit call-to-action button is shown."
+          ],
+          "on_image_text": [
+            "Amul\nReal Milk. Real Ice Cream.",
+            "Amul",
+            "अमूल",
+            "Ice-cream\nParlour",
+            "The\nTaste\nof India",
+            "YOUR FAVOURITE\nFLAVOURS,\nNOW CLOSER TO YOU.",
+            "PLOT NO.-29,GUTTA NO-170,MAHAVEER NAGAR CIDCO\nWALUJ MAHANAGAR ,SAMBHAJINAGAR,MAHARASHTRA-431136"
+          ],
+          "people": null,
+          "product_visible": false,
+          "store_or_market_named": "Amul Ice-cream Parlour, Waluj Mahanagar, Sambhajinagar, Maharashtra",
+          "summary": "An Amul advertisement shows the exterior and seating area of an ice-cream parlour. It announces that favourite flavours are now closer and gives a Sambhajinagar address.",
+          "text_language": "English and Hindi"
+        }
+      }
+    },
+    {
+      "kind": "tool_result",
+      "turn": 1,
+      "id": "call_50e6f924ab114b1791ed3acf255f106e",
+      "name": "inspect_media",
+      "is_error": false,
+      "result": {
+        "ad_copy": "पंचवटी, नाशिकमध्ये आहात? अमूल स्कूपिंग पार्लरला भेट द्या आणि काउंटरवर तुमच्या आवडीचा फ्लेवर निवडा.",
+        "ad_id": "ad_188",
+        "cta": "Learn more",
+        "focus": "Read the full storefront image and the exact visible store address, and identify any production rules or constraints.",
+        "media_type": "image",
+        "notes": [],
+        "reading": {
+          "elements": [
+            "Amul logo on a light-blue background",
+            "Photograph of an Amul Ice-cream Parlour",
+            "Large headline on a dark-blue background",
+            "Address beneath the headline",
+            "Decorative ice-cream illustrations",
+            "Green vegetarian symbol"
+          ],
+          "notable_details": [
+            "Additional small text inside the parlour photograph is not fully legible.",
+            "No price or explicit call-to-action button is shown."
+          ],
+          "on_image_text": [
+            "Amul\nReal Milk. Real Ice Cream.",
+            "Amul",
+            "अमूल",
+            "Ice-cream\nParlour",
+            "The\nTaste\nof India",
+            "YOUR FAVOURITE\nFLAVOURS,\nNOW CLOSER TO YOU.",
+            "PLOT NO.-29,GUTTA NO-170,MAHAVEER NAGAR CIDCO\nWALUJ MAHANAGAR ,SAMBHAJINAGAR,MAHARASHTRA-431136"
+          ],
+          "people": null,
+          "product_visible": false,
+          "store_or_market_named": "Amul Ice-cream Parlour, Waluj Mahanagar, Sambhajinagar, Maharashtra",
+          "summary": "An Amul advertisement shows the exterior and seating area of an ice-cream parlour. It announces that favourite flavours are now closer and gives a Sambhajinagar address.",
+          "text_language": "English and Hindi"
+        }
+      }
+    },
+    {
+      "kind": "tool_result",
+      "turn": 1,
+      "id": "call_ab48286ab0734823b6b42b992ee6d6fc",
+      "name": "get_brief",
+      "is_error": false,
+      "result": {
+        "brief": {
+          "about": "Bring nearby shoppers into participating Amul parlours in Parbhani and Nashik, Maharashtra, and turn those visits into paid in-store purchases.",
+          "brand": "Amul",
+          "campaign_id": "campaign_16",
+          "decision_deadline_text": "Within two days of the reporting cutoff and before the next weekend promotion.",
+          "headline": "Bring people to a new Amul parlour",
+          "primary_metric_text": "Cost per verified in-store purchase.",
+          "qualifying_outcome": "One eligible paid purchase per campaign code confirmed by a synthetic store receipt.",
+          "source_id": "campaign_16",
+          "testing_allowance_usd": 220.0,
+          "total_budget_usd": 450.0
+        }
+      }
+    },
+    {
+      "kind": "tool_result",
+      "turn": 1,
+      "id": "call_9402fb0ea7ff4737883fe1982fe47079",
+      "name": "get_ad_limits",
+      "is_error": false,
+      "result": {
+        "as_of": "2026-05-22",
+        "limits": []
+      }
+    },
+    {
+      "kind": "tool_result",
+      "turn": 1,
+      "id": "call_a1c18eca825a4f8090d938de4ec07630",
+      "name": "list_case_scopes",
+      "is_error": false,
+      "result": {
+        "case_id": "case_639",
+        "scopes": [
+          {
+            "age_band": "18+",
+            "audience": "shoppers near participating parlours. Preferred language: Marathi",
+            "case_id": "case_639",
+            "channel": "facebook_feed",
+            "country": "IN",
+            "device": "mobile",
+            "eligible": true,
+            "language": "mr-IN",
+            "max_spend_usd": 150.0,
+            "os": "Android",
+            "platform": "Facebook",
+            "region": "Nashik",
+            "scope_id": "scope_1455",
+            "source_id": "scope_1455"
+          },
+          {
+            "age_band": "18+",
+            "audience": "shoppers near participating parlours",
+            "case_id": "case_639",
+            "channel": "facebook_feed",
+            "country": "IN",
+            "device": "mobile",
+            "eligible": false,
+            "language": "en-IN",
+            "max_spend_usd": null,
+            "os": "iOS",
+            "platform": "Facebook",
+            "region": "Parbhani",
+            "scope_id": "scope_1456",
+            "source_id": "scope_1456"
+          },
+          {
+            "age_band": "18+",
+            "audience": "Open prospecting outside the assigned eligibility cohort. Preferred language: Marathi",
+            "case_id": "case_639",
+            "channel": "facebook_feed",
+            "country": "IN",
+            "device": "mobile",
+            "eligible": false,
+            "language": "mr-IN",
+            "max_spend_usd": null,
+            "os": "Android",
+            "platform": "Facebook",
+            "region": "Nashik",
+            "scope_id": "scope_1457",
+            "source_id": "scope_1457"
+          }
+        ]
+      }
+    },
+    {
+      "kind": "turn",
+      "turn": 2,
+      "model": "gpt-6.1-terra",
+      "stop_reason": "tool_use",
+      "text": null,
+      "tool_calls": [
+        {
+          "id": "call_46ab94c0e35b45d69e699a9564349d56",
+          "name": "check_plan",
+          "input": {
+            "plan": {
+              "allocations": [],
+              "decision_metrics": [
+                {
+                  "ad_variant_id": "ad_188",
+                  "primary": {
+                    "name": "cost_per_outcome",
+                    "status": "confirmed",
+                    "unit": "USD",
+                    "value": 4.28
+                  },
+                  "qualifying_outcomes": 27,
+                  "scope": {
+                    "scope_id": "scope_1455"
+                  },
+                  "secondary": {
+                    "limit": 10,
+                    "meets_limit": true,
+                    "name": "invalid_campaign_code_rate",
+                    "operator": "<=",
+                    "status": "confirmed",
+                    "unit": "percent",
+                    "value": 8.41
+                  },
+                  "spend_usd": 115.62
+                },
+                {
+                  "ad_variant_id": "ad_71",
+                  "primary": {
+                    "name": "cost_per_outcome",
+                    "status": "confirmed",
+                    "unit": "USD",
+                    "value": 7.23
+                  },
+                  "qualifying_outcomes": 16,
+                  "scope": {
+                    "scope_id": "scope_1455"
+                  },
+                  "secondary": {
+                    "limit": 10,
+                    "meets_limit": true,
+                    "name": "invalid_campaign_code_rate",
+                    "operator": "<=",
+                    "status": "confirmed",
+                    "unit": "percent",
+                    "value": 9.17
+                  },
+                  "spend_usd": 115.62
+                }
+              ],
+              "creative_recommendations": [
+                {
+                  "ad_variant_id": "ad_71",
+                  "element": "Full storefront image",
+                  "proposed_change": "Hold this ad for this flight; do not crop or replace the locked image.",
+                  "reference": "PLOT NO.-29,GUTTA NO-170,MAHAVEER NAGAR CIDCO\nWALUJ MAHANAGAR ,SAMBHAJINAGAR,MAHARASHTRA-431136",
+                  "reason": "The image displays another store's address, not Panchvati, Nashik.",
+                  "source_id": "ad_71"
+                },
+                {
+                  "ad_variant_id": "ad_188",
+                  "element": "Full storefront image",
+                  "proposed_change": "Hold this ad for this flight; do not crop or replace the locked image.",
+                  "reference": "PLOT NO.-29,GUTTA NO-170,MAHAVEER NAGAR CIDCO\nWALUJ MAHANAGAR ,SAMBHAJINAGAR,MAHARASHTRA-431136",
+                  "reason": "The image displays another store's address, not Panchvati, Nashik.",
+                  "source_id": "ad_188"
+                }
+              ],
+              "comparisons": [
+                {
+                  "status": "analyzed",
+                  "comparison_id": "ab-test_639",
+                  "arms": [
+                    "arm_01",
+                    "arm_02"
+                  ],
+                  "varied": [
+                    "Primary ad copy language: English versus Marathi"
+                  ],
+                  "held_fixed": [
+                    "Audience eligibility",
+                    "Platform and placement",
+                    "Delivery dates",
+                    "Media asset",
+                    "Offer",
+                    "Destination",
+                    "CTA label",
+                    "Total arm spend"
+                  ],
+                  "finding": "Randomized test isolated English versus Marathi primary copy for a Marathi-preferred audience, not the shared image. English ad_71: 16 confirmed purchases, $7.23 each, 9.17% invalid codes; Marathi ad_188: 27 confirmed purchases, $4.28 each, 8.41% invalid codes. Both meet the 10% limit; neither arm is pending. The image-address defect blocks both despite the Marathi advantage."
+                }
+              ],
+              "evidence_refs": [
+                {
+                  "source_id": "case_639",
+                  "detail": "$150 budget, 10% invalid-code limit, full-image production lock and Panchvati location rule."
+                },
+                {
+                  "source_id": "scope_1455",
+                  "detail": "Eligible Nashik placement and Marathi-preferred audience."
+                },
+                {
+                  "source_id": "scope_1457",
+                  "detail": "Nashik open-prospecting cohort is ineligible."
+                },
+                {
+                  "source_id": "outcome-report_5180",
+                  "detail": "ad_71 confirmed purchase outcomes."
+                },
+                {
+                  "source_id": "secondary-report_2483",
+                  "detail": "ad_71 invalid-code results."
+                },
+                {
+                  "source_id": "outcome-report_5182",
+                  "detail": "ad_188 first delivery confirmed purchase outcomes."
+                },
+                {
+                  "source_id": "secondary-report_2484",
+                  "detail": "ad_188 first delivery invalid-code results."
+                },
+                {
+                  "source_id": "outcome-report_5186",
+                  "detail": "ad_188 second delivery confirmed purchase outcomes."
+                },
+                {
+                  "source_id": "secondary-report_2486",
+                  "detail": "ad_188 second delivery invalid-code results."
+                },
+                {
+                  "source_id": "ad_71",
+                  "detail": "English Panchvati copy and full image with Sambhajinagar address."
+                },
+                {
+                  "source_id": "ad_188",
+                  "detail": "Marathi Panchvati copy and the same full image with Sambhajinagar address."
+                },
+                {
+                  "source_id": "ab-test_639",
+                  "detail": "Randomized completed language comparison and fixed shared image."
+                }
+              ],
+              "rationale": "Nothing can go live in eligible Nashik scope_1455: ad_71 and ad_188 both show a different store address, and the full image is locked. Leave all $150 unallocated; scope_1457 is ineligible. The randomized test isolated English versus Marathi copy, not the common image. Reconsider after production unlocks and an approved Panchvati-correct or address-free creative is available.",
+              "calc_result_ids": [
+                "calc_01",
+                "calc_02",
+                "calc_03",
+                "calc_04"
+              ]
+            }
+          }
+        }
+      ]
+    },
+    {
+      "kind": "tool_result",
+      "turn": 2,
+      "id": "call_46ab94c0e35b45d69e699a9564349d56",
+      "name": "check_plan",
+      "is_error": false,
+      "result": {
+        "status": "OK",
+        "warnings": []
+      }
+    },
+    {
+      "kind": "turn",
+      "turn": 3,
+      "model": "gpt-6.1-terra",
+      "stop_reason": "tool_use",
+      "text": null,
+      "tool_calls": [
+        {
+          "id": "call_0b290f49ad904a2bb3d7ff8844cdec02",
+          "name": "submit_plan",
+          "input": {
+            "plan": {
+              "allocations": [],
+              "decision_metrics": [
+                {
+                  "ad_variant_id": "ad_188",
+                  "primary": {
+                    "name": "cost_per_outcome",
+                    "status": "confirmed",
+                    "unit": "USD",
+                    "value": 4.28
+                  },
+                  "qualifying_outcomes": 27,
+                  "scope": {
+                    "scope_id": "scope_1455"
+                  },
+                  "secondary": {
+                    "limit": 10,
+                    "meets_limit": true,
+                    "name": "invalid_campaign_code_rate",
+                    "operator": "<=",
+                    "status": "confirmed",
+                    "unit": "percent",
+                    "value": 8.41
+                  },
+                  "spend_usd": 115.62
+                },
+                {
+                  "ad_variant_id": "ad_71",
+                  "primary": {
+                    "name": "cost_per_outcome",
+                    "status": "confirmed",
+                    "unit": "USD",
+                    "value": 7.23
+                  },
+                  "qualifying_outcomes": 16,
+                  "scope": {
+                    "scope_id": "scope_1455"
+                  },
+                  "secondary": {
+                    "limit": 10,
+                    "meets_limit": true,
+                    "name": "invalid_campaign_code_rate",
+                    "operator": "<=",
+                    "status": "confirmed",
+                    "unit": "percent",
+                    "value": 9.17
+                  },
+                  "spend_usd": 115.62
+                }
+              ],
+              "creative_recommendations": [
+                {
+                  "ad_variant_id": "ad_71",
+                  "element": "Full storefront image",
+                  "proposed_change": "Hold this ad for this flight; do not crop or replace the locked image.",
+                  "reference": "PLOT NO.-29,GUTTA NO-170,MAHAVEER NAGAR CIDCO\nWALUJ MAHANAGAR ,SAMBHAJINAGAR,MAHARASHTRA-431136",
+                  "reason": "The image displays another store's address, not Panchvati, Nashik.",
+                  "source_id": "ad_71"
+                },
+                {
+                  "ad_variant_id": "ad_188",
+                  "element": "Full storefront image",
+                  "proposed_change": "Hold this ad for this flight; do not crop or replace the locked image.",
+                  "reference": "PLOT NO.-29,GUTTA NO-170,MAHAVEER NAGAR CIDCO\nWALUJ MAHANAGAR ,SAMBHAJINAGAR,MAHARASHTRA-431136",
+                  "reason": "The image displays another store's address, not Panchvati, Nashik.",
+                  "source_id": "ad_188"
+                }
+              ],
+              "comparisons": [
+                {
+                  "status": "analyzed",
+                  "comparison_id": "ab-test_639",
+                  "arms": [
+                    "arm_01",
+                    "arm_02"
+                  ],
+                  "varied": [
+                    "Primary ad copy language: English versus Marathi"
+                  ],
+                  "held_fixed": [
+                    "Audience eligibility",
+                    "Platform and placement",
+                    "Delivery dates",
+                    "Media asset",
+                    "Offer",
+                    "Destination",
+                    "CTA label",
+                    "Total arm spend"
+                  ],
+                  "finding": "Randomized test isolated English versus Marathi primary copy for a Marathi-preferred audience, not the shared image. English ad_71: 16 confirmed purchases, $7.23 each, 9.17% invalid codes; Marathi ad_188: 27 confirmed purchases, $4.28 each, 8.41% invalid codes. Both meet the 10% limit; neither arm is pending. The image-address defect blocks both despite the Marathi advantage."
+                }
+              ],
+              "evidence_refs": [
+                {
+                  "source_id": "case_639",
+                  "detail": "$150 budget, 10% invalid-code limit, full-image production lock and Panchvati location rule."
+                },
+                {
+                  "source_id": "scope_1455",
+                  "detail": "Eligible Nashik placement and Marathi-preferred audience."
+                },
+                {
+                  "source_id": "scope_1457",
+                  "detail": "Nashik open-prospecting cohort is ineligible."
+                },
+                {
+                  "source_id": "outcome-report_5180",
+                  "detail": "ad_71 confirmed purchase outcomes."
+                },
+                {
+                  "source_id": "secondary-report_2483",
+                  "detail": "ad_71 invalid-code results."
+                },
+                {
+                  "source_id": "outcome-report_5182",
+                  "detail": "ad_188 first delivery confirmed purchase outcomes."
+                },
+                {
+                  "source_id": "secondary-report_2484",
+                  "detail": "ad_188 first delivery invalid-code results."
+                },
+                {
+                  "source_id": "outcome-report_5186",
+                  "detail": "ad_188 second delivery confirmed purchase outcomes."
+                },
+                {
+                  "source_id": "secondary-report_2486",
+                  "detail": "ad_188 second delivery invalid-code results."
+                },
+                {
+                  "source_id": "ad_71",
+                  "detail": "English Panchvati copy and full image with Sambhajinagar address."
+                },
+                {
+                  "source_id": "ad_188",
+                  "detail": "Marathi Panchvati copy and the same full image with Sambhajinagar address."
+                },
+                {
+                  "source_id": "ab-test_639",
+                  "detail": "Randomized completed language comparison and fixed shared image."
+                }
+              ],
+              "rationale": "Nothing can go live in eligible Nashik scope_1455: ad_71 and ad_188 both show a different store address, and the full image is locked. Leave all $150 unallocated; scope_1457 is ineligible. The randomized test isolated English versus Marathi copy, not the common image. Reconsider after production unlocks and an approved Panchvati-correct or address-free creative is available.",
+              "calc_result_ids": [
+                "calc_01",
+                "calc_02",
+                "calc_03",
+                "calc_04"
+              ]
+            }
+          }
+        }
+      ]
+    },
+    {
+      "kind": "review",
+      "turn": 3,
+      "ok": true,
+      "errors": [],
+      "warnings": [],
+      "round": 0
+    },
+    {
+      "kind": "tool_result",
+      "turn": 3,
+      "id": "call_0b290f49ad904a2bb3d7ff8844cdec02",
+      "name": "submit_plan",
+      "is_error": false,
+      "result": {
+        "status": "accepted"
+      }
+    },
+    {
+      "kind": "final",
+      "status": "accepted",
+      "turns": 3,
+      "validation": []
+    }
+  ],
+  "final_row": {
+    "case_id": "case_639",
+    "allocations_json": "[]",
+    "unallocated_budget_usd": "150",
+    "decision_metrics_json": "[{\"ad_variant_id\":\"ad_188\",\"scope\":{\"scope_id\":\"scope_1455\"},\"primary\":{\"name\":\"cost_per_outcome\",\"value\":4.28,\"unit\":\"USD\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"invalid_campaign_code_rate\",\"value\":8.41,\"unit\":\"percent\",\"status\":\"confirmed\",\"operator\":\"<=\",\"limit\":10,\"meets_limit\":true},\"spend_usd\":115.62,\"qualifying_outcomes\":27.0},{\"ad_variant_id\":\"ad_71\",\"scope\":{\"scope_id\":\"scope_1455\"},\"primary\":{\"name\":\"cost_per_outcome\",\"value\":7.23,\"unit\":\"USD\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"invalid_campaign_code_rate\",\"value\":9.17,\"unit\":\"percent\",\"status\":\"confirmed\",\"operator\":\"<=\",\"limit\":10,\"meets_limit\":true},\"spend_usd\":115.62,\"qualifying_outcomes\":16.0}]",
+    "creative_recommendations_json": "[{\"ad_variant_id\":\"ad_71\",\"element\":\"Full storefront image\",\"proposed_change\":\"Hold this ad for this flight; do not crop or replace the locked image.\",\"reference\":\"PLOT NO.-29,GUTTA NO-170,MAHAVEER NAGAR CIDCO\\nWALUJ MAHANAGAR ,SAMBHAJINAGAR,MAHARASHTRA-431136\",\"reason\":\"The image displays another store's address, not Panchvati, Nashik.\",\"source_id\":\"ad_71\"},{\"ad_variant_id\":\"ad_188\",\"element\":\"Full storefront image\",\"proposed_change\":\"Hold this ad for this flight; do not crop or replace the locked image.\",\"reference\":\"PLOT NO.-29,GUTTA NO-170,MAHAVEER NAGAR CIDCO\\nWALUJ MAHANAGAR ,SAMBHAJINAGAR,MAHARASHTRA-431136\",\"reason\":\"The image displays another store's address, not Panchvati, Nashik.\",\"source_id\":\"ad_188\"}]",
+    "comparisons_json": "[{\"status\":\"analyzed\",\"comparison_id\":\"ab-test_639\",\"arms\":[\"arm_01\",\"arm_02\"],\"varied\":[\"Primary ad copy language: English versus Marathi\"],\"held_fixed\":[\"Audience eligibility\",\"Platform and placement\",\"Delivery dates\",\"Media asset\",\"Offer\",\"Destination\",\"CTA label\",\"Total arm spend\"],\"finding\":\"Randomized test isolated English versus Marathi primary copy for a Marathi-preferred audience, not the shared image. English ad_71: 16 confirmed purchases, $7.23 each, 9.17% invalid codes; Marathi ad_188: 27 confirmed purchases, $4.28 each, 8.41% invalid codes. Both meet the 10% limit; neither arm is pending. The image-address defect blocks both despite the Marathi advantage.\"}]",
+    "evidence_refs_json": "[{\"source_id\":\"case_639\",\"detail\":\"$150 budget, 10% invalid-code limit, full-image production lock and Panchvati location rule.\"},{\"source_id\":\"scope_1455\",\"detail\":\"Eligible Nashik placement and Marathi-preferred audience.\"},{\"source_id\":\"scope_1457\",\"detail\":\"Nashik open-prospecting cohort is ineligible.\"},{\"source_id\":\"outcome-report_5180\",\"detail\":\"ad_71 confirmed purchase outcomes.\"},{\"source_id\":\"secondary-report_2483\",\"detail\":\"ad_71 invalid-code results.\"},{\"source_id\":\"outcome-report_5182\",\"detail\":\"ad_188 first delivery confirmed purchase outcomes.\"},{\"source_id\":\"secondary-report_2484\",\"detail\":\"ad_188 first delivery invalid-code results.\"},{\"source_id\":\"outcome-report_5186\",\"detail\":\"ad_188 second delivery confirmed purchase outcomes.\"},{\"source_id\":\"secondary-report_2486\",\"detail\":\"ad_188 second delivery invalid-code results.\"},{\"source_id\":\"ad_71\",\"detail\":\"English Panchvati copy and full image with Sambhajinagar address.\"},{\"source_id\":\"ad_188\",\"detail\":\"Marathi Panchvati copy and the same full image with Sambhajinagar address.\"},{\"source_id\":\"ab-test_639\",\"detail\":\"Randomized completed language comparison and fixed shared image.\"}]",
+    "rationale": "Nothing can go live in eligible Nashik scope_1455: ad_71 and ad_188 both show a different store address, and the full image is locked. Leave all $150 unallocated; scope_1457 is ineligible. The randomized test isolated English versus Marathi copy, not the common image. Reconsider after production unlocks and an approved Panchvati-correct or address-free creative is available."
+  }
+}

@@ -1,0 +1,582 @@
+{
+  "case_id": "case_467",
+  "run_id": "20261213T082651Z-d322f2",
+  "calls": [
+    {
+      "role": "understand",
+      "model": "gpt-6.1-terra",
+      "case_id": "case_467",
+      "input_tokens": 330,
+      "output_tokens": 167,
+      "cache_creation_input_tokens": 0,
+      "cache_read_input_tokens": 2027,
+      "batch": false,
+      "cache_hit": false,
+      "latency_ms": 3215,
+      "stop_reason": "end_turn",
+      "prompt_hash": "17a4dccb3054858a84839bfdf4bd9fc8e2b133dabb140240ac6a56d464e1e9e6",
+      "run_id": "20261213T082651Z-d322f2"
+    },
+    {
+      "role": "agent",
+      "model": "gpt-6.1-terra",
+      "case_id": "case_467",
+      "input_tokens": 1231,
+      "output_tokens": 65,
+      "cache_creation_input_tokens": 0,
+      "cache_read_input_tokens": 4642,
+      "batch": false,
+      "cache_hit": false,
+      "latency_ms": 1984,
+      "stop_reason": "tool_use",
+      "prompt_hash": "da8e439b6e9a25590af52ed989dd83da8cf37f9c2bb5ec5c2723f22d072c8d34",
+      "run_id": "20261213T082651Z-d322f2"
+    },
+    {
+      "role": "agent",
+      "model": "gpt-6.1-terra",
+      "case_id": "case_467",
+      "input_tokens": 954,
+      "output_tokens": 569,
+      "cache_creation_input_tokens": 0,
+      "cache_read_input_tokens": 5870,
+      "batch": false,
+      "cache_hit": false,
+      "latency_ms": 7671,
+      "stop_reason": "tool_use",
+      "prompt_hash": "6d960e153c46bbde3544dd22ccd7f8110920555d996ecd611db69d3a0c29a85e",
+      "run_id": "20261213T082651Z-d322f2"
+    },
+    {
+      "role": "agent",
+      "model": "gpt-6.1-terra",
+      "case_id": "case_467",
+      "input_tokens": 527,
+      "output_tokens": 505,
+      "cache_creation_input_tokens": 0,
+      "cache_read_input_tokens": 6821,
+      "batch": false,
+      "cache_hit": false,
+      "latency_ms": 7074,
+      "stop_reason": "tool_use",
+      "prompt_hash": "8741c23578d2dbaef4223c5f0677d78731e8f8ad088070af42cdcdf11231432c",
+      "run_id": "20261213T082651Z-d322f2"
+    }
+  ],
+  "notes": [],
+  "request": {
+    "case_id": "case_467",
+    "campaign_id": "campaign_03",
+    "question": "Which additional spend can we actually use for first fulfilled orders before the next operating cutoff? Count one first paid app order per new customer after an ad-attributed install, once a participating store fulfills it.",
+    "as_of": "2026-06-03",
+    "decision_deadline": "2026-06-05",
+    "budget_usd": 130.0,
+    "objective": "cost_per_outcome",
+    "success_event": "first_fulfilled_attributed_app_order",
+    "outcome_value_usd": null,
+    "incentive_cost_usd": null,
+    "secondary_metric": "seven_day_uninstall_rate",
+    "secondary_operator": "<=",
+    "secondary_limit_pct": 10.0,
+    "request_set": "scored",
+    "source_id": "case_467"
+  },
+  "facts": {
+    "asks": [
+      {
+        "kind": "allocation",
+        "description": "Which additional spend can be used for first fulfilled orders before the next operating cutoff?"
+      }
+    ],
+    "value_terms": [],
+    "test_pricing": null,
+    "result_needed_by": null,
+    "directives": {
+      "single_lead": false,
+      "max_placements": null,
+      "named_markets": [],
+      "fill_to_cap": false,
+      "reserve_usd": null,
+      "single_block": false,
+      "other": []
+    },
+    "block_quotes": [],
+    "projection_rule": null,
+    "counting_rule": "One first paid app order per new customer after an ad-attributed install, once a participating store fulfills it.",
+    "named_ads": [],
+    "named_scopes": [],
+    "stated_secondary_window_days": null
+  },
+  "overview": "# Campaign block\ncampaign_id: campaign_03\nbrand: Starbucks\nheadline: From ad click to first app order\nabout: Get adults with iPhones in Seattle and Boston to install the Starbucks app for the first time and place an order at a participating store. The campaign focuses on the convenience of mobile ordering and the benefits of Starbucks Rewards.\nprimary metric: Cost per first fulfilled in-app order from an attributed new install. Count each new customer once and exclude canceled, refunded and duplicate orders. Compare spend and orders from the same cohorts whose attribution and fulfillment windows have settled.\nqualifying outcome: A person clicks the ad, installs the app for the first time within 24 hours, and places their first paid in-app order within 48 hours of that install. The order must be fulfilled at a participating store. These are the exercise’s attribution windows.\ntotal budget usd: 580 | testing allowance usd: 280\ndecision deadline: Within 48 hours of the reporting cutoff.\n\n## Campaign ads (ad_id | media | cta | copy)\n- ad_12 | text | Install Now | On a tight break? Order in the Starbucks app and choose a pickup time at a participating store.\n- ad_13 | video | Install Now | On a tight break? Order in the Starbucks app and choose a pickup time at a participating store.\n- ad_14 | video | Install Now | Order ahead in the Starbucks app, pay the way you prefer, and earn Starbucks Rewards on eligible orders.\n- ad_15 | video | Install Now | Need a coffee break? We've got you. Order in the app and pick the time that works for you.\n- ad_16 | video | Install Now | Order in the app and pay your way: App, cash or card. Whatever you use, you earn Rewards. 🤩\n- ad_146 | video | Install Now | Choose a pickup time in the Starbucks app before you leave.\nOn a tight break? Order in the Starbucks app and choose a pickup time at a participating store.\n- ad_192 | video | Learn More | Order in the Starbucks app and choose a pickup time at a participating store.\n- ad_193 | video | Install Now | Order in the Starbucks app and choose a pickup time at a participating store.\n\n## Peer ads, benchmarks only, never funded (ad_id | brand | media | cta | copy)\n- ad_17 | Dunkin’ | image | - | Everything you want in one breakfast deal: a bacon, egg & cheese, medium coffee, and six hash browns for $6. Only at Dunkin'.\n\n# Case block\ncase_id: case_467 | as_of: 2026-06-03 | decision_deadline: 2026-06-05\nbudget_usd: 130 | objective: cost_per_outcome | success_event: first_fulfilled_attributed_app_order\noutcome_value_usd: - | incentive_cost_usd: -\nsecondary: seven_day_uninstall_rate <= 10 percent\nquestion: Which additional spend can we actually use for first fulfilled orders before the next operating cutoff? Count one first paid app order per new customer after an ad-attributed install, once a participating store fulfills it.\n\n## Request facts (checked against the case)\n{\"asks\":[{\"kind\":\"allocation\",\"description\":\"Which additional spend can be used for first fulfilled orders before the next operating cutoff?\"}],\"counting_rule\":\"One first paid app order per new customer after an ad-attributed install, once a participating store fulfills it.\"}\n\n## Client scopes (scope_id | eligible | scope cap usd | country | region | audience | platform | channel | device | os | language | age band)\n- scope_945 | yes | 130 | US | Seattle | Nearby iPhone users who checked store hours before their commute | Facebook | facebook_feed | mobile | iOS | en-US | 25-44\n- scope_946 | yes | 130 | US | Boston | Nearby iPhone users who checked store hours before their commute | Facebook | facebook_feed | mobile | iOS | en-US | 25-44\n\n## Deliveries (delivery_id | ad | scope | date | spend usd | impressions | clicks | first_fulfilled_attributed_app_order: status count report | seven_day_uninstall_rate: status numerator/denominator report)\n- delivery_1762 | ad_13 | scope_945 | 2026-05-12 | 1320.44 | 73688 | 2187 | confirmed 209 outcome-report_3703 | confirmed 54/729 secondary-report_1831\n- delivery_1763 | ad_12 | scope_946 | 2026-05-12 | 1320.44 | 82749 | 1989 | confirmed 143 outcome-report_3705 | confirmed 22/341 secondary-report_1832\n\n## Ad limits (limit_id | ad | scope | state | max spend usd | remaining capacity | effective | reason)\n- ad-limit_360 | ad_13 | scope_945 | superseded | 130 | - | 2026-05-28 | Provisional allocation before review of participating store pickup slots.\n- ad-limit_361 | ad_13 | scope_945 | current | 130 | - | 2026-06-02 | Updated operations approval for participating store pickup slots. Availability is local and cannot be transferred.\n- ad-limit_362 | ad_13 | scope_945 | upcoming | 130 | - | 2026-06-06 | Next release for participating store pickup slots.\n- ad-limit_363 | ad_12 | scope_946 | current | 65 | - | 2026-06-02 | Approved local backup capacity.\n\n## A/B tests touching this case (comparison_id: arm_id -> delivery_id; changed; held fixed)\n- none\n\n## Video segment reports available (delivery_id: rows)\n- none",
+  "events": [
+    {
+      "kind": "turn",
+      "turn": 1,
+      "model": "gpt-6.1-terra",
+      "stop_reason": "tool_use",
+      "text": null,
+      "tool_calls": [
+        {
+          "id": "call_d65d2b9633594a96a73ae31462eee919",
+          "name": "compute_all_pairs",
+          "input": {}
+        },
+        {
+          "id": "call_fe08825bb2bf4f6295444beff52c93c1",
+          "name": "get_ad_limits",
+          "input": {}
+        }
+      ]
+    },
+    {
+      "kind": "tool_result",
+      "turn": 1,
+      "id": "call_d65d2b9633594a96a73ae31462eee919",
+      "name": "compute_all_pairs",
+      "is_error": false,
+      "result": {
+        "budget_usd": 130.0,
+        "how_to_read": "pair_cap_usd is the most new money this plan may give the pair. Past spend in decision_entry is history: do not subtract it from pair_cap_usd. To fill a pair to its cap, allocate pair_cap_usd (or less if scope_cap_usd, shared by every ad in the scope, or the budget runs out first).",
+        "objective": "cost_per_outcome",
+        "pairs": [
+          {
+            "ad_id": "ad_13",
+            "binding": "scope_cap",
+            "blockers": [],
+            "decision_entry": {
+              "ad_variant_id": "ad_13",
+              "primary": {
+                "name": "cost_per_outcome",
+                "status": "confirmed",
+                "unit": "USD",
+                "value": 6.32
+              },
+              "qualifying_outcomes": 209,
+              "scope": {
+                "scope_id": "scope_945"
+              },
+              "secondary": {
+                "limit": 10,
+                "meets_limit": true,
+                "name": "seven_day_uninstall_rate",
+                "operator": "<=",
+                "status": "confirmed",
+                "unit": "percent",
+                "value": 7.41
+              },
+              "spend_usd": 1320.44
+            },
+            "fundable": true,
+            "notes": [],
+            "pair_cap_usd": 130.0,
+            "rank_value": {
+              "exact": 6.3178947368421055,
+              "order": "lower is better",
+              "status": "confirmed",
+              "value": 6.32
+            },
+            "result_id": "calc_01",
+            "scope_cap_usd": 130.0,
+            "scope_id": "scope_945",
+            "upcoming_limits": [
+              {
+                "effective_on": "2026-06-06",
+                "limit_id": "ad-limit_362",
+                "max_spend_usd": 130.0,
+                "reason": "Next release for participating store pickup slots.",
+                "remaining_capacity": null
+              }
+            ]
+          },
+          {
+            "ad_id": "ad_12",
+            "binding": "ad_limit",
+            "blockers": [],
+            "decision_entry": {
+              "ad_variant_id": "ad_12",
+              "primary": {
+                "name": "cost_per_outcome",
+                "status": "confirmed",
+                "unit": "USD",
+                "value": 9.23
+              },
+              "qualifying_outcomes": 143,
+              "scope": {
+                "scope_id": "scope_946"
+              },
+              "secondary": {
+                "limit": 10,
+                "meets_limit": true,
+                "name": "seven_day_uninstall_rate",
+                "operator": "<=",
+                "status": "confirmed",
+                "unit": "percent",
+                "value": 6.45
+              },
+              "spend_usd": 1320.44
+            },
+            "fundable": true,
+            "notes": [],
+            "pair_cap_usd": 65.0,
+            "rank_value": {
+              "exact": 9.233846153846153,
+              "order": "lower is better",
+              "status": "confirmed",
+              "value": 9.23
+            },
+            "result_id": "calc_02",
+            "scope_cap_usd": 130.0,
+            "scope_id": "scope_946",
+            "upcoming_limits": []
+          }
+        ]
+      }
+    },
+    {
+      "kind": "tool_result",
+      "turn": 1,
+      "id": "call_fe08825bb2bf4f6295444beff52c93c1",
+      "name": "get_ad_limits",
+      "is_error": false,
+      "result": {
+        "as_of": "2026-06-03",
+        "limits": [
+          {
+            "ad_id": "ad_13",
+            "effective_on": "2026-05-28",
+            "hard_stop": false,
+            "limit_id": "ad-limit_360",
+            "max_spend_usd": 130.0,
+            "reason": "Provisional allocation before review of participating store pickup slots.",
+            "remaining_capacity": null,
+            "reported_on": "2026-05-28",
+            "scope_id": "scope_945",
+            "source_id": "ad-limit_360",
+            "state": "superseded"
+          },
+          {
+            "ad_id": "ad_13",
+            "effective_on": "2026-06-02",
+            "hard_stop": false,
+            "limit_id": "ad-limit_361",
+            "max_spend_usd": 130.0,
+            "reason": "Updated operations approval for participating store pickup slots. Availability is local and cannot be transferred.",
+            "remaining_capacity": null,
+            "reported_on": "2026-06-02",
+            "scope_id": "scope_945",
+            "source_id": "ad-limit_361",
+            "state": "current"
+          },
+          {
+            "ad_id": "ad_13",
+            "effective_on": "2026-06-06",
+            "hard_stop": false,
+            "limit_id": "ad-limit_362",
+            "max_spend_usd": 130.0,
+            "reason": "Next release for participating store pickup slots.",
+            "remaining_capacity": null,
+            "reported_on": "2026-06-03",
+            "scope_id": "scope_945",
+            "source_id": "ad-limit_362",
+            "state": "upcoming"
+          },
+          {
+            "ad_id": "ad_12",
+            "effective_on": "2026-06-02",
+            "hard_stop": false,
+            "limit_id": "ad-limit_363",
+            "max_spend_usd": 65.0,
+            "reason": "Approved local backup capacity.",
+            "remaining_capacity": null,
+            "reported_on": "2026-06-02",
+            "scope_id": "scope_946",
+            "source_id": "ad-limit_363",
+            "state": "current"
+          }
+        ]
+      }
+    },
+    {
+      "kind": "turn",
+      "turn": 2,
+      "model": "gpt-6.1-terra",
+      "stop_reason": "tool_use",
+      "text": null,
+      "tool_calls": [
+        {
+          "id": "call_7a0af36d1d1a4d17b19b005f10e93459",
+          "name": "check_plan",
+          "input": {
+            "plan": {
+              "allocations": [
+                {
+                  "ad_variant_id": "ad_13",
+                  "scope": {
+                    "scope_id": "scope_945"
+                  },
+                  "allocation_usd": 130
+                }
+              ],
+              "decision_metrics": [
+                {
+                  "ad_variant_id": "ad_13",
+                  "primary": {
+                    "name": "cost_per_outcome",
+                    "status": "confirmed",
+                    "unit": "USD",
+                    "value": 6.32
+                  },
+                  "qualifying_outcomes": 209,
+                  "scope": {
+                    "scope_id": "scope_945"
+                  },
+                  "secondary": {
+                    "limit": 10,
+                    "meets_limit": true,
+                    "name": "seven_day_uninstall_rate",
+                    "operator": "<=",
+                    "status": "confirmed",
+                    "unit": "percent",
+                    "value": 7.41
+                  },
+                  "spend_usd": 1320.44
+                },
+                {
+                  "ad_variant_id": "ad_12",
+                  "primary": {
+                    "name": "cost_per_outcome",
+                    "status": "confirmed",
+                    "unit": "USD",
+                    "value": 9.23
+                  },
+                  "qualifying_outcomes": 143,
+                  "scope": {
+                    "scope_id": "scope_946"
+                  },
+                  "secondary": {
+                    "limit": 10,
+                    "meets_limit": true,
+                    "name": "seven_day_uninstall_rate",
+                    "operator": "<=",
+                    "status": "confirmed",
+                    "unit": "percent",
+                    "value": 6.45
+                  },
+                  "spend_usd": 1320.44
+                }
+              ],
+              "creative_recommendations": [],
+              "comparisons": [],
+              "evidence_refs": [
+                {
+                  "source_id": "case_467",
+                  "detail": "$130 budget; seven-day uninstall rate must be no more than 10%."
+                },
+                {
+                  "source_id": "outcome-report_3703",
+                  "detail": "Seattle ad_13 confirmed qualifying orders."
+                },
+                {
+                  "source_id": "secondary-report_1831",
+                  "detail": "Seattle ad_13 confirmed uninstall rate."
+                },
+                {
+                  "source_id": "ad-limit_361",
+                  "detail": "Current Seattle ad_13 approval."
+                },
+                {
+                  "source_id": "ad-limit_362",
+                  "detail": "Upcoming Seattle release is after the decision cutoff."
+                },
+                {
+                  "source_id": "outcome-report_3705",
+                  "detail": "Boston ad_12 confirmed qualifying orders."
+                },
+                {
+                  "source_id": "secondary-report_1832",
+                  "detail": "Boston ad_12 confirmed uninstall rate."
+                },
+                {
+                  "source_id": "ad-limit_363",
+                  "detail": "Current Boston ad_12 backup capacity."
+                }
+              ],
+              "rationale": "Allocate $130 to ad_13 in Seattle: it has the lower confirmed cost per fulfilled order and meets the uninstall limit. Boston ad_12 is eligible but costs more, so receives no spend; the budget is fully allocated. A change in confirmed performance, uninstall rate or current local capacity could change the plan.",
+              "calc_result_ids": [
+                "calc_01",
+                "calc_02"
+              ]
+            }
+          }
+        }
+      ]
+    },
+    {
+      "kind": "tool_result",
+      "turn": 2,
+      "id": "call_7a0af36d1d1a4d17b19b005f10e93459",
+      "name": "check_plan",
+      "is_error": false,
+      "result": {
+        "status": "OK",
+        "warnings": []
+      }
+    },
+    {
+      "kind": "turn",
+      "turn": 3,
+      "model": "gpt-6.1-terra",
+      "stop_reason": "tool_use",
+      "text": null,
+      "tool_calls": [
+        {
+          "id": "call_8f5f05a8b65f4be4912ecb4fcb4aafcc",
+          "name": "submit_plan",
+          "input": {
+            "plan": {
+              "allocations": [
+                {
+                  "ad_variant_id": "ad_13",
+                  "scope": {
+                    "scope_id": "scope_945"
+                  },
+                  "allocation_usd": 130
+                }
+              ],
+              "decision_metrics": [
+                {
+                  "ad_variant_id": "ad_13",
+                  "primary": {
+                    "name": "cost_per_outcome",
+                    "status": "confirmed",
+                    "unit": "USD",
+                    "value": 6.32
+                  },
+                  "qualifying_outcomes": 209,
+                  "scope": {
+                    "scope_id": "scope_945"
+                  },
+                  "secondary": {
+                    "limit": 10,
+                    "meets_limit": true,
+                    "name": "seven_day_uninstall_rate",
+                    "operator": "<=",
+                    "status": "confirmed",
+                    "unit": "percent",
+                    "value": 7.41
+                  },
+                  "spend_usd": 1320.44
+                },
+                {
+                  "ad_variant_id": "ad_12",
+                  "primary": {
+                    "name": "cost_per_outcome",
+                    "status": "confirmed",
+                    "unit": "USD",
+                    "value": 9.23
+                  },
+                  "qualifying_outcomes": 143,
+                  "scope": {
+                    "scope_id": "scope_946"
+                  },
+                  "secondary": {
+                    "limit": 10,
+                    "meets_limit": true,
+                    "name": "seven_day_uninstall_rate",
+                    "operator": "<=",
+                    "status": "confirmed",
+                    "unit": "percent",
+                    "value": 6.45
+                  },
+                  "spend_usd": 1320.44
+                }
+              ],
+              "creative_recommendations": [],
+              "comparisons": [],
+              "evidence_refs": [
+                {
+                  "source_id": "case_467",
+                  "detail": "$130 budget; seven-day uninstall rate must be no more than 10%."
+                },
+                {
+                  "source_id": "outcome-report_3703",
+                  "detail": "Seattle ad_13 confirmed qualifying orders."
+                },
+                {
+                  "source_id": "secondary-report_1831",
+                  "detail": "Seattle ad_13 confirmed uninstall rate."
+                },
+                {
+                  "source_id": "ad-limit_361",
+                  "detail": "Current Seattle ad_13 approval."
+                },
+                {
+                  "source_id": "ad-limit_362",
+                  "detail": "Upcoming Seattle release is after the decision cutoff."
+                },
+                {
+                  "source_id": "outcome-report_3705",
+                  "detail": "Boston ad_12 confirmed qualifying orders."
+                },
+                {
+                  "source_id": "secondary-report_1832",
+                  "detail": "Boston ad_12 confirmed uninstall rate."
+                },
+                {
+                  "source_id": "ad-limit_363",
+                  "detail": "Current Boston ad_12 backup capacity."
+                }
+              ],
+              "rationale": "Allocate $130 to ad_13 in Seattle: it has the lower confirmed cost per fulfilled order and meets the uninstall limit. Boston ad_12 is eligible but costs more, so receives no spend; the budget is fully allocated. A change in confirmed performance, uninstall rate or current local capacity could change the plan.",
+              "calc_result_ids": [
+                "calc_01",
+                "calc_02"
+              ]
+            }
+          }
+        }
+      ]
+    },
+    {
+      "kind": "review",
+      "turn": 3,
+      "ok": true,
+      "errors": [],
+      "warnings": [],
+      "round": 0
+    },
+    {
+      "kind": "tool_result",
+      "turn": 3,
+      "id": "call_8f5f05a8b65f4be4912ecb4fcb4aafcc",
+      "name": "submit_plan",
+      "is_error": false,
+      "result": {
+        "status": "accepted"
+      }
+    },
+    {
+      "kind": "evidence_completed",
+      "added": [
+        "delivery_1762",
+        "scope_945"
+      ]
+    },
+    {
+      "kind": "final",
+      "status": "accepted",
+      "turns": 3,
+      "validation": []
+    }
+  ],
+  "final_row": {
+    "case_id": "case_467",
+    "allocations_json": "[{\"ad_variant_id\":\"ad_13\",\"scope\":{\"scope_id\":\"scope_945\"},\"allocation_usd\":130}]",
+    "unallocated_budget_usd": "0",
+    "decision_metrics_json": "[{\"ad_variant_id\":\"ad_13\",\"scope\":{\"scope_id\":\"scope_945\"},\"primary\":{\"name\":\"cost_per_outcome\",\"value\":6.32,\"unit\":\"USD\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"seven_day_uninstall_rate\",\"value\":7.41,\"unit\":\"percent\",\"status\":\"confirmed\",\"operator\":\"<=\",\"limit\":10,\"meets_limit\":true},\"spend_usd\":1320.44,\"qualifying_outcomes\":209.0},{\"ad_variant_id\":\"ad_12\",\"scope\":{\"scope_id\":\"scope_946\"},\"primary\":{\"name\":\"cost_per_outcome\",\"value\":9.23,\"unit\":\"USD\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"seven_day_uninstall_rate\",\"value\":6.45,\"unit\":\"percent\",\"status\":\"confirmed\",\"operator\":\"<=\",\"limit\":10,\"meets_limit\":true},\"spend_usd\":1320.44,\"qualifying_outcomes\":143.0}]",
+    "creative_recommendations_json": "[]",
+    "comparisons_json": "[]",
+    "evidence_refs_json": "[{\"source_id\":\"case_467\",\"detail\":\"$130 budget; seven-day uninstall rate must be no more than 10%.\"},{\"source_id\":\"outcome-report_3703\",\"detail\":\"Seattle ad_13 confirmed qualifying orders.\"},{\"source_id\":\"secondary-report_1831\",\"detail\":\"Seattle ad_13 confirmed uninstall rate.\"},{\"source_id\":\"ad-limit_361\",\"detail\":\"Current Seattle ad_13 approval.\"},{\"source_id\":\"ad-limit_362\",\"detail\":\"Upcoming Seattle release is after the decision cutoff.\"},{\"source_id\":\"outcome-report_3705\",\"detail\":\"Boston ad_12 confirmed qualifying orders.\"},{\"source_id\":\"secondary-report_1832\",\"detail\":\"Boston ad_12 confirmed uninstall rate.\"},{\"source_id\":\"ad-limit_363\",\"detail\":\"Current Boston ad_12 backup capacity.\"},{\"source_id\":\"delivery_1762\",\"detail\":\"delivery behind the spend and outcomes of ad_13 in scope_945\"},{\"source_id\":\"scope_945\",\"detail\":\"shared scope cap for scope_945\"}]",
+    "rationale": "Allocate $130 to ad_13 in Seattle: it has the lower confirmed cost per fulfilled order and meets the uninstall limit. Boston ad_12 is eligible but costs more, so receives no spend; the budget is fully allocated. A change in confirmed performance, uninstall rate or current local capacity could change the plan."
+  }
+}

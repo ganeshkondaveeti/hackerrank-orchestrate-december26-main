@@ -1,0 +1,945 @@
+{
+  "case_id": "case_495",
+  "run_id": "20261213T082651Z-d322f2",
+  "calls": [
+    {
+      "role": "understand",
+      "model": "gpt-6.1-terra",
+      "case_id": "case_495",
+      "input_tokens": 361,
+      "output_tokens": 307,
+      "cache_creation_input_tokens": 0,
+      "cache_read_input_tokens": 2027,
+      "batch": false,
+      "cache_hit": false,
+      "latency_ms": 4732,
+      "stop_reason": "end_turn",
+      "prompt_hash": "18270f8fb2770404b69b092646a8ef1f645f48d2341a23eb8ef18f7df3f48ce8",
+      "run_id": "20261213T082651Z-d322f2"
+    },
+    {
+      "role": "agent",
+      "model": "gpt-6.1-terra",
+      "case_id": "case_495",
+      "input_tokens": 1225,
+      "output_tokens": 292,
+      "cache_creation_input_tokens": 0,
+      "cache_read_input_tokens": 4642,
+      "batch": false,
+      "cache_hit": false,
+      "latency_ms": 4371,
+      "stop_reason": "tool_use",
+      "prompt_hash": "6262154fa1b78188d5b5382cabfa9967191e5d15944830a8126fb8ca72d0d99f",
+      "run_id": "20261213T082651Z-d322f2"
+    },
+    {
+      "role": "agent",
+      "model": "gpt-6.1-terra",
+      "case_id": "case_495",
+      "input_tokens": 2264,
+      "output_tokens": 953,
+      "cache_creation_input_tokens": 0,
+      "cache_read_input_tokens": 5864,
+      "batch": false,
+      "cache_hit": false,
+      "latency_ms": 11971,
+      "stop_reason": "tool_use",
+      "prompt_hash": "ec4a6f13df13c27ea8f8a196568538b2925f1dfc9f247ae06dbfc56833baa878",
+      "run_id": "20261213T082651Z-d322f2"
+    },
+    {
+      "role": "agent",
+      "model": "gpt-6.1-terra",
+      "case_id": "case_495",
+      "input_tokens": 849,
+      "output_tokens": 827,
+      "cache_creation_input_tokens": 0,
+      "cache_read_input_tokens": 8125,
+      "batch": false,
+      "cache_hit": false,
+      "latency_ms": 10522,
+      "stop_reason": "tool_use",
+      "prompt_hash": "fa99ed45296364e74c7776d81f2e19cf0a04185f8288d86c56b33cc4eebb9349",
+      "run_id": "20261213T082651Z-d322f2"
+    }
+  ],
+  "notes": [
+    "question states $128; budget_usd 120 is the budget that wins"
+  ],
+  "request": {
+    "case_id": "case_495",
+    "campaign_id": "campaign_28",
+    "question": "The client has $120 left. How many dollars can go into next week’s budget to support verified first sandbox campaigns published, and how would you test the second variant later? The shared cap covers ad_131 and ad_132 together. The shared cap published and effective on 2026-08-18 was $128. The shared cap published and effective on 2026-08-24 is $120. The draft creative question is ‘should the draft-to-publish step appear before the high-level benefit?’ The test is awaiting approval. Give the current rollout allocation and recommend a comparison if it addresses the question. Count each eligible organization once when its first campaign is verified as published in the sandbox.",
+    "as_of": "2026-08-25",
+    "decision_deadline": "2026-08-28",
+    "budget_usd": 120.0,
+    "objective": "cost_per_outcome",
+    "success_event": "verified_first_sandbox_campaign_published",
+    "outcome_value_usd": null,
+    "incentive_cost_usd": null,
+    "secondary_metric": "first_sandbox_publish_failure_rate",
+    "secondary_operator": "<=",
+    "secondary_limit_pct": 10.0,
+    "request_set": "scored",
+    "source_id": "case_495"
+  },
+  "facts": {
+    "asks": [
+      {
+        "kind": "allocation",
+        "description": "Allocate the $120 remaining to next week's current rollout budget for verified first sandbox campaigns published."
+      },
+      {
+        "kind": "opening_test",
+        "description": "Recommend a later comparison of the second variant if it addresses whether the draft-to-publish step should appear before the high-level benefit; the test is awaiting approval."
+      }
+    ],
+    "value_terms": [],
+    "test_pricing": null,
+    "result_needed_by": null,
+    "directives": {
+      "single_lead": false,
+      "max_placements": null,
+      "named_markets": [],
+      "fill_to_cap": false,
+      "reserve_usd": null,
+      "single_block": false,
+      "other": [
+        "The shared cap covers ad_131 and ad_132 together.",
+        "The shared cap was $128, published and effective 2026-08-18.",
+        "The shared cap is $120, published and effective 2026-08-24."
+      ]
+    },
+    "block_quotes": [],
+    "projection_rule": null,
+    "counting_rule": "Count each eligible organization once when its first campaign is verified as published in the sandbox.",
+    "named_ads": [
+      "ad_131",
+      "ad_132"
+    ],
+    "named_scopes": [],
+    "stated_secondary_window_days": null
+  },
+  "overview": "# Campaign block\ncampaign_id: campaign_28\nbrand: LinkedIn\nheadline: Get B2B marketers to launch their first LinkedIn ad\nabout: Get B2B marketers at eligible organizations in Texas and New York to publish their first LinkedIn ad campaign in the exercise’s Campaign Manager sandbox.\nprimary metric: Cost per verified first campaign published.\nqualifying outcome: One first campaign per eligible organization reaches published status in the sandbox.\ntotal budget usd: 510 | testing allowance usd: 250\ndecision deadline: Within three days of the reporting cutoff and after publishing outcomes settle.\n\n## Campaign ads (ad_id | media | cta | copy)\n- ad_131 | image | Learn More | New to LinkedIn Campaign Manager? Use the sandbox exercise to take your first campaign from draft to published.\n- ad_132 | image | Try the campaign exercise | 3M+ views and no conversions? Smells a lot like bullspend. LinkedIn Ads\n- ad_133 | image | Learn More | Some things are designed to look good. Others are designed to work. Most marketing budgets confuse the two. Drive revenue with LinkedIn Ads.\n- ad_134 | image | Learn More | 3M+ views and no conversions? Smells a lot like bullspend. LinkedIn Ads\n- ad_184 | image | Learn More | Create a draft in the sandbox, then publish your first test campaign.\nNew to LinkedIn Campaign Manager? Use the sandbox exercise to take your first campaign from draft to published.\n\n## Peer ads, benchmarks only, never funded (ad_id | brand | media | cta | copy)\n- none\n\n# Case block\ncase_id: case_495 | as_of: 2026-08-25 | decision_deadline: 2026-08-28\nbudget_usd: 120 | objective: cost_per_outcome | success_event: verified_first_sandbox_campaign_published\noutcome_value_usd: - | incentive_cost_usd: -\nsecondary: first_sandbox_publish_failure_rate <= 10 percent\nquestion: The client has $120 left. How many dollars can go into next week’s budget to support verified first sandbox campaigns published, and how would you test the second variant later? The shared cap covers ad_131 and ad_132 together. The shared cap published and effective on 2026-08-18 was $128. The shared cap published and effective on 2026-08-24 is $120. The draft creative question is ‘should the draft-to-publish step appear before the high-level benefit?’ The test is awaiting approval. Give the current rollout allocation and recommend a comparison if it addresses the question. Count each eligible organization once when its first campaign is verified as published in the sandbox.\n\n## Request facts (checked against the case)\n{\"asks\":[{\"kind\":\"allocation\",\"description\":\"Allocate the $120 remaining to next week's current rollout budget for verified first sandbox campaigns published.\"},{\"kind\":\"opening_test\",\"description\":\"Recommend a later comparison of the second variant if it addresses whether the draft-to-publish step should appear before the high-level benefit; the test is awaiting approval.\"}],\"directives\":{\"other\":[\"The shared cap covers ad_131 and ad_132 together.\",\"The shared cap was $128, published and effective 2026-08-18.\",\"The shared cap is $120, published and effective 2026-08-24.\"]},\"counting_rule\":\"Count each eligible organization once when its first campaign is verified as published in the sandbox.\",\"named_ads\":[\"ad_131\",\"ad_132\"]}\n\n## Client scopes (scope_id | eligible | scope cap usd | country | region | audience | platform | channel | device | os | language | age band)\n- scope_1433 | yes | 105 | US | Texas | New advertiser teams who opened the setup checklist | LinkedIn | linkedin_feed | desktop | Linux | en-US | 18+\n- scope_1434 | yes | 85 | US | New York | New advertiser teams who opened the setup checklist | LinkedIn | linkedin_feed | desktop | Linux | en-US | 18+\n\n## Deliveries (delivery_id | ad | scope | date | spend usd | impressions | clicks | verified_first_sandbox_campaign_published: status count report | first_sandbox_publish_failure_rate: status numerator/denominator report)\n- delivery_2441 | ad_131 | scope_1433 | 2026-01-21 | 546 | 30602 | 835 | confirmed 84 outcome-report_5118 | confirmed 20/240 secondary-report_2452\n- delivery_2442 | ad_132 | scope_1434 | 2026-01-21 | 546 | 35781 | 1064 | confirmed 60 outcome-report_5120 | confirmed 20/288 secondary-report_2453\n\n## Ad limits (limit_id | ad | scope | state | max spend usd | remaining capacity | effective | reason)\n- ad-limit_589 | ad_131 | scope_1433 | superseded | 82 | - | 2026-08-18 | Earlier provisional allocation limit.\n- ad-limit_590 | ad_131 | scope_1433 | current | 70 | - | 2026-08-24 | Current signed spend clearance for this placement.\n- ad-limit_592 | ad_131 | scope_1433 | upcoming | 120 | - | 2026-08-29 | Next allocation window after the current booking closes.\n- ad-limit_591 | ad_132 | scope_1434 | current | 50 | - | 2026-08-24 | Current signed spend clearance for this placement.\n\n## A/B tests touching this case (comparison_id: arm_id -> delivery_id; changed; held fixed)\n- none\n\n## Video segment reports available (delivery_id: rows)\n- none",
+  "events": [
+    {
+      "kind": "turn",
+      "turn": 1,
+      "model": "gpt-6.1-terra",
+      "stop_reason": "tool_use",
+      "text": null,
+      "tool_calls": [
+        {
+          "id": "call_8315b2ee5fb648d58c2f50d8934547de",
+          "name": "compute_all_pairs",
+          "input": {}
+        },
+        {
+          "id": "call_79468611c9b14e6eaf656abf61749b79",
+          "name": "get_ad_limits",
+          "input": {}
+        },
+        {
+          "id": "call_8b0a525319744b7b9fd5cbec2e139313",
+          "name": "list_case_scopes",
+          "input": {
+            "case_id": "case_495"
+          }
+        },
+        {
+          "id": "call_a2c7626018304477829b2756726f15ff",
+          "name": "get_creative",
+          "input": {
+            "ad_id": "ad_131"
+          }
+        },
+        {
+          "id": "call_424d51559ac34a489f4a9dcb80821506",
+          "name": "get_creative",
+          "input": {
+            "ad_id": "ad_132"
+          }
+        },
+        {
+          "id": "call_e647f6de3b6e4c2e94d7676afd47d17a",
+          "name": "get_creative",
+          "input": {
+            "ad_id": "ad_184"
+          }
+        },
+        {
+          "id": "call_48febcc4b3c34bbe97bec50c752ec73a",
+          "name": "inspect_media",
+          "input": {
+            "ad_id": "ad_131",
+            "focus": "Describe the image and whether it includes the draft-to-publish step or a high-level benefit."
+          }
+        },
+        {
+          "id": "call_9661c722cf67409fb64abefb4b1107c1",
+          "name": "inspect_media",
+          "input": {
+            "ad_id": "ad_132",
+            "focus": "Describe the image and whether it includes the draft-to-publish step or a high-level benefit."
+          }
+        },
+        {
+          "id": "call_b47c552b2af64ddaaec7f8418fa47b68",
+          "name": "inspect_media",
+          "input": {
+            "ad_id": "ad_184",
+            "focus": "Describe the image and whether it includes the draft-to-publish step or a high-level benefit, and compare the conceptual creative elements."
+          }
+        }
+      ]
+    },
+    {
+      "kind": "tool_result",
+      "turn": 1,
+      "id": "call_8315b2ee5fb648d58c2f50d8934547de",
+      "name": "compute_all_pairs",
+      "is_error": false,
+      "result": {
+        "budget_usd": 120.0,
+        "how_to_read": "pair_cap_usd is the most new money this plan may give the pair. Past spend in decision_entry is history: do not subtract it from pair_cap_usd. To fill a pair to its cap, allocate pair_cap_usd (or less if scope_cap_usd, shared by every ad in the scope, or the budget runs out first).",
+        "objective": "cost_per_outcome",
+        "pairs": [
+          {
+            "ad_id": "ad_131",
+            "binding": "ad_limit",
+            "blockers": [],
+            "decision_entry": {
+              "ad_variant_id": "ad_131",
+              "primary": {
+                "name": "cost_per_outcome",
+                "status": "confirmed",
+                "unit": "USD",
+                "value": 6.5
+              },
+              "qualifying_outcomes": 84,
+              "scope": {
+                "scope_id": "scope_1433"
+              },
+              "secondary": {
+                "limit": 10,
+                "meets_limit": true,
+                "name": "first_sandbox_publish_failure_rate",
+                "operator": "<=",
+                "status": "confirmed",
+                "unit": "percent",
+                "value": 8.33
+              },
+              "spend_usd": 546.0
+            },
+            "fundable": true,
+            "notes": [],
+            "pair_cap_usd": 70.0,
+            "rank_value": {
+              "exact": 6.5,
+              "order": "lower is better",
+              "status": "confirmed",
+              "value": 6.5
+            },
+            "result_id": "calc_01",
+            "scope_cap_usd": 105.0,
+            "scope_id": "scope_1433",
+            "upcoming_limits": [
+              {
+                "effective_on": "2026-08-29",
+                "limit_id": "ad-limit_592",
+                "max_spend_usd": 120.0,
+                "reason": "Next allocation window after the current booking closes.",
+                "remaining_capacity": null
+              }
+            ]
+          },
+          {
+            "ad_id": "ad_132",
+            "binding": "ad_limit",
+            "blockers": [],
+            "decision_entry": {
+              "ad_variant_id": "ad_132",
+              "primary": {
+                "name": "cost_per_outcome",
+                "status": "confirmed",
+                "unit": "USD",
+                "value": 9.1
+              },
+              "qualifying_outcomes": 60,
+              "scope": {
+                "scope_id": "scope_1434"
+              },
+              "secondary": {
+                "limit": 10,
+                "meets_limit": true,
+                "name": "first_sandbox_publish_failure_rate",
+                "operator": "<=",
+                "status": "confirmed",
+                "unit": "percent",
+                "value": 6.94
+              },
+              "spend_usd": 546.0
+            },
+            "fundable": true,
+            "notes": [],
+            "pair_cap_usd": 50.0,
+            "rank_value": {
+              "exact": 9.1,
+              "order": "lower is better",
+              "status": "confirmed",
+              "value": 9.1
+            },
+            "result_id": "calc_02",
+            "scope_cap_usd": 85.0,
+            "scope_id": "scope_1434",
+            "upcoming_limits": []
+          }
+        ]
+      }
+    },
+    {
+      "kind": "tool_result",
+      "turn": 1,
+      "id": "call_79468611c9b14e6eaf656abf61749b79",
+      "name": "get_ad_limits",
+      "is_error": false,
+      "result": {
+        "as_of": "2026-08-25",
+        "limits": [
+          {
+            "ad_id": "ad_131",
+            "effective_on": "2026-08-18",
+            "hard_stop": false,
+            "limit_id": "ad-limit_589",
+            "max_spend_usd": 82.0,
+            "reason": "Earlier provisional allocation limit.",
+            "remaining_capacity": null,
+            "reported_on": "2026-08-18",
+            "scope_id": "scope_1433",
+            "source_id": "ad-limit_589",
+            "state": "superseded"
+          },
+          {
+            "ad_id": "ad_131",
+            "effective_on": "2026-08-24",
+            "hard_stop": false,
+            "limit_id": "ad-limit_590",
+            "max_spend_usd": 70.0,
+            "reason": "Current signed spend clearance for this placement.",
+            "remaining_capacity": null,
+            "reported_on": "2026-08-24",
+            "scope_id": "scope_1433",
+            "source_id": "ad-limit_590",
+            "state": "current"
+          },
+          {
+            "ad_id": "ad_131",
+            "effective_on": "2026-08-29",
+            "hard_stop": false,
+            "limit_id": "ad-limit_592",
+            "max_spend_usd": 120.0,
+            "reason": "Next allocation window after the current booking closes.",
+            "remaining_capacity": null,
+            "reported_on": "2026-08-25",
+            "scope_id": "scope_1433",
+            "source_id": "ad-limit_592",
+            "state": "upcoming"
+          },
+          {
+            "ad_id": "ad_132",
+            "effective_on": "2026-08-24",
+            "hard_stop": false,
+            "limit_id": "ad-limit_591",
+            "max_spend_usd": 50.0,
+            "reason": "Current signed spend clearance for this placement.",
+            "remaining_capacity": null,
+            "reported_on": "2026-08-24",
+            "scope_id": "scope_1434",
+            "source_id": "ad-limit_591",
+            "state": "current"
+          }
+        ]
+      }
+    },
+    {
+      "kind": "tool_result",
+      "turn": 1,
+      "id": "call_8b0a525319744b7b9fd5cbec2e139313",
+      "name": "list_case_scopes",
+      "is_error": false,
+      "result": {
+        "case_id": "case_495",
+        "scopes": [
+          {
+            "age_band": "18+",
+            "audience": "New advertiser teams who opened the setup checklist",
+            "case_id": "case_495",
+            "channel": "linkedin_feed",
+            "country": "US",
+            "device": "desktop",
+            "eligible": true,
+            "language": "en-US",
+            "max_spend_usd": 105.0,
+            "os": "Linux",
+            "platform": "LinkedIn",
+            "region": "Texas",
+            "scope_id": "scope_1433",
+            "source_id": "scope_1433"
+          },
+          {
+            "age_band": "18+",
+            "audience": "New advertiser teams who opened the setup checklist",
+            "case_id": "case_495",
+            "channel": "linkedin_feed",
+            "country": "US",
+            "device": "desktop",
+            "eligible": true,
+            "language": "en-US",
+            "max_spend_usd": 85.0,
+            "os": "Linux",
+            "platform": "LinkedIn",
+            "region": "New York",
+            "scope_id": "scope_1434",
+            "source_id": "scope_1434"
+          }
+        ]
+      }
+    },
+    {
+      "kind": "tool_result",
+      "turn": 1,
+      "id": "call_a2c7626018304477829b2756726f15ff",
+      "name": "get_creative",
+      "is_error": false,
+      "result": {
+        "ad_copy": "New to LinkedIn Campaign Manager? Use the sandbox exercise to take your first campaign from draft to published.",
+        "ad_id": "ad_131",
+        "ad_source": "campaign",
+        "brand": "LinkedIn",
+        "campaign_id": "campaign_28",
+        "cta": "Learn More",
+        "file": "designed-to-work-1117316390974202.jpg",
+        "media_type": "image",
+        "notes": []
+      }
+    },
+    {
+      "kind": "tool_result",
+      "turn": 1,
+      "id": "call_424d51559ac34a489f4a9dcb80821506",
+      "name": "get_creative",
+      "is_error": false,
+      "result": {
+        "ad_copy": "3M+ views and no conversions? Smells a lot like bullspend. LinkedIn Ads",
+        "ad_id": "ad_132",
+        "ad_source": "campaign",
+        "brand": "LinkedIn",
+        "campaign_id": "campaign_28",
+        "cta": "Try the campaign exercise",
+        "file": "views-without-conversions-1132163459198338.jpg",
+        "media_type": "image",
+        "notes": []
+      }
+    },
+    {
+      "kind": "tool_result",
+      "turn": 1,
+      "id": "call_e647f6de3b6e4c2e94d7676afd47d17a",
+      "name": "get_creative",
+      "is_error": false,
+      "result": {
+        "ad_copy": "Create a draft in the sandbox, then publish your first test campaign.\nNew to LinkedIn Campaign Manager? Use the sandbox exercise to take your first campaign from draft to published.",
+        "ad_id": "ad_184",
+        "ad_source": "campaign",
+        "brand": "LinkedIn",
+        "campaign_id": "campaign_28",
+        "cta": "Learn More",
+        "file": "designed-to-work-1117316390974202.jpg",
+        "media_type": "image",
+        "notes": []
+      }
+    },
+    {
+      "kind": "tool_result",
+      "turn": 1,
+      "id": "call_48febcc4b3c34bbe97bec50c752ec73a",
+      "name": "inspect_media",
+      "is_error": false,
+      "result": {
+        "ad_copy": "New to LinkedIn Campaign Manager? Use the sandbox exercise to take your first campaign from draft to published.",
+        "ad_id": "ad_131",
+        "cta": "Learn More",
+        "focus": "Describe the image and whether it includes the draft-to-publish step or a high-level benefit.",
+        "media_type": "image",
+        "notes": [],
+        "reading": {
+          "elements": [
+            "Man reclining in an oversized green chair",
+            "Open laptop",
+            "Modern indoor setting",
+            "Large white headline",
+            "LinkedIn logo"
+          ],
+          "notable_details": [
+            "No price, button, or explicit call-to-action graphic is shown."
+          ],
+          "on_image_text": [
+            "Cut the\nbull$pend.",
+            "LinkedIn"
+          ],
+          "people": "One man reclining in a chair.",
+          "product_visible": false,
+          "store_or_market_named": null,
+          "summary": "A man reclines awkwardly in a large upholstered chair with an open laptop. The image features the LinkedIn logo and the message “Cut the bull$pend.”",
+          "text_language": "English"
+        }
+      }
+    },
+    {
+      "kind": "tool_result",
+      "turn": 1,
+      "id": "call_9661c722cf67409fb64abefb4b1107c1",
+      "name": "inspect_media",
+      "is_error": false,
+      "result": {
+        "ad_copy": "3M+ views and no conversions? Smells a lot like bullspend. LinkedIn Ads",
+        "ad_id": "ad_132",
+        "cta": "Try the campaign exercise",
+        "focus": "Describe the image and whether it includes the draft-to-publish step or a high-level benefit.",
+        "media_type": "image",
+        "notes": [],
+        "reading": {
+          "elements": [
+            "Woman in a red sweater holding a white mug",
+            "Smoky object on a round wooden tray",
+            "Modern indoor counter and glass-walled background",
+            "Large white headline",
+            "LinkedIn logo"
+          ],
+          "notable_details": [
+            "No price, button, QR code, or app screen is visible."
+          ],
+          "on_image_text": [
+            "Cut the\nbull$pend.",
+            "LinkedIn"
+          ],
+          "people": "A woman in the foreground and a partially visible person in the background.",
+          "product_visible": false,
+          "store_or_market_named": null,
+          "summary": "A woman in a red sweater stands at a counter holding a white mug, with smoke rising in front of her. The image displays the message “Cut the bull$pend.” and the LinkedIn logo.",
+          "text_language": "English"
+        }
+      }
+    },
+    {
+      "kind": "tool_result",
+      "turn": 1,
+      "id": "call_b47c552b2af64ddaaec7f8418fa47b68",
+      "name": "inspect_media",
+      "is_error": false,
+      "result": {
+        "ad_copy": "Create a draft in the sandbox, then publish your first test campaign.\nNew to LinkedIn Campaign Manager? Use the sandbox exercise to take your first campaign from draft to published.",
+        "ad_id": "ad_184",
+        "cta": "Learn More",
+        "focus": "Describe the image and whether it includes the draft-to-publish step or a high-level benefit, and compare the conceptual creative elements.",
+        "media_type": "image",
+        "notes": [],
+        "reading": {
+          "elements": [
+            "Man reclining in an oversized green chair",
+            "Open laptop",
+            "Modern indoor setting",
+            "Large white headline",
+            "LinkedIn logo"
+          ],
+          "notable_details": [
+            "No price, button, or explicit call-to-action graphic is shown."
+          ],
+          "on_image_text": [
+            "Cut the\nbull$pend.",
+            "LinkedIn"
+          ],
+          "people": "One man reclining in a chair.",
+          "product_visible": false,
+          "store_or_market_named": null,
+          "summary": "A man reclines awkwardly in a large upholstered chair with an open laptop. The image features the LinkedIn logo and the message “Cut the bull$pend.”",
+          "text_language": "English"
+        }
+      }
+    },
+    {
+      "kind": "turn",
+      "turn": 2,
+      "model": "gpt-6.1-terra",
+      "stop_reason": "tool_use",
+      "text": null,
+      "tool_calls": [
+        {
+          "id": "call_71c86bafc6ef41d0adec3b2fbdeca73b",
+          "name": "check_plan",
+          "input": {
+            "plan": {
+              "allocations": [
+                {
+                  "ad_variant_id": "ad_131",
+                  "scope": {
+                    "scope_id": "scope_1433"
+                  },
+                  "allocation_usd": 70
+                },
+                {
+                  "ad_variant_id": "ad_132",
+                  "scope": {
+                    "scope_id": "scope_1434"
+                  },
+                  "allocation_usd": 50
+                }
+              ],
+              "decision_metrics": [
+                {
+                  "ad_variant_id": "ad_131",
+                  "primary": {
+                    "name": "cost_per_outcome",
+                    "status": "confirmed",
+                    "unit": "USD",
+                    "value": 6.5
+                  },
+                  "qualifying_outcomes": 84,
+                  "scope": {
+                    "scope_id": "scope_1433"
+                  },
+                  "secondary": {
+                    "limit": 10,
+                    "meets_limit": true,
+                    "name": "first_sandbox_publish_failure_rate",
+                    "operator": "<=",
+                    "status": "confirmed",
+                    "unit": "percent",
+                    "value": 8.33
+                  },
+                  "spend_usd": 546
+                },
+                {
+                  "ad_variant_id": "ad_132",
+                  "primary": {
+                    "name": "cost_per_outcome",
+                    "status": "confirmed",
+                    "unit": "USD",
+                    "value": 9.1
+                  },
+                  "qualifying_outcomes": 60,
+                  "scope": {
+                    "scope_id": "scope_1434"
+                  },
+                  "secondary": {
+                    "limit": 10,
+                    "meets_limit": true,
+                    "name": "first_sandbox_publish_failure_rate",
+                    "operator": "<=",
+                    "status": "confirmed",
+                    "unit": "percent",
+                    "value": 6.94
+                  },
+                  "spend_usd": 546
+                }
+              ],
+              "creative_recommendations": [
+                {
+                  "ad_variant_id": "ad_184",
+                  "element": "copy order",
+                  "proposed_change": "After approval, compare this step-first variant against the same two lines in reverse order; retain the image and Learn More CTA.",
+                  "reference": "Create a draft in the sandbox, then publish your first test campaign.",
+                  "reason": "ad_184 adds this line to ad_131 rather than merely reordering identical copy, so a direct comparison cannot isolate order.",
+                  "source_id": "ad_184"
+                }
+              ],
+              "comparisons": [
+                {
+                  "status": "proposed",
+                  "comparison_id": null,
+                  "arms": [
+                    "ad_184 step-first",
+                    "same lines benefit-first"
+                  ],
+                  "varied": [
+                    "order of the same two copy lines"
+                  ],
+                  "held_fixed": [
+                    "image",
+                    "CTA",
+                    "offer",
+                    "audience",
+                    "placement",
+                    "copy wording"
+                  ],
+                  "decision_rule": "After approval, randomize within the same eligible audience and placement; choose the lower confirmed cost per verified first sandbox campaign published among arms with confirmed first sandbox publish failure rate <= 10%, counting each eligible organization once."
+                }
+              ],
+              "evidence_refs": [
+                {
+                  "source_id": "case_495",
+                  "detail": "$120 budget and current shared cap; confirmed publish failure rate must be at most 10%; count each eligible organization once; later test awaits approval."
+                },
+                {
+                  "source_id": "outcome-report_5118",
+                  "detail": "ad_131 Texas confirmed first published campaigns."
+                },
+                {
+                  "source_id": "secondary-report_2452",
+                  "detail": "ad_131 Texas publish failure rate."
+                },
+                {
+                  "source_id": "outcome-report_5120",
+                  "detail": "ad_132 New York confirmed first published campaigns."
+                },
+                {
+                  "source_id": "secondary-report_2453",
+                  "detail": "ad_132 New York publish failure rate."
+                },
+                {
+                  "source_id": "ad-limit_590",
+                  "detail": "Current $70 ad_131 Texas cap."
+                },
+                {
+                  "source_id": "ad-limit_591",
+                  "detail": "Current $50 ad_132 New York cap."
+                },
+                {
+                  "source_id": "ad-limit_592",
+                  "detail": "Upcoming ad_131 limit applies after current booking closes."
+                },
+                {
+                  "source_id": "ad_131",
+                  "detail": "Existing copy, image and CTA used to assess the proposed comparison."
+                },
+                {
+                  "source_id": "ad_184",
+                  "detail": "Step-first copy adds a sentence to ad_131; same image and CTA."
+                }
+              ],
+              "rationale": "Allocate $70 to ad_131 in Texas and $50 to ad_132 in New York; both meet the failure limit and ad_131 has the lower cost per outcome. The current $120 shared cap and current ad limits bind; nothing remains unallocated, and the later $120 ad_131 limit is not yet effective. After approval, test copy order with identical lines: ad_184 versus ad_131 alone changes copy content as well as opening.",
+              "calc_result_ids": [
+                "calc_01",
+                "calc_02"
+              ]
+            }
+          }
+        }
+      ]
+    },
+    {
+      "kind": "tool_result",
+      "turn": 2,
+      "id": "call_71c86bafc6ef41d0adec3b2fbdeca73b",
+      "name": "check_plan",
+      "is_error": false,
+      "result": {
+        "status": "OK",
+        "warnings": []
+      }
+    },
+    {
+      "kind": "turn",
+      "turn": 3,
+      "model": "gpt-6.1-terra",
+      "stop_reason": "tool_use",
+      "text": null,
+      "tool_calls": [
+        {
+          "id": "call_b35da9a56ab445e1a4c6f636be52ec2b",
+          "name": "submit_plan",
+          "input": {
+            "plan": {
+              "allocations": [
+                {
+                  "ad_variant_id": "ad_131",
+                  "scope": {
+                    "scope_id": "scope_1433"
+                  },
+                  "allocation_usd": 70
+                },
+                {
+                  "ad_variant_id": "ad_132",
+                  "scope": {
+                    "scope_id": "scope_1434"
+                  },
+                  "allocation_usd": 50
+                }
+              ],
+              "decision_metrics": [
+                {
+                  "ad_variant_id": "ad_131",
+                  "primary": {
+                    "name": "cost_per_outcome",
+                    "status": "confirmed",
+                    "unit": "USD",
+                    "value": 6.5
+                  },
+                  "qualifying_outcomes": 84,
+                  "scope": {
+                    "scope_id": "scope_1433"
+                  },
+                  "secondary": {
+                    "limit": 10,
+                    "meets_limit": true,
+                    "name": "first_sandbox_publish_failure_rate",
+                    "operator": "<=",
+                    "status": "confirmed",
+                    "unit": "percent",
+                    "value": 8.33
+                  },
+                  "spend_usd": 546
+                },
+                {
+                  "ad_variant_id": "ad_132",
+                  "primary": {
+                    "name": "cost_per_outcome",
+                    "status": "confirmed",
+                    "unit": "USD",
+                    "value": 9.1
+                  },
+                  "qualifying_outcomes": 60,
+                  "scope": {
+                    "scope_id": "scope_1434"
+                  },
+                  "secondary": {
+                    "limit": 10,
+                    "meets_limit": true,
+                    "name": "first_sandbox_publish_failure_rate",
+                    "operator": "<=",
+                    "status": "confirmed",
+                    "unit": "percent",
+                    "value": 6.94
+                  },
+                  "spend_usd": 546
+                }
+              ],
+              "creative_recommendations": [
+                {
+                  "ad_variant_id": "ad_184",
+                  "element": "copy order",
+                  "proposed_change": "After approval, compare this step-first variant against the same two lines in reverse order; retain the image and Learn More CTA.",
+                  "reference": "Create a draft in the sandbox, then publish your first test campaign.",
+                  "reason": "ad_184 adds this line to ad_131 rather than merely reordering identical copy, so a direct comparison cannot isolate order.",
+                  "source_id": "ad_184"
+                }
+              ],
+              "comparisons": [
+                {
+                  "status": "proposed",
+                  "comparison_id": null,
+                  "arms": [
+                    "ad_184 step-first",
+                    "same lines benefit-first"
+                  ],
+                  "varied": [
+                    "order of the same two copy lines"
+                  ],
+                  "held_fixed": [
+                    "image",
+                    "CTA",
+                    "offer",
+                    "audience",
+                    "placement",
+                    "copy wording"
+                  ],
+                  "decision_rule": "After approval, randomize within the same eligible audience and placement; choose the lower confirmed cost per verified first sandbox campaign published among arms with confirmed first sandbox publish failure rate <= 10%, counting each eligible organization once."
+                }
+              ],
+              "evidence_refs": [
+                {
+                  "source_id": "case_495",
+                  "detail": "$120 budget and current shared cap; confirmed publish failure rate must be at most 10%; count each eligible organization once; later test awaits approval."
+                },
+                {
+                  "source_id": "outcome-report_5118",
+                  "detail": "ad_131 Texas confirmed first published campaigns."
+                },
+                {
+                  "source_id": "secondary-report_2452",
+                  "detail": "ad_131 Texas publish failure rate."
+                },
+                {
+                  "source_id": "outcome-report_5120",
+                  "detail": "ad_132 New York confirmed first published campaigns."
+                },
+                {
+                  "source_id": "secondary-report_2453",
+                  "detail": "ad_132 New York publish failure rate."
+                },
+                {
+                  "source_id": "ad-limit_590",
+                  "detail": "Current $70 ad_131 Texas cap."
+                },
+                {
+                  "source_id": "ad-limit_591",
+                  "detail": "Current $50 ad_132 New York cap."
+                },
+                {
+                  "source_id": "ad-limit_592",
+                  "detail": "Upcoming ad_131 limit applies after current booking closes."
+                },
+                {
+                  "source_id": "ad_131",
+                  "detail": "Existing copy, image and CTA used to assess the proposed comparison."
+                },
+                {
+                  "source_id": "ad_184",
+                  "detail": "Step-first copy adds a sentence to ad_131; same image and CTA."
+                }
+              ],
+              "rationale": "Allocate $70 to ad_131 in Texas and $50 to ad_132 in New York; both meet the failure limit and ad_131 has the lower cost per outcome. The current $120 shared cap and current ad limits bind; nothing remains unallocated, and the later $120 ad_131 limit is not yet effective. After approval, test copy order with identical lines: ad_184 versus ad_131 alone changes copy content as well as opening.",
+              "calc_result_ids": [
+                "calc_01",
+                "calc_02"
+              ]
+            }
+          }
+        }
+      ]
+    },
+    {
+      "kind": "review",
+      "turn": 3,
+      "ok": true,
+      "errors": [],
+      "warnings": [],
+      "round": 0
+    },
+    {
+      "kind": "tool_result",
+      "turn": 3,
+      "id": "call_b35da9a56ab445e1a4c6f636be52ec2b",
+      "name": "submit_plan",
+      "is_error": false,
+      "result": {
+        "status": "accepted"
+      }
+    },
+    {
+      "kind": "evidence_completed",
+      "added": [
+        "delivery_2441",
+        "scope_1433",
+        "delivery_2442",
+        "scope_1434"
+      ]
+    },
+    {
+      "kind": "final",
+      "status": "accepted",
+      "turns": 3,
+      "validation": []
+    }
+  ],
+  "final_row": {
+    "case_id": "case_495",
+    "allocations_json": "[{\"ad_variant_id\":\"ad_131\",\"scope\":{\"scope_id\":\"scope_1433\"},\"allocation_usd\":70},{\"ad_variant_id\":\"ad_132\",\"scope\":{\"scope_id\":\"scope_1434\"},\"allocation_usd\":50}]",
+    "unallocated_budget_usd": "0",
+    "decision_metrics_json": "[{\"ad_variant_id\":\"ad_131\",\"scope\":{\"scope_id\":\"scope_1433\"},\"primary\":{\"name\":\"cost_per_outcome\",\"value\":6.5,\"unit\":\"USD\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"first_sandbox_publish_failure_rate\",\"value\":8.33,\"unit\":\"percent\",\"status\":\"confirmed\",\"operator\":\"<=\",\"limit\":10,\"meets_limit\":true},\"spend_usd\":546.0,\"qualifying_outcomes\":84.0},{\"ad_variant_id\":\"ad_132\",\"scope\":{\"scope_id\":\"scope_1434\"},\"primary\":{\"name\":\"cost_per_outcome\",\"value\":9.1,\"unit\":\"USD\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"first_sandbox_publish_failure_rate\",\"value\":6.94,\"unit\":\"percent\",\"status\":\"confirmed\",\"operator\":\"<=\",\"limit\":10,\"meets_limit\":true},\"spend_usd\":546.0,\"qualifying_outcomes\":60.0}]",
+    "creative_recommendations_json": "[{\"ad_variant_id\":\"ad_184\",\"element\":\"copy order\",\"proposed_change\":\"After approval, compare this step-first variant against the same two lines in reverse order; retain the image and Learn More CTA.\",\"reference\":\"Create a draft in the sandbox, then publish your first test campaign.\",\"reason\":\"ad_184 adds this line to ad_131 rather than merely reordering identical copy, so a direct comparison cannot isolate order.\",\"source_id\":\"ad_184\"}]",
+    "comparisons_json": "[{\"status\":\"proposed\",\"comparison_id\":null,\"arms\":[\"ad_184 step-first\",\"same lines benefit-first\"],\"varied\":[\"order of the same two copy lines\"],\"held_fixed\":[\"image\",\"CTA\",\"offer\",\"audience\",\"placement\",\"copy wording\"],\"decision_rule\":\"After approval, randomize within the same eligible audience and placement; choose the lower confirmed cost per verified first sandbox campaign published among arms with confirmed first sandbox publish failure rate <= 10%, counting each eligible organization once.\"}]",
+    "evidence_refs_json": "[{\"source_id\":\"case_495\",\"detail\":\"$120 budget and current shared cap; confirmed publish failure rate must be at most 10%; count each eligible organization once; later test awaits approval.\"},{\"source_id\":\"outcome-report_5118\",\"detail\":\"ad_131 Texas confirmed first published campaigns.\"},{\"source_id\":\"secondary-report_2452\",\"detail\":\"ad_131 Texas publish failure rate.\"},{\"source_id\":\"outcome-report_5120\",\"detail\":\"ad_132 New York confirmed first published campaigns.\"},{\"source_id\":\"secondary-report_2453\",\"detail\":\"ad_132 New York publish failure rate.\"},{\"source_id\":\"ad-limit_590\",\"detail\":\"Current $70 ad_131 Texas cap.\"},{\"source_id\":\"ad-limit_591\",\"detail\":\"Current $50 ad_132 New York cap.\"},{\"source_id\":\"ad-limit_592\",\"detail\":\"Upcoming ad_131 limit applies after current booking closes.\"},{\"source_id\":\"ad_131\",\"detail\":\"Existing copy, image and CTA used to assess the proposed comparison.\"},{\"source_id\":\"ad_184\",\"detail\":\"Step-first copy adds a sentence to ad_131; same image and CTA.\"},{\"source_id\":\"delivery_2441\",\"detail\":\"delivery behind the spend and outcomes of ad_131 in scope_1433\"},{\"source_id\":\"scope_1433\",\"detail\":\"shared scope cap for scope_1433\"},{\"source_id\":\"delivery_2442\",\"detail\":\"delivery behind the spend and outcomes of ad_132 in scope_1434\"},{\"source_id\":\"scope_1434\",\"detail\":\"shared scope cap for scope_1434\"}]",
+    "rationale": "Allocate $70 to ad_131 in Texas and $50 to ad_132 in New York; both meet the failure limit and ad_131 has the lower cost per outcome. The current $120 shared cap and current ad limits bind; nothing remains unallocated, and the later $120 ad_131 limit is not yet effective. After approval, test copy order with identical lines: ad_184 versus ad_131 alone changes copy content as well as opening."
+  }
+}

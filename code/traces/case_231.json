@@ -1,0 +1,729 @@
+{
+  "case_id": "case_231",
+  "run_id": "20261213T082651Z-d322f2",
+  "calls": [
+    {
+      "role": "understand",
+      "model": "gpt-6.1-terra",
+      "case_id": "case_231",
+      "input_tokens": 320,
+      "output_tokens": 150,
+      "cache_creation_input_tokens": 0,
+      "cache_read_input_tokens": 2027,
+      "batch": false,
+      "cache_hit": false,
+      "latency_ms": 3183,
+      "stop_reason": "end_turn",
+      "prompt_hash": "2fcdff732a9b4e4ed9e9cb1831f8753b7096d14c5e707e97c007c730a682ceba",
+      "run_id": "20261213T082651Z-d322f2"
+    },
+    {
+      "role": "agent",
+      "model": "gpt-6.1-terra",
+      "case_id": "case_231",
+      "input_tokens": 1097,
+      "output_tokens": 15,
+      "cache_creation_input_tokens": 0,
+      "cache_read_input_tokens": 4642,
+      "batch": false,
+      "cache_hit": false,
+      "latency_ms": 1518,
+      "stop_reason": "tool_use",
+      "prompt_hash": "669a3761c8daa9f68ad8926cf41997166d390256bb7acca52ca8df3053c74488",
+      "run_id": "20261213T082651Z-d322f2"
+    },
+    {
+      "role": "agent",
+      "model": "gpt-6.1-terra",
+      "case_id": "case_231",
+      "input_tokens": 496,
+      "output_tokens": 206,
+      "cache_creation_input_tokens": 0,
+      "cache_read_input_tokens": 5736,
+      "batch": false,
+      "cache_hit": false,
+      "latency_ms": 3588,
+      "stop_reason": "tool_use",
+      "prompt_hash": "cb53a7c7126b02379f0a66c03dc06df57c769c4397281e5897a57f4adf4f0fdd",
+      "run_id": "20261213T082651Z-d322f2"
+    },
+    {
+      "role": "inspect_media",
+      "model": "gpt-6.1-terra",
+      "case_id": "case_231",
+      "input_tokens": 1355,
+      "output_tokens": 257,
+      "cache_creation_input_tokens": 0,
+      "cache_read_input_tokens": 0,
+      "batch": false,
+      "cache_hit": false,
+      "latency_ms": 4491,
+      "stop_reason": "end_turn",
+      "prompt_hash": "99b412e8f3f98dd4f4b3e5f103567038c1f57898721af824cf686e580949b918",
+      "run_id": "20261213T082651Z-d322f2"
+    },
+    {
+      "role": "agent",
+      "model": "gpt-6.1-terra",
+      "case_id": "case_231",
+      "input_tokens": 863,
+      "output_tokens": 656,
+      "cache_creation_input_tokens": 0,
+      "cache_read_input_tokens": 6229,
+      "batch": false,
+      "cache_hit": false,
+      "latency_ms": 8665,
+      "stop_reason": "tool_use",
+      "prompt_hash": "f67196352a7f841e6fdcd05bc3d3622cbb53cb722bd81e8a39a75b2f6734c9a6",
+      "run_id": "20261213T082651Z-d322f2"
+    },
+    {
+      "role": "agent",
+      "model": "gpt-6.1-terra",
+      "case_id": "case_231",
+      "input_tokens": 577,
+      "output_tokens": 557,
+      "cache_creation_input_tokens": 0,
+      "cache_read_input_tokens": 7089,
+      "batch": false,
+      "cache_hit": false,
+      "latency_ms": 7474,
+      "stop_reason": "tool_use",
+      "prompt_hash": "22ad8755d09e0292edd51724d0dd8a6aed1c456459f5767eeba34d278840b38f",
+      "run_id": "20261213T082651Z-d322f2"
+    }
+  ],
+  "notes": [],
+  "request": {
+    "case_id": "case_231",
+    "campaign_id": "campaign_05",
+    "question": "Which creative earns the next $140 when the client is optimizing for unique intended PDF downloads and caps the failed guide delivery rate at 8%? Credit one download per eligible person when delivery of the guide advertised to them is confirmed.",
+    "as_of": "2026-02-22",
+    "decision_deadline": "2026-02-25",
+    "budget_usd": 140.0,
+    "objective": "cost_per_outcome",
+    "success_event": "unique_confirmed_intended_guide_download",
+    "outcome_value_usd": null,
+    "incentive_cost_usd": null,
+    "secondary_metric": "failed_guide_delivery_rate",
+    "secondary_operator": "<=",
+    "secondary_limit_pct": 8.0,
+    "request_set": "scored",
+    "source_id": "case_231"
+  },
+  "facts": {
+    "asks": [
+      {
+        "kind": "allocation",
+        "description": "Which creative earns the next $140 when optimizing for unique intended PDF downloads and capping the failed guide delivery rate at 8%?"
+      }
+    ],
+    "value_terms": [],
+    "test_pricing": null,
+    "result_needed_by": null,
+    "directives": {
+      "single_lead": true,
+      "max_placements": null,
+      "named_markets": [],
+      "fill_to_cap": false,
+      "reserve_usd": null,
+      "single_block": false,
+      "other": []
+    },
+    "block_quotes": [],
+    "projection_rule": null,
+    "counting_rule": "One download per eligible person when delivery of the guide advertised to them is confirmed.",
+    "named_ads": [],
+    "named_scopes": [],
+    "stated_secondary_window_days": null
+  },
+  "overview": "# Campaign block\ncampaign_id: campaign_05\nbrand: Postman\nheadline: Get more platform engineering guide downloads\nabout: Get platform engineers, API architects and engineering leads in the US and Canada to download Postman’s guide to managing API sprawl. The campaign also offers an edition for financial-services teams.\nprimary metric: Cost per unique confirmed guide download. Divide ad spend by confirmed downloads from the same reporting cohort. If the cohort has zero confirmed downloads, report its spend and zero downloads and leave the ratio blank.\nqualifying outcome: An eligible person clicks an assigned ad and completes a download of its intended guide within 48 hours. Confirm successful PDF delivery in the exercise’s download log. Count the first qualifying download per person across the campaign.\ntotal budget usd: 560 | testing allowance usd: 280\ndecision deadline: Within 72 hours of the reporting cutoff.\n\n## Campaign ads (ad_id | media | cta | copy)\n- ad_24 | image | Download | Teams building the same API twice? Download Postman's platform engineering guide for ways to improve API ownership and governance.\n- ad_25 | image | Download | Building APIs in financial services? Get the FinServ edition of Postman's guide to managing API sprawl and avoiding unexpected changes.\n- ad_26 | image | Download | Short-term efficiency leads to long-term API debt. Learn how to avoid API sprawl, broken governance, and breaking changes that surprise everyone.\n- ad_27 | image | Download | Platform engineering leaders! This playbook demonstrates how short-term efficiency creates long-term debt, resulting in multiple implementations to maintain, governance that developers avoid, and breaking changes\n- ad_149 | image | Download | Find out who owns each API before your next platform review.\nTeams building the same API twice? Download Postman's platform engineering guide for ways to improve API ownership and governance.\n- ad_150 | image | Learn More | Find out who owns each API before your next platform review.\nTeams building the same API twice? Download Postman's platform engineering guide for ways to improve API ownership and governance.\n- ad_210 | image | Download | Download the assigned Postman guide to managing API sprawl.\n- ad_211 | image | Download | Download the assigned Postman guide to managing API sprawl.\n\n## Peer ads, benchmarks only, never funded (ad_id | brand | media | cta | copy)\n- none\n\n# Case block\ncase_id: case_231 | as_of: 2026-02-22 | decision_deadline: 2026-02-25\nbudget_usd: 140 | objective: cost_per_outcome | success_event: unique_confirmed_intended_guide_download\noutcome_value_usd: - | incentive_cost_usd: -\nsecondary: failed_guide_delivery_rate <= 8 percent\nquestion: Which creative earns the next $140 when the client is optimizing for unique intended PDF downloads and caps the failed guide delivery rate at 8%? Credit one download per eligible person when delivery of the guide advertised to them is confirmed.\n\n## Request facts (checked against the case)\n{\"asks\":[{\"kind\":\"allocation\",\"description\":\"Which creative earns the next $140 when optimizing for unique intended PDF downloads and capping the failed guide delivery rate at 8%?\"}],\"directives\":{\"single_lead\":true},\"counting_rule\":\"One download per eligible person when delivery of the guide advertised to them is confirmed.\"}\n\n## Client scopes (scope_id | eligible | scope cap usd | country | region | audience | platform | channel | device | os | language | age band)\n- scope_438 | yes | - | US | United States | API owners who visited the governance guide page | LinkedIn | linkedin_feed | mobile | iOS | en-US | 35-44\n- scope_439 | no | - | CA | Canada | API owners who visited the governance guide page | LinkedIn | linkedin_feed | mobile | Android | en-CA | 35-44\n\n## Deliveries (delivery_id | ad | scope | date | spend usd | impressions | clicks | unique_confirmed_intended_guide_download: status count report | failed_guide_delivery_rate: status numerator/denominator report)\n- delivery_980 | ad_24 | scope_438 | 2025-08-30 | 251.19 | 12823 | 561 | confirmed 63 outcome-report_2010 | confirmed 18/200 secondary-report_1049\n- delivery_981 | ad_25 | scope_438 | 2025-08-30 | 251.19 | 13434 | 433 | confirmed 48 outcome-report_2012 | confirmed 12/200 secondary-report_1050\n- delivery_982 | ad_24 | scope_439 | 2025-08-18 | 313.98 | 22995 | 725 | confirmed 81 outcome-report_2014 | confirmed 21/300 secondary-report_1051\n\n## Ad limits (limit_id | ad | scope | state | max spend usd | remaining capacity | effective | reason)\n- none\n\n## A/B tests touching this case (comparison_id: arm_id -> delivery_id; changed; held fixed)\n- none\n\n## Video segment reports available (delivery_id: rows)\n- none",
+  "events": [
+    {
+      "kind": "turn",
+      "turn": 1,
+      "model": "gpt-6.1-terra",
+      "stop_reason": "tool_use",
+      "text": null,
+      "tool_calls": [
+        {
+          "id": "call_ae00d395ef394b30801c8447f996820b",
+          "name": "compute_all_pairs",
+          "input": {}
+        }
+      ]
+    },
+    {
+      "kind": "tool_result",
+      "turn": 1,
+      "id": "call_ae00d395ef394b30801c8447f996820b",
+      "name": "compute_all_pairs",
+      "is_error": false,
+      "result": {
+        "budget_usd": 140.0,
+        "how_to_read": "pair_cap_usd is the most new money this plan may give the pair. Past spend in decision_entry is history: do not subtract it from pair_cap_usd. To fill a pair to its cap, allocate pair_cap_usd (or less if scope_cap_usd, shared by every ad in the scope, or the budget runs out first).",
+        "objective": "cost_per_outcome",
+        "pairs": [
+          {
+            "ad_id": "ad_24",
+            "binding": null,
+            "blockers": [
+              "secondary misses the limit"
+            ],
+            "decision_entry": {
+              "ad_variant_id": "ad_24",
+              "primary": {
+                "name": "cost_per_outcome",
+                "status": "confirmed",
+                "unit": "USD",
+                "value": 3.99
+              },
+              "qualifying_outcomes": 63,
+              "scope": {
+                "scope_id": "scope_438"
+              },
+              "secondary": {
+                "limit": 8,
+                "meets_limit": false,
+                "name": "failed_guide_delivery_rate",
+                "operator": "<=",
+                "status": "confirmed",
+                "unit": "percent",
+                "value": 9.0
+              },
+              "spend_usd": 251.19
+            },
+            "fundable": false,
+            "notes": [],
+            "pair_cap_usd": null,
+            "rank_value": {
+              "exact": 3.987142857142857,
+              "order": "lower is better",
+              "status": "confirmed",
+              "value": 3.99
+            },
+            "result_id": "calc_01",
+            "scope_cap_usd": null,
+            "scope_id": "scope_438",
+            "upcoming_limits": []
+          },
+          {
+            "ad_id": "ad_25",
+            "binding": null,
+            "blockers": [],
+            "decision_entry": {
+              "ad_variant_id": "ad_25",
+              "primary": {
+                "name": "cost_per_outcome",
+                "status": "confirmed",
+                "unit": "USD",
+                "value": 5.23
+              },
+              "qualifying_outcomes": 48,
+              "scope": {
+                "scope_id": "scope_438"
+              },
+              "secondary": {
+                "limit": 8,
+                "meets_limit": true,
+                "name": "failed_guide_delivery_rate",
+                "operator": "<=",
+                "status": "confirmed",
+                "unit": "percent",
+                "value": 6.0
+              },
+              "spend_usd": 251.19
+            },
+            "fundable": true,
+            "notes": [],
+            "pair_cap_usd": null,
+            "rank_value": {
+              "exact": 5.233125,
+              "order": "lower is better",
+              "status": "confirmed",
+              "value": 5.23
+            },
+            "result_id": "calc_02",
+            "scope_cap_usd": null,
+            "scope_id": "scope_438",
+            "upcoming_limits": []
+          }
+        ]
+      }
+    },
+    {
+      "kind": "turn",
+      "turn": 2,
+      "model": "gpt-6.1-terra",
+      "stop_reason": "tool_use",
+      "text": null,
+      "tool_calls": [
+        {
+          "id": "call_7fdb1ad841d84e2bb23d0a3cee08f664",
+          "name": "get_ad_limits",
+          "input": {
+            "ad_id": "ad_25",
+            "scope_id": "scope_438"
+          }
+        },
+        {
+          "id": "call_b68782182daf4181a2cd21d996488108",
+          "name": "get_outcomes",
+          "input": {
+            "delivery_id": "delivery_981"
+          }
+        },
+        {
+          "id": "call_5f59cd1f587d44768462596ea4ceba19",
+          "name": "get_outcomes",
+          "input": {
+            "delivery_id": "delivery_980"
+          }
+        },
+        {
+          "id": "call_181ad0b466b74d819c38a8c99fce29e9",
+          "name": "get_creative",
+          "input": {
+            "ad_id": "ad_25"
+          }
+        },
+        {
+          "id": "call_8a51528693a94291906b66f1e36b6f94",
+          "name": "inspect_media",
+          "input": {
+            "ad_id": "ad_25",
+            "focus": "Identify the creative's visual elements and how they relate to the advertised FinServ guide."
+          }
+        }
+      ]
+    },
+    {
+      "kind": "tool_result",
+      "turn": 2,
+      "id": "call_7fdb1ad841d84e2bb23d0a3cee08f664",
+      "name": "get_ad_limits",
+      "is_error": false,
+      "result": {
+        "as_of": "2026-02-22",
+        "limits": []
+      }
+    },
+    {
+      "kind": "tool_result",
+      "turn": 2,
+      "id": "call_b68782182daf4181a2cd21d996488108",
+      "name": "get_outcomes",
+      "is_error": false,
+      "result": {
+        "as_of": "2026-02-22",
+        "delivery_id": "delivery_981",
+        "snapshots": [
+          {
+            "count": 204,
+            "delivery_id": "delivery_981",
+            "event": "guide_form_submitted",
+            "measurement_definition": null,
+            "report_id": "outcome-report_2011",
+            "reported_on": "2025-09-02",
+            "settles_on": null,
+            "source_id": "outcome-report_2011",
+            "stage": "funnel",
+            "status": "confirmed"
+          },
+          {
+            "count": 48,
+            "delivery_id": "delivery_981",
+            "event": "unique_confirmed_intended_guide_download",
+            "measurement_definition": null,
+            "report_id": "outcome-report_2012",
+            "reported_on": "2025-09-02",
+            "settles_on": null,
+            "source_id": "outcome-report_2012",
+            "stage": "outcome",
+            "status": "confirmed"
+          }
+        ]
+      }
+    },
+    {
+      "kind": "tool_result",
+      "turn": 2,
+      "id": "call_5f59cd1f587d44768462596ea4ceba19",
+      "name": "get_outcomes",
+      "is_error": false,
+      "result": {
+        "as_of": "2026-02-22",
+        "delivery_id": "delivery_980",
+        "snapshots": [
+          {
+            "count": 285,
+            "delivery_id": "delivery_980",
+            "event": "guide_form_submitted",
+            "measurement_definition": null,
+            "report_id": "outcome-report_2009",
+            "reported_on": "2025-09-01",
+            "settles_on": null,
+            "source_id": "outcome-report_2009",
+            "stage": "funnel",
+            "status": "confirmed"
+          },
+          {
+            "count": 63,
+            "delivery_id": "delivery_980",
+            "event": "unique_confirmed_intended_guide_download",
+            "measurement_definition": null,
+            "report_id": "outcome-report_2010",
+            "reported_on": "2025-09-02",
+            "settles_on": null,
+            "source_id": "outcome-report_2010",
+            "stage": "outcome",
+            "status": "confirmed"
+          }
+        ]
+      }
+    },
+    {
+      "kind": "tool_result",
+      "turn": 2,
+      "id": "call_181ad0b466b74d819c38a8c99fce29e9",
+      "name": "get_creative",
+      "is_error": false,
+      "result": {
+        "ad_copy": "Building APIs in financial services? Get the FinServ edition of Postman's guide to managing API sprawl and avoiding unexpected changes.",
+        "ad_id": "ad_25",
+        "ad_source": "campaign",
+        "brand": "Postman",
+        "campaign_id": "campaign_05",
+        "cta": "Download",
+        "file": "api-platform-finserv-guide-4126846444292440.jpg",
+        "media_type": "image",
+        "notes": []
+      }
+    },
+    {
+      "kind": "tool_result",
+      "turn": 2,
+      "id": "call_8a51528693a94291906b66f1e36b6f94",
+      "name": "inspect_media",
+      "is_error": false,
+      "result": {
+        "ad_copy": "Building APIs in financial services? Get the FinServ edition of Postman's guide to managing API sprawl and avoiding unexpected changes.",
+        "ad_id": "ad_25",
+        "cta": "Download",
+        "focus": "Identify the creative's visual elements and how they relate to the advertised FinServ guide.",
+        "media_type": "image",
+        "notes": [],
+        "reading": {
+          "elements": [
+            "Postman logo at the top left",
+            "Large headline about API sprawl",
+            "Supporting text about platform engineering",
+            "Orange “Read the guide” button",
+            "Illustrated financial-services guide cover",
+            "White-to-peach gradient background"
+          ],
+          "notable_details": [
+            "The guide cover features illustrations of a bank, a dollar symbol, a chart, and connected interface panels.",
+            "No price or disclaimer is shown."
+          ],
+          "on_image_text": [
+            "POSTMAN",
+            "A faster way to tame\nAPI sprawl.",
+            "Platform\nengineering tips for\na growing API\nfootprint.",
+            "Read the guide",
+            "POSTMAN",
+            "Platform Engineering for\nFinancial Services:\nFrom API Sprawl to\nGoverned by Default"
+          ],
+          "people": null,
+          "product_visible": true,
+          "store_or_market_named": null,
+          "summary": "A Postman graphic promotes a guide about managing API sprawl through platform engineering. It asks viewers to read the guide.",
+          "text_language": "English"
+        }
+      }
+    },
+    {
+      "kind": "turn",
+      "turn": 3,
+      "model": "gpt-6.1-terra",
+      "stop_reason": "tool_use",
+      "text": null,
+      "tool_calls": [
+        {
+          "id": "call_50bf1fdfa21143d19e7d2dab0570dc03",
+          "name": "check_plan",
+          "input": {
+            "plan": {
+              "allocations": [
+                {
+                  "ad_variant_id": "ad_25",
+                  "scope": {
+                    "scope_id": "scope_438"
+                  },
+                  "allocation_usd": 140
+                }
+              ],
+              "decision_metrics": [
+                {
+                  "ad_variant_id": "ad_24",
+                  "primary": {
+                    "name": "cost_per_outcome",
+                    "status": "confirmed",
+                    "unit": "USD",
+                    "value": 3.99
+                  },
+                  "qualifying_outcomes": 63,
+                  "scope": {
+                    "scope_id": "scope_438"
+                  },
+                  "secondary": {
+                    "limit": 8,
+                    "meets_limit": false,
+                    "name": "failed_guide_delivery_rate",
+                    "operator": "<=",
+                    "status": "confirmed",
+                    "unit": "percent",
+                    "value": 9
+                  },
+                  "spend_usd": 251.19
+                },
+                {
+                  "ad_variant_id": "ad_25",
+                  "primary": {
+                    "name": "cost_per_outcome",
+                    "status": "confirmed",
+                    "unit": "USD",
+                    "value": 5.23
+                  },
+                  "qualifying_outcomes": 48,
+                  "scope": {
+                    "scope_id": "scope_438"
+                  },
+                  "secondary": {
+                    "limit": 8,
+                    "meets_limit": true,
+                    "name": "failed_guide_delivery_rate",
+                    "operator": "<=",
+                    "status": "confirmed",
+                    "unit": "percent",
+                    "value": 6
+                  },
+                  "spend_usd": 251.19
+                }
+              ],
+              "creative_recommendations": [
+                {
+                  "ad_variant_id": "ad_25",
+                  "element": "Creative",
+                  "proposed_change": "Keep the financial-services guide creative and Download CTA as the single lead.",
+                  "reference": "Building APIs in financial services? Get the FinServ edition of Postman's guide to managing API sprawl and avoiding unexpected changes.",
+                  "reason": "It is the only eligible-scope creative meeting the delivery-failure limit with confirmed outcomes.",
+                  "source_id": "ad_25"
+                }
+              ],
+              "comparisons": [],
+              "evidence_refs": [
+                {
+                  "source_id": "case_231",
+                  "detail": "Budget, eligible scope, intended-guide counting rule, single lead and delivery-failure limit."
+                },
+                {
+                  "source_id": "outcome-report_2010",
+                  "detail": "ad_24 confirmed intended-guide downloads."
+                },
+                {
+                  "source_id": "secondary-report_1049",
+                  "detail": "ad_24 failed guide deliveries in eligible scope."
+                },
+                {
+                  "source_id": "outcome-report_2012",
+                  "detail": "ad_25 confirmed intended-guide downloads."
+                },
+                {
+                  "source_id": "secondary-report_1050",
+                  "detail": "ad_25 failed guide deliveries in eligible scope."
+                },
+                {
+                  "source_id": "ad_25",
+                  "detail": "Exact copy, CTA and image reading."
+                }
+              ],
+              "rationale": "Fund ad_25 with $140 in scope_438: its $5.23 cost per confirmed intended download and 6% failure rate meet the decision rules. Ad_24 costs $3.99 but fails the 8% limit at 9%; reconsider it if confirmed delivery failures fall within the limit and its cost advantage persists.",
+              "calc_result_ids": [
+                "calc_01",
+                "calc_02"
+              ]
+            }
+          }
+        }
+      ]
+    },
+    {
+      "kind": "tool_result",
+      "turn": 3,
+      "id": "call_50bf1fdfa21143d19e7d2dab0570dc03",
+      "name": "check_plan",
+      "is_error": false,
+      "result": {
+        "status": "OK",
+        "warnings": []
+      }
+    },
+    {
+      "kind": "turn",
+      "turn": 4,
+      "model": "gpt-6.1-terra",
+      "stop_reason": "tool_use",
+      "text": null,
+      "tool_calls": [
+        {
+          "id": "call_95a943a435bd456e812f194e2b72e773",
+          "name": "submit_plan",
+          "input": {
+            "plan": {
+              "allocations": [
+                {
+                  "ad_variant_id": "ad_25",
+                  "scope": {
+                    "scope_id": "scope_438"
+                  },
+                  "allocation_usd": 140
+                }
+              ],
+              "decision_metrics": [
+                {
+                  "ad_variant_id": "ad_24",
+                  "primary": {
+                    "name": "cost_per_outcome",
+                    "status": "confirmed",
+                    "unit": "USD",
+                    "value": 3.99
+                  },
+                  "qualifying_outcomes": 63,
+                  "scope": {
+                    "scope_id": "scope_438"
+                  },
+                  "secondary": {
+                    "limit": 8,
+                    "meets_limit": false,
+                    "name": "failed_guide_delivery_rate",
+                    "operator": "<=",
+                    "status": "confirmed",
+                    "unit": "percent",
+                    "value": 9
+                  },
+                  "spend_usd": 251.19
+                },
+                {
+                  "ad_variant_id": "ad_25",
+                  "primary": {
+                    "name": "cost_per_outcome",
+                    "status": "confirmed",
+                    "unit": "USD",
+                    "value": 5.23
+                  },
+                  "qualifying_outcomes": 48,
+                  "scope": {
+                    "scope_id": "scope_438"
+                  },
+                  "secondary": {
+                    "limit": 8,
+                    "meets_limit": true,
+                    "name": "failed_guide_delivery_rate",
+                    "operator": "<=",
+                    "status": "confirmed",
+                    "unit": "percent",
+                    "value": 6
+                  },
+                  "spend_usd": 251.19
+                }
+              ],
+              "creative_recommendations": [
+                {
+                  "ad_variant_id": "ad_25",
+                  "element": "Creative",
+                  "proposed_change": "Keep the financial-services guide creative and Download CTA as the single lead.",
+                  "reference": "Building APIs in financial services? Get the FinServ edition of Postman's guide to managing API sprawl and avoiding unexpected changes.",
+                  "reason": "It is the only eligible-scope creative meeting the delivery-failure limit with confirmed outcomes.",
+                  "source_id": "ad_25"
+                }
+              ],
+              "comparisons": [],
+              "evidence_refs": [
+                {
+                  "source_id": "case_231",
+                  "detail": "Budget, eligible scope, intended-guide counting rule, single lead and delivery-failure limit."
+                },
+                {
+                  "source_id": "outcome-report_2010",
+                  "detail": "ad_24 confirmed intended-guide downloads."
+                },
+                {
+                  "source_id": "secondary-report_1049",
+                  "detail": "ad_24 failed guide deliveries in eligible scope."
+                },
+                {
+                  "source_id": "outcome-report_2012",
+                  "detail": "ad_25 confirmed intended-guideived-guide downloads."
+                },
+                {
+                  "source_id": "secondary-report_1050",
+                  "detail": "ad_25 failed guide deliveries in eligible scope."
+                },
+                {
+                  "source_id": "ad_25",
+                  "detail": "Exact copy, CTA and image reading."
+                }
+              ],
+              "rationale": "Fund ad_25 with $140 in scope_438: its $5.23 cost per confirmed intended download and 6% failure rate meet the decision rules. Ad_24 costs $3.99 but fails the 8% limit at 9%; reconsider it if confirmed delivery failures fall within the limit and its cost advantage persists.",
+              "calc_result_ids": [
+                "calc_01",
+                "calc_02"
+              ]
+            }
+          }
+        }
+      ]
+    },
+    {
+      "kind": "review",
+      "turn": 4,
+      "ok": true,
+      "errors": [],
+      "warnings": [],
+      "round": 0
+    },
+    {
+      "kind": "tool_result",
+      "turn": 4,
+      "id": "call_95a943a435bd456e812f194e2b72e773",
+      "name": "submit_plan",
+      "is_error": false,
+      "result": {
+        "status": "accepted"
+      }
+    },
+    {
+      "kind": "evidence_completed",
+      "added": [
+        "delivery_981"
+      ]
+    },
+    {
+      "kind": "final",
+      "status": "accepted",
+      "turns": 4,
+      "validation": []
+    }
+  ],
+  "final_row": {
+    "case_id": "case_231",
+    "allocations_json": "[{\"ad_variant_id\":\"ad_25\",\"scope\":{\"scope_id\":\"scope_438\"},\"allocation_usd\":140}]",
+    "unallocated_budget_usd": "0",
+    "decision_metrics_json": "[{\"ad_variant_id\":\"ad_24\",\"scope\":{\"scope_id\":\"scope_438\"},\"primary\":{\"name\":\"cost_per_outcome\",\"value\":3.99,\"unit\":\"USD\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"failed_guide_delivery_rate\",\"value\":9.0,\"unit\":\"percent\",\"status\":\"confirmed\",\"operator\":\"<=\",\"limit\":8,\"meets_limit\":false},\"spend_usd\":251.19,\"qualifying_outcomes\":63.0},{\"ad_variant_id\":\"ad_25\",\"scope\":{\"scope_id\":\"scope_438\"},\"primary\":{\"name\":\"cost_per_outcome\",\"value\":5.23,\"unit\":\"USD\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"failed_guide_delivery_rate\",\"value\":6.0,\"unit\":\"percent\",\"status\":\"confirmed\",\"operator\":\"<=\",\"limit\":8,\"meets_limit\":true},\"spend_usd\":251.19,\"qualifying_outcomes\":48.0}]",
+    "creative_recommendations_json": "[{\"ad_variant_id\":\"ad_25\",\"element\":\"Creative\",\"proposed_change\":\"Keep the financial-services guide creative and Download CTA as the single lead.\",\"reference\":\"Building APIs in financial services? Get the FinServ edition of Postman's guide to managing API sprawl and avoiding unexpected changes.\",\"reason\":\"It is the only eligible-scope creative meeting the delivery-failure limit with confirmed outcomes.\",\"source_id\":\"ad_25\"}]",
+    "comparisons_json": "[]",
+    "evidence_refs_json": "[{\"source_id\":\"case_231\",\"detail\":\"Budget, eligible scope, intended-guide counting rule, single lead and delivery-failure limit.\"},{\"source_id\":\"outcome-report_2010\",\"detail\":\"ad_24 confirmed intended-guide downloads.\"},{\"source_id\":\"secondary-report_1049\",\"detail\":\"ad_24 failed guide deliveries in eligible scope.\"},{\"source_id\":\"outcome-report_2012\",\"detail\":\"ad_25 confirmed intended-guideived-guide downloads.\"},{\"source_id\":\"secondary-report_1050\",\"detail\":\"ad_25 failed guide deliveries in eligible scope.\"},{\"source_id\":\"ad_25\",\"detail\":\"Exact copy, CTA and image reading.\"},{\"source_id\":\"delivery_981\",\"detail\":\"delivery behind the spend and outcomes of ad_25 in scope_438\"}]",
+    "rationale": "Fund ad_25 with $140 in scope_438: its $5.23 cost per confirmed intended download and 6% failure rate meet the decision rules. Ad_24 costs $3.99 but fails the 8% limit at 9%; reconsider it if confirmed delivery failures fall within the limit and its cost advantage persists."
+  }
+}

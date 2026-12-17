@@ -1,0 +1,940 @@
+{
+  "case_id": "case_240",
+  "run_id": "20261213T082651Z-d322f2",
+  "calls": [
+    {
+      "role": "understand",
+      "model": "gpt-6.1-terra",
+      "case_id": "case_240",
+      "input_tokens": 351,
+      "output_tokens": 209,
+      "cache_creation_input_tokens": 0,
+      "cache_read_input_tokens": 2027,
+      "batch": false,
+      "cache_hit": false,
+      "latency_ms": 4275,
+      "stop_reason": "end_turn",
+      "prompt_hash": "9b223999432015b9cc80b05d6bf0a28efce663fa6ea999704c0ea677d03b06d6",
+      "run_id": "20261213T082651Z-d322f2"
+    },
+    {
+      "role": "agent",
+      "model": "gpt-6.1-terra",
+      "case_id": "case_240",
+      "input_tokens": 1198,
+      "output_tokens": 134,
+      "cache_creation_input_tokens": 0,
+      "cache_read_input_tokens": 4642,
+      "batch": false,
+      "cache_hit": false,
+      "latency_ms": 2660,
+      "stop_reason": "tool_use",
+      "prompt_hash": "c02d9d42113d6bc0347fb498dd5b04b2a64782afa1f3a941bc88655a7575c16c",
+      "run_id": "20261213T082651Z-d322f2"
+    },
+    {
+      "role": "agent",
+      "model": "gpt-6.1-terra",
+      "case_id": "case_240",
+      "input_tokens": 1222,
+      "output_tokens": 152,
+      "cache_creation_input_tokens": 0,
+      "cache_read_input_tokens": 5837,
+      "batch": false,
+      "cache_hit": false,
+      "latency_ms": 3001,
+      "stop_reason": "tool_use",
+      "prompt_hash": "68752f342cf0e4213e61dffc62227efdb37a2fe2b1fc4166b1137503863b5e29",
+      "run_id": "20261213T082651Z-d322f2"
+    },
+    {
+      "role": "agent",
+      "model": "gpt-6.1-terra",
+      "case_id": "case_240",
+      "input_tokens": 925,
+      "output_tokens": 624,
+      "cache_creation_input_tokens": 0,
+      "cache_read_input_tokens": 7056,
+      "batch": false,
+      "cache_hit": false,
+      "latency_ms": 8065,
+      "stop_reason": "tool_use",
+      "prompt_hash": "76fc97dde301ca2abfa97b254d2d956dc03e6bbdd90b0420436f9f2301dcaa32",
+      "run_id": "20261213T082651Z-d322f2"
+    },
+    {
+      "role": "agent",
+      "model": "gpt-6.1-terra",
+      "case_id": "case_240",
+      "input_tokens": 602,
+      "output_tokens": 580,
+      "cache_creation_input_tokens": 0,
+      "cache_read_input_tokens": 7978,
+      "batch": false,
+      "cache_hit": false,
+      "latency_ms": 7800,
+      "stop_reason": "tool_use",
+      "prompt_hash": "4826486b2a458f510daaca61330a48b9f6f5715a26816ed24fa45046a6202f2a",
+      "run_id": "20261213T082651Z-d322f2"
+    }
+  ],
+  "notes": [],
+  "request": {
+    "case_id": "case_240",
+    "campaign_id": "campaign_29",
+    "question": "A past campaign report looks stronger. Does it give us a usable benchmark for this client, and where should we spend for first submitted reviews of passing agent changes? Use delivery_2106 as the reference extract for this review. Credit one review per eligible developer once the assigned change passes the tests and they submit the review.",
+    "as_of": "2026-10-10",
+    "decision_deadline": "2026-10-13",
+    "budget_usd": 125.0,
+    "objective": "cost_per_outcome",
+    "success_event": "first_submitted_review_of_passing_agent_change",
+    "outcome_value_usd": null,
+    "incentive_cost_usd": null,
+    "secondary_metric": "first_exercise_test_failure_rate",
+    "secondary_operator": "<=",
+    "secondary_limit_pct": 12.0,
+    "request_set": "scored",
+    "source_id": "case_240"
+  },
+  "facts": {
+    "asks": [
+      {
+        "kind": "peer_benchmark_check",
+        "description": "Determine whether the stronger past campaign report provides a usable benchmark for this client."
+      },
+      {
+        "kind": "allocation",
+        "description": "Recommend where to spend for first submitted reviews of passing agent changes."
+      }
+    ],
+    "value_terms": [],
+    "test_pricing": null,
+    "result_needed_by": null,
+    "directives": {
+      "single_lead": false,
+      "max_placements": null,
+      "named_markets": [],
+      "fill_to_cap": false,
+      "reserve_usd": null,
+      "single_block": false,
+      "other": [
+        "Use delivery_2106 as the reference extract for this review."
+      ]
+    },
+    "block_quotes": [],
+    "projection_rule": null,
+    "counting_rule": "Credit one review per eligible developer once the assigned change passes the tests and they submit the review.",
+    "named_ads": [],
+    "named_scopes": [],
+    "stated_secondary_window_days": null
+  },
+  "overview": "# Campaign block\ncampaign_id: campaign_29\nbrand: Cursor\nheadline: Get developers to review their first Cursor agent change\nabout: Get developers in the US Northeast and on the West Coast to review their first tested Cursor agent change in a supplied starter repository.\nprimary metric: Cost per first verified agent-change review.\nqualifying outcome: Count one review per eligible developer when the assigned change passes the exercise tests and the review is submitted.\ntotal budget usd: 660 | testing allowance usd: 330\ndecision deadline: Within three days of the reporting cutoff and after the verification window.\n\n## Campaign ads (ad_id | media | cta | copy)\n- ad_135 | video | Open the starter exercise | Run one prompt across multiple models. Pick the best output, then ship. Review your agent’s work, faster. Review demos, not diffs.\n- ad_136 | video | Sign Up | Try Cursor on the starter repository. Check that the assigned change passes the exercise tests before submitting your first review.\n- ad_137 | video | Sign Up | Run one prompt across multiple models. Pick the best output, then ship. Review demos, not diffs.\n- ad_138 | video | Sign Up | Run one prompt across multiple models. Pick the best output, then ship. Review your agent’s work, faster. Review demos, not diffs.\n- ad_185 | video | Open the starter exercise | Run the starter tests before submitting your first agent-change review.\nRun one prompt across multiple models. Pick the best output, then ship. Review your agent’s work, faster. Review demos, not diffs.\n- ad_186 | video | Learn More | Run the starter tests before submitting your first agent-change review.\nRun one prompt across multiple models. Pick the best output, then ship. Review your agent’s work, faster. Review demos, not diffs.\n- ad_206 | video | Open the starter exercise | Open the assigned starter repository, run the tests, then submit your first review.\n- ad_207 | video | Sign Up | Open the assigned starter repository, run the tests, then submit your first review.\n\n## Peer ads, benchmarks only, never funded (ad_id | brand | media | cta | copy)\n- none\n\n# Case block\ncase_id: case_240 | as_of: 2026-10-10 | decision_deadline: 2026-10-13\nbudget_usd: 125 | objective: cost_per_outcome | success_event: first_submitted_review_of_passing_agent_change\noutcome_value_usd: - | incentive_cost_usd: -\nsecondary: first_exercise_test_failure_rate <= 12 percent\nquestion: A past campaign report looks stronger. Does it give us a usable benchmark for this client, and where should we spend for first submitted reviews of passing agent changes? Use delivery_2106 as the reference extract for this review. Credit one review per eligible developer once the assigned change passes the tests and they submit the review.\n\n## Request facts (checked against the case)\n{\"asks\":[{\"kind\":\"peer_benchmark_check\",\"description\":\"Determine whether the stronger past campaign report provides a usable benchmark for this client.\"},{\"kind\":\"allocation\",\"description\":\"Recommend where to spend for first submitted reviews of passing agent changes.\"}],\"directives\":{\"other\":[\"Use delivery_2106 as the reference extract for this review.\"]},\"counting_rule\":\"Credit one review per eligible developer once the assigned change passes the tests and they submit the review.\"}\n\n## Client scopes (scope_id | eligible | scope cap usd | country | region | audience | platform | channel | device | os | language | age band)\n- scope_1183 | no | - | US | Northeast | Developers preparing their first tested agent change | Facebook | facebook_feed | desktop | web | en-US | 18+\n- scope_1184 | yes | 125 | US | Northeast | Developers preparing their first tested agent change | Facebook | facebook_feed | desktop | web | en-US | 18+\n- scope_1185 | no | - | US | West Coast | Developers preparing their first tested agent change | Facebook | facebook_feed | desktop | web | en-US | 18+\n\n## Deliveries (delivery_id | ad | scope | date | spend usd | impressions | clicks | first_submitted_review_of_passing_agent_change: status count report | first_exercise_test_failure_rate: status numerator/denominator report)\n- delivery_2103 | ad_135 | scope_1184 | 2026-09-29 | 425.6 | 29760 | 744 | confirmed 76 outcome-report_4418 | confirmed 16/160 secondary-report_2152\n- delivery_2104 | ad_136 | scope_1184 | 2026-09-29 | 425.6 | 29291 | 641 | confirmed 60 outcome-report_4420 | confirmed 20/204 secondary-report_2153\n- delivery_2105 | ad_136 | scope_1185 | 2026-09-01 | 501.24 | 35380 | 1224 | confirmed 116 outcome-report_4422 | confirmed 44/476 secondary-report_2154\n- delivery_2106 | ad_135 | scope_1183 | 2026-09-08 | 401.96 | 25596 | 508 | unavailable - - | unavailable -/- -\n\n## Ad limits (limit_id | ad | scope | state | max spend usd | remaining capacity | effective | reason)\n- none\n\n## A/B tests touching this case (comparison_id: arm_id -> delivery_id; changed; held fixed)\n- none\n\n## Video segment reports available (delivery_id: rows)\n- none",
+  "events": [
+    {
+      "kind": "turn",
+      "turn": 1,
+      "model": "gpt-6.1-terra",
+      "stop_reason": "tool_use",
+      "text": null,
+      "tool_calls": [
+        {
+          "id": "call_584c8b14ac854406a733bba3bbd4f1a6",
+          "name": "compute_all_pairs",
+          "input": {}
+        },
+        {
+          "id": "call_4e1ea1672e054f589fb8de3709a5b64c",
+          "name": "get_outcomes",
+          "input": {
+            "delivery_id": "delivery_2106"
+          }
+        },
+        {
+          "id": "call_88ba7b2e015f450dae2de15523451bc0",
+          "name": "list_peer_ads",
+          "input": {
+            "campaign_id": "campaign_29"
+          }
+        },
+        {
+          "id": "call_6e446859e9e34a9fa1ba8f6c62bc0a71",
+          "name": "list_case_scopes",
+          "input": {
+            "case_id": "case_240"
+          }
+        },
+        {
+          "id": "call_3fd9d76c100e4d2c9b94bbd02f4d1285",
+          "name": "list_deliveries",
+          "input": {
+            "scope_id": "scope_1183",
+            "ad_id": "ad_135"
+          }
+        }
+      ]
+    },
+    {
+      "kind": "tool_result",
+      "turn": 1,
+      "id": "call_584c8b14ac854406a733bba3bbd4f1a6",
+      "name": "compute_all_pairs",
+      "is_error": false,
+      "result": {
+        "budget_usd": 125.0,
+        "how_to_read": "pair_cap_usd is the most new money this plan may give the pair. Past spend in decision_entry is history: do not subtract it from pair_cap_usd. To fill a pair to its cap, allocate pair_cap_usd (or less if scope_cap_usd, shared by every ad in the scope, or the budget runs out first).",
+        "objective": "cost_per_outcome",
+        "pairs": [
+          {
+            "ad_id": "ad_135",
+            "binding": "scope_cap",
+            "blockers": [],
+            "decision_entry": {
+              "ad_variant_id": "ad_135",
+              "primary": {
+                "name": "cost_per_outcome",
+                "status": "confirmed",
+                "unit": "USD",
+                "value": 5.6
+              },
+              "qualifying_outcomes": 76,
+              "scope": {
+                "scope_id": "scope_1184"
+              },
+              "secondary": {
+                "limit": 12,
+                "meets_limit": true,
+                "name": "first_exercise_test_failure_rate",
+                "operator": "<=",
+                "status": "confirmed",
+                "unit": "percent",
+                "value": 10.0
+              },
+              "spend_usd": 425.6
+            },
+            "fundable": true,
+            "notes": [],
+            "pair_cap_usd": 125.0,
+            "rank_value": {
+              "exact": 5.6,
+              "order": "lower is better",
+              "status": "confirmed",
+              "value": 5.6
+            },
+            "result_id": "calc_01",
+            "scope_cap_usd": 125.0,
+            "scope_id": "scope_1184",
+            "upcoming_limits": []
+          },
+          {
+            "ad_id": "ad_136",
+            "binding": "scope_cap",
+            "blockers": [],
+            "decision_entry": {
+              "ad_variant_id": "ad_136",
+              "primary": {
+                "name": "cost_per_outcome",
+                "status": "confirmed",
+                "unit": "USD",
+                "value": 7.09
+              },
+              "qualifying_outcomes": 60,
+              "scope": {
+                "scope_id": "scope_1184"
+              },
+              "secondary": {
+                "limit": 12,
+                "meets_limit": true,
+                "name": "first_exercise_test_failure_rate",
+                "operator": "<=",
+                "status": "confirmed",
+                "unit": "percent",
+                "value": 9.8
+              },
+              "spend_usd": 425.6
+            },
+            "fundable": true,
+            "notes": [],
+            "pair_cap_usd": 125.0,
+            "rank_value": {
+              "exact": 7.093333333333334,
+              "order": "lower is better",
+              "status": "confirmed",
+              "value": 7.09
+            },
+            "result_id": "calc_02",
+            "scope_cap_usd": 125.0,
+            "scope_id": "scope_1184",
+            "upcoming_limits": []
+          }
+        ]
+      }
+    },
+    {
+      "kind": "tool_result",
+      "turn": 1,
+      "id": "call_4e1ea1672e054f589fb8de3709a5b64c",
+      "name": "get_outcomes",
+      "is_error": false,
+      "result": {
+        "as_of": "2026-10-10",
+        "delivery_id": "delivery_2106",
+        "snapshots": [
+          {
+            "count": 168,
+            "delivery_id": "delivery_2106",
+            "event": "landing_engaged_session",
+            "measurement_definition": "Engaged sessions. The final day is a partial export. Reporting window 2026-09-02 through 2026-09-08.",
+            "report_id": "outcome-report_4424",
+            "reported_on": "2026-09-09",
+            "settles_on": null,
+            "source_id": "outcome-report_4424",
+            "stage": "funnel",
+            "status": "confirmed"
+          },
+          {
+            "count": 3096,
+            "delivery_id": "delivery_2106",
+            "event": "landing_page_session",
+            "measurement_definition": "Session denominator for this dashboard. The final day is incomplete.",
+            "report_id": "outcome-report_4425",
+            "reported_on": "2026-09-09",
+            "settles_on": null,
+            "source_id": "outcome-report_4425",
+            "stage": "funnel",
+            "status": "confirmed"
+          }
+        ]
+      }
+    },
+    {
+      "kind": "tool_result",
+      "turn": 1,
+      "id": "call_88ba7b2e015f450dae2de15523451bc0",
+      "name": "list_peer_ads",
+      "is_error": false,
+      "result": {
+        "as_of": "2026-10-10",
+        "peer_ads": []
+      }
+    },
+    {
+      "kind": "tool_result",
+      "turn": 1,
+      "id": "call_6e446859e9e34a9fa1ba8f6c62bc0a71",
+      "name": "list_case_scopes",
+      "is_error": false,
+      "result": {
+        "case_id": "case_240",
+        "scopes": [
+          {
+            "age_band": "18+",
+            "audience": "Developers preparing their first tested agent change",
+            "case_id": "case_240",
+            "channel": "facebook_feed",
+            "country": "US",
+            "device": "desktop",
+            "eligible": false,
+            "language": "en-US",
+            "max_spend_usd": null,
+            "os": "web",
+            "platform": "Facebook",
+            "region": "Northeast",
+            "scope_id": "scope_1183",
+            "source_id": "scope_1183"
+          },
+          {
+            "age_band": "18+",
+            "audience": "Developers preparing their first tested agent change",
+            "case_id": "case_240",
+            "channel": "facebook_feed",
+            "country": "US",
+            "device": "desktop",
+            "eligible": true,
+            "language": "en-US",
+            "max_spend_usd": 125.0,
+            "os": "web",
+            "platform": "Facebook",
+            "region": "Northeast",
+            "scope_id": "scope_1184",
+            "source_id": "scope_1184"
+          },
+          {
+            "age_band": "18+",
+            "audience": "Developers preparing their first tested agent change",
+            "case_id": "case_240",
+            "channel": "facebook_feed",
+            "country": "US",
+            "device": "desktop",
+            "eligible": false,
+            "language": "en-US",
+            "max_spend_usd": null,
+            "os": "web",
+            "platform": "Facebook",
+            "region": "West Coast",
+            "scope_id": "scope_1185",
+            "source_id": "scope_1185"
+          }
+        ]
+      }
+    },
+    {
+      "kind": "tool_result",
+      "turn": 1,
+      "id": "call_3fd9d76c100e4d2c9b94bbd02f4d1285",
+      "name": "list_deliveries",
+      "is_error": false,
+      "result": {
+        "as_of": "2026-10-10",
+        "deliveries": [
+          {
+            "ad_id": "ad_135",
+            "clicks": 508,
+            "delivery_date": "2026-09-08",
+            "delivery_id": "delivery_2106",
+            "impressions": 25596,
+            "interactions": 1100,
+            "scope_id": "scope_1183",
+            "source_id": "delivery_2106",
+            "spend_usd": 401.96,
+            "video_starts": 5196
+          }
+        ]
+      }
+    },
+    {
+      "kind": "turn",
+      "turn": 2,
+      "model": "gpt-6.1-terra",
+      "stop_reason": "tool_use",
+      "text": null,
+      "tool_calls": [
+        {
+          "id": "call_3f2b0f9c750d41e4808caa1ffbd5842f",
+          "name": "compute_metrics",
+          "input": {
+            "delivery_ids": [
+              "delivery_2106"
+            ],
+            "metrics": [
+              "funnel",
+              "cost_per_outcome",
+              "secondary"
+            ]
+          }
+        },
+        {
+          "id": "call_40738c4916a44fd4b8432201eb699be0",
+          "name": "get_secondary",
+          "input": {
+            "delivery_id": "delivery_2106",
+            "metric": "first_exercise_test_failure_rate"
+          }
+        },
+        {
+          "id": "call_babdd40d72b54718a5325109aed49ed0",
+          "name": "get_outcomes",
+          "input": {
+            "delivery_id": "delivery_2103"
+          }
+        },
+        {
+          "id": "call_c2954fe7c7a14684840f73358271f015",
+          "name": "get_outcomes",
+          "input": {
+            "delivery_id": "delivery_2104"
+          }
+        }
+      ]
+    },
+    {
+      "kind": "tool_result",
+      "turn": 2,
+      "id": "call_3f2b0f9c750d41e4808caa1ffbd5842f",
+      "name": "compute_metrics",
+      "is_error": false,
+      "result": {
+        "cohort": {
+          "pooled": false,
+          "settled_delivery_ids": [],
+          "settled_outcomes": null,
+          "settled_spend_usd": null,
+          "status": "unavailable",
+          "unsettled": [
+            {
+              "delivery_id": "delivery_2106",
+              "spend_usd": 401.96,
+              "status": "unavailable"
+            }
+          ]
+        },
+        "metrics": [
+          {
+            "name": "funnel",
+            "steps": [
+              {
+                "count": 3096,
+                "event": "landing_page_session",
+                "sources": [
+                  "outcome-report_4425"
+                ],
+                "stage": "funnel",
+                "status": "confirmed",
+                "step_rate_pct": null
+              },
+              {
+                "count": 168,
+                "event": "landing_engaged_session",
+                "sources": [
+                  "outcome-report_4424"
+                ],
+                "stage": "funnel",
+                "status": "confirmed",
+                "step_rate_pct": 5.43
+              }
+            ]
+          },
+          {
+            "exact": null,
+            "name": "cost_per_outcome",
+            "sources": [
+              "delivery_2106"
+            ],
+            "status": "unavailable",
+            "unit": "USD",
+            "value": null
+          },
+          {
+            "exact": null,
+            "limit": 12,
+            "name": "first_exercise_test_failure_rate",
+            "operator": "<=",
+            "sources": [
+              "delivery_2106"
+            ],
+            "status": "unavailable",
+            "unit": "percent",
+            "value": null
+          }
+        ],
+        "notes": [],
+        "objective": "cost_per_outcome",
+        "result_id": "calc_03",
+        "selection": {
+          "ad_id": null,
+          "delivery_ids": [
+            "delivery_2106"
+          ],
+          "scope_id": null
+        }
+      }
+    },
+    {
+      "kind": "tool_result",
+      "turn": 2,
+      "id": "call_40738c4916a44fd4b8432201eb699be0",
+      "name": "get_secondary",
+      "is_error": false,
+      "result": {
+        "as_of": "2026-10-10",
+        "snapshot": {
+          "delivery_id": "delivery_2106",
+          "denominator": null,
+          "metric": "first_exercise_test_failure_rate",
+          "numerator": null,
+          "report_id": null,
+          "reported_on": null,
+          "settles_on": null,
+          "source_id": null,
+          "stated_window_days": null,
+          "status": "unavailable",
+          "window_days": null
+        }
+      }
+    },
+    {
+      "kind": "tool_result",
+      "turn": 2,
+      "id": "call_babdd40d72b54718a5325109aed49ed0",
+      "name": "get_outcomes",
+      "is_error": false,
+      "result": {
+        "as_of": "2026-10-10",
+        "delivery_id": "delivery_2103",
+        "snapshots": [
+          {
+            "count": 744,
+            "delivery_id": "delivery_2103",
+            "event": "outbound_click",
+            "measurement_definition": "Paid outbound clicks. Reporting window 2026-09-23 through 2026-09-29.",
+            "report_id": "outcome-report_4423",
+            "reported_on": "2026-09-30",
+            "settles_on": null,
+            "source_id": "outcome-report_4423",
+            "stage": "funnel",
+            "status": "confirmed"
+          },
+          {
+            "count": 160,
+            "delivery_id": "delivery_2103",
+            "event": "starter_review_opened",
+            "measurement_definition": null,
+            "report_id": "outcome-report_4417",
+            "reported_on": "2026-10-02",
+            "settles_on": null,
+            "source_id": "outcome-report_4417",
+            "stage": "funnel",
+            "status": "confirmed"
+          },
+          {
+            "count": 76,
+            "delivery_id": "delivery_2103",
+            "event": "first_submitted_review_of_passing_agent_change",
+            "measurement_definition": null,
+            "report_id": "outcome-report_4418",
+            "reported_on": "2026-10-03",
+            "settles_on": null,
+            "source_id": "outcome-report_4418",
+            "stage": "outcome",
+            "status": "confirmed"
+          }
+        ]
+      }
+    },
+    {
+      "kind": "tool_result",
+      "turn": 2,
+      "id": "call_c2954fe7c7a14684840f73358271f015",
+      "name": "get_outcomes",
+      "is_error": false,
+      "result": {
+        "as_of": "2026-10-10",
+        "delivery_id": "delivery_2104",
+        "snapshots": [
+          {
+            "count": 204,
+            "delivery_id": "delivery_2104",
+            "event": "starter_review_opened",
+            "measurement_definition": null,
+            "report_id": "outcome-report_4419",
+            "reported_on": "2026-09-30",
+            "settles_on": null,
+            "source_id": "outcome-report_4419",
+            "stage": "funnel",
+            "status": "confirmed"
+          },
+          {
+            "count": 60,
+            "delivery_id": "delivery_2104",
+            "event": "first_submitted_review_of_passing_agent_change",
+            "measurement_definition": null,
+            "report_id": "outcome-report_4420",
+            "reported_on": "2026-10-03",
+            "settles_on": null,
+            "source_id": "outcome-report_4420",
+            "stage": "outcome",
+            "status": "confirmed"
+          }
+        ]
+      }
+    },
+    {
+      "kind": "turn",
+      "turn": 3,
+      "model": "gpt-6.1-terra",
+      "stop_reason": "tool_use",
+      "text": null,
+      "tool_calls": [
+        {
+          "id": "call_93c8757bb6c0483cbf5de2045a5aef7d",
+          "name": "check_plan",
+          "input": {
+            "plan": {
+              "allocations": [
+                {
+                  "ad_variant_id": "ad_135",
+                  "scope": {
+                    "scope_id": "scope_1184"
+                  },
+                  "allocation_usd": 125
+                }
+              ],
+              "decision_metrics": [
+                {
+                  "ad_variant_id": "ad_135",
+                  "primary": {
+                    "name": "cost_per_outcome",
+                    "status": "confirmed",
+                    "unit": "USD",
+                    "value": 5.6
+                  },
+                  "qualifying_outcomes": 76,
+                  "scope": {
+                    "scope_id": "scope_1184"
+                  },
+                  "secondary": {
+                    "limit": 12,
+                    "meets_limit": true,
+                    "name": "first_exercise_test_failure_rate",
+                    "operator": "<=",
+                    "status": "confirmed",
+                    "unit": "percent",
+                    "value": 10
+                  },
+                  "spend_usd": 425.6
+                },
+                {
+                  "ad_variant_id": "ad_136",
+                  "primary": {
+                    "name": "cost_per_outcome",
+                    "status": "confirmed",
+                    "unit": "USD",
+                    "value": 7.09
+                  },
+                  "qualifying_outcomes": 60,
+                  "scope": {
+                    "scope_id": "scope_1184"
+                  },
+                  "secondary": {
+                    "limit": 12,
+                    "meets_limit": true,
+                    "name": "first_exercise_test_failure_rate",
+                    "operator": "<=",
+                    "status": "confirmed",
+                    "unit": "percent",
+                    "value": 9.8
+                  },
+                  "spend_usd": 425.6
+                }
+              ],
+              "creative_recommendations": [],
+              "comparisons": [],
+              "evidence_refs": [
+                {
+                  "source_id": "case_240",
+                  "detail": "Budget, qualifying review definition and failure-rate limit."
+                },
+                {
+                  "source_id": "scope_1184",
+                  "detail": "Eligible Northeast Facebook desktop feed placement and shared scope cap."
+                },
+                {
+                  "source_id": "scope_1183",
+                  "detail": "Reference extract scope is ineligible."
+                },
+                {
+                  "source_id": "delivery_2106",
+                  "detail": "Reference extract lacks qualifying outcome and failure-rate results."
+                },
+                {
+                  "source_id": "outcome-report_4424",
+                  "detail": "Reference engaged sessions, partial final day, not qualifying reviews."
+                },
+                {
+                  "source_id": "outcome-report_4425",
+                  "detail": "Reference landing sessions, incomplete final day."
+                },
+                {
+                  "source_id": "outcome-report_4418",
+                  "detail": "Ad 135 confirmed qualifying reviews."
+                },
+                {
+                  "source_id": "secondary-report_2152",
+                  "detail": "Ad 135 confirmed exercise test failure rate."
+                },
+                {
+                  "source_id": "outcome-report_4420",
+                  "detail": "Ad 136 confirmed qualifying reviews."
+                },
+                {
+                  "source_id": "secondary-report_2153",
+                  "detail": "Ad 136 confirmed exercise test failure rate."
+                }
+              ],
+              "rationale": "Fund ad_135 in eligible Northeast Facebook feed scope_1184: $5.60 per review versus $7.09 for ad_136; both pass the 12% failure limit. No budget remains. The stronger delivery_2106 is not a usable benchmark: its ineligible scope has partial-day engagement data, not verified reviews or failure rates. Complete comparable outcome and failure data, or a better eligible result, could change the decision.",
+              "calc_result_ids": [
+                "calc_01",
+                "calc_02",
+                "calc_03"
+              ]
+            }
+          }
+        }
+      ]
+    },
+    {
+      "kind": "tool_result",
+      "turn": 3,
+      "id": "call_93c8757bb6c0483cbf5de2045a5aef7d",
+      "name": "check_plan",
+      "is_error": false,
+      "result": {
+        "status": "OK",
+        "warnings": []
+      }
+    },
+    {
+      "kind": "turn",
+      "turn": 4,
+      "model": "gpt-6.1-terra",
+      "stop_reason": "tool_use",
+      "text": null,
+      "tool_calls": [
+        {
+          "id": "call_7556991a4d284013bd966733e4f4855d",
+          "name": "submit_plan",
+          "input": {
+            "plan": {
+              "allocations": [
+                {
+                  "ad_variant_id": "ad_135",
+                  "scope": {
+                    "scope_id": "scope_1184"
+                  },
+                  "allocation_usd": 125
+                }
+              ],
+              "decision_metrics": [
+                {
+                  "ad_variant_id": "ad_135",
+                  "primary": {
+                    "name": "cost_per_outcome",
+                    "status": "confirmed",
+                    "unit": "USD",
+                    "value": 5.6
+                  },
+                  "qualifying_outcomes": 76,
+                  "scope": {
+                    "scope_id": "scope_1184"
+                  },
+                  "secondary": {
+                    "limit": 12,
+                    "meets_limit": true,
+                    "name": "first_exercise_test_failure_rate",
+                    "operator": "<=",
+                    "status": "confirmed",
+                    "unit": "percent",
+                    "value": 10
+                  },
+                  "spend_usd": 425.6
+                },
+                {
+                  "ad_variant_id": "ad_136",
+                  "primary": {
+                    "name": "cost_per_outcome",
+                    "status": "confirmed",
+                    "unit": "USD",
+                    "value": 7.09
+                  },
+                  "qualifying_outcomes": 60,
+                  "scope": {
+                    "scope_id": "scope_1184"
+                  },
+                  "secondary": {
+                    "limit": 12,
+                    "meets_limit": true,
+                    "name": "first_exercise_test_failure_rate",
+                    "operator": "<=",
+                    "status": "confirmed",
+                    "unit": "percent",
+                    "value": 9.8
+                  },
+                  "spend_usd": 425.6
+                }
+              ],
+              "creative_recommendations": [],
+              "comparisons": [],
+              "evidence_refs": [
+                {
+                  "source_id": "case_240",
+                  "detail": "Budget, qualifying review definition and failure-rate limit."
+                },
+                {
+                  "source_id": "scope_1184",
+                  "detail": "Eligible Northeast Facebook desktop feed placement and shared scope cap."
+                },
+                {
+                  "source_id": "scope_1183",
+                  "detail": "Reference extract scope is ineligible."
+                },
+                {
+                  "source_id": "delivery_2106",
+                  "detail": "Reference extract lacks qualifying outcome and failure-rate results."
+                },
+                {
+                  "source_id": "outcome-report_4424",
+                  "detail": "Reference engaged sessions, partial final day, not qualifying reviews."
+                },
+                {
+                  "source_id": "outcome-report_4425",
+                  "detail": "Reference landing sessions, incomplete final day."
+                },
+                {
+                  "source_id": "outcome-report_4418",
+                  "detail": "Ad 135 confirmed qualifying reviews."
+                },
+                {
+                  "source_id": "secondary-report_2152",
+                  "detail": "Ad 135 confirmed exercise test failure rate."
+                },
+                {
+                  "source_id": "outcome-report_4420",
+                  "detail": "Ad 136 confirmed qualifying reviews."
+                },
+                {
+                  "source_id": "secondary-report_2153",
+                  "detail": "Ad 136 confirmed exercise test failure rate."
+                }
+              ],
+              "rationale": "Fund ad_135 in eligible Northeast Facebook feed scope_1184: $5.60 per review versus $7.09 for ad_136; both pass the 12% failure limit. No budget remains. The stronger delivery_2106 is not a usable benchmark: its ineligible scope has partial-day engagement data, not verified reviews or failure rates. Complete comparable outcome and failure data, or a better eligible result, could change the decision.",
+              "calc_result_ids": [
+                "calc_01",
+                "calc_02",
+                "calc_03"
+              ]
+            }
+          }
+        }
+      ]
+    },
+    {
+      "kind": "review",
+      "turn": 4,
+      "ok": true,
+      "errors": [],
+      "warnings": [],
+      "round": 0
+    },
+    {
+      "kind": "tool_result",
+      "turn": 4,
+      "id": "call_7556991a4d284013bd966733e4f4855d",
+      "name": "submit_plan",
+      "is_error": false,
+      "result": {
+        "status": "accepted"
+      }
+    },
+    {
+      "kind": "evidence_completed",
+      "added": [
+        "delivery_2103"
+      ]
+    },
+    {
+      "kind": "final",
+      "status": "accepted",
+      "turns": 4,
+      "validation": []
+    }
+  ],
+  "final_row": {
+    "case_id": "case_240",
+    "allocations_json": "[{\"ad_variant_id\":\"ad_135\",\"scope\":{\"scope_id\":\"scope_1184\"},\"allocation_usd\":125}]",
+    "unallocated_budget_usd": "0",
+    "decision_metrics_json": "[{\"ad_variant_id\":\"ad_135\",\"scope\":{\"scope_id\":\"scope_1184\"},\"primary\":{\"name\":\"cost_per_outcome\",\"value\":5.6,\"unit\":\"USD\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"first_exercise_test_failure_rate\",\"value\":10.0,\"unit\":\"percent\",\"status\":\"confirmed\",\"operator\":\"<=\",\"limit\":12,\"meets_limit\":true},\"spend_usd\":425.6,\"qualifying_outcomes\":76.0},{\"ad_variant_id\":\"ad_136\",\"scope\":{\"scope_id\":\"scope_1184\"},\"primary\":{\"name\":\"cost_per_outcome\",\"value\":7.09,\"unit\":\"USD\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"first_exercise_test_failure_rate\",\"value\":9.8,\"unit\":\"percent\",\"status\":\"confirmed\",\"operator\":\"<=\",\"limit\":12,\"meets_limit\":true},\"spend_usd\":425.6,\"qualifying_outcomes\":60.0}]",
+    "creative_recommendations_json": "[]",
+    "comparisons_json": "[]",
+    "evidence_refs_json": "[{\"source_id\":\"case_240\",\"detail\":\"Budget, qualifying review definition and failure-rate limit.\"},{\"source_id\":\"scope_1184\",\"detail\":\"Eligible Northeast Facebook desktop feed placement and shared scope cap.\"},{\"source_id\":\"scope_1183\",\"detail\":\"Reference extract scope is ineligible.\"},{\"source_id\":\"delivery_2106\",\"detail\":\"Reference extract lacks qualifying outcome and failure-rate results.\"},{\"source_id\":\"outcome-report_4424\",\"detail\":\"Reference engaged sessions, partial final day, not qualifying reviews.\"},{\"source_id\":\"outcome-report_4425\",\"detail\":\"Reference landing sessions, incomplete final day.\"},{\"source_id\":\"outcome-report_4418\",\"detail\":\"Ad 135 confirmed qualifying reviews.\"},{\"source_id\":\"secondary-report_2152\",\"detail\":\"Ad 135 confirmed exercise test failure rate.\"},{\"source_id\":\"outcome-report_4420\",\"detail\":\"Ad 136 confirmed qualifying reviews.\"},{\"source_id\":\"secondary-report_2153\",\"detail\":\"Ad 136 confirmed exercise test failure rate.\"},{\"source_id\":\"delivery_2103\",\"detail\":\"delivery behind the spend and outcomes of ad_135 in scope_1184\"}]",
+    "rationale": "Fund ad_135 in eligible Northeast Facebook feed scope_1184: $5.60 per review versus $7.09 for ad_136; both pass the 12% failure limit. No budget remains. The stronger delivery_2106 is not a usable benchmark: its ineligible scope has partial-day engagement data, not verified reviews or failure rates. Complete comparable outcome and failure data, or a better eligible result, could change the decision."
+  }
+}

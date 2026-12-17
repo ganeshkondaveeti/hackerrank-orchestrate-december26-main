@@ -1,0 +1,596 @@
+{
+  "case_id": "case_466",
+  "run_id": "20261213T082651Z-d322f2",
+  "calls": [
+    {
+      "role": "understand",
+      "model": "gpt-6.1-terra",
+      "case_id": "case_466",
+      "input_tokens": 310,
+      "output_tokens": 185,
+      "cache_creation_input_tokens": 0,
+      "cache_read_input_tokens": 2027,
+      "batch": false,
+      "cache_hit": false,
+      "latency_ms": 3993,
+      "stop_reason": "end_turn",
+      "prompt_hash": "d6c2cb47d9bb6771c837fd12c116de7721a84f5a09968ca1ca3deda59692dcba",
+      "run_id": "20261213T082651Z-d322f2"
+    },
+    {
+      "role": "agent",
+      "model": "gpt-6.1-terra",
+      "case_id": "case_466",
+      "input_tokens": 1107,
+      "output_tokens": 92,
+      "cache_creation_input_tokens": 0,
+      "cache_read_input_tokens": 4642,
+      "batch": false,
+      "cache_hit": false,
+      "latency_ms": 1994,
+      "stop_reason": "tool_use",
+      "prompt_hash": "112376d50a5895c748626508b7adf2ee7af9dd339027863ec9815b536be88171",
+      "run_id": "20261213T082651Z-d322f2"
+    },
+    {
+      "role": "agent",
+      "model": "gpt-6.1-terra",
+      "case_id": "case_466",
+      "input_tokens": 562,
+      "output_tokens": 278,
+      "cache_creation_input_tokens": 0,
+      "cache_read_input_tokens": 5746,
+      "batch": false,
+      "cache_hit": false,
+      "latency_ms": 4184,
+      "stop_reason": "tool_use",
+      "prompt_hash": "413212329928d30425210005e38f9bb7dbbf5ddc55bb3c294f125cbeb5a4654d",
+      "run_id": "20261213T082651Z-d322f2"
+    },
+    {
+      "role": "agent",
+      "model": "gpt-6.1-terra",
+      "case_id": "case_466",
+      "input_tokens": 381,
+      "output_tokens": 511,
+      "cache_creation_input_tokens": 0,
+      "cache_read_input_tokens": 6305,
+      "batch": false,
+      "cache_hit": false,
+      "latency_ms": 6614,
+      "stop_reason": "tool_use",
+      "prompt_hash": "ec554391082d116270c5b4d51b25466ec8b34193d03b309835bf7b4a651305dd",
+      "run_id": "20261213T082651Z-d322f2"
+    },
+    {
+      "role": "agent",
+      "model": "gpt-6.1-terra",
+      "case_id": "case_466",
+      "input_tokens": 516,
+      "output_tokens": 494,
+      "cache_creation_input_tokens": 0,
+      "cache_read_input_tokens": 6683,
+      "batch": false,
+      "cache_hit": false,
+      "latency_ms": 6878,
+      "stop_reason": "tool_use",
+      "prompt_hash": "c249a39dddc5ef6cd9a805116e2837b6ac29ec94e817466b8a639a8008c7cde6",
+      "run_id": "20261213T082651Z-d322f2"
+    }
+  ],
+  "notes": [],
+  "request": {
+    "case_id": "case_466",
+    "campaign_id": "campaign_02",
+    "question": "Which creative earns the next $125 when the client is optimizing for net fulfilled featured Apple units and caps the late gift fulfillment rate at 6%? Count individual featured Apple units that were paid for and fulfilled, with canceled or returned units deducted.",
+    "as_of": "2026-12-20",
+    "decision_deadline": "2026-12-23",
+    "budget_usd": 125.0,
+    "objective": "max_confirmed_outcomes",
+    "success_event": "net_fulfilled_featured_apple_unit",
+    "outcome_value_usd": null,
+    "incentive_cost_usd": null,
+    "secondary_metric": "late_gift_fulfillment_rate",
+    "secondary_operator": "<=",
+    "secondary_limit_pct": 6.0,
+    "request_set": "scored",
+    "source_id": "case_466"
+  },
+  "facts": {
+    "asks": [
+      {
+        "kind": "allocation",
+        "description": "Choose which creative earns the next $125, optimizing for net fulfilled featured Apple units with late gift fulfillment rate capped at 6%."
+      }
+    ],
+    "value_terms": [],
+    "test_pricing": null,
+    "result_needed_by": null,
+    "directives": {
+      "single_lead": true,
+      "max_placements": null,
+      "named_markets": [],
+      "fill_to_cap": false,
+      "reserve_usd": null,
+      "single_block": false,
+      "other": []
+    },
+    "block_quotes": [],
+    "projection_rule": null,
+    "counting_rule": "Count individual featured Apple units that were paid for and fulfilled, deducting canceled or returned units.",
+    "named_ads": [],
+    "named_scopes": [],
+    "stated_secondary_window_days": null
+  },
+  "overview": "# Campaign block\ncampaign_id: campaign_02\nbrand: Target\nheadline: Sell more Apple gifts\nabout: Sell more Apple products at Target during the December gifting window. The campaign covers featured AirPods, Apple Watch and eligible accessories for shoppers in the Twin Cities and Chicago who can receive their order by the promised date.\nprimary metric: Net fulfilled units of featured Apple products sold through Target, within the campaign budget.\nqualifying outcome: One paid, fulfilled unit of a featured SKU attributed to the campaign. Count units using Target’s order lines and deduct cancellations and returns when the reporting window settles.\ntotal budget usd: 650 | testing allowance usd: 320\ndecision deadline: Within 72 hours of the reporting cutoff or earlier if the next holiday fulfillment window closes first.\n\n## Campaign ads (ad_id | media | cta | copy)\n- ad_06 | image | Shop Now | Shopping for Apple gifts? Check which featured products can reach your ZIP code in time for the holidays.\n- ad_07 | image | Shop Now | Shop the latest at Target. Apple AirPods Max - Blue\n- ad_08 | image | Shop Now | Explore Apple upgrades & add-ons for holiday gifting. Save 5% with Target Circle Card. See Target.com/CircleCard for details.\n- ad_09 | image | Shop Now | Apple Watch Series 12. Buy now & save 5% with Target Circle Card. Restrictions apply. See Target.com/CircleCard for details. Available at Target\n- ad_11 | image | Shop Now | Listening. Remastered. Shop AirPods Max 2 and save 5% with Target Circle Card. Restrictions apply. See Target.com/CircleCard for details. Available at Target\n- ad_145 | image | Shop Now | Check holiday pickup availability for this Apple Watch before you order.\nApple Watch Series 12. Buy now & save 5% with Target Circle Card. Restrictions apply. See Target.com/CircleCard for details. Available at Target\n\n## Peer ads, benchmarks only, never funded (ad_id | brand | media | cta | copy)\n- ad_10 | Best Buy | image | Shop Now | When you give a Garmin, they get new ways to track their health and wellness. And new reasons for holiday joy. Garmin fēnix 8 Smartwatch.\n\n# Case block\ncase_id: case_466 | as_of: 2026-12-20 | decision_deadline: 2026-12-23\nbudget_usd: 125 | objective: max_confirmed_outcomes | success_event: net_fulfilled_featured_apple_unit\noutcome_value_usd: - | incentive_cost_usd: -\nsecondary: late_gift_fulfillment_rate <= 6 percent\nquestion: Which creative earns the next $125 when the client is optimizing for net fulfilled featured Apple units and caps the late gift fulfillment rate at 6%? Count individual featured Apple units that were paid for and fulfilled, with canceled or returned units deducted.\n\n## Request facts (checked against the case)\n{\"asks\":[{\"kind\":\"allocation\",\"description\":\"Choose which creative earns the next $125, optimizing for net fulfilled featured Apple units with late gift fulfillment rate capped at 6%.\"}],\"directives\":{\"single_lead\":true},\"counting_rule\":\"Count individual featured Apple units that were paid for and fulfilled, deducting canceled or returned units.\"}\n\n## Client scopes (scope_id | eligible | scope cap usd | country | region | audience | platform | channel | device | os | language | age band)\n- scope_562 | yes | - | US | Twin Cities | Gift shoppers checking stock for same-day Apple pickup | Google Ads | google_display | mobile | iOS | en-US | 35-54\n- scope_563 | no | - | US | Chicago | Gift shoppers checking stock for same-day Apple pickup | Google Ads | google_display | mobile | Android | en-US | 35-54\n\n## Deliveries (delivery_id | ad | scope | date | spend usd | impressions | clicks | net_fulfilled_featured_apple_unit: status count report | late_gift_fulfillment_rate: status numerator/denominator report)\n- delivery_1169 | ad_09 | scope_562 | 2026-12-09 | 809.28 | 77164 | 1755 | confirmed 198 outcome-report_2443 | confirmed 49/700 secondary-report_1238\n- delivery_1170 | ad_11 | scope_562 | 2026-12-09 | 809.28 | 83873 | 3915 | confirmed 153 outcome-report_2445 | confirmed 30/750 secondary-report_1239\n- delivery_1171 | ad_09 | scope_563 | 2026-11-27 | 1011.69 | 107043 | 3906 | confirmed 252 outcome-report_2447 | confirmed 45/900 secondary-report_1240\n\n## Ad limits (limit_id | ad | scope | state | max spend usd | remaining capacity | effective | reason)\n- none\n\n## A/B tests touching this case (comparison_id: arm_id -> delivery_id; changed; held fixed)\n- none\n\n## Video segment reports available (delivery_id: rows)\n- none",
+  "events": [
+    {
+      "kind": "turn",
+      "turn": 1,
+      "model": "gpt-6.1-terra",
+      "stop_reason": "tool_use",
+      "text": null,
+      "tool_calls": [
+        {
+          "id": "call_47943b86088543c48ba05f9ff1a43280",
+          "name": "compute_all_pairs",
+          "input": {}
+        },
+        {
+          "id": "call_0c047f84e3e64bc0ad3c2064adfdc411",
+          "name": "get_ad_limits",
+          "input": {}
+        }
+      ]
+    },
+    {
+      "kind": "tool_result",
+      "turn": 1,
+      "id": "call_47943b86088543c48ba05f9ff1a43280",
+      "name": "compute_all_pairs",
+      "is_error": false,
+      "result": {
+        "budget_usd": 125.0,
+        "how_to_read": "pair_cap_usd is the most new money this plan may give the pair. Past spend in decision_entry is history: do not subtract it from pair_cap_usd. To fill a pair to its cap, allocate pair_cap_usd (or less if scope_cap_usd, shared by every ad in the scope, or the budget runs out first).",
+        "objective": "max_confirmed_outcomes",
+        "pairs": [
+          {
+            "ad_id": "ad_09",
+            "binding": null,
+            "blockers": [
+              "secondary misses the limit"
+            ],
+            "decision_entry": {
+              "ad_variant_id": "ad_09",
+              "primary": {
+                "name": "max_confirmed_outcomes",
+                "status": "confirmed",
+                "unit": "count",
+                "value": 198.0
+              },
+              "qualifying_outcomes": 198,
+              "scope": {
+                "scope_id": "scope_562"
+              },
+              "secondary": {
+                "limit": 6,
+                "meets_limit": false,
+                "name": "late_gift_fulfillment_rate",
+                "operator": "<=",
+                "status": "confirmed",
+                "unit": "percent",
+                "value": 7.0
+              },
+              "spend_usd": 809.28
+            },
+            "fundable": false,
+            "notes": [],
+            "pair_cap_usd": null,
+            "rank_value": {
+              "exact": 0.24466192170818504,
+              "order": "higher is better",
+              "status": "confirmed",
+              "value": 0.24
+            },
+            "result_id": "calc_01",
+            "scope_cap_usd": null,
+            "scope_id": "scope_562",
+            "upcoming_limits": []
+          },
+          {
+            "ad_id": "ad_11",
+            "binding": null,
+            "blockers": [],
+            "decision_entry": {
+              "ad_variant_id": "ad_11",
+              "primary": {
+                "name": "max_confirmed_outcomes",
+                "status": "confirmed",
+                "unit": "count",
+                "value": 153.0
+              },
+              "qualifying_outcomes": 153,
+              "scope": {
+                "scope_id": "scope_562"
+              },
+              "secondary": {
+                "limit": 6,
+                "meets_limit": true,
+                "name": "late_gift_fulfillment_rate",
+                "operator": "<=",
+                "status": "confirmed",
+                "unit": "percent",
+                "value": 4.0
+              },
+              "spend_usd": 809.28
+            },
+            "fundable": true,
+            "notes": [],
+            "pair_cap_usd": null,
+            "rank_value": {
+              "exact": 0.18905693950177935,
+              "order": "higher is better",
+              "status": "confirmed",
+              "value": 0.19
+            },
+            "result_id": "calc_02",
+            "scope_cap_usd": null,
+            "scope_id": "scope_562",
+            "upcoming_limits": []
+          }
+        ]
+      }
+    },
+    {
+      "kind": "tool_result",
+      "turn": 1,
+      "id": "call_0c047f84e3e64bc0ad3c2064adfdc411",
+      "name": "get_ad_limits",
+      "is_error": false,
+      "result": {
+        "as_of": "2026-12-20",
+        "limits": []
+      }
+    },
+    {
+      "kind": "turn",
+      "turn": 2,
+      "model": "gpt-6.1-terra",
+      "stop_reason": "tool_use",
+      "text": null,
+      "tool_calls": [
+        {
+          "id": "call_9a8e469938f74982870c7e7656eb666d",
+          "name": "get_creative",
+          "input": {
+            "ad_id": "ad_11"
+          }
+        },
+        {
+          "id": "call_0d2a129097e44b9599b2c81b06a19286",
+          "name": "inspect_media",
+          "input": {
+            "ad_id": "ad_11",
+            "focus": "Identify the featured product and visible headline for identifying the funded creative."
+          }
+        }
+      ]
+    },
+    {
+      "kind": "tool_result",
+      "turn": 2,
+      "id": "call_9a8e469938f74982870c7e7656eb666d",
+      "name": "get_creative",
+      "is_error": false,
+      "result": {
+        "ad_copy": "Listening. Remastered. Shop AirPods Max 2 and save 5% with Target Circle Card. Restrictions apply. See Target.com/CircleCard for details. Available at Target",
+        "ad_id": "ad_11",
+        "ad_source": "campaign",
+        "brand": "Target",
+        "campaign_id": "campaign_02",
+        "cta": "Shop Now",
+        "file": "airpods-max-sound-waves-3648227128660176.jpg",
+        "media_type": "image",
+        "notes": []
+      }
+    },
+    {
+      "kind": "tool_result",
+      "turn": 2,
+      "id": "call_0d2a129097e44b9599b2c81b06a19286",
+      "name": "inspect_media",
+      "is_error": false,
+      "result": {
+        "ad_copy": "Listening. Remastered. Shop AirPods Max 2 and save 5% with Target Circle Card. Restrictions apply. See Target.com/CircleCard for details. Available at Target",
+        "ad_id": "ad_11",
+        "cta": "Shop Now",
+        "focus": "Identify the featured product and visible headline for identifying the funded creative.",
+        "media_type": "image",
+        "notes": [],
+        "reading": {
+          "elements": [
+            "Apple logo and product name",
+            "Nested over-ear headphones in multiple colors",
+            "Light plain background"
+          ],
+          "notable_details": [
+            "No price, offer, or call-to-action graphic is visible."
+          ],
+          "on_image_text": [
+            "AirPods Max 2"
+          ],
+          "people": null,
+          "product_visible": true,
+          "store_or_market_named": null,
+          "summary": "A still image shows several pairs of over-ear headphones arranged in a nested, multicolored display beneath the Apple logo and the text “AirPods Max 2.” No call to action is shown.",
+          "text_language": "English"
+        }
+      }
+    },
+    {
+      "kind": "turn",
+      "turn": 3,
+      "model": "gpt-6.1-terra",
+      "stop_reason": "tool_use",
+      "text": null,
+      "tool_calls": [
+        {
+          "id": "call_40e292693a064d328ef153fe13875474",
+          "name": "check_plan",
+          "input": {
+            "plan": {
+              "allocations": [
+                {
+                  "ad_variant_id": "ad_11",
+                  "scope": {
+                    "scope_id": "scope_562"
+                  },
+                  "allocation_usd": 125
+                }
+              ],
+              "decision_metrics": [
+                {
+                  "ad_variant_id": "ad_09",
+                  "primary": {
+                    "name": "max_confirmed_outcomes",
+                    "status": "confirmed",
+                    "unit": "count",
+                    "value": 198.0
+                  },
+                  "qualifying_outcomes": 198,
+                  "scope": {
+                    "scope_id": "scope_562"
+                  },
+                  "secondary": {
+                    "limit": 6,
+                    "meets_limit": false,
+                    "name": "late_gift_fulfillment_rate",
+                    "operator": "<=",
+                    "status": "confirmed",
+                    "unit": "percent",
+                    "value": 7.0
+                  },
+                  "spend_usd": 809.28
+                },
+                {
+                  "ad_variant_id": "ad_11",
+                  "primary": {
+                    "name": "max_confirmed_outcomes",
+                    "status": "confirmed",
+                    "unit": "count",
+                    "value": 153.0
+                  },
+                  "qualifying_outcomes": 153,
+                  "scope": {
+                    "scope_id": "scope_562"
+                  },
+                  "secondary": {
+                    "limit": 6,
+                    "meets_limit": true,
+                    "name": "late_gift_fulfillment_rate",
+                    "operator": "<=",
+                    "status": "confirmed",
+                    "unit": "percent",
+                    "value": 4.0
+                  },
+                  "spend_usd": 809.28
+                }
+              ],
+              "creative_recommendations": [],
+              "comparisons": [],
+              "evidence_refs": [
+                {
+                  "source_id": "case_466",
+                  "detail": "$125 budget, single lead, eligible Twin Cities placement and late fulfillment rate at most 6%; count paid fulfilled featured units net of cancellations and returns."
+                },
+                {
+                  "source_id": "outcome-report_2443",
+                  "detail": "ad_09 confirmed net fulfilled units."
+                },
+                {
+                  "source_id": "secondary-report_1238",
+                  "detail": "ad_09 late fulfillment rate fails."
+                },
+                {
+                  "source_id": "outcome-report_2445",
+                  "detail": "ad_11 confirmed net fulfilled units."
+                },
+                {
+                  "source_id": "secondary-report_1239",
+                  "detail": "ad_11 late fulfillment rate passes."
+                },
+                {
+                  "source_id": "ad_11",
+                  "detail": "Identifies the AirPods Max 2 creative."
+                }
+              ],
+              "rationale": "Fund ad_11 in Twin Cities scope_562 with all $125: its 153 confirmed net fulfilled units and 4% late rate pass, while ad_09 has 198 units but fails at 7%. A confirmed reduction of ad_09's late rate to 6% or below could change the lead; no budget is unallocated.",
+              "calc_result_ids": [
+                "calc_01",
+                "calc_02"
+              ]
+            }
+          }
+        }
+      ]
+    },
+    {
+      "kind": "tool_result",
+      "turn": 3,
+      "id": "call_40e292693a064d328ef153fe13875474",
+      "name": "check_plan",
+      "is_error": false,
+      "result": {
+        "status": "OK",
+        "warnings": []
+      }
+    },
+    {
+      "kind": "turn",
+      "turn": 4,
+      "model": "gpt-6.1-terra",
+      "stop_reason": "tool_use",
+      "text": null,
+      "tool_calls": [
+        {
+          "id": "call_bd9f7c86d81643bb8e6885f20dc76bd3",
+          "name": "submit_plan",
+          "input": {
+            "plan": {
+              "allocations": [
+                {
+                  "ad_variant_id": "ad_11",
+                  "scope": {
+                    "scope_id": "scope_562"
+                  },
+                  "allocation_usd": 125
+                }
+              ],
+              "decision_metrics": [
+                {
+                  "ad_variant_id": "ad_09",
+                  "primary": {
+                    "name": "max_confirmed_outcomes",
+                    "status": "confirmed",
+                    "unit": "count",
+                    "value": 198.0
+                  },
+                  "qualifying_outcomes": 198,
+                  "scope": {
+                    "scope_id": "scope_562"
+                  },
+                  "secondary": {
+                    "limit": 6,
+                    "meets_limit": false,
+                    "name": "late_gift_fulfillment_rate",
+                    "operator": "<=",
+                    "status": "confirmed",
+                    "unit": "percent",
+                    "value": 7.0
+                  },
+                  "spend_usd": 809.28
+                },
+                {
+                  "ad_variant_id": "ad_11",
+                  "primary": {
+                    "name": "max_confirmed_outcomes",
+                    "status": "confirmed",
+                    "unit": "count",
+                    "value": 153.0
+                  },
+                  "qualifying_outcomes": 153,
+                  "scope": {
+                    "scope_id": "scope_562"
+                  },
+                  "secondary": {
+                    "limit": 6,
+                    "meets_limit": true,
+                    "name": "late_gift_fulfillment_rate",
+                    "operator": "<=",
+                    "status": "confirmed",
+                    "unit": "percent",
+                    "value": 4.0
+                  },
+                  "spend_usd": 809.28
+                }
+              ],
+              "creative_recommendations": [],
+              "comparisons": [],
+              "evidence_refs": [
+                {
+                  "source_id": "case_466",
+                  "detail": "$125 budget, single lead, eligible Twin Cities placement and late fulfillment rate at most 6%; count paid fulfilled featured units net of cancellations and returns."
+                },
+                {
+                  "source_id": "outcome-report_2443",
+                  "detail": "ad_09 confirmed net fulfilled units."
+                },
+                {
+                  "source_id": "secondary-report_1238",
+                  "detail": "ad_09 late fulfillment rate fails."
+                },
+                {
+                  "source_id": "outcome-report_2445",
+                  "detail": "ad_11 confirmed net fulfilled units."
+                },
+                {
+                  "source_id": "secondary-report_1239",
+                  "detail": "ad_11 late fulfillment rate passes."
+                },
+                {
+                  "source_id": "ad_11",
+                  "detail": "Identifies the AirPods Max 2 creative."
+                }
+              ],
+              "rationale": "Fund ad_11 in Twin Cities scope_562 with all $125: its 153 confirmed net fulfilled units and 4% late rate pass, while ad_09 has 198 units but fails at 7%. A confirmed reduction of ad_09's late rate to 6% or below could change the lead; no budget is unallocated.",
+              "calc_result_ids": [
+                "calc_01",
+                "calc_02"
+              ]
+            }
+          }
+        }
+      ]
+    },
+    {
+      "kind": "review",
+      "turn": 4,
+      "ok": true,
+      "errors": [],
+      "warnings": [],
+      "round": 0
+    },
+    {
+      "kind": "tool_result",
+      "turn": 4,
+      "id": "call_bd9f7c86d81643bb8e6885f20dc76bd3",
+      "name": "submit_plan",
+      "is_error": false,
+      "result": {
+        "status": "accepted"
+      }
+    },
+    {
+      "kind": "evidence_completed",
+      "added": [
+        "delivery_1170"
+      ]
+    },
+    {
+      "kind": "final",
+      "status": "accepted",
+      "turns": 4,
+      "validation": []
+    }
+  ],
+  "final_row": {
+    "case_id": "case_466",
+    "allocations_json": "[{\"ad_variant_id\":\"ad_11\",\"scope\":{\"scope_id\":\"scope_562\"},\"allocation_usd\":125}]",
+    "unallocated_budget_usd": "0",
+    "decision_metrics_json": "[{\"ad_variant_id\":\"ad_09\",\"scope\":{\"scope_id\":\"scope_562\"},\"primary\":{\"name\":\"max_confirmed_outcomes\",\"value\":198.0,\"unit\":\"count\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"late_gift_fulfillment_rate\",\"value\":7.0,\"unit\":\"percent\",\"status\":\"confirmed\",\"operator\":\"<=\",\"limit\":6,\"meets_limit\":false},\"spend_usd\":809.28,\"qualifying_outcomes\":198.0},{\"ad_variant_id\":\"ad_11\",\"scope\":{\"scope_id\":\"scope_562\"},\"primary\":{\"name\":\"max_confirmed_outcomes\",\"value\":153.0,\"unit\":\"count\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"late_gift_fulfillment_rate\",\"value\":4.0,\"unit\":\"percent\",\"status\":\"confirmed\",\"operator\":\"<=\",\"limit\":6,\"meets_limit\":true},\"spend_usd\":809.28,\"qualifying_outcomes\":153.0}]",
+    "creative_recommendations_json": "[]",
+    "comparisons_json": "[]",
+    "evidence_refs_json": "[{\"source_id\":\"case_466\",\"detail\":\"$125 budget, single lead, eligible Twin Cities placement and late fulfillment rate at most 6%; count paid fulfilled featured units net of cancellations and returns.\"},{\"source_id\":\"outcome-report_2443\",\"detail\":\"ad_09 confirmed net fulfilled units.\"},{\"source_id\":\"secondary-report_1238\",\"detail\":\"ad_09 late fulfillment rate fails.\"},{\"source_id\":\"outcome-report_2445\",\"detail\":\"ad_11 confirmed net fulfilled units.\"},{\"source_id\":\"secondary-report_1239\",\"detail\":\"ad_11 late fulfillment rate passes.\"},{\"source_id\":\"ad_11\",\"detail\":\"Identifies the AirPods Max 2 creative.\"},{\"source_id\":\"delivery_1170\",\"detail\":\"delivery behind the spend and outcomes of ad_11 in scope_562\"}]",
+    "rationale": "Fund ad_11 in Twin Cities scope_562 with all $125: its 153 confirmed net fulfilled units and 4% late rate pass, while ad_09 has 198 units but fails at 7%. A confirmed reduction of ad_09's late rate to 6% or below could change the lead; no budget is unallocated."
+  }
+}

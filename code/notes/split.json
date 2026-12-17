@@ -1,0 +1,78 @@
+{
+  "version": 1,
+  "fixed_on": "2026-12-13",
+  "rule": "evals.md 8.1: about 12 held out, stratified by objective. The only max_confirmed_outcomes sample, one of the two net_value samples and two of the four '>=' samples are held out; the rest are cost_per_outcome '<=' samples ordered by sha256('split-v1:' + case_id). Samples already run or whose worked row was read before the split are kept out of the held-out picks where the rule allows.",
+  "prompt_example_exclusions": [],
+  "prompt_example_note": "understand.md uses two invented examples, not samples; agent_system.md has none.",
+  "seen_before_split": {
+    "agent_runs": [
+      "case_01",
+      "case_03",
+      "case_09",
+      "case_12",
+      "case_17",
+      "case_32",
+      "case_33",
+      "case_34",
+      "case_636",
+      "case_637"
+    ],
+    "worked_row_read_for_evaluator_fixes": [
+      "case_05",
+      "case_06",
+      "case_09",
+      "case_10",
+      "case_12",
+      "case_16",
+      "case_25",
+      "case_27",
+      "case_28",
+      "case_636"
+    ]
+  },
+  "contamination": {
+    "case_03": "the only max_confirmed_outcomes sample; its agent row was compared with the worked plan in P5",
+    "case_27": "one of two net_value samples (the other, case_12, was run in P5); its worked rationale was read while fixing evaluator check EV-R10"
+  },
+  "tuning": [
+    "case_01",
+    "case_02",
+    "case_05",
+    "case_06",
+    "case_07",
+    "case_09",
+    "case_10",
+    "case_12",
+    "case_13",
+    "case_15",
+    "case_16",
+    "case_17",
+    "case_18",
+    "case_22",
+    "case_24",
+    "case_25",
+    "case_26",
+    "case_28",
+    "case_29",
+    "case_30",
+    "case_32",
+    "case_33",
+    "case_34",
+    "case_636",
+    "case_637"
+  ],
+  "held_out": [
+    "case_03",
+    "case_04",
+    "case_08",
+    "case_11",
+    "case_14",
+    "case_19",
+    "case_20",
+    "case_21",
+    "case_23",
+    "case_27",
+    "case_31",
+    "case_35"
+  ]
+}

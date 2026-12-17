@@ -1,0 +1,966 @@
+{
+  "case_id": "case_336",
+  "run_id": "20261213T082651Z-d322f2",
+  "calls": [
+    {
+      "role": "understand",
+      "model": "gpt-6.1-terra",
+      "case_id": "case_336",
+      "input_tokens": 333,
+      "output_tokens": 200,
+      "cache_creation_input_tokens": 0,
+      "cache_read_input_tokens": 2027,
+      "batch": false,
+      "cache_hit": false,
+      "latency_ms": 3754,
+      "stop_reason": "end_turn",
+      "prompt_hash": "5b70dc8f55df9d56c7921204afcc3744927808c98c0d960312f98f4bdd5e9f76",
+      "run_id": "20261213T082651Z-d322f2"
+    },
+    {
+      "role": "agent",
+      "model": "gpt-6.1-terra",
+      "case_id": "case_336",
+      "input_tokens": 1112,
+      "output_tokens": 146,
+      "cache_creation_input_tokens": 0,
+      "cache_read_input_tokens": 4642,
+      "batch": false,
+      "cache_hit": false,
+      "latency_ms": 2879,
+      "stop_reason": "tool_use",
+      "prompt_hash": "c48f5ca26c5cd11d333131f6bb46acfa6b22086c9554f47789279f3e7e338438",
+      "run_id": "20261213T082651Z-d322f2"
+    },
+    {
+      "role": "agent",
+      "model": "gpt-6.1-terra",
+      "case_id": "case_336",
+      "input_tokens": 1259,
+      "output_tokens": 143,
+      "cache_creation_input_tokens": 0,
+      "cache_read_input_tokens": 5751,
+      "batch": false,
+      "cache_hit": false,
+      "latency_ms": 2786,
+      "stop_reason": "tool_use",
+      "prompt_hash": "f5ab6b3a6507796b29c106c8b654e5888b3a9f8ab8f9a51b8b9a2456108aabba",
+      "run_id": "20261213T082651Z-d322f2"
+    },
+    {
+      "role": "agent",
+      "model": "gpt-6.1-terra",
+      "case_id": "case_336",
+      "input_tokens": 1020,
+      "output_tokens": 645,
+      "cache_creation_input_tokens": 0,
+      "cache_read_input_tokens": 7007,
+      "batch": false,
+      "cache_hit": false,
+      "latency_ms": 8792,
+      "stop_reason": "tool_use",
+      "prompt_hash": "662170d7c9b15c527a6e75d440f296a9f09060cd3028f1b27ad055d5e37305cd",
+      "run_id": "20261213T082651Z-d322f2"
+    },
+    {
+      "role": "agent",
+      "model": "gpt-6.1-terra",
+      "case_id": "case_336",
+      "input_tokens": 619,
+      "output_tokens": 597,
+      "cache_creation_input_tokens": 0,
+      "cache_read_input_tokens": 8024,
+      "batch": false,
+      "cache_hit": false,
+      "latency_ms": 8225,
+      "stop_reason": "tool_use",
+      "prompt_hash": "4375175fa29c5d03c624800630d4dda11ed1c81557f27b0dc469f6434851fb3c",
+      "run_id": "20261213T082651Z-d322f2"
+    }
+  ],
+  "notes": [],
+  "request": {
+    "case_id": "case_336",
+    "campaign_id": "campaign_14",
+    "question": "A past campaign report looks stronger. Does it give us a usable benchmark for this client, and where should we spend for eligible attributed first app opens? Use delivery_2191 as the reference extract for this review. Count one eligible first app open following a new install attributed to the ad.",
+    "as_of": "2026-09-19",
+    "decision_deadline": "2026-09-21",
+    "budget_usd": 140.0,
+    "objective": "cost_per_outcome",
+    "success_event": "eligible_attributed_first_app_open",
+    "outcome_value_usd": null,
+    "incentive_cost_usd": null,
+    "secondary_metric": "install_eligibility_rejection_rate",
+    "secondary_operator": "<=",
+    "secondary_limit_pct": 5.0,
+    "request_set": "scored",
+    "source_id": "case_336"
+  },
+  "facts": {
+    "asks": [
+      {
+        "kind": "peer_benchmark_check",
+        "description": "Assess whether the stronger past campaign report provides a usable benchmark for this client."
+      },
+      {
+        "kind": "allocation",
+        "description": "Recommend where to spend for eligible attributed first app opens."
+      }
+    ],
+    "value_terms": [],
+    "test_pricing": null,
+    "result_needed_by": null,
+    "directives": {
+      "single_lead": false,
+      "max_placements": null,
+      "named_markets": [],
+      "fill_to_cap": false,
+      "reserve_usd": null,
+      "single_block": false,
+      "other": [
+        "Use delivery_2191 as the reference extract for the review."
+      ]
+    },
+    "block_quotes": [],
+    "projection_rule": null,
+    "counting_rule": "One eligible first app open following a new install attributed to the ad.",
+    "named_ads": [],
+    "named_scopes": [],
+    "stated_secondary_window_days": null
+  },
+  "overview": "# Campaign block\ncampaign_id: campaign_14\nbrand: DraftKings\nheadline: Get football fans through their first app session\nabout: Get eligible adult football fans in the exercise’s designated US areas to install and open the DraftKings fantasy app for the first time. The exercise ends at the first app open.\nprimary metric: Cost per eligible first app open.\nqualifying outcome: One attributed first app open after an eligible new install.\ntotal budget usd: 600 | testing allowance usd: 300\ndecision deadline: Within two days of the reporting cutoff and before the designated game window.\n\n## Campaign ads (ad_id | media | cta | copy)\n- ad_63 | image | Install Now | Want to see how Battle Royale works? Eligible adults can open the DraftKings fantasy app and explore the format.\n- ad_64 | image | Install Now | New to the DraftKings fantasy app? Eligible adults can download it and see what the first session looks like.\n- ad_65 | image | Install Now | Get in on the action and take your shot to win BIG all season long!🏈 Play DraftKings DFS today!\n- ad_66 | image | Install Now | Introducing the new way to play - Battle Royale!🏈 Snake Drafts. BIG Same-Day Prizes!\n- ad_164 | image | Install Now | Eligible adults can open the fantasy app to see the Battle Royale format.\nWant to see how Battle Royale works? Eligible adults can open the DraftKings fantasy app and explore the format.\n- ad_165 | image | Learn More | Eligible adults can open the fantasy app to see the Battle Royale format.\nWant to see how Battle Royale works? Eligible adults can open the DraftKings fantasy app and explore the format.\n\n## Peer ads, benchmarks only, never funded (ad_id | brand | media | cta | copy)\n- none\n\n# Case block\ncase_id: case_336 | as_of: 2026-09-19 | decision_deadline: 2026-09-21\nbudget_usd: 140 | objective: cost_per_outcome | success_event: eligible_attributed_first_app_open\noutcome_value_usd: - | incentive_cost_usd: -\nsecondary: install_eligibility_rejection_rate <= 5 percent\nquestion: A past campaign report looks stronger. Does it give us a usable benchmark for this client, and where should we spend for eligible attributed first app opens? Use delivery_2191 as the reference extract for this review. Count one eligible first app open following a new install attributed to the ad.\n\n## Request facts (checked against the case)\n{\"asks\":[{\"kind\":\"peer_benchmark_check\",\"description\":\"Assess whether the stronger past campaign report provides a usable benchmark for this client.\"},{\"kind\":\"allocation\",\"description\":\"Recommend where to spend for eligible attributed first app opens.\"}],\"directives\":{\"other\":[\"Use delivery_2191 as the reference extract for the review.\"]},\"counting_rule\":\"One eligible first app open following a new install attributed to the ad.\"}\n\n## Client scopes (scope_id | eligible | scope cap usd | country | region | audience | platform | channel | device | os | language | age band)\n- scope_1245 | no | - | US | designated area A | Adult football fans checking the fantasy contest format | Facebook | facebook_feed | mobile | iOS | en-US | 18+\n- scope_1246 | yes | 140 | US | designated area A | Adult football fans checking the fantasy contest format | Facebook | facebook_feed | mobile | iOS | en-US | 18+\n- scope_1247 | no | - | US | designated area B | Adult football fans checking the fantasy contest format | Facebook | facebook_feed | mobile | Android | en-US | 18+\n\n## Deliveries (delivery_id | ad | scope | date | spend usd | impressions | clicks | eligible_attributed_first_app_open: status count report | install_eligibility_rejection_rate: status numerator/denominator report)\n- delivery_2188 | ad_63 | scope_1246 | 2026-09-08 | 741.6 | 63027 | 1494 | confirmed 171 outcome-report_4597 | confirmed 9/351 secondary-report_2224\n- delivery_2189 | ad_64 | scope_1246 | 2026-09-08 | 741.6 | 65626 | 1606 | confirmed 135 outcome-report_4599 | confirmed 9/432 secondary-report_2225\n- delivery_2190 | ad_64 | scope_1247 | 2026-08-11 | 873.45 | 92768 | 4466 | confirmed 261 outcome-report_4601 | confirmed 36/1251 secondary-report_2226\n- delivery_2191 | ad_63 | scope_1245 | 2026-08-18 | 700.38 | 73881 | 1791 | unavailable - - | unavailable -/- -\n\n## Ad limits (limit_id | ad | scope | state | max spend usd | remaining capacity | effective | reason)\n- none\n\n## A/B tests touching this case (comparison_id: arm_id -> delivery_id; changed; held fixed)\n- none\n\n## Video segment reports available (delivery_id: rows)\n- none",
+  "events": [
+    {
+      "kind": "turn",
+      "turn": 1,
+      "model": "gpt-6.1-terra",
+      "stop_reason": "tool_use",
+      "text": null,
+      "tool_calls": [
+        {
+          "id": "call_f51851144c4e4d7d90c0b28cb6c7df4f",
+          "name": "compute_all_pairs",
+          "input": {}
+        },
+        {
+          "id": "call_946ce09f36a345138b1c1380cc2a0613",
+          "name": "get_outcomes",
+          "input": {
+            "delivery_id": "delivery_2191"
+          }
+        },
+        {
+          "id": "call_be5ff90378cd4d9e82b97e6e778299f3",
+          "name": "get_secondary",
+          "input": {
+            "delivery_id": "delivery_2191",
+            "metric": "install_eligibility_rejection_rate"
+          }
+        },
+        {
+          "id": "call_4da8cfcc9cc74c2280316d949242c061",
+          "name": "list_peer_ads",
+          "input": {
+            "campaign_id": "campaign_14"
+          }
+        },
+        {
+          "id": "call_7df59cc9729b4e6bb71a8c9d2ceaca87",
+          "name": "list_case_scopes",
+          "input": {
+            "case_id": "case_336"
+          }
+        },
+        {
+          "id": "call_9b0b9fbf83aa48f3bae095367fc83efb",
+          "name": "get_ad_limits",
+          "input": {}
+        }
+      ]
+    },
+    {
+      "kind": "tool_result",
+      "turn": 1,
+      "id": "call_f51851144c4e4d7d90c0b28cb6c7df4f",
+      "name": "compute_all_pairs",
+      "is_error": false,
+      "result": {
+        "budget_usd": 140.0,
+        "how_to_read": "pair_cap_usd is the most new money this plan may give the pair. Past spend in decision_entry is history: do not subtract it from pair_cap_usd. To fill a pair to its cap, allocate pair_cap_usd (or less if scope_cap_usd, shared by every ad in the scope, or the budget runs out first).",
+        "objective": "cost_per_outcome",
+        "pairs": [
+          {
+            "ad_id": "ad_63",
+            "binding": "scope_cap",
+            "blockers": [],
+            "decision_entry": {
+              "ad_variant_id": "ad_63",
+              "primary": {
+                "name": "cost_per_outcome",
+                "status": "confirmed",
+                "unit": "USD",
+                "value": 4.34
+              },
+              "qualifying_outcomes": 171,
+              "scope": {
+                "scope_id": "scope_1246"
+              },
+              "secondary": {
+                "limit": 5,
+                "meets_limit": true,
+                "name": "install_eligibility_rejection_rate",
+                "operator": "<=",
+                "status": "confirmed",
+                "unit": "percent",
+                "value": 2.56
+              },
+              "spend_usd": 741.6
+            },
+            "fundable": true,
+            "notes": [],
+            "pair_cap_usd": 140.0,
+            "rank_value": {
+              "exact": 4.336842105263158,
+              "order": "lower is better",
+              "status": "confirmed",
+              "value": 4.34
+            },
+            "result_id": "calc_01",
+            "scope_cap_usd": 140.0,
+            "scope_id": "scope_1246",
+            "upcoming_limits": []
+          },
+          {
+            "ad_id": "ad_64",
+            "binding": "scope_cap",
+            "blockers": [],
+            "decision_entry": {
+              "ad_variant_id": "ad_64",
+              "primary": {
+                "name": "cost_per_outcome",
+                "status": "confirmed",
+                "unit": "USD",
+                "value": 5.49
+              },
+              "qualifying_outcomes": 135,
+              "scope": {
+                "scope_id": "scope_1246"
+              },
+              "secondary": {
+                "limit": 5,
+                "meets_limit": true,
+                "name": "install_eligibility_rejection_rate",
+                "operator": "<=",
+                "status": "confirmed",
+                "unit": "percent",
+                "value": 2.08
+              },
+              "spend_usd": 741.6
+            },
+            "fundable": true,
+            "notes": [],
+            "pair_cap_usd": 140.0,
+            "rank_value": {
+              "exact": 5.493333333333333,
+              "order": "lower is better",
+              "status": "confirmed",
+              "value": 5.49
+            },
+            "result_id": "calc_02",
+            "scope_cap_usd": 140.0,
+            "scope_id": "scope_1246",
+            "upcoming_limits": []
+          }
+        ]
+      }
+    },
+    {
+      "kind": "tool_result",
+      "turn": 1,
+      "id": "call_946ce09f36a345138b1c1380cc2a0613",
+      "name": "get_outcomes",
+      "is_error": false,
+      "result": {
+        "as_of": "2026-09-19",
+        "delivery_id": "delivery_2191",
+        "snapshots": [
+          {
+            "count": 450,
+            "delivery_id": "delivery_2191",
+            "event": "landing_engaged_session",
+            "measurement_definition": "Engaged sessions. The final day is a partial export. Reporting window 2026-08-12 through 2026-08-18.",
+            "report_id": "outcome-report_4603",
+            "reported_on": "2026-08-19",
+            "settles_on": null,
+            "source_id": "outcome-report_4603",
+            "stage": "funnel",
+            "status": "confirmed"
+          },
+          {
+            "count": 8703,
+            "delivery_id": "delivery_2191",
+            "event": "landing_page_session",
+            "measurement_definition": "Session denominator for this dashboard. The final day is incomplete.",
+            "report_id": "outcome-report_4604",
+            "reported_on": "2026-08-19",
+            "settles_on": null,
+            "source_id": "outcome-report_4604",
+            "stage": "funnel",
+            "status": "confirmed"
+          }
+        ]
+      }
+    },
+    {
+      "kind": "tool_result",
+      "turn": 1,
+      "id": "call_be5ff90378cd4d9e82b97e6e778299f3",
+      "name": "get_secondary",
+      "is_error": false,
+      "result": {
+        "as_of": "2026-09-19",
+        "snapshot": {
+          "delivery_id": "delivery_2191",
+          "denominator": null,
+          "metric": "install_eligibility_rejection_rate",
+          "numerator": null,
+          "report_id": null,
+          "reported_on": null,
+          "settles_on": null,
+          "source_id": null,
+          "stated_window_days": null,
+          "status": "unavailable",
+          "window_days": null
+        }
+      }
+    },
+    {
+      "kind": "tool_result",
+      "turn": 1,
+      "id": "call_4da8cfcc9cc74c2280316d949242c061",
+      "name": "list_peer_ads",
+      "is_error": false,
+      "result": {
+        "as_of": "2026-09-19",
+        "peer_ads": []
+      }
+    },
+    {
+      "kind": "tool_result",
+      "turn": 1,
+      "id": "call_7df59cc9729b4e6bb71a8c9d2ceaca87",
+      "name": "list_case_scopes",
+      "is_error": false,
+      "result": {
+        "case_id": "case_336",
+        "scopes": [
+          {
+            "age_band": "18+",
+            "audience": "Adult football fans checking the fantasy contest format",
+            "case_id": "case_336",
+            "channel": "facebook_feed",
+            "country": "US",
+            "device": "mobile",
+            "eligible": false,
+            "language": "en-US",
+            "max_spend_usd": null,
+            "os": "iOS",
+            "platform": "Facebook",
+            "region": "designated area A",
+            "scope_id": "scope_1245",
+            "source_id": "scope_1245"
+          },
+          {
+            "age_band": "18+",
+            "audience": "Adult football fans checking the fantasy contest format",
+            "case_id": "case_336",
+            "channel": "facebook_feed",
+            "country": "US",
+            "device": "mobile",
+            "eligible": true,
+            "language": "en-US",
+            "max_spend_usd": 140.0,
+            "os": "iOS",
+            "platform": "Facebook",
+            "region": "designated area A",
+            "scope_id": "scope_1246",
+            "source_id": "scope_1246"
+          },
+          {
+            "age_band": "18+",
+            "audience": "Adult football fans checking the fantasy contest format",
+            "case_id": "case_336",
+            "channel": "facebook_feed",
+            "country": "US",
+            "device": "mobile",
+            "eligible": false,
+            "language": "en-US",
+            "max_spend_usd": null,
+            "os": "Android",
+            "platform": "Facebook",
+            "region": "designated area B",
+            "scope_id": "scope_1247",
+            "source_id": "scope_1247"
+          }
+        ]
+      }
+    },
+    {
+      "kind": "tool_result",
+      "turn": 1,
+      "id": "call_9b0b9fbf83aa48f3bae095367fc83efb",
+      "name": "get_ad_limits",
+      "is_error": false,
+      "result": {
+        "as_of": "2026-09-19",
+        "limits": []
+      }
+    },
+    {
+      "kind": "turn",
+      "turn": 2,
+      "model": "gpt-6.1-terra",
+      "stop_reason": "tool_use",
+      "text": null,
+      "tool_calls": [
+        {
+          "id": "call_ced16a00cbd74900aa9202e81c687f2a",
+          "name": "compute_metrics",
+          "input": {
+            "delivery_ids": [
+              "delivery_2191"
+            ],
+            "metrics": [
+              "primary",
+              "secondary",
+              "ctr",
+              "funnel"
+            ]
+          }
+        },
+        {
+          "id": "call_b4bdc77c7c44413ab4914cd8e515dcdc",
+          "name": "get_outcomes",
+          "input": {
+            "delivery_id": "delivery_2188"
+          }
+        },
+        {
+          "id": "call_d19a3292f2c443628f402dc777a643e4",
+          "name": "get_outcomes",
+          "input": {
+            "delivery_id": "delivery_2189"
+          }
+        },
+        {
+          "id": "call_8ffbba777d2f414aae947c7c9184e750",
+          "name": "get_brief",
+          "input": {
+            "campaign_id": "campaign_14"
+          }
+        }
+      ]
+    },
+    {
+      "kind": "tool_result",
+      "turn": 2,
+      "id": "call_ced16a00cbd74900aa9202e81c687f2a",
+      "name": "compute_metrics",
+      "is_error": false,
+      "result": {
+        "cohort": {
+          "pooled": false,
+          "settled_delivery_ids": [],
+          "settled_outcomes": null,
+          "settled_spend_usd": null,
+          "status": "unavailable",
+          "unsettled": [
+            {
+              "delivery_id": "delivery_2191",
+              "spend_usd": 700.38,
+              "status": "unavailable"
+            }
+          ]
+        },
+        "metrics": [
+          {
+            "exact": null,
+            "name": "cost_per_outcome",
+            "role": "primary",
+            "sources": [
+              "delivery_2191"
+            ],
+            "status": "unavailable",
+            "unit": "USD",
+            "value": null
+          },
+          {
+            "exact": null,
+            "limit": 5,
+            "name": "install_eligibility_rejection_rate",
+            "operator": "<=",
+            "sources": [
+              "delivery_2191"
+            ],
+            "status": "unavailable",
+            "unit": "percent",
+            "value": null
+          },
+          {
+            "clicks": 1791,
+            "exact": 2.4241685954440246,
+            "impressions": 73881,
+            "name": "ctr",
+            "sources": [
+              "delivery_2191"
+            ],
+            "status": "confirmed",
+            "unit": "percent",
+            "value": 2.42
+          },
+          {
+            "name": "funnel",
+            "steps": [
+              {
+                "count": 8703,
+                "event": "landing_page_session",
+                "sources": [
+                  "outcome-report_4604"
+                ],
+                "stage": "funnel",
+                "status": "confirmed",
+                "step_rate_pct": null
+              },
+              {
+                "count": 450,
+                "event": "landing_engaged_session",
+                "sources": [
+                  "outcome-report_4603"
+                ],
+                "stage": "funnel",
+                "status": "confirmed",
+                "step_rate_pct": 5.17
+              }
+            ]
+          }
+        ],
+        "notes": [],
+        "objective": "cost_per_outcome",
+        "result_id": "calc_03",
+        "selection": {
+          "ad_id": null,
+          "delivery_ids": [
+            "delivery_2191"
+          ],
+          "scope_id": null
+        }
+      }
+    },
+    {
+      "kind": "tool_result",
+      "turn": 2,
+      "id": "call_b4bdc77c7c44413ab4914cd8e515dcdc",
+      "name": "get_outcomes",
+      "is_error": false,
+      "result": {
+        "as_of": "2026-09-19",
+        "delivery_id": "delivery_2188",
+        "snapshots": [
+          {
+            "count": 351,
+            "delivery_id": "delivery_2188",
+            "event": "eligible_app_install",
+            "measurement_definition": null,
+            "report_id": "outcome-report_4596",
+            "reported_on": "2026-09-11",
+            "settles_on": null,
+            "source_id": "outcome-report_4596",
+            "stage": "funnel",
+            "status": "confirmed"
+          },
+          {
+            "count": 1494,
+            "delivery_id": "delivery_2188",
+            "event": "outbound_click",
+            "measurement_definition": "Paid outbound clicks. Reporting window 2026-09-02 through 2026-09-08.",
+            "report_id": "outcome-report_4602",
+            "reported_on": "2026-09-09",
+            "settles_on": null,
+            "source_id": "outcome-report_4602",
+            "stage": "funnel",
+            "status": "confirmed"
+          },
+          {
+            "count": 171,
+            "delivery_id": "delivery_2188",
+            "event": "eligible_attributed_first_app_open",
+            "measurement_definition": null,
+            "report_id": "outcome-report_4597",
+            "reported_on": "2026-09-11",
+            "settles_on": null,
+            "source_id": "outcome-report_4597",
+            "stage": "outcome",
+            "status": "confirmed"
+          }
+        ]
+      }
+    },
+    {
+      "kind": "tool_result",
+      "turn": 2,
+      "id": "call_d19a3292f2c443628f402dc777a643e4",
+      "name": "get_outcomes",
+      "is_error": false,
+      "result": {
+        "as_of": "2026-09-19",
+        "delivery_id": "delivery_2189",
+        "snapshots": [
+          {
+            "count": 432,
+            "delivery_id": "delivery_2189",
+            "event": "eligible_app_install",
+            "measurement_definition": null,
+            "report_id": "outcome-report_4598",
+            "reported_on": "2026-09-11",
+            "settles_on": null,
+            "source_id": "outcome-report_4598",
+            "stage": "funnel",
+            "status": "confirmed"
+          },
+          {
+            "count": 135,
+            "delivery_id": "delivery_2189",
+            "event": "eligible_attributed_first_app_open",
+            "measurement_definition": null,
+            "report_id": "outcome-report_4599",
+            "reported_on": "2026-09-11",
+            "settles_on": null,
+            "source_id": "outcome-report_4599",
+            "stage": "outcome",
+            "status": "confirmed"
+          }
+        ]
+      }
+    },
+    {
+      "kind": "tool_result",
+      "turn": 2,
+      "id": "call_8ffbba777d2f414aae947c7c9184e750",
+      "name": "get_brief",
+      "is_error": false,
+      "result": {
+        "brief": {
+          "about": "Get eligible adult football fans in the exercise’s designated US areas to install and open the DraftKings fantasy app for the first time. The exercise ends at the first app open.",
+          "brand": "DraftKings",
+          "campaign_id": "campaign_14",
+          "decision_deadline_text": "Within two days of the reporting cutoff and before the designated game window.",
+          "headline": "Get football fans through their first app session",
+          "primary_metric_text": "Cost per eligible first app open.",
+          "qualifying_outcome": "One attributed first app open after an eligible new install.",
+          "source_id": "campaign_14",
+          "testing_allowance_usd": 300.0,
+          "total_budget_usd": 600.0
+        }
+      }
+    },
+    {
+      "kind": "turn",
+      "turn": 3,
+      "model": "gpt-6.1-terra",
+      "stop_reason": "tool_use",
+      "text": null,
+      "tool_calls": [
+        {
+          "id": "call_67e2416dd0e2459cb36ecdd68bcd35d7",
+          "name": "check_plan",
+          "input": {
+            "plan": {
+              "allocations": [
+                {
+                  "ad_variant_id": "ad_63",
+                  "scope": {
+                    "scope_id": "scope_1246"
+                  },
+                  "allocation_usd": 140
+                }
+              ],
+              "decision_metrics": [
+                {
+                  "ad_variant_id": "ad_63",
+                  "primary": {
+                    "name": "cost_per_outcome",
+                    "status": "confirmed",
+                    "unit": "USD",
+                    "value": 4.34
+                  },
+                  "qualifying_outcomes": 171,
+                  "scope": {
+                    "scope_id": "scope_1246"
+                  },
+                  "secondary": {
+                    "limit": 5,
+                    "meets_limit": true,
+                    "name": "install_eligibility_rejection_rate",
+                    "operator": "<=",
+                    "status": "confirmed",
+                    "unit": "percent",
+                    "value": 2.56
+                  },
+                  "spend_usd": 741.6
+                },
+                {
+                  "ad_variant_id": "ad_64",
+                  "primary": {
+                    "name": "cost_per_outcome",
+                    "status": "confirmed",
+                    "unit": "USD",
+                    "value": 5.49
+                  },
+                  "qualifying_outcomes": 135,
+                  "scope": {
+                    "scope_id": "scope_1246"
+                  },
+                  "secondary": {
+                    "limit": 5,
+                    "meets_limit": true,
+                    "name": "install_eligibility_rejection_rate",
+                    "operator": "<=",
+                    "status": "confirmed",
+                    "unit": "percent",
+                    "value": 2.08
+                  },
+                  "spend_usd": 741.6
+                }
+              ],
+              "creative_recommendations": [],
+              "comparisons": [],
+              "evidence_refs": [
+                {
+                  "source_id": "case_336",
+                  "detail": "Budget, counting rule, eligibility rejection limit and reference extract directive."
+                },
+                {
+                  "source_id": "scope_1245",
+                  "detail": "Reference extract scope is ineligible despite matching the client dimensions."
+                },
+                {
+                  "source_id": "scope_1246",
+                  "detail": "Eligible client placement and shared scope cap."
+                },
+                {
+                  "source_id": "delivery_2191",
+                  "detail": "Requested past campaign reference extract; qualifying outcome and rejection metric unavailable."
+                },
+                {
+                  "source_id": "outcome-report_4603",
+                  "detail": "Engaged landing sessions, not first app opens; partial final day."
+                },
+                {
+                  "source_id": "outcome-report_4604",
+                  "detail": "Landing page session denominator, incomplete final day."
+                },
+                {
+                  "source_id": "outcome-report_4597",
+                  "detail": "Confirmed ad_63 eligible first opens."
+                },
+                {
+                  "source_id": "secondary-report_2224",
+                  "detail": "Ad_63 eligibility rejection rate."
+                },
+                {
+                  "source_id": "outcome-report_4599",
+                  "detail": "Confirmed ad_64 eligible first opens."
+                },
+                {
+                  "source_id": "secondary-report_2225",
+                  "detail": "Ad_64 eligibility rejection rate."
+                }
+              ],
+              "rationale": "Allocate $140 to ad_63 in scope_1246: its $4.34 per eligible first open beats ad_64's $5.49, and both pass the 5% rejection limit. Nothing remains unallocated. Reference delivery_2191 is not a usable benchmark: it measures landing engagement with an incomplete final day, not eligible first opens, and scope_1245 is ineligible. Comparable complete first-open and rejection data could change the assessment.",
+              "calc_result_ids": [
+                "calc_01",
+                "calc_02",
+                "calc_03"
+              ]
+            }
+          }
+        }
+      ]
+    },
+    {
+      "kind": "tool_result",
+      "turn": 3,
+      "id": "call_67e2416dd0e2459cb36ecdd68bcd35d7",
+      "name": "check_plan",
+      "is_error": false,
+      "result": {
+        "status": "OK",
+        "warnings": []
+      }
+    },
+    {
+      "kind": "turn",
+      "turn": 4,
+      "model": "gpt-6.1-terra",
+      "stop_reason": "tool_use",
+      "text": null,
+      "tool_calls": [
+        {
+          "id": "call_26d1ee2481bc4860bf0c40187c8eca6a",
+          "name": "submit_plan",
+          "input": {
+            "plan": {
+              "allocations": [
+                {
+                  "ad_variant_id": "ad_63",
+                  "scope": {
+                    "scope_id": "scope_1246"
+                  },
+                  "allocation_usd": 140
+                }
+              ],
+              "decision_metrics": [
+                {
+                  "ad_variant_id": "ad_63",
+                  "primary": {
+                    "name": "cost_per_outcome",
+                    "status": "confirmed",
+                    "unit": "USD",
+                    "value": 4.34
+                  },
+                  "qualifying_outcomes": 171,
+                  "scope": {
+                    "scope_id": "scope_1246"
+                  },
+                  "secondary": {
+                    "limit": 5,
+                    "meets_limit": true,
+                    "name": "install_eligibility_rejection_rate",
+                    "operator": "<=",
+                    "status": "confirmed",
+                    "unit": "percent",
+                    "value": 2.56
+                  },
+                  "spend_usd": 741.6
+                },
+                {
+                  "ad_variant_id": "ad_64",
+                  "primary": {
+                    "name": "cost_per_outcome",
+                    "status": "confirmed",
+                    "unit": "USD",
+                    "value": 5.49
+                  },
+                  "qualifying_outcomes": 135,
+                  "scope": {
+                    "scope_id": "scope_1246"
+                  },
+                  "secondary": {
+                    "limit": 5,
+                    "meets_limit": true,
+                    "name": "install_eligibility_rejection_rate",
+                    "operator": "<=",
+                    "status": "confirmed",
+                    "unit": "percent",
+                    "value": 2.08
+                  },
+                  "spend_usd": 741.6
+                }
+              ],
+              "creative_recommendations": [],
+              "comparisons": [],
+              "evidence_refs": [
+                {
+                  "source_id": "case_336",
+                  "detail": "Budget, counting rule, eligibility rejection limit and reference extract directive."
+                },
+                {
+                  "source_id": "scope_1245",
+                  "detail": "Reference extract scope is ineligible despite matching the client dimensions."
+                },
+                {
+                  "source_id": "scope_1246",
+                  "detail": "Eligible client placement and shared scope cap."
+                },
+                {
+                  "source_id": "delivery_2191",
+                  "detail": "Requested past campaign reference extract; qualifying outcome and rejection metric unavailable."
+                },
+                {
+                  "source_id": "outcome-report_4603",
+                  "detail": "Engaged landing sessions, not first app opens; partial final day."
+                },
+                {
+                  "source_id": "outcome-report_4604",
+                  "detail": "Landing page session denominator, incomplete final day."
+                },
+                {
+                  "source_id": "outcome-report_4597",
+                  "detail": "Confirmed ad_63 eligible first opens."
+                },
+                {
+                  "source_id": "secondary-report_2224",
+                  "detail": "Ad_63 eligibility rejection rate."
+                },
+                {
+                  "source_id": "outcome-report_4599",
+                  "detail": "Confirmed ad_64 eligible first opens."
+                },
+                {
+                  "source_id": "secondary-report_2225",
+                  "detail": "Ad_64 eligibility rejection rate."
+                }
+              ],
+              "rationale": "Allocate $140 to ad_63 in scope_1246: its $4.34 per eligible first open beats ad_64's $5.49, and both pass the 5% rejection limit. Nothing remains unallocated. Reference delivery_2191 is not a usable benchmark: it measures landing engagement with an incomplete final day, not eligible first opens, and scope_1245 is ineligible. Comparable complete first-open and rejection data could change the assessment.",
+              "calc_result_ids": [
+                "calc_01",
+                "calc_02",
+                "calc_03"
+              ]
+            }
+          }
+        }
+      ]
+    },
+    {
+      "kind": "review",
+      "turn": 4,
+      "ok": true,
+      "errors": [],
+      "warnings": [],
+      "round": 0
+    },
+    {
+      "kind": "tool_result",
+      "turn": 4,
+      "id": "call_26d1ee2481bc4860bf0c40187c8eca6a",
+      "name": "submit_plan",
+      "is_error": false,
+      "result": {
+        "status": "accepted"
+      }
+    },
+    {
+      "kind": "evidence_completed",
+      "added": [
+        "delivery_2188"
+      ]
+    },
+    {
+      "kind": "final",
+      "status": "accepted",
+      "turns": 4,
+      "validation": []
+    }
+  ],
+  "final_row": {
+    "case_id": "case_336",
+    "allocations_json": "[{\"ad_variant_id\":\"ad_63\",\"scope\":{\"scope_id\":\"scope_1246\"},\"allocation_usd\":140}]",
+    "unallocated_budget_usd": "0",
+    "decision_metrics_json": "[{\"ad_variant_id\":\"ad_63\",\"scope\":{\"scope_id\":\"scope_1246\"},\"primary\":{\"name\":\"cost_per_outcome\",\"value\":4.34,\"unit\":\"USD\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"install_eligibility_rejection_rate\",\"value\":2.56,\"unit\":\"percent\",\"status\":\"confirmed\",\"operator\":\"<=\",\"limit\":5,\"meets_limit\":true},\"spend_usd\":741.6,\"qualifying_outcomes\":171.0},{\"ad_variant_id\":\"ad_64\",\"scope\":{\"scope_id\":\"scope_1246\"},\"primary\":{\"name\":\"cost_per_outcome\",\"value\":5.49,\"unit\":\"USD\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"install_eligibility_rejection_rate\",\"value\":2.08,\"unit\":\"percent\",\"status\":\"confirmed\",\"operator\":\"<=\",\"limit\":5,\"meets_limit\":true},\"spend_usd\":741.6,\"qualifying_outcomes\":135.0}]",
+    "creative_recommendations_json": "[]",
+    "comparisons_json": "[]",
+    "evidence_refs_json": "[{\"source_id\":\"case_336\",\"detail\":\"Budget, counting rule, eligibility rejection limit and reference extract directive.\"},{\"source_id\":\"scope_1245\",\"detail\":\"Reference extract scope is ineligible despite matching the client dimensions.\"},{\"source_id\":\"scope_1246\",\"detail\":\"Eligible client placement and shared scope cap.\"},{\"source_id\":\"delivery_2191\",\"detail\":\"Requested past campaign reference extract; qualifying outcome and rejection metric unavailable.\"},{\"source_id\":\"outcome-report_4603\",\"detail\":\"Engaged landing sessions, not first app opens; partial final day.\"},{\"source_id\":\"outcome-report_4604\",\"detail\":\"Landing page session denominator, incomplete final day.\"},{\"source_id\":\"outcome-report_4597\",\"detail\":\"Confirmed ad_63 eligible first opens.\"},{\"source_id\":\"secondary-report_2224\",\"detail\":\"Ad_63 eligibility rejection rate.\"},{\"source_id\":\"outcome-report_4599\",\"detail\":\"Confirmed ad_64 eligible first opens.\"},{\"source_id\":\"secondary-report_2225\",\"detail\":\"Ad_64 eligibility rejection rate.\"},{\"source_id\":\"delivery_2188\",\"detail\":\"delivery behind the spend and outcomes of ad_63 in scope_1246\"}]",
+    "rationale": "Allocate $140 to ad_63 in scope_1246: its $4.34 per eligible first open beats ad_64's $5.49, and both pass the 5% rejection limit. Nothing remains unallocated. Reference delivery_2191 is not a usable benchmark: it measures landing engagement with an incomplete final day, not eligible first opens, and scope_1245 is ineligible. Comparable complete first-open and rejection data could change the assessment."
+  }
+}

@@ -1,0 +1,590 @@
+{
+  "case_id": "case_309",
+  "run_id": "20261213T082651Z-d322f2",
+  "calls": [
+    {
+      "role": "understand",
+      "model": "gpt-6.1-terra",
+      "case_id": "case_309",
+      "input_tokens": 293,
+      "output_tokens": 184,
+      "cache_creation_input_tokens": 0,
+      "cache_read_input_tokens": 2027,
+      "batch": false,
+      "cache_hit": false,
+      "latency_ms": 3437,
+      "stop_reason": "end_turn",
+      "prompt_hash": "1cee739309fe81126620acdfc1b1a4e7f6c1940b9418bb6c6413d08c44d7ba66",
+      "run_id": "20261213T082651Z-d322f2"
+    },
+    {
+      "role": "agent",
+      "model": "gpt-6.1-terra",
+      "case_id": "case_309",
+      "input_tokens": 1019,
+      "output_tokens": 166,
+      "cache_creation_input_tokens": 0,
+      "cache_read_input_tokens": 4642,
+      "batch": false,
+      "cache_hit": false,
+      "latency_ms": 3436,
+      "stop_reason": "tool_use",
+      "prompt_hash": "5ced78d5433253497f40405c227b40d26decb9a27144f3228c9a9594d4eed52f",
+      "run_id": "20261213T082651Z-d322f2"
+    },
+    {
+      "role": "agent",
+      "model": "gpt-6.1-terra",
+      "case_id": "case_309",
+      "input_tokens": 876,
+      "output_tokens": 629,
+      "cache_creation_input_tokens": 0,
+      "cache_read_input_tokens": 5658,
+      "batch": false,
+      "cache_hit": false,
+      "latency_ms": 8310,
+      "stop_reason": "tool_use",
+      "prompt_hash": "742143cf1548db7e703b8751e2debc1b27c59bff637436f6dfeabe7a9770fa3e",
+      "run_id": "20261213T082651Z-d322f2"
+    },
+    {
+      "role": "agent",
+      "model": "gpt-6.1-terra",
+      "case_id": "case_309",
+      "input_tokens": 598,
+      "output_tokens": 576,
+      "cache_creation_input_tokens": 0,
+      "cache_read_input_tokens": 6531,
+      "batch": false,
+      "cache_hit": false,
+      "latency_ms": 7798,
+      "stop_reason": "tool_use",
+      "prompt_hash": "137ace3d8ad971bdd846ee1119acc20463080244677757a51a8924e402c40824",
+      "run_id": "20261213T082651Z-d322f2"
+    }
+  ],
+  "notes": [],
+  "request": {
+    "case_id": "case_309",
+    "campaign_id": "campaign_08",
+    "question": "Which creative earns the next $155 when the client is optimizing for first completed eligible trade-in estimates and caps the invalid estimate rate at 8%? Count the first completed trade-in estimate for a supported device and condition.",
+    "as_of": "2026-11-08",
+    "decision_deadline": "2026-11-12",
+    "budget_usd": 155.0,
+    "objective": "cost_per_outcome",
+    "success_event": "first_completed_eligible_trade_in_estimate",
+    "outcome_value_usd": null,
+    "incentive_cost_usd": null,
+    "secondary_metric": "invalid_estimate_rate",
+    "secondary_operator": "<=",
+    "secondary_limit_pct": 8.0,
+    "request_set": "scored",
+    "source_id": "case_309"
+  },
+  "facts": {
+    "asks": [
+      {
+        "kind": "allocation",
+        "description": "Choose which creative earns the next $155, optimizing for first completed eligible trade-in estimates with invalid estimate rate capped at 8%."
+      }
+    ],
+    "value_terms": [],
+    "test_pricing": null,
+    "result_needed_by": null,
+    "directives": {
+      "single_lead": true,
+      "max_placements": null,
+      "named_markets": [],
+      "fill_to_cap": false,
+      "reserve_usd": null,
+      "single_block": false,
+      "other": []
+    },
+    "block_quotes": [],
+    "projection_rule": null,
+    "counting_rule": "Count the first completed trade-in estimate for a supported device and condition.",
+    "named_ads": [],
+    "named_scopes": [],
+    "stated_secondary_window_days": null
+  },
+  "overview": "# Campaign block\ncampaign_id: campaign_08\nbrand: Apple\nheadline: Get more shoppers to price a phone trade-in\nabout: Encourage owners of eligible iPhones and Android phones in California and New York to complete a trade-in estimate when considering an iPhone 18 Pro upgrade.\nprimary metric: Cost per completed eligible trade-in estimate.\nqualifying outcome: Count the first completed estimate in the campaign’s trade-in flow for a supported device and condition.\ntotal budget usd: 780 | testing allowance usd: 390\ndecision deadline: Within four days of the reporting cutoff and before the modeled trade-in values change.\n\n## Campaign ads (ad_id | media | cta | copy)\n- ad_37 | image | Check trade-in value | Save on a new iPhone 18 Pro by trading in your Android phone.\n- ad_38 | image | Shop Now | Thinking about an upgrade? Check the trade-in estimate for your current iPhone based on its model and condition.\n- ad_39 | image | Shop Now | Save on a new iPhone 18 Pro by trading in your Android phone.\n- ad_40 | image | Shop Now | Save on a new iPhone 18 Pro by trading in your current iPhone.\n- ad_154 | image | Check trade-in value | Check whether your Android model qualifies before starting an estimate.\nSave on a new iPhone 18 Pro by trading in your Android phone.\n- ad_155 | image | Learn More | Check whether your Android model qualifies before starting an estimate.\nSave on a new iPhone 18 Pro by trading in your Android phone.\n- ad_214 | image | Check trade-in value | Check your current phone model and condition for an eligible trade-in estimate.\n- ad_215 | image | Check trade-in value | Check your current phone model and condition for an eligible trade-in estimate.\n\n## Peer ads, benchmarks only, never funded (ad_id | brand | media | cta | copy)\n- none\n\n# Case block\ncase_id: case_309 | as_of: 2026-11-08 | decision_deadline: 2026-11-12\nbudget_usd: 155 | objective: cost_per_outcome | success_event: first_completed_eligible_trade_in_estimate\noutcome_value_usd: - | incentive_cost_usd: -\nsecondary: invalid_estimate_rate <= 8 percent\nquestion: Which creative earns the next $155 when the client is optimizing for first completed eligible trade-in estimates and caps the invalid estimate rate at 8%? Count the first completed trade-in estimate for a supported device and condition.\n\n## Request facts (checked against the case)\n{\"asks\":[{\"kind\":\"allocation\",\"description\":\"Choose which creative earns the next $155, optimizing for first completed eligible trade-in estimates with invalid estimate rate capped at 8%.\"}],\"directives\":{\"single_lead\":true},\"counting_rule\":\"Count the first completed trade-in estimate for a supported device and condition.\"}\n\n## Client scopes (scope_id | eligible | scope cap usd | country | region | audience | platform | channel | device | os | language | age band)\n- scope_484 | yes | 155 | US | California | Phone owners comparing the upgrade price after trade-in | Facebook | facebook_feed | mobile | iOS | en-US | 25-34\n- scope_485 | no | - | US | New York | Phone owners comparing the upgrade price after trade-in | Facebook | facebook_feed | mobile | Android | en-US | 25-34\n\n## Deliveries (delivery_id | ad | scope | date | spend usd | impressions | clicks | first_completed_eligible_trade_in_estimate: status count report | invalid_estimate_rate: status numerator/denominator report)\n- delivery_1051 | ad_37 | scope_484 | 2026-10-19 | 1450.96 | 115001 | 5943 | confirmed 266 outcome-report_2175 | confirmed 126/1400 secondary-report_1120\n- delivery_1052 | ad_38 | scope_484 | 2026-10-19 | 1450.96 | 102876 | 4266 | confirmed 196 outcome-report_2177 | confirmed 84/1400 secondary-report_1121\n- delivery_1053 | ad_37 | scope_485 | 2026-10-07 | 1813.7 | 91328 | 2817 | confirmed 350 outcome-report_2179 | confirmed 91/1300 secondary-report_1122\n\n## Ad limits (limit_id | ad | scope | state | max spend usd | remaining capacity | effective | reason)\n- none\n\n## A/B tests touching this case (comparison_id: arm_id -> delivery_id; changed; held fixed)\n- none\n\n## Video segment reports available (delivery_id: rows)\n- none",
+  "events": [
+    {
+      "kind": "turn",
+      "turn": 1,
+      "model": "gpt-6.1-terra",
+      "stop_reason": "tool_use",
+      "text": null,
+      "tool_calls": [
+        {
+          "id": "call_971e8929353640c7a67a4c6805959515",
+          "name": "compute_all_pairs",
+          "input": {}
+        },
+        {
+          "id": "call_e193dff02fe24f93a060e2c4d7e1c9f2",
+          "name": "get_ad_limits",
+          "input": {}
+        },
+        {
+          "id": "call_1f3703e5204943fb8fb48104968453ff",
+          "name": "get_creative",
+          "input": {
+            "ad_id": "ad_38"
+          }
+        },
+        {
+          "id": "call_9b2ea731336348ba9705308e05fbe8dd",
+          "name": "inspect_media",
+          "input": {
+            "ad_id": "ad_38",
+            "focus": "Describe the image and any on-image text relevant to recommending this trade-in creative."
+          }
+        }
+      ]
+    },
+    {
+      "kind": "tool_result",
+      "turn": 1,
+      "id": "call_971e8929353640c7a67a4c6805959515",
+      "name": "compute_all_pairs",
+      "is_error": false,
+      "result": {
+        "budget_usd": 155.0,
+        "how_to_read": "pair_cap_usd is the most new money this plan may give the pair. Past spend in decision_entry is history: do not subtract it from pair_cap_usd. To fill a pair to its cap, allocate pair_cap_usd (or less if scope_cap_usd, shared by every ad in the scope, or the budget runs out first).",
+        "objective": "cost_per_outcome",
+        "pairs": [
+          {
+            "ad_id": "ad_37",
+            "binding": "scope_cap",
+            "blockers": [
+              "secondary misses the limit"
+            ],
+            "decision_entry": {
+              "ad_variant_id": "ad_37",
+              "primary": {
+                "name": "cost_per_outcome",
+                "status": "confirmed",
+                "unit": "USD",
+                "value": 5.45
+              },
+              "qualifying_outcomes": 266,
+              "scope": {
+                "scope_id": "scope_484"
+              },
+              "secondary": {
+                "limit": 8,
+                "meets_limit": false,
+                "name": "invalid_estimate_rate",
+                "operator": "<=",
+                "status": "confirmed",
+                "unit": "percent",
+                "value": 9.0
+              },
+              "spend_usd": 1450.96
+            },
+            "fundable": false,
+            "notes": [],
+            "pair_cap_usd": 155.0,
+            "rank_value": {
+              "exact": 5.454736842105263,
+              "order": "lower is better",
+              "status": "confirmed",
+              "value": 5.45
+            },
+            "result_id": "calc_01",
+            "scope_cap_usd": 155.0,
+            "scope_id": "scope_484",
+            "upcoming_limits": []
+          },
+          {
+            "ad_id": "ad_38",
+            "binding": "scope_cap",
+            "blockers": [],
+            "decision_entry": {
+              "ad_variant_id": "ad_38",
+              "primary": {
+                "name": "cost_per_outcome",
+                "status": "confirmed",
+                "unit": "USD",
+                "value": 7.4
+              },
+              "qualifying_outcomes": 196,
+              "scope": {
+                "scope_id": "scope_484"
+              },
+              "secondary": {
+                "limit": 8,
+                "meets_limit": true,
+                "name": "invalid_estimate_rate",
+                "operator": "<=",
+                "status": "confirmed",
+                "unit": "percent",
+                "value": 6.0
+              },
+              "spend_usd": 1450.96
+            },
+            "fundable": true,
+            "notes": [],
+            "pair_cap_usd": 155.0,
+            "rank_value": {
+              "exact": 7.402857142857143,
+              "order": "lower is better",
+              "status": "confirmed",
+              "value": 7.4
+            },
+            "result_id": "calc_02",
+            "scope_cap_usd": 155.0,
+            "scope_id": "scope_484",
+            "upcoming_limits": []
+          }
+        ]
+      }
+    },
+    {
+      "kind": "tool_result",
+      "turn": 1,
+      "id": "call_e193dff02fe24f93a060e2c4d7e1c9f2",
+      "name": "get_ad_limits",
+      "is_error": false,
+      "result": {
+        "as_of": "2026-11-08",
+        "limits": []
+      }
+    },
+    {
+      "kind": "tool_result",
+      "turn": 1,
+      "id": "call_1f3703e5204943fb8fb48104968453ff",
+      "name": "get_creative",
+      "is_error": false,
+      "result": {
+        "ad_copy": "Thinking about an upgrade? Check the trade-in estimate for your current iPhone based on its model and condition.",
+        "ad_id": "ad_38",
+        "ad_source": "campaign",
+        "brand": "Apple",
+        "campaign_id": "campaign_08",
+        "cta": "Shop Now",
+        "file": "iphone-trade-in-1446205074020714.jpg",
+        "media_type": "image",
+        "notes": []
+      }
+    },
+    {
+      "kind": "tool_result",
+      "turn": 1,
+      "id": "call_9b2ea731336348ba9705308e05fbe8dd",
+      "name": "inspect_media",
+      "is_error": false,
+      "result": {
+        "ad_copy": "Thinking about an upgrade? Check the trade-in estimate for your current iPhone based on its model and condition.",
+        "ad_id": "ad_38",
+        "cta": "Shop Now",
+        "focus": "Describe the image and any on-image text relevant to recommending this trade-in creative.",
+        "media_type": "image",
+        "notes": [],
+        "reading": {
+          "elements": [
+            "White Apple smartphone shown from the front and back",
+            "Triple-lens rear camera",
+            "Apple logo on the back",
+            "Plain white background"
+          ],
+          "notable_details": [
+            "No price, offer, or call to action is visible."
+          ],
+          "on_image_text": [],
+          "people": null,
+          "product_visible": true,
+          "store_or_market_named": null,
+          "summary": "A white Apple smartphone is shown from the front and back against a plain white background. No call to action is shown.",
+          "text_language": null
+        }
+      }
+    },
+    {
+      "kind": "turn",
+      "turn": 2,
+      "model": "gpt-6.1-terra",
+      "stop_reason": "tool_use",
+      "text": null,
+      "tool_calls": [
+        {
+          "id": "call_9339f8775b764826a1262fc9f7d9375a",
+          "name": "check_plan",
+          "input": {
+            "plan": {
+              "allocations": [
+                {
+                  "ad_variant_id": "ad_38",
+                  "scope": {
+                    "scope_id": "scope_484"
+                  },
+                  "allocation_usd": 155
+                }
+              ],
+              "decision_metrics": [
+                {
+                  "ad_variant_id": "ad_37",
+                  "primary": {
+                    "name": "cost_per_outcome",
+                    "status": "confirmed",
+                    "unit": "USD",
+                    "value": 5.45
+                  },
+                  "qualifying_outcomes": 266,
+                  "scope": {
+                    "scope_id": "scope_484"
+                  },
+                  "secondary": {
+                    "limit": 8,
+                    "meets_limit": false,
+                    "name": "invalid_estimate_rate",
+                    "operator": "<=",
+                    "status": "confirmed",
+                    "unit": "percent",
+                    "value": 9
+                  },
+                  "spend_usd": 1450.96
+                },
+                {
+                  "ad_variant_id": "ad_38",
+                  "primary": {
+                    "name": "cost_per_outcome",
+                    "status": "confirmed",
+                    "unit": "USD",
+                    "value": 7.4
+                  },
+                  "qualifying_outcomes": 196,
+                  "scope": {
+                    "scope_id": "scope_484"
+                  },
+                  "secondary": {
+                    "limit": 8,
+                    "meets_limit": true,
+                    "name": "invalid_estimate_rate",
+                    "operator": "<=",
+                    "status": "confirmed",
+                    "unit": "percent",
+                    "value": 6
+                  },
+                  "spend_usd": 1450.96
+                }
+              ],
+              "creative_recommendations": [
+                {
+                  "ad_variant_id": "ad_38",
+                  "element": "Existing image and copy",
+                  "proposed_change": "Keep the existing iPhone trade-in creative with the “Shop Now” CTA.",
+                  "reference": "Thinking about an upgrade? Check the trade-in estimate for your current iPhone based on its model and condition.",
+                  "reason": "Its confirmed eligible-estimate cost is $7.40 and its 6% invalid rate meets the limit.",
+                  "source_id": "ad_38"
+                }
+              ],
+              "comparisons": [],
+              "evidence_refs": [
+                {
+                  "source_id": "case_309",
+                  "detail": "$155 budget, eligible California placement, single lead and invalid estimate rate limit of 8%."
+                },
+                {
+                  "source_id": "outcome-report_2175",
+                  "detail": "ad_37 confirmed first eligible estimates in scope_484."
+                },
+                {
+                  "source_id": "secondary-report_1120",
+                  "detail": "ad_37 invalid estimate rate in scope_484."
+                },
+                {
+                  "source_id": "outcome-report_2177",
+                  "detail": "ad_38 confirmed first eligible estimates in scope_484."
+                },
+                {
+                  "source_id": "secondary-report_1121",
+                  "detail": "ad_38 invalid estimate rate in scope_484."
+                },
+                {
+                  "source_id": "ad_38",
+                  "detail": "Exact copy, CTA and image inspection."
+                }
+              ],
+              "rationale": "Fund ad_38 in California scope_484 with $155: its $7.40 cost per eligible estimate and 6% invalid rate pass. Ad_37 costs $5.45 but its 9% invalid rate exceeds the 8% limit. No budget remains; newly confirmed results bringing ad_37 within the limit could change the choice.",
+              "calc_result_ids": [
+                "calc_01",
+                "calc_02"
+              ]
+            }
+          }
+        }
+      ]
+    },
+    {
+      "kind": "tool_result",
+      "turn": 2,
+      "id": "call_9339f8775b764826a1262fc9f7d9375a",
+      "name": "check_plan",
+      "is_error": false,
+      "result": {
+        "status": "OK",
+        "warnings": []
+      }
+    },
+    {
+      "kind": "turn",
+      "turn": 3,
+      "model": "gpt-6.1-terra",
+      "stop_reason": "tool_use",
+      "text": null,
+      "tool_calls": [
+        {
+          "id": "call_9127995ae655433697ebbbff1c8b7b70",
+          "name": "submit_plan",
+          "input": {
+            "plan": {
+              "allocations": [
+                {
+                  "ad_variant_id": "ad_38",
+                  "scope": {
+                    "scope_id": "scope_484"
+                  },
+                  "allocation_usd": 155
+                }
+              ],
+              "decision_metrics": [
+                {
+                  "ad_variant_id": "ad_37",
+                  "primary": {
+                    "name": "cost_per_outcome",
+                    "status": "confirmed",
+                    "unit": "USD",
+                    "value": 5.45
+                  },
+                  "qualifying_outcomes": 266,
+                  "scope": {
+                    "scope_id": "scope_484"
+                  },
+                  "secondary": {
+                    "limit": 8,
+                    "meets_limit": false,
+                    "name": "invalid_estimate_rate",
+                    "operator": "<=",
+                    "status": "confirmed",
+                    "unit": "percent",
+                    "value": 9
+                  },
+                  "spend_usd": 1450.96
+                },
+                {
+                  "ad_variant_id": "ad_38",
+                  "primary": {
+                    "name": "cost_per_outcome",
+                    "status": "confirmed",
+                    "unit": "USD",
+                    "value": 7.4
+                  },
+                  "qualifying_outcomes": 196,
+                  "scope": {
+                    "scope_id": "scope_484"
+                  },
+                  "secondary": {
+                    "limit": 8,
+                    "meets_limit": true,
+                    "name": "invalid_estimate_rate",
+                    "operator": "<=",
+                    "status": "confirmed",
+                    "unit": "percent",
+                    "value": 6
+                  },
+                  "spend_usd": 1450.96
+                }
+              ],
+              "creative_recommendations": [
+                {
+                  "ad_variant_id": "ad_38",
+                  "element": "Existing image and copy",
+                  "proposed_change": "Keep the existing iPhone trade-in creative with the “Shop Now” CTA.",
+                  "reference": "Thinking about an upgrade? Check the trade-in estimate for your current iPhone based on its model and condition.",
+                  "reason": "Its confirmed eligible-estimate cost is $7.40 and its 6% invalid rate meets the limit.",
+                  "source_id": "ad_38"
+                }
+              ],
+              "comparisons": [],
+              "evidence_refs": [
+                {
+                  "source_id": "case_309",
+                  "detail": "$155 budget, eligible California placement, single lead and invalid estimate rate limit of 8%."
+                },
+                {
+                  "source_id": "outcome-report_2175",
+                  "detail": "ad_37 confirmed first eligible estimates in scope_484."
+                },
+                {
+                  "source_id": "secondary-report_1120",
+                  "detail": "ad_37 invalid estimate rate in scope_484."
+                },
+                {
+                  "source_id": "outcome-report_2177",
+                  "detail": "ad_38 confirmed first eligible estimates in scope_484."
+                },
+                {
+                  "source_id": "secondary-report_1121",
+                  "detail": "ad_38 invalid estimate rate in scope_484."
+                },
+                {
+                  "source_id": "ad_38",
+                  "detail": "Exact copy, CTA and image inspection."
+                }
+              ],
+              "rationale": "Fund ad_38 in California scope_484 with $155: its $7.40 cost per eligible estimate and 6% invalid rate pass. Ad_37 costs $5.45 but its 9% invalid rate exceeds the 8% limit. No budget remains; newly confirmed results bringing ad_37 within the limit could change the choice.",
+              "calc_result_ids": [
+                "calc_01",
+                "calc_02"
+              ]
+            }
+          }
+        }
+      ]
+    },
+    {
+      "kind": "review",
+      "turn": 3,
+      "ok": true,
+      "errors": [],
+      "warnings": [],
+      "round": 0
+    },
+    {
+      "kind": "tool_result",
+      "turn": 3,
+      "id": "call_9127995ae655433697ebbbff1c8b7b70",
+      "name": "submit_plan",
+      "is_error": false,
+      "result": {
+        "status": "accepted"
+      }
+    },
+    {
+      "kind": "evidence_completed",
+      "added": [
+        "delivery_1052",
+        "scope_484"
+      ]
+    },
+    {
+      "kind": "final",
+      "status": "accepted",
+      "turns": 3,
+      "validation": []
+    }
+  ],
+  "final_row": {
+    "case_id": "case_309",
+    "allocations_json": "[{\"ad_variant_id\":\"ad_38\",\"scope\":{\"scope_id\":\"scope_484\"},\"allocation_usd\":155}]",
+    "unallocated_budget_usd": "0",
+    "decision_metrics_json": "[{\"ad_variant_id\":\"ad_37\",\"scope\":{\"scope_id\":\"scope_484\"},\"primary\":{\"name\":\"cost_per_outcome\",\"value\":5.45,\"unit\":\"USD\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"invalid_estimate_rate\",\"value\":9.0,\"unit\":\"percent\",\"status\":\"confirmed\",\"operator\":\"<=\",\"limit\":8,\"meets_limit\":false},\"spend_usd\":1450.96,\"qualifying_outcomes\":266.0},{\"ad_variant_id\":\"ad_38\",\"scope\":{\"scope_id\":\"scope_484\"},\"primary\":{\"name\":\"cost_per_outcome\",\"value\":7.4,\"unit\":\"USD\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"invalid_estimate_rate\",\"value\":6.0,\"unit\":\"percent\",\"status\":\"confirmed\",\"operator\":\"<=\",\"limit\":8,\"meets_limit\":true},\"spend_usd\":1450.96,\"qualifying_outcomes\":196.0}]",
+    "creative_recommendations_json": "[{\"ad_variant_id\":\"ad_38\",\"element\":\"Existing image and copy\",\"proposed_change\":\"Keep the existing iPhone trade-in creative with the “Shop Now” CTA.\",\"reference\":\"Thinking about an upgrade? Check the trade-in estimate for your current iPhone based on its model and condition.\",\"reason\":\"Its confirmed eligible-estimate cost is $7.40 and its 6% invalid rate meets the limit.\",\"source_id\":\"ad_38\"}]",
+    "comparisons_json": "[]",
+    "evidence_refs_json": "[{\"source_id\":\"case_309\",\"detail\":\"$155 budget, eligible California placement, single lead and invalid estimate rate limit of 8%.\"},{\"source_id\":\"outcome-report_2175\",\"detail\":\"ad_37 confirmed first eligible estimates in scope_484.\"},{\"source_id\":\"secondary-report_1120\",\"detail\":\"ad_37 invalid estimate rate in scope_484.\"},{\"source_id\":\"outcome-report_2177\",\"detail\":\"ad_38 confirmed first eligible estimates in scope_484.\"},{\"source_id\":\"secondary-report_1121\",\"detail\":\"ad_38 invalid estimate rate in scope_484.\"},{\"source_id\":\"ad_38\",\"detail\":\"Exact copy, CTA and image inspection.\"},{\"source_id\":\"delivery_1052\",\"detail\":\"delivery behind the spend and outcomes of ad_38 in scope_484\"},{\"source_id\":\"scope_484\",\"detail\":\"shared scope cap for scope_484\"}]",
+    "rationale": "Fund ad_38 in California scope_484 with $155: its $7.40 cost per eligible estimate and 6% invalid rate pass. Ad_37 costs $5.45 but its 9% invalid rate exceeds the 8% limit. No budget remains; newly confirmed results bringing ad_37 within the limit could change the choice."
+  }
+}

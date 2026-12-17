@@ -1,0 +1,633 @@
+{
+  "case_id": "case_532",
+  "run_id": "20261213T082651Z-d322f2",
+  "calls": [
+    {
+      "role": "understand",
+      "model": "gpt-6.1-terra",
+      "case_id": "case_532",
+      "input_tokens": 319,
+      "output_tokens": 250,
+      "cache_creation_input_tokens": 0,
+      "cache_read_input_tokens": 2027,
+      "batch": false,
+      "cache_hit": false,
+      "latency_ms": 4311,
+      "stop_reason": "end_turn",
+      "prompt_hash": "6951a42cfabe764a357a89d4a9da5903a4caf996ddc89b6f7d5569eaf6366a91",
+      "run_id": "20261213T082651Z-d322f2"
+    },
+    {
+      "role": "agent",
+      "model": "gpt-6.1-terra",
+      "case_id": "case_532",
+      "input_tokens": 1183,
+      "output_tokens": 15,
+      "cache_creation_input_tokens": 0,
+      "cache_read_input_tokens": 4642,
+      "batch": false,
+      "cache_hit": false,
+      "latency_ms": 1501,
+      "stop_reason": "tool_use",
+      "prompt_hash": "3278b0941a094e37375160e28588b0f9c97b9e464283aee43f44706ff6fee42c",
+      "run_id": "20261213T082651Z-d322f2"
+    },
+    {
+      "role": "agent",
+      "model": "gpt-6.1-terra",
+      "case_id": "case_532",
+      "input_tokens": 511,
+      "output_tokens": 127,
+      "cache_creation_input_tokens": 0,
+      "cache_read_input_tokens": 5822,
+      "batch": false,
+      "cache_hit": false,
+      "latency_ms": 2765,
+      "stop_reason": "tool_use",
+      "prompt_hash": "f1c94f6c9f795d6903f936d82b7e899af82ad4607111ab4a521a2c866abfc36e",
+      "run_id": "20261213T082651Z-d322f2"
+    },
+    {
+      "role": "agent",
+      "model": "gpt-6.1-terra",
+      "case_id": "case_532",
+      "input_tokens": 460,
+      "output_tokens": 541,
+      "cache_creation_input_tokens": 0,
+      "cache_read_input_tokens": 6330,
+      "batch": false,
+      "cache_hit": false,
+      "latency_ms": 7295,
+      "stop_reason": "tool_use",
+      "prompt_hash": "a48fd9ea0e0b394bb5a5f5bf57d5ccbcbc926c24497792925671c898abf0318a",
+      "run_id": "20261213T082651Z-d322f2"
+    },
+    {
+      "role": "agent",
+      "model": "gpt-6.1-terra",
+      "case_id": "case_532",
+      "input_tokens": 519,
+      "output_tokens": 497,
+      "cache_creation_input_tokens": 0,
+      "cache_read_input_tokens": 6787,
+      "batch": false,
+      "cache_hit": false,
+      "latency_ms": 6787,
+      "stop_reason": "tool_use",
+      "prompt_hash": "076179958ecdee10babd6cb67a3fe34c4c1c3531eeb941f5294c70017211a75a",
+      "run_id": "20261213T082651Z-d322f2"
+    }
+  ],
+  "notes": [],
+  "request": {
+    "case_id": "case_532",
+    "campaign_id": "campaign_02",
+    "question": "We can run one more $125 block for Target. This request is to maximize the contribution from retained eligible units while preserving our service limit. Which product should lead? Calculate value using the signed contribution per qualifying unit for each product. The signed contribution terms published and effective on 2026-12-15 are $18 per qualifying unit for ad_09 and $25 for ad_11. These amounts already reflect returns and offer credits. Count individual featured Apple units that were paid for and fulfilled, with canceled or returned units deducted.",
+    "as_of": "2026-12-16",
+    "decision_deadline": "2026-12-19",
+    "budget_usd": 125.0,
+    "objective": "net_value",
+    "success_event": "net_fulfilled_featured_apple_unit",
+    "outcome_value_usd": null,
+    "incentive_cost_usd": null,
+    "secondary_metric": "late_gift_fulfillment_rate",
+    "secondary_operator": "<=",
+    "secondary_limit_pct": 6.0,
+    "request_set": "scored",
+    "source_id": "case_532"
+  },
+  "facts": {
+    "asks": [
+      {
+        "kind": "allocation",
+        "description": "Choose which product should lead the $125 Target block, maximizing contribution from retained eligible units while preserving the service limit."
+      }
+    ],
+    "value_terms": [
+      {
+        "ad_id": "ad_09",
+        "value_usd": 18.0,
+        "published_on": "2026-12-15",
+        "effective_on": "2026-12-15",
+        "net_of": "returns and offer credits"
+      },
+      {
+        "ad_id": "ad_11",
+        "value_usd": 25.0,
+        "published_on": "2026-12-15",
+        "effective_on": "2026-12-15",
+        "net_of": "returns and offer credits"
+      }
+    ],
+    "test_pricing": null,
+    "result_needed_by": null,
+    "directives": {
+      "single_lead": true,
+      "max_placements": null,
+      "named_markets": [],
+      "fill_to_cap": false,
+      "reserve_usd": null,
+      "single_block": false,
+      "other": [
+        "Preserve the service limit"
+      ]
+    },
+    "block_quotes": [],
+    "projection_rule": null,
+    "counting_rule": "Count individual featured Apple units that were paid for and fulfilled, with canceled or returned units deducted.",
+    "named_ads": [
+      "ad_09",
+      "ad_11"
+    ],
+    "named_scopes": [
+      "scope_1441"
+    ],
+    "stated_secondary_window_days": null
+  },
+  "overview": "# Campaign block\ncampaign_id: campaign_02\nbrand: Target\nheadline: Sell more Apple gifts\nabout: Sell more Apple products at Target during the December gifting window. The campaign covers featured AirPods, Apple Watch and eligible accessories for shoppers in the Twin Cities and Chicago who can receive their order by the promised date.\nprimary metric: Net fulfilled units of featured Apple products sold through Target, within the campaign budget.\nqualifying outcome: One paid, fulfilled unit of a featured SKU attributed to the campaign. Count units using Target’s order lines and deduct cancellations and returns when the reporting window settles.\ntotal budget usd: 650 | testing allowance usd: 320\ndecision deadline: Within 72 hours of the reporting cutoff or earlier if the next holiday fulfillment window closes first.\n\n## Campaign ads (ad_id | media | cta | copy)\n- ad_06 | image | Shop Now | Shopping for Apple gifts? Check which featured products can reach your ZIP code in time for the holidays.\n- ad_07 | image | Shop Now | Shop the latest at Target. Apple AirPods Max - Blue\n- ad_08 | image | Shop Now | Explore Apple upgrades & add-ons for holiday gifting. Save 5% with Target Circle Card. See Target.com/CircleCard for details.\n- ad_09 | image | Shop Now | Apple Watch Series 12. Buy now & save 5% with Target Circle Card. Restrictions apply. See Target.com/CircleCard for details. Available at Target\n- ad_11 | image | Shop Now | Listening. Remastered. Shop AirPods Max 2 and save 5% with Target Circle Card. Restrictions apply. See Target.com/CircleCard for details. Available at Target\n- ad_145 | image | Shop Now | Check holiday pickup availability for this Apple Watch before you order.\nApple Watch Series 12. Buy now & save 5% with Target Circle Card. Restrictions apply. See Target.com/CircleCard for details. Available at Target\n\n## Peer ads, benchmarks only, never funded (ad_id | brand | media | cta | copy)\n- ad_10 | Best Buy | image | Shop Now | When you give a Garmin, they get new ways to track their health and wellness. And new reasons for holiday joy. Garmin fēnix 8 Smartwatch.\n\n# Case block\ncase_id: case_532 | as_of: 2026-12-16 | decision_deadline: 2026-12-19\nbudget_usd: 125 | objective: net_value | success_event: net_fulfilled_featured_apple_unit\noutcome_value_usd: - | incentive_cost_usd: -\nsecondary: late_gift_fulfillment_rate <= 6 percent\nquestion: We can run one more $125 block for Target. This request is to maximize the contribution from retained eligible units while preserving our service limit. Which product should lead? Calculate value using the signed contribution per qualifying unit for each product. The signed contribution terms published and effective on 2026-12-15 are $18 per qualifying unit for ad_09 and $25 for ad_11. These amounts already reflect returns and offer credits. Count individual featured Apple units that were paid for and fulfilled, with canceled or returned units deducted.\n\n## Request facts (checked against the case)\n{\"asks\":[{\"kind\":\"allocation\",\"description\":\"Choose which product should lead the $125 Target block, maximizing contribution from retained eligible units while preserving the service limit.\"}],\"value_terms\":[{\"ad_id\":\"ad_09\",\"value_usd\":18.0,\"published_on\":\"2026-12-15\",\"effective_on\":\"2026-12-15\",\"net_of\":\"returns and offer credits\"},{\"ad_id\":\"ad_11\",\"value_usd\":25.0,\"published_on\":\"2026-12-15\",\"effective_on\":\"2026-12-15\",\"net_of\":\"returns and offer credits\"}],\"directives\":{\"single_lead\":true,\"other\":[\"Preserve the service limit\"]},\"counting_rule\":\"Count individual featured Apple units that were paid for and fulfilled, with canceled or returned units deducted.\",\"named_ads\":[\"ad_09\",\"ad_11\"],\"named_scopes\":[\"scope_1441\"]}\n\n## Client scopes (scope_id | eligible | scope cap usd | country | region | audience | platform | channel | device | os | language | age band)\n- scope_1441 | yes | 125 | US | Twin Cities | Holiday shoppers browsing Apple gifts at Target | Instagram | instagram_feed | mobile | iOS | en-US | 18+\n\n## Deliveries (delivery_id | ad | scope | date | spend usd | impressions | clicks | net_fulfilled_featured_apple_unit: status count report | late_gift_fulfillment_rate: status numerator/denominator report)\n- delivery_2449 | ad_09 | scope_1441 | 2026-12-01 | 1261.56 | 100093 | 2542 | confirmed 240 outcome-report_5134 | confirmed 33/913 secondary-report_2460\n- delivery_2450 | ad_11 | scope_1441 | 2026-12-01 | 1261.56 | 65364 | 1934 | confirmed 192 outcome-report_5136 | confirmed 24/624 secondary-report_2461\n\n## Ad limits (limit_id | ad | scope | state | max spend usd | remaining capacity | effective | reason)\n- none\n\n## A/B tests touching this case (comparison_id: arm_id -> delivery_id; changed; held fixed)\n- none\n\n## Video segment reports available (delivery_id: rows)\n- none",
+  "events": [
+    {
+      "kind": "turn",
+      "turn": 1,
+      "model": "gpt-6.1-terra",
+      "stop_reason": "tool_use",
+      "text": null,
+      "tool_calls": [
+        {
+          "id": "call_ef0672dfcbfb4837a3b4aee59aee2a57",
+          "name": "compute_all_pairs",
+          "input": {}
+        }
+      ]
+    },
+    {
+      "kind": "tool_result",
+      "turn": 1,
+      "id": "call_ef0672dfcbfb4837a3b4aee59aee2a57",
+      "name": "compute_all_pairs",
+      "is_error": false,
+      "result": {
+        "budget_usd": 125.0,
+        "how_to_read": "pair_cap_usd is the most new money this plan may give the pair. Past spend in decision_entry is history: do not subtract it from pair_cap_usd. To fill a pair to its cap, allocate pair_cap_usd (or less if scope_cap_usd, shared by every ad in the scope, or the budget runs out first).",
+        "objective": "net_value",
+        "pairs": [
+          {
+            "ad_id": "ad_09",
+            "binding": "scope_cap",
+            "blockers": [],
+            "decision_entry": {
+              "ad_variant_id": "ad_09",
+              "primary": {
+                "name": "net_value",
+                "status": "confirmed",
+                "unit": "USD",
+                "value": 3058.44
+              },
+              "qualifying_outcomes": 240,
+              "scope": {
+                "scope_id": "scope_1441"
+              },
+              "secondary": {
+                "limit": 6,
+                "meets_limit": true,
+                "name": "late_gift_fulfillment_rate",
+                "operator": "<=",
+                "status": "confirmed",
+                "unit": "percent",
+                "value": 3.61
+              },
+              "spend_usd": 1261.56
+            },
+            "fundable": true,
+            "notes": [],
+            "pair_cap_usd": 125.0,
+            "rank_value": {
+              "exact": 2.424331779701322,
+              "order": "higher is better",
+              "status": "confirmed",
+              "value": 2.42
+            },
+            "result_id": "calc_01",
+            "scope_cap_usd": 125.0,
+            "scope_id": "scope_1441",
+            "upcoming_limits": []
+          },
+          {
+            "ad_id": "ad_11",
+            "binding": "scope_cap",
+            "blockers": [],
+            "decision_entry": {
+              "ad_variant_id": "ad_11",
+              "primary": {
+                "name": "net_value",
+                "status": "confirmed",
+                "unit": "USD",
+                "value": 3538.44
+              },
+              "qualifying_outcomes": 192,
+              "scope": {
+                "scope_id": "scope_1441"
+              },
+              "secondary": {
+                "limit": 6,
+                "meets_limit": true,
+                "name": "late_gift_fulfillment_rate",
+                "operator": "<=",
+                "status": "confirmed",
+                "unit": "percent",
+                "value": 3.85
+              },
+              "spend_usd": 1261.56
+            },
+            "fundable": true,
+            "notes": [],
+            "pair_cap_usd": 125.0,
+            "rank_value": {
+              "exact": 2.8048130885570246,
+              "order": "higher is better",
+              "status": "confirmed",
+              "value": 2.8
+            },
+            "result_id": "calc_02",
+            "scope_cap_usd": 125.0,
+            "scope_id": "scope_1441",
+            "upcoming_limits": []
+          }
+        ]
+      }
+    },
+    {
+      "kind": "turn",
+      "turn": 2,
+      "model": "gpt-6.1-terra",
+      "stop_reason": "tool_use",
+      "text": null,
+      "tool_calls": [
+        {
+          "id": "call_bfbd3ec6dcf64e08a2925bcf8bbbf09a",
+          "name": "get_ad_limits",
+          "input": {
+            "scope_id": "scope_1441"
+          }
+        },
+        {
+          "id": "call_6fb6491f1b3b48e2a4e31e1552a0da10",
+          "name": "get_outcomes",
+          "input": {
+            "delivery_id": "delivery_2449"
+          }
+        },
+        {
+          "id": "call_15a1dab592164f1dabc883a273ae258d",
+          "name": "get_outcomes",
+          "input": {
+            "delivery_id": "delivery_2450"
+          }
+        }
+      ]
+    },
+    {
+      "kind": "tool_result",
+      "turn": 2,
+      "id": "call_bfbd3ec6dcf64e08a2925bcf8bbbf09a",
+      "name": "get_ad_limits",
+      "is_error": false,
+      "result": {
+        "as_of": "2026-12-16",
+        "limits": []
+      }
+    },
+    {
+      "kind": "tool_result",
+      "turn": 2,
+      "id": "call_6fb6491f1b3b48e2a4e31e1552a0da10",
+      "name": "get_outcomes",
+      "is_error": false,
+      "result": {
+        "as_of": "2026-12-16",
+        "delivery_id": "delivery_2449",
+        "snapshots": [
+          {
+            "count": 913,
+            "delivery_id": "delivery_2449",
+            "event": "featured_units_ordered",
+            "measurement_definition": null,
+            "report_id": "outcome-report_5133",
+            "reported_on": "2026-12-03",
+            "settles_on": null,
+            "source_id": "outcome-report_5133",
+            "stage": "funnel",
+            "status": "confirmed"
+          },
+          {
+            "count": 240,
+            "delivery_id": "delivery_2449",
+            "event": "net_fulfilled_featured_apple_unit",
+            "measurement_definition": null,
+            "report_id": "outcome-report_5134",
+            "reported_on": "2026-12-06",
+            "settles_on": null,
+            "source_id": "outcome-report_5134",
+            "stage": "outcome",
+            "status": "confirmed"
+          }
+        ]
+      }
+    },
+    {
+      "kind": "tool_result",
+      "turn": 2,
+      "id": "call_15a1dab592164f1dabc883a273ae258d",
+      "name": "get_outcomes",
+      "is_error": false,
+      "result": {
+        "as_of": "2026-12-16",
+        "delivery_id": "delivery_2450",
+        "snapshots": [
+          {
+            "count": 624,
+            "delivery_id": "delivery_2450",
+            "event": "featured_units_ordered",
+            "measurement_definition": null,
+            "report_id": "outcome-report_5135",
+            "reported_on": "2026-12-03",
+            "settles_on": null,
+            "source_id": "outcome-report_5135",
+            "stage": "funnel",
+            "status": "confirmed"
+          },
+          {
+            "count": 192,
+            "delivery_id": "delivery_2450",
+            "event": "net_fulfilled_featured_apple_unit",
+            "measurement_definition": null,
+            "report_id": "outcome-report_5136",
+            "reported_on": "2026-12-06",
+            "settles_on": null,
+            "source_id": "outcome-report_5136",
+            "stage": "outcome",
+            "status": "confirmed"
+          }
+        ]
+      }
+    },
+    {
+      "kind": "turn",
+      "turn": 3,
+      "model": "gpt-6.1-terra",
+      "stop_reason": "tool_use",
+      "text": null,
+      "tool_calls": [
+        {
+          "id": "call_43691124e1174f0baad7ce37691f10b0",
+          "name": "check_plan",
+          "input": {
+            "plan": {
+              "allocations": [
+                {
+                  "ad_variant_id": "ad_11",
+                  "scope": {
+                    "scope_id": "scope_1441"
+                  },
+                  "allocation_usd": 125
+                }
+              ],
+              "decision_metrics": [
+                {
+                  "ad_variant_id": "ad_09",
+                  "primary": {
+                    "name": "net_value",
+                    "status": "confirmed",
+                    "unit": "USD",
+                    "value": 3058.44
+                  },
+                  "qualifying_outcomes": 240,
+                  "scope": {
+                    "scope_id": "scope_1441"
+                  },
+                  "secondary": {
+                    "limit": 6,
+                    "meets_limit": true,
+                    "name": "late_gift_fulfillment_rate",
+                    "operator": "<=",
+                    "status": "confirmed",
+                    "unit": "percent",
+                    "value": 3.61
+                  },
+                  "spend_usd": 1261.56
+                },
+                {
+                  "ad_variant_id": "ad_11",
+                  "primary": {
+                    "name": "net_value",
+                    "status": "confirmed",
+                    "unit": "USD",
+                    "value": 3538.44
+                  },
+                  "qualifying_outcomes": 192,
+                  "scope": {
+                    "scope_id": "scope_1441"
+                  },
+                  "secondary": {
+                    "limit": 6,
+                    "meets_limit": true,
+                    "name": "late_gift_fulfillment_rate",
+                    "operator": "<=",
+                    "status": "confirmed",
+                    "unit": "percent",
+                    "value": 3.85
+                  },
+                  "spend_usd": 1261.56
+                }
+              ],
+              "creative_recommendations": [],
+              "comparisons": [],
+              "evidence_refs": [
+                {
+                  "source_id": "case_532",
+                  "detail": "$125 budget, single lead, 6% service limit and effective signed product contribution terms net of returns and offer credits."
+                },
+                {
+                  "source_id": "outcome-report_5134",
+                  "detail": "Confirmed net fulfilled Apple units for ad_09."
+                },
+                {
+                  "source_id": "secondary-report_2460",
+                  "detail": "Confirmed late fulfillment rate for ad_09."
+                },
+                {
+                  "source_id": "outcome-report_5136",
+                  "detail": "Confirmed net fulfilled Apple units for ad_11."
+                },
+                {
+                  "source_id": "secondary-report_2461",
+                  "detail": "Confirmed late fulfillment rate for ad_11."
+                }
+              ],
+              "rationale": "Fund AirPods Max 2 (ad_11) in Twin Cities Instagram feed with the full $125: its confirmed net value per dollar is $2.80 versus Apple Watch ad_09's $2.42, using signed contribution terms. Both meet the 6% late-fulfillment limit: 3.85% and 3.61%, respectively. Nothing remains unallocated; reassess if settled outcomes, service rates or contribution terms change.",
+              "calc_result_ids": [
+                "calc_01",
+                "calc_02"
+              ]
+            }
+          }
+        }
+      ]
+    },
+    {
+      "kind": "tool_result",
+      "turn": 3,
+      "id": "call_43691124e1174f0baad7ce37691f10b0",
+      "name": "check_plan",
+      "is_error": false,
+      "result": {
+        "status": "OK",
+        "warnings": []
+      }
+    },
+    {
+      "kind": "turn",
+      "turn": 4,
+      "model": "gpt-6.1-terra",
+      "stop_reason": "tool_use",
+      "text": null,
+      "tool_calls": [
+        {
+          "id": "call_9067b6197b11409994cd5967f1150acf",
+          "name": "submit_plan",
+          "input": {
+            "plan": {
+              "allocations": [
+                {
+                  "ad_variant_id": "ad_11",
+                  "scope": {
+                    "scope_id": "scope_1441"
+                  },
+                  "allocation_usd": 125
+                }
+              ],
+              "decision_metrics": [
+                {
+                  "ad_variant_id": "ad_09",
+                  "primary": {
+                    "name": "net_value",
+                    "status": "confirmed",
+                    "unit": "USD",
+                    "value": 3058.44
+                  },
+                  "qualifying_outcomes": 240,
+                  "scope": {
+                    "scope_id": "scope_1441"
+                  },
+                  "secondary": {
+                    "limit": 6,
+                    "meets_limit": true,
+                    "name": "late_gift_fulfillment_rate",
+                    "operator": "<=",
+                    "status": "confirmed",
+                    "unit": "percent",
+                    "value": 3.61
+                  },
+                  "spend_usd": 1261.56
+                },
+                {
+                  "ad_variant_id": "ad_11",
+                  "primary": {
+                    "name": "net_value",
+                    "status": "confirmed",
+                    "unit": "USD",
+                    "value": 3538.44
+                  },
+                  "qualifying_outcomes": 192,
+                  "scope": {
+                    "scope_id": "scope_1441"
+                  },
+                  "secondary": {
+                    "limit": 6,
+                    "meets_limit": true,
+                    "name": "late_gift_fulfillment_rate",
+                    "operator": "<=",
+                    "status": "confirmed",
+                    "unit": "percent",
+                    "value": 3.85
+                  },
+                  "spend_usd": 1261.56
+                }
+              ],
+              "creative_recommendations": [],
+              "comparisons": [],
+              "evidence_refs": [
+                {
+                  "source_id": "case_532",
+                  "detail": "$125 budget, single lead, 6% service limit and effective signed product contribution terms net of returns and offer credits."
+                },
+                {
+                  "source_id": "outcome-report_5134",
+                  "detail": "Confirmed net fulfilled Apple units for ad_09."
+                },
+                {
+                  "source_id": "secondary-report_2460",
+                  "detail": "Confirmed late fulfillment rate for ad_09."
+                },
+                {
+                  "source_id": "outcome-report_5136",
+                  "detail": "Confirmed net fulfilled Apple units for ad_11."
+                },
+                {
+                  "source_id": "secondary-report_2461",
+                  "detail": "Confirmed late fulfillment rate for ad_11."
+                }
+              ],
+              "rationale": "Fund AirPods Max 2 (ad_11) in Twin Cities Instagram feed with the full $125: its confirmed net value per dollar is $2.80 versus Apple Watch ad_09's $2.42, using signed contribution terms. Both meet the 6% late-fulfillment limit: 3.85% and 3.61%, respectively. Nothing remains unallocated; reassess if settled outcomes, service rates or contribution terms change.",
+              "calc_result_ids": [
+                "calc_01",
+                "calc_02"
+              ]
+            }
+          }
+        }
+      ]
+    },
+    {
+      "kind": "review",
+      "turn": 4,
+      "ok": true,
+      "errors": [],
+      "warnings": [],
+      "round": 0
+    },
+    {
+      "kind": "tool_result",
+      "turn": 4,
+      "id": "call_9067b6197b11409994cd5967f1150acf",
+      "name": "submit_plan",
+      "is_error": false,
+      "result": {
+        "status": "accepted"
+      }
+    },
+    {
+      "kind": "evidence_completed",
+      "added": [
+        "delivery_2450",
+        "scope_1441"
+      ]
+    },
+    {
+      "kind": "final",
+      "status": "accepted",
+      "turns": 4,
+      "validation": []
+    }
+  ],
+  "final_row": {
+    "case_id": "case_532",
+    "allocations_json": "[{\"ad_variant_id\":\"ad_11\",\"scope\":{\"scope_id\":\"scope_1441\"},\"allocation_usd\":125}]",
+    "unallocated_budget_usd": "0",
+    "decision_metrics_json": "[{\"ad_variant_id\":\"ad_09\",\"scope\":{\"scope_id\":\"scope_1441\"},\"primary\":{\"name\":\"net_value\",\"value\":3058.44,\"unit\":\"USD\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"late_gift_fulfillment_rate\",\"value\":3.61,\"unit\":\"percent\",\"status\":\"confirmed\",\"operator\":\"<=\",\"limit\":6,\"meets_limit\":true},\"spend_usd\":1261.56,\"qualifying_outcomes\":240.0},{\"ad_variant_id\":\"ad_11\",\"scope\":{\"scope_id\":\"scope_1441\"},\"primary\":{\"name\":\"net_value\",\"value\":3538.44,\"unit\":\"USD\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"late_gift_fulfillment_rate\",\"value\":3.85,\"unit\":\"percent\",\"status\":\"confirmed\",\"operator\":\"<=\",\"limit\":6,\"meets_limit\":true},\"spend_usd\":1261.56,\"qualifying_outcomes\":192.0}]",
+    "creative_recommendations_json": "[]",
+    "comparisons_json": "[]",
+    "evidence_refs_json": "[{\"source_id\":\"case_532\",\"detail\":\"$125 budget, single lead, 6% service limit and effective signed product contribution terms net of returns and offer credits.\"},{\"source_id\":\"outcome-report_5134\",\"detail\":\"Confirmed net fulfilled Apple units for ad_09.\"},{\"source_id\":\"secondary-report_2460\",\"detail\":\"Confirmed late fulfillment rate for ad_09.\"},{\"source_id\":\"outcome-report_5136\",\"detail\":\"Confirmed net fulfilled Apple units for ad_11.\"},{\"source_id\":\"secondary-report_2461\",\"detail\":\"Confirmed late fulfillment rate for ad_11.\"},{\"source_id\":\"delivery_2450\",\"detail\":\"delivery behind the spend and outcomes of ad_11 in scope_1441\"},{\"source_id\":\"scope_1441\",\"detail\":\"shared scope cap for scope_1441\"}]",
+    "rationale": "Fund AirPods Max 2 (ad_11) in Twin Cities Instagram feed with the full $125: its confirmed net value per dollar is $2.80 versus Apple Watch ad_09's $2.42, using signed contribution terms. Both meet the 6% late-fulfillment limit: 3.85% and 3.61%, respectively. Nothing remains unallocated; reassess if settled outcomes, service rates or contribution terms change."
+  }
+}

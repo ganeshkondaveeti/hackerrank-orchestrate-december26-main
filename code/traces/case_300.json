@@ -1,0 +1,1508 @@
+{
+  "case_id": "case_300",
+  "run_id": "20261213T082651Z-d322f2",
+  "calls": [
+    {
+      "role": "understand",
+      "model": "gpt-6.1-terra",
+      "case_id": "case_300",
+      "input_tokens": 340,
+      "output_tokens": 320,
+      "cache_creation_input_tokens": 0,
+      "cache_read_input_tokens": 2027,
+      "batch": false,
+      "cache_hit": false,
+      "latency_ms": 4971,
+      "stop_reason": "end_turn",
+      "prompt_hash": "099be4229bc9b355835cf4c82c50eff38c5d03bfab2dd5285774c3884bcadb28",
+      "run_id": "20261213T082651Z-d322f2"
+    },
+    {
+      "role": "agent",
+      "model": "gpt-6.1-terra",
+      "case_id": "case_300",
+      "input_tokens": 1219,
+      "output_tokens": 210,
+      "cache_creation_input_tokens": 0,
+      "cache_read_input_tokens": 4642,
+      "batch": false,
+      "cache_hit": false,
+      "latency_ms": 3474,
+      "stop_reason": "tool_use",
+      "prompt_hash": "80aa248df5d28b1abbf9b082cec6d02693022d47657edc9d52eb730e1784e824",
+      "run_id": "20261213T082651Z-d322f2"
+    },
+    {
+      "role": "agent",
+      "model": "gpt-6.1-terra",
+      "case_id": "case_300",
+      "input_tokens": 2544,
+      "output_tokens": 239,
+      "cache_creation_input_tokens": 0,
+      "cache_read_input_tokens": 5858,
+      "batch": false,
+      "cache_hit": false,
+      "latency_ms": 4001,
+      "stop_reason": "tool_use",
+      "prompt_hash": "3ca98f16048abc03ec302c550562e0ffce5a2d8f2be8cd43db14d0aa28a8b8d7",
+      "run_id": "20261213T082651Z-d322f2"
+    },
+    {
+      "role": "agent",
+      "model": "gpt-6.1-terra",
+      "case_id": "case_300",
+      "input_tokens": 2465,
+      "output_tokens": 897,
+      "cache_creation_input_tokens": 0,
+      "cache_read_input_tokens": 8399,
+      "batch": false,
+      "cache_hit": false,
+      "latency_ms": 11386,
+      "stop_reason": "tool_use",
+      "prompt_hash": "38b75f000948e2a8d91aa1b1a39dcc2309cb9442fdc5ae94067acaaeae86bc7a",
+      "run_id": "20261213T082651Z-d322f2"
+    },
+    {
+      "role": "agent",
+      "model": "gpt-6.1-terra",
+      "case_id": "case_300",
+      "input_tokens": 841,
+      "output_tokens": 819,
+      "cache_creation_input_tokens": 0,
+      "cache_read_input_tokens": 10861,
+      "batch": false,
+      "cache_hit": false,
+      "latency_ms": 10431,
+      "stop_reason": "tool_use",
+      "prompt_hash": "cf0ba68d4e5d7e0b6be99e1cabe4f1b118ca0ff451b9032112d3c704e382201c",
+      "run_id": "20261213T082651Z-d322f2"
+    }
+  ],
+  "notes": [],
+  "request": {
+    "case_id": "case_300",
+    "campaign_id": "campaign_23",
+    "question": "Can we use Square to set an engagement target for the next creative test? Which client spend still makes sense for first completed assigned test-mode checkouts? Use delivery_2159 as the reference extract for this review. Suggest one idea from the peer creative and cite the detail that inspired it. Credit the merchant’s first completed checkout on the assigned Payment Link in test mode.",
+    "as_of": "2026-10-25",
+    "decision_deadline": "2026-10-28",
+    "budget_usd": 140.0,
+    "objective": "cost_per_outcome",
+    "success_event": "first_completed_assigned_test_mode_checkout",
+    "outcome_value_usd": null,
+    "incentive_cost_usd": null,
+    "secondary_metric": "live_mode_misrouting_rate",
+    "secondary_operator": "<=",
+    "secondary_limit_pct": 2.0,
+    "request_set": "scored",
+    "source_id": "case_300"
+  },
+  "facts": {
+    "asks": [
+      {
+        "kind": "peer_benchmark_check",
+        "description": "Can Square be used to set an engagement target for the next creative test?"
+      },
+      {
+        "kind": "allocation",
+        "description": "Which client spend still makes sense for first completed assigned test-mode checkouts?"
+      },
+      {
+        "kind": "creative_brief",
+        "description": "Suggest one idea from the peer creative and cite the detail that inspired it."
+      }
+    ],
+    "value_terms": [],
+    "test_pricing": null,
+    "result_needed_by": null,
+    "directives": {
+      "single_lead": false,
+      "max_placements": null,
+      "named_markets": [],
+      "fill_to_cap": false,
+      "reserve_usd": null,
+      "single_block": false,
+      "other": [
+        "Use delivery_2159 as the reference extract for this review."
+      ]
+    },
+    "block_quotes": [],
+    "projection_rule": null,
+    "counting_rule": "Credit the merchant’s first completed checkout on the assigned Payment Link in test mode.",
+    "named_ads": [],
+    "named_scopes": [],
+    "stated_secondary_window_days": null
+  },
+  "overview": "# Campaign block\ncampaign_id: campaign_23\nbrand: Stripe\nheadline: Get merchants to complete their first Payment Link checkout\nabout: Get small merchants in the US Eastern and Pacific time zones to complete their first Stripe Payment Link checkout in test mode. Each merchant uses the assigned test exercise.\nprimary metric: Cost per completed test checkout.\nqualifying outcome: The first completed Stripe test checkout on the Payment Link for the assigned exercise.\ntotal budget usd: 620 | testing allowance usd: 310\ndecision deadline: Within three days of the reporting cutoff, using settled test-mode events.\n\n## Campaign ads (ad_id | media | cta | copy)\n- ad_107 | video | Sign Up | Try the Payment Link workflow in test mode. Share your link, open it as a customer, and complete your first test checkout.\n- ad_108 | video | Sign Up | Start with a Payment Link instead of building a checkout page. Create a link and try a payment in Stripe test mode.\n- ad_111 | video | Sign Up | Create a payment link and share with your customers across multiple channels. Get started with Stripe\n- ad_112 | video | Sign Up | Get paid today with no code, no website. Launch today\n- ad_177 | video | Sign Up | Open the assigned Payment Link in test mode before starting checkout.\nTry the Payment Link workflow in test mode. Share your link, open it as a customer, and complete your first test checkout.\n- ad_178 | video | Learn More | Open the assigned Payment Link in test mode before starting checkout.\nTry the Payment Link workflow in test mode. Share your link, open it as a customer, and complete your first test checkout.\n- ad_191 | video | Sign Up | Prueba el proceso de Payment Link en modo de prueba. Comparte tu enlace, ábrelo como si fueras un cliente y completa tu primer pago de prueba.\n- ad_204 | video | Learn More | Use the assigned Stripe Payment Link to complete a test-mode checkout.\n- ad_205 | video | Sign Up | Use the assigned Stripe Payment Link to complete a test-mode checkout.\n\n## Peer ads, benchmarks only, never funded (ad_id | brand | media | cta | copy)\n- ad_109 | Square | image | Learn More | Automate billing by storing customer cards on file — which means you get paid faster. Get Square Invoices now.\n- ad_110 | Square | image | See details | Square makes it easy to get your business set up and ready to take payments. Sign up and start selling today.\n\n# Case block\ncase_id: case_300 | as_of: 2026-10-25 | decision_deadline: 2026-10-28\nbudget_usd: 140 | objective: cost_per_outcome | success_event: first_completed_assigned_test_mode_checkout\noutcome_value_usd: - | incentive_cost_usd: -\nsecondary: live_mode_misrouting_rate <= 2 percent\nquestion: Can we use Square to set an engagement target for the next creative test? Which client spend still makes sense for first completed assigned test-mode checkouts? Use delivery_2159 as the reference extract for this review. Suggest one idea from the peer creative and cite the detail that inspired it. Credit the merchant’s first completed checkout on the assigned Payment Link in test mode.\n\n## Request facts (checked against the case)\n{\"asks\":[{\"kind\":\"peer_benchmark_check\",\"description\":\"Can Square be used to set an engagement target for the next creative test?\"},{\"kind\":\"allocation\",\"description\":\"Which client spend still makes sense for first completed assigned test-mode checkouts?\"},{\"kind\":\"creative_brief\",\"description\":\"Suggest one idea from the peer creative and cite the detail that inspired it.\"}],\"directives\":{\"other\":[\"Use delivery_2159 as the reference extract for this review.\"]},\"counting_rule\":\"Credit the merchant’s first completed checkout on the assigned Payment Link in test mode.\"}\n\n## Client scopes (scope_id | eligible | scope cap usd | country | region | audience | platform | channel | device | os | language | age band)\n- scope_1223 | yes | 140 | US | US Eastern | Merchants setting up a first test checkout | Facebook | facebook_feed | desktop | web | en-US | 18+\n- scope_1224 | no | - | US | US Pacific | Merchants setting up a first test checkout | Facebook | facebook_feed | desktop | web | en-US | 18+\n\n## Deliveries (delivery_id | ad | scope | date | spend usd | impressions | clicks | first_completed_assigned_test_mode_checkout: status count report | live_mode_misrouting_rate: status numerator/denominator report)\n- delivery_2156 | ad_107 | scope_1223 | 2026-10-14 | 470.28 | 31212 | 636 | confirmed 108 outcome-report_4529 | confirmed 0/210 secondary-report_2197\n- delivery_2157 | ad_108 | scope_1223 | 2026-10-14 | 470.28 | 31210 | 749 | confirmed 84 outcome-report_4531 | confirmed 0/276 secondary-report_2198\n- delivery_2158 | ad_108 | scope_1224 | 2026-09-16 | 553.92 | 54334 | 1050 | confirmed 168 outcome-report_4533 | confirmed 0/579 secondary-report_2199\n\n## Ad limits (limit_id | ad | scope | state | max spend usd | remaining capacity | effective | reason)\n- none\n\n## A/B tests touching this case (comparison_id: arm_id -> delivery_id; changed; held fixed)\n- none\n\n## Video segment reports available (delivery_id: rows)\n- none",
+  "events": [
+    {
+      "kind": "turn",
+      "turn": 1,
+      "model": "gpt-6.1-terra",
+      "stop_reason": "tool_use",
+      "text": null,
+      "tool_calls": [
+        {
+          "id": "call_e24e2acefb4647579e27b94d9a9b08b4",
+          "name": "compute_all_pairs",
+          "input": {}
+        },
+        {
+          "id": "call_45403e51079a44218c6f0ab5057154a1",
+          "name": "list_peer_ads",
+          "input": {
+            "campaign_id": "campaign_23"
+          }
+        },
+        {
+          "id": "call_f2dcb45d007046f28877d8bd631616a0",
+          "name": "get_outcomes",
+          "input": {
+            "delivery_id": "delivery_2159"
+          }
+        },
+        {
+          "id": "call_2a71eccf86d6477e8ae02d19d21e5f92",
+          "name": "get_creative",
+          "input": {
+            "ad_id": "ad_109"
+          }
+        },
+        {
+          "id": "call_603524747b734026acf38966f7e5d955",
+          "name": "inspect_media",
+          "input": {
+            "ad_id": "ad_109",
+            "focus": "What visual elements could inspire a test-mode checkout creative?"
+          }
+        },
+        {
+          "id": "call_16d5136f3b2f495fabe944e6d37638bb",
+          "name": "get_creative",
+          "input": {
+            "ad_id": "ad_110"
+          }
+        },
+        {
+          "id": "call_5f5f3624b19d4fd4872034ec512eb7c7",
+          "name": "inspect_media",
+          "input": {
+            "ad_id": "ad_110",
+            "focus": "What visual elements could inspire a test-mode checkout creative?"
+          }
+        },
+        {
+          "id": "call_5355558531a04ef18d8aaa4943f5baa6",
+          "name": "get_ad_limits",
+          "input": {}
+        }
+      ]
+    },
+    {
+      "kind": "tool_result",
+      "turn": 1,
+      "id": "call_e24e2acefb4647579e27b94d9a9b08b4",
+      "name": "compute_all_pairs",
+      "is_error": false,
+      "result": {
+        "budget_usd": 140.0,
+        "how_to_read": "pair_cap_usd is the most new money this plan may give the pair. Past spend in decision_entry is history: do not subtract it from pair_cap_usd. To fill a pair to its cap, allocate pair_cap_usd (or less if scope_cap_usd, shared by every ad in the scope, or the budget runs out first).",
+        "objective": "cost_per_outcome",
+        "pairs": [
+          {
+            "ad_id": "ad_107",
+            "binding": "scope_cap",
+            "blockers": [],
+            "decision_entry": {
+              "ad_variant_id": "ad_107",
+              "primary": {
+                "name": "cost_per_outcome",
+                "status": "confirmed",
+                "unit": "USD",
+                "value": 4.35
+              },
+              "qualifying_outcomes": 108,
+              "scope": {
+                "scope_id": "scope_1223"
+              },
+              "secondary": {
+                "limit": 2,
+                "meets_limit": true,
+                "name": "live_mode_misrouting_rate",
+                "operator": "<=",
+                "status": "confirmed",
+                "unit": "percent",
+                "value": 0.0
+              },
+              "spend_usd": 470.28
+            },
+            "fundable": true,
+            "notes": [],
+            "pair_cap_usd": 140.0,
+            "rank_value": {
+              "exact": 4.354444444444445,
+              "order": "lower is better",
+              "status": "confirmed",
+              "value": 4.35
+            },
+            "result_id": "calc_01",
+            "scope_cap_usd": 140.0,
+            "scope_id": "scope_1223",
+            "upcoming_limits": []
+          },
+          {
+            "ad_id": "ad_108",
+            "binding": "scope_cap",
+            "blockers": [],
+            "decision_entry": {
+              "ad_variant_id": "ad_108",
+              "primary": {
+                "name": "cost_per_outcome",
+                "status": "confirmed",
+                "unit": "USD",
+                "value": 5.6
+              },
+              "qualifying_outcomes": 84,
+              "scope": {
+                "scope_id": "scope_1223"
+              },
+              "secondary": {
+                "limit": 2,
+                "meets_limit": true,
+                "name": "live_mode_misrouting_rate",
+                "operator": "<=",
+                "status": "confirmed",
+                "unit": "percent",
+                "value": 0.0
+              },
+              "spend_usd": 470.28
+            },
+            "fundable": true,
+            "notes": [],
+            "pair_cap_usd": 140.0,
+            "rank_value": {
+              "exact": 5.598571428571429,
+              "order": "lower is better",
+              "status": "confirmed",
+              "value": 5.6
+            },
+            "result_id": "calc_02",
+            "scope_cap_usd": 140.0,
+            "scope_id": "scope_1223",
+            "upcoming_limits": []
+          }
+        ]
+      }
+    },
+    {
+      "kind": "tool_result",
+      "turn": 1,
+      "id": "call_45403e51079a44218c6f0ab5057154a1",
+      "name": "list_peer_ads",
+      "is_error": false,
+      "result": {
+        "as_of": "2026-10-25",
+        "peer_ads": [
+          {
+            "ad": {
+              "ad_copy": "Automate billing by storing customer cards on file — which means you get paid faster. Get Square Invoices now.",
+              "ad_id": "ad_109",
+              "ad_source": "peer",
+              "brand": "Square",
+              "campaign_id": "campaign_23",
+              "cta": "Learn More",
+              "media_paths": [
+                "media/square/stored-card-invoice-workflow-1035355455972728.jpg"
+              ],
+              "media_type": "image",
+              "source_id": "ad_109"
+            },
+            "deliveries": [
+              {
+                "ad_id": "ad_109",
+                "clicks": 1089,
+                "delivery_date": "2026-10-15",
+                "delivery_id": "delivery_742",
+                "impressions": 50719,
+                "interactions": 1530,
+                "scope": {
+                  "age_band": "18+",
+                  "audience": "eligible small merchants",
+                  "channel": "facebook_feed",
+                  "country": "US",
+                  "device": "desktop",
+                  "language": "en",
+                  "os": "web",
+                  "platform": "Facebook",
+                  "region": "US Eastern",
+                  "scope_id": "scope_279",
+                  "source_id": "scope_279"
+                },
+                "scope_id": "scope_279",
+                "source_id": "delivery_742",
+                "spend_usd": 684.27,
+                "video_starts": null
+              },
+              {
+                "ad_id": "ad_109",
+                "clicks": 774,
+                "delivery_date": "2026-10-13",
+                "delivery_id": "delivery_743",
+                "impressions": 28040,
+                "interactions": 1116,
+                "scope": {
+                  "age_band": "18+",
+                  "audience": "eligible small merchants",
+                  "channel": "instagram_feed",
+                  "country": "US",
+                  "device": "desktop",
+                  "language": "en",
+                  "os": "web",
+                  "platform": "Instagram",
+                  "region": "US Pacific",
+                  "scope_id": "scope_280",
+                  "source_id": "scope_280"
+                },
+                "scope_id": "scope_280",
+                "source_id": "delivery_743",
+                "spend_usd": 427.56,
+                "video_starts": null
+              }
+            ]
+          },
+          {
+            "ad": {
+              "ad_copy": "Square makes it easy to get your business set up and ready to take payments. Sign up and start selling today.",
+              "ad_id": "ad_110",
+              "ad_source": "peer",
+              "brand": "Square",
+              "campaign_id": "campaign_23",
+              "cta": "See details",
+              "media_paths": [
+                "media/square/merchant-payment-setup-1430259711995845.jpg"
+              ],
+              "media_type": "image",
+              "source_id": "ad_110"
+            },
+            "deliveries": [
+              {
+                "ad_id": "ad_110",
+                "clicks": 1224,
+                "delivery_date": "2026-10-14",
+                "delivery_id": "delivery_744",
+                "impressions": 58846,
+                "interactions": 1602,
+                "scope": {
+                  "age_band": "18+",
+                  "audience": "eligible small merchants",
+                  "channel": "facebook_feed",
+                  "country": "US",
+                  "device": "desktop",
+                  "language": "en",
+                  "os": "web",
+                  "platform": "Facebook",
+                  "region": "US Eastern",
+                  "scope_id": "scope_281",
+                  "source_id": "scope_281"
+                },
+                "scope_id": "scope_281",
+                "source_id": "delivery_744",
+                "spend_usd": 766.08,
+                "video_starts": null
+              },
+              {
+                "ad_id": "ad_110",
+                "clicks": 1200,
+                "delivery_date": "2026-10-12",
+                "delivery_id": "delivery_745",
+                "impressions": 70212,
+                "interactions": 1788,
+                "scope": {
+                  "age_band": "18+",
+                  "audience": "eligible small merchants",
+                  "channel": "instagram_feed",
+                  "country": "US",
+                  "device": "desktop",
+                  "language": "en",
+                  "os": "web",
+                  "platform": "Instagram",
+                  "region": "US Pacific",
+                  "scope_id": "scope_282",
+                  "source_id": "scope_282"
+                },
+                "scope_id": "scope_282",
+                "source_id": "delivery_745",
+                "spend_usd": 703.68,
+                "video_starts": null
+              },
+              {
+                "ad_id": "ad_110",
+                "clicks": 2140,
+                "delivery_date": "2026-10-14",
+                "delivery_id": "delivery_2057",
+                "impressions": 63960,
+                "interactions": 2680,
+                "scope": {
+                  "age_band": "18+",
+                  "audience": "Merchants setting up a first test checkout",
+                  "channel": "facebook_feed",
+                  "country": "US",
+                  "device": "desktop",
+                  "language": "en-US",
+                  "os": "web",
+                  "platform": "Facebook",
+                  "region": "US Eastern",
+                  "scope_id": "scope_1148",
+                  "source_id": "scope_1148"
+                },
+                "scope_id": "scope_1148",
+                "source_id": "delivery_2057",
+                "spend_usd": 675.5,
+                "video_starts": null
+              },
+              {
+                "ad_id": "ad_110",
+                "clicks": 1683,
+                "delivery_date": "2026-10-14",
+                "delivery_id": "delivery_2159",
+                "impressions": 76604,
+                "interactions": 2354,
+                "scope": {
+                  "age_band": "18+",
+                  "audience": "Merchants setting up a first test checkout",
+                  "channel": "facebook_feed",
+                  "country": "US",
+                  "device": "desktop",
+                  "language": "en-US",
+                  "os": "web",
+                  "platform": "Facebook",
+                  "region": "US Eastern",
+                  "scope_id": "scope_1222",
+                  "source_id": "scope_1222"
+                },
+                "scope_id": "scope_1222",
+                "source_id": "delivery_2159",
+                "spend_usd": 831.6,
+                "video_starts": null
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "kind": "tool_result",
+      "turn": 1,
+      "id": "call_f2dcb45d007046f28877d8bd631616a0",
+      "name": "get_outcomes",
+      "is_error": false,
+      "result": {
+        "as_of": "2026-10-25",
+        "delivery_id": "delivery_2159",
+        "snapshots": [
+          {
+            "count": 2354,
+            "delivery_id": "delivery_2159",
+            "event": "engagement_interaction",
+            "measurement_definition": "All counted interactions, including clicks and reactions. Reporting window 2026-10-01 through 2026-10-14.",
+            "report_id": "outcome-report_4535",
+            "reported_on": "2026-10-15",
+            "settles_on": null,
+            "source_id": "outcome-report_4535",
+            "stage": "funnel",
+            "status": "confirmed"
+          },
+          {
+            "count": 99,
+            "delivery_id": "delivery_2159",
+            "event": "verified_first_merchant_payment",
+            "measurement_definition": "Square campaign outcome. A merchant received its first verified payment.",
+            "report_id": "outcome-report_4536",
+            "reported_on": "2026-10-17",
+            "settles_on": null,
+            "source_id": "outcome-report_4536",
+            "stage": "outcome",
+            "status": "confirmed"
+          }
+        ]
+      }
+    },
+    {
+      "kind": "tool_result",
+      "turn": 1,
+      "id": "call_2a71eccf86d6477e8ae02d19d21e5f92",
+      "name": "get_creative",
+      "is_error": false,
+      "result": {
+        "ad_copy": "Automate billing by storing customer cards on file — which means you get paid faster. Get Square Invoices now.",
+        "ad_id": "ad_109",
+        "ad_source": "peer",
+        "brand": "Square",
+        "campaign_id": "campaign_23",
+        "cta": "Learn More",
+        "file": "stored-card-invoice-workflow-1035355455972728.jpg",
+        "media_type": "image",
+        "notes": []
+      }
+    },
+    {
+      "kind": "tool_result",
+      "turn": 1,
+      "id": "call_603524747b734026acf38966f7e5d955",
+      "name": "inspect_media",
+      "is_error": false,
+      "result": {
+        "ad_copy": "Automate billing by storing customer cards on file — which means you get paid faster. Get Square Invoices now.",
+        "ad_id": "ad_109",
+        "cta": "Learn More",
+        "focus": "What visual elements could inspire a test-mode checkout creative?",
+        "media_type": "image",
+        "notes": [],
+        "reading": {
+          "elements": [
+            "Square logo at the top",
+            "Headline on a white background",
+            "Bar or restaurant counter scene",
+            "Square point-of-sale screen and card reader",
+            "Three people at the counter"
+          ],
+          "notable_details": [
+            "No price, disclaimer, QR code or separate CTA button is visible."
+          ],
+          "on_image_text": [
+            "Square",
+            "Switch to Square and\nget paid faster."
+          ],
+          "people": "A red-haired woman behind the counter and two customers in the foreground",
+          "product_visible": true,
+          "store_or_market_named": null,
+          "summary": "A Square ad shows a payment interaction at a bar or restaurant counter, with a Square point-of-sale screen and card reader visible. The headline asks viewers to switch to Square and get paid faster.",
+          "text_language": "English"
+        }
+      }
+    },
+    {
+      "kind": "tool_result",
+      "turn": 1,
+      "id": "call_16d5136f3b2f495fabe944e6d37638bb",
+      "name": "get_creative",
+      "is_error": false,
+      "result": {
+        "ad_copy": "Square makes it easy to get your business set up and ready to take payments. Sign up and start selling today.",
+        "ad_id": "ad_110",
+        "ad_source": "peer",
+        "brand": "Square",
+        "campaign_id": "campaign_23",
+        "cta": "See details",
+        "file": "merchant-payment-setup-1430259711995845.jpg",
+        "media_type": "image",
+        "notes": []
+      }
+    },
+    {
+      "kind": "tool_result",
+      "turn": 1,
+      "id": "call_5f5f3624b19d4fd4872034ec512eb7c7",
+      "name": "inspect_media",
+      "is_error": false,
+      "result": {
+        "ad_copy": "Square makes it easy to get your business set up and ready to take payments. Sign up and start selling today.",
+        "ad_id": "ad_110",
+        "cta": "See details",
+        "focus": "What visual elements could inspire a test-mode checkout creative?",
+        "media_type": "image",
+        "notes": [],
+        "reading": {
+          "elements": [
+            "Square logo",
+            "Two-line headline",
+            "Countertop checkout screen",
+            "Workers and customers at a food counter",
+            "Food and payment card"
+          ],
+          "notable_details": [
+            "The lower photograph has motion blur.",
+            "No price, offer, or CTA button is visible."
+          ],
+          "on_image_text": [
+            "Easy to set up.\nReady to sell."
+          ],
+          "people": "A worker in an apron, another person behind the counter, and partially visible customers.",
+          "product_visible": true,
+          "store_or_market_named": null,
+          "summary": "A Square-branded still shows a sales counter beneath the text “Easy to set up. Ready to sell.” A small checkout screen is visible on the counter; no explicit call to action is shown.",
+          "text_language": "English"
+        }
+      }
+    },
+    {
+      "kind": "tool_result",
+      "turn": 1,
+      "id": "call_5355558531a04ef18d8aaa4943f5baa6",
+      "name": "get_ad_limits",
+      "is_error": false,
+      "result": {
+        "as_of": "2026-10-25",
+        "limits": []
+      }
+    },
+    {
+      "kind": "turn",
+      "turn": 2,
+      "model": "gpt-6.1-terra",
+      "stop_reason": "tool_use",
+      "text": null,
+      "tool_calls": [
+        {
+          "id": "call_d51b43e028be4529bcad3ae8ffadf343",
+          "name": "get_outcomes",
+          "input": {
+            "delivery_id": "delivery_2156"
+          }
+        },
+        {
+          "id": "call_b5aa147f0b62488c83464536f7c78654",
+          "name": "get_outcomes",
+          "input": {
+            "delivery_id": "delivery_2157"
+          }
+        },
+        {
+          "id": "call_6f9c5b3820b04300b1f55ef6b5116bf1",
+          "name": "compute_metrics",
+          "input": {
+            "delivery_ids": [
+              "delivery_2159"
+            ],
+            "metrics": [
+              "ctr"
+            ]
+          }
+        },
+        {
+          "id": "call_70e113960da44497a945bf655dba0ca7",
+          "name": "compute_metrics",
+          "input": {
+            "delivery_ids": [
+              "delivery_2156"
+            ],
+            "metrics": [
+              "ctr"
+            ]
+          }
+        },
+        {
+          "id": "call_7426f395f358484ab6933e44ce3f887d",
+          "name": "compute_metrics",
+          "input": {
+            "delivery_ids": [
+              "delivery_2157"
+            ],
+            "metrics": [
+              "ctr"
+            ]
+          }
+        },
+        {
+          "id": "call_c2ddc3d0b5f540ee8466430adc627a74",
+          "name": "get_creative",
+          "input": {
+            "ad_id": "ad_107"
+          }
+        },
+        {
+          "id": "call_0ede2a1e997c4a54b9534fe8bb2bce43",
+          "name": "inspect_media",
+          "input": {
+            "ad_id": "ad_107",
+            "focus": "What can a new test checkout creative retain from the current ad?"
+          }
+        }
+      ]
+    },
+    {
+      "kind": "tool_result",
+      "turn": 2,
+      "id": "call_d51b43e028be4529bcad3ae8ffadf343",
+      "name": "get_outcomes",
+      "is_error": false,
+      "result": {
+        "as_of": "2026-10-25",
+        "delivery_id": "delivery_2156",
+        "snapshots": [
+          {
+            "count": 210,
+            "delivery_id": "delivery_2156",
+            "event": "assigned_test_checkout_started",
+            "measurement_definition": null,
+            "report_id": "outcome-report_4528",
+            "reported_on": "2026-10-15",
+            "settles_on": null,
+            "source_id": "outcome-report_4528",
+            "stage": "funnel",
+            "status": "confirmed"
+          },
+          {
+            "count": 636,
+            "delivery_id": "delivery_2156",
+            "event": "outbound_click",
+            "measurement_definition": "Paid outbound clicks. Reporting window 2026-10-08 through 2026-10-14.",
+            "report_id": "outcome-report_4534",
+            "reported_on": "2026-10-15",
+            "settles_on": null,
+            "source_id": "outcome-report_4534",
+            "stage": "funnel",
+            "status": "confirmed"
+          },
+          {
+            "count": 108,
+            "delivery_id": "delivery_2156",
+            "event": "first_completed_assigned_test_mode_checkout",
+            "measurement_definition": null,
+            "report_id": "outcome-report_4529",
+            "reported_on": "2026-10-17",
+            "settles_on": null,
+            "source_id": "outcome-report_4529",
+            "stage": "outcome",
+            "status": "confirmed"
+          }
+        ]
+      }
+    },
+    {
+      "kind": "tool_result",
+      "turn": 2,
+      "id": "call_b5aa147f0b62488c83464536f7c78654",
+      "name": "get_outcomes",
+      "is_error": false,
+      "result": {
+        "as_of": "2026-10-25",
+        "delivery_id": "delivery_2157",
+        "snapshots": [
+          {
+            "count": 276,
+            "delivery_id": "delivery_2157",
+            "event": "assigned_test_checkout_started",
+            "measurement_definition": null,
+            "report_id": "outcome-report_4530",
+            "reported_on": "2026-10-16",
+            "settles_on": null,
+            "source_id": "outcome-report_4530",
+            "stage": "funnel",
+            "status": "confirmed"
+          },
+          {
+            "count": 84,
+            "delivery_id": "delivery_2157",
+            "event": "first_completed_assigned_test_mode_checkout",
+            "measurement_definition": null,
+            "report_id": "outcome-report_4531",
+            "reported_on": "2026-10-17",
+            "settles_on": null,
+            "source_id": "outcome-report_4531",
+            "stage": "outcome",
+            "status": "confirmed"
+          }
+        ]
+      }
+    },
+    {
+      "kind": "tool_result",
+      "turn": 2,
+      "id": "call_6f9c5b3820b04300b1f55ef6b5116bf1",
+      "name": "compute_metrics",
+      "is_error": false,
+      "result": {
+        "cohort": {
+          "pooled": false,
+          "settled_delivery_ids": [],
+          "settled_outcomes": null,
+          "settled_spend_usd": null,
+          "status": "unavailable",
+          "unsettled": [
+            {
+              "delivery_id": "delivery_2159",
+              "spend_usd": 831.6,
+              "status": "unavailable"
+            }
+          ]
+        },
+        "metrics": [
+          {
+            "clicks": 1683,
+            "exact": 2.1970132107983917,
+            "impressions": 76604,
+            "name": "ctr",
+            "sources": [
+              "delivery_2159"
+            ],
+            "status": "confirmed",
+            "unit": "percent",
+            "value": 2.2
+          }
+        ],
+        "notes": [],
+        "objective": "cost_per_outcome",
+        "result_id": "calc_03",
+        "selection": {
+          "ad_id": null,
+          "delivery_ids": [
+            "delivery_2159"
+          ],
+          "scope_id": null
+        }
+      }
+    },
+    {
+      "kind": "tool_result",
+      "turn": 2,
+      "id": "call_70e113960da44497a945bf655dba0ca7",
+      "name": "compute_metrics",
+      "is_error": false,
+      "result": {
+        "cohort": {
+          "pooled": false,
+          "settled_delivery_ids": [
+            "delivery_2156"
+          ],
+          "settled_outcomes": 108,
+          "settled_spend_usd": 470.28,
+          "status": "confirmed",
+          "unsettled": []
+        },
+        "metrics": [
+          {
+            "clicks": 636,
+            "exact": 2.037677816224529,
+            "impressions": 31212,
+            "name": "ctr",
+            "sources": [
+              "delivery_2156"
+            ],
+            "status": "confirmed",
+            "unit": "percent",
+            "value": 2.04
+          }
+        ],
+        "notes": [],
+        "objective": "cost_per_outcome",
+        "result_id": "calc_04",
+        "selection": {
+          "ad_id": null,
+          "delivery_ids": [
+            "delivery_2156"
+          ],
+          "scope_id": null
+        }
+      }
+    },
+    {
+      "kind": "tool_result",
+      "turn": 2,
+      "id": "call_7426f395f358484ab6933e44ce3f887d",
+      "name": "compute_metrics",
+      "is_error": false,
+      "result": {
+        "cohort": {
+          "pooled": false,
+          "settled_delivery_ids": [
+            "delivery_2157"
+          ],
+          "settled_outcomes": 84,
+          "settled_spend_usd": 470.28,
+          "status": "confirmed",
+          "unsettled": []
+        },
+        "metrics": [
+          {
+            "clicks": 749,
+            "exact": 2.399871835950016,
+            "impressions": 31210,
+            "name": "ctr",
+            "sources": [
+              "delivery_2157"
+            ],
+            "status": "confirmed",
+            "unit": "percent",
+            "value": 2.4
+          }
+        ],
+        "notes": [],
+        "objective": "cost_per_outcome",
+        "result_id": "calc_05",
+        "selection": {
+          "ad_id": null,
+          "delivery_ids": [
+            "delivery_2157"
+          ],
+          "scope_id": null
+        }
+      }
+    },
+    {
+      "kind": "tool_result",
+      "turn": 2,
+      "id": "call_c2ddc3d0b5f540ee8466430adc627a74",
+      "name": "get_creative",
+      "is_error": false,
+      "result": {
+        "ad_copy": "Try the Payment Link workflow in test mode. Share your link, open it as a customer, and complete your first test checkout.",
+        "ad_id": "ad_107",
+        "ad_source": "campaign",
+        "brand": "Stripe",
+        "campaign_id": "campaign_23",
+        "cta": "Sign Up",
+        "duration": "00:46.29",
+        "file": "share-a-payment-link-1683921193299585.mp4",
+        "media_type": "video",
+        "notes": []
+      }
+    },
+    {
+      "kind": "tool_result",
+      "turn": 2,
+      "id": "call_0ede2a1e997c4a54b9534fe8bb2bce43",
+      "name": "inspect_media",
+      "is_error": false,
+      "result": {
+        "ad_copy": "Try the Payment Link workflow in test mode. Share your link, open it as a customer, and complete your first test checkout.",
+        "ad_id": "ad_107",
+        "cta": "Sign Up",
+        "duration": "00:46.29",
+        "focus": "What can a new test checkout creative retain from the current ad?",
+        "frames": [
+          "t=00:00.000",
+          "t=00:01.500",
+          "t=00:02.000",
+          "t=00:03.000",
+          "t=00:04.000",
+          "t=00:06.173",
+          "t=00:07.153",
+          "t=00:08.133",
+          "t=00:10.000",
+          "t=00:12.000",
+          "t=00:14.000",
+          "t=00:16.000",
+          "t=00:18.000",
+          "t=00:20.000",
+          "t=00:21.000",
+          "t=00:21.773",
+          "t=00:22.547",
+          "t=00:23.490",
+          "t=00:24.000",
+          "t=00:24.433",
+          "t=00:25.116",
+          "t=00:25.800",
+          "t=00:28.000",
+          "t=00:30.000",
+          "t=00:32.000",
+          "t=00:34.000",
+          "t=00:36.000",
+          "t=00:38.000",
+          "t=00:40.000",
+          "t=00:42.000",
+          "t=00:44.000",
+          "t=00:45.790"
+        ],
+        "media_type": "video",
+        "notes": [
+          "Audio is not analyzed: frames cannot show voice-over, music or sound."
+        ],
+        "reading": {
+          "elements": [
+            "Man in a black shirt, cap and clear glasses speaking to camera",
+            "Stripe payment-link creation and checkout interface",
+            "Example consultation priced at A$299.00",
+            "Email signature and social bio link examples",
+            "Card, direct debit, WeChat and Alipay payment options",
+            "Dashboard charts above the speaker",
+            "White uppercase captions in black rounded boxes",
+            "Purple Stripe logo end card"
+          ],
+          "notable_details": [
+            "The consultation price is an example shown in the product setup and checkout, not a stated Stripe service price.",
+            "The checkout includes a Generate QR code button, but no QR code is shown.",
+            "Some interface text is too small to read reliably.",
+            "No explicit final call-to-action button or URL appears on the Stripe end card."
+          ],
+          "on_image_text": [
+            "I WAS",
+            "SYSTEMS",
+            "CONSULTING",
+            "BUSINESS,",
+            "FOUND",
+            "I USE",
+            "LINKS",
+            "LITERALLY",
+            "SIMPLY",
+            "AND",
+            "FEATURE",
+            "PAYMENT",
+            "Adam Stewart\nDigital Marketing Consultant\nPay via Stripe",
+            "Reply",
+            "Forward",
+            "EMAIL",
+            "Links",
+            "Add external link",
+            "Add WhatsApp link",
+            "Book Consultation",
+            "BIOS.",
+            "Pay with link",
+            "Email",
+            "Payment method",
+            "Card",
+            "AU BECS Direct Debit",
+            "WeChat",
+            "Alipay",
+            "CAN PAY",
+            "WHATEVER",
+            "PREFER",
+            "WALLETS,",
+            "OR",
+            "EVEN",
+            "METHODS.",
+            "Generate QR code",
+            "Continue with Alipay",
+            "Powered by stripe",
+            "TIME.",
+            "WHERE?",
+            "ALREADY",
+            "PAYMENTS",
+            "QUARTER",
+            "DIFFERENT",
+            "WORKFLOW",
+            "MULTIPLE",
+            "THAN",
+            "stripe"
+          ],
+          "people": "One adult man wearing a dark cap and clear glasses.",
+          "product_visible": true,
+          "scene_timeline": [
+            {
+              "description": "Man speaks directly to camera in an office-like room; a microphone is visible at the right edge. Captions change over his chest.",
+              "end_ms": 6173,
+              "on_screen_text": "I WAS\nSYSTEMS\nCONSULTING\nBUSINESS,\nFOUND",
+              "range": "00:00–00:06.173",
+              "start_ms": 0
+            },
+            {
+              "description": "A payment-link creation demo appears above the man, showing product setup, an A$299.00 consultation checkout preview, link settings and a customizable buy button.",
+              "end_ms": 18133,
+              "on_screen_text": "I USE\nLINKS\nLITERALLY\nSIMPLY\nAND\nFEATURE\nPAYMENT",
+              "range": "00:06.173–00:18.133",
+              "start_ms": 6173
+            },
+            {
+              "description": "Full-screen example email signature with a blue Stripe payment link and a cursor.",
+              "end_ms": 20000,
+              "on_screen_text": "Adam Stewart\nDigital Marketing Consultant\nPay via Stripe\nReply\nForward\nEMAIL",
+              "range": "00:18.133–00:20",
+              "start_ms": 18133
+            },
+            {
+              "description": "Phone screen shows a social profile links menu with a consultation link.",
+              "end_ms": 21000,
+              "on_screen_text": "Links\nAdd external link\nAdd WhatsApp link\nBook Consultation\nBIOS.",
+              "range": "00:20–00:21",
+              "start_ms": 20000
+            },
+            {
+              "description": "Checkout form shows card, Australian direct debit, WeChat and Alipay options. Different methods are selected, revealing their respective fields or buttons.",
+              "end_ms": 25500,
+              "on_screen_text": "Pay with link\nEmail\nPayment method\nCard\nAU BECS Direct Debit\nWeChat\nAlipay\nCAN PAY\nWHATEVER\nPREFER\nWALLETS,\nOR\nEVEN\nMETHODS.",
+              "range": "00:21–00:25.5",
+              "start_ms": 21000
+            },
+            {
+              "description": "The man reappears beneath a dashboard with charts and account information.",
+              "end_ms": 34000,
+              "on_screen_text": "TIME.\nWHERE?\nALREADY",
+              "range": "00:25.5–00:34",
+              "start_ms": 25500
+            },
+            {
+              "description": "Full-screen talking-head shot returns, with changing captions.",
+              "end_ms": 45790,
+              "on_screen_text": "PAYMENTS\nQUARTER\nDIFFERENT\nWORKFLOW\nMULTIPLE\nTHAN",
+              "range": "00:34–00:45.79",
+              "start_ms": 34000
+            },
+            {
+              "description": "White end card with a large purple Stripe logo.",
+              "end_ms": 45790,
+              "on_screen_text": "stripe",
+              "range": "00:45.79–00:45.79",
+              "start_ms": 45790
+            }
+          ],
+          "store_or_market_named": "Australia",
+          "summary": "A man speaks to camera while Stripe payment-link creation, checkout and dashboard screens are demonstrated. The video shows examples of sharing a consultation payment link and accepting different payment methods, then ends on the Stripe logo.",
+          "text_language": "English"
+        }
+      }
+    },
+    {
+      "kind": "turn",
+      "turn": 3,
+      "model": "gpt-6.1-terra",
+      "stop_reason": "tool_use",
+      "text": null,
+      "tool_calls": [
+        {
+          "id": "call_962f65d859ee49a386114195f8e996d1",
+          "name": "check_plan",
+          "input": {
+            "plan": {
+              "allocations": [
+                {
+                  "ad_variant_id": "ad_107",
+                  "scope": {
+                    "scope_id": "scope_1223"
+                  },
+                  "allocation_usd": 140
+                }
+              ],
+              "decision_metrics": [
+                {
+                  "ad_variant_id": "ad_107",
+                  "primary": {
+                    "name": "cost_per_outcome",
+                    "status": "confirmed",
+                    "unit": "USD",
+                    "value": 4.35
+                  },
+                  "qualifying_outcomes": 108,
+                  "scope": {
+                    "scope_id": "scope_1223"
+                  },
+                  "secondary": {
+                    "limit": 2,
+                    "meets_limit": true,
+                    "name": "live_mode_misrouting_rate",
+                    "operator": "<=",
+                    "status": "confirmed",
+                    "unit": "percent",
+                    "value": 0
+                  },
+                  "spend_usd": 470.28
+                },
+                {
+                  "ad_variant_id": "ad_108",
+                  "primary": {
+                    "name": "cost_per_outcome",
+                    "status": "confirmed",
+                    "unit": "USD",
+                    "value": 5.6
+                  },
+                  "qualifying_outcomes": 84,
+                  "scope": {
+                    "scope_id": "scope_1223"
+                  },
+                  "secondary": {
+                    "limit": 2,
+                    "meets_limit": true,
+                    "name": "live_mode_misrouting_rate",
+                    "operator": "<=",
+                    "status": "confirmed",
+                    "unit": "percent",
+                    "value": 0
+                  },
+                  "spend_usd": 470.28
+                }
+              ],
+              "creative_recommendations": [
+                {
+                  "ad_variant_id": null,
+                  "element": "New creative brief",
+                  "proposed_change": "Show a merchant at a counter opening the assigned Payment Link and completing a test-mode checkout. Headline: Complete your first test checkout. CTA: Sign Up.",
+                  "reference": "Food counter with a worker and customers and a countertop checkout screen; on-image text: “Easy to set up. Ready to sell.”",
+                  "reason": "Adapt the reference peer's concrete merchant checkout scene to the assigned test exercise, not a live payment claim.",
+                  "source_id": "ad_110"
+                }
+              ],
+              "comparisons": [
+                {
+                  "status": "proposed",
+                  "comparison_id": null,
+                  "arms": [
+                    "Current scene",
+                    "Merchant-counter scene"
+                  ],
+                  "varied": [
+                    "Opening scene"
+                  ],
+                  "held_fixed": [
+                    "audience",
+                    "copy",
+                    "CTA",
+                    "offer",
+                    "placement"
+                  ],
+                  "decision_rule": "Choose lower confirmed cost per first completed assigned test-mode checkout, provided confirmed live-mode misrouting rate is at most 2 percent."
+                }
+              ],
+              "evidence_refs": [
+                {
+                  "source_id": "case_300",
+                  "detail": "$140 budget, eligible Eastern scope, 2% misrouting limit and first assigned test-mode checkout counting rule; delivery_2159 reference."
+                },
+                {
+                  "source_id": "outcome-report_4529",
+                  "detail": "Confirmed first completed assigned test-mode checkouts for ad_107."
+                },
+                {
+                  "source_id": "secondary-report_2197",
+                  "detail": "Confirmed misrouting for ad_107."
+                },
+                {
+                  "source_id": "outcome-report_4531",
+                  "detail": "Confirmed first completed assigned test-mode checkouts for ad_108."
+                },
+                {
+                  "source_id": "secondary-report_2198",
+                  "detail": "Confirmed misrouting for ad_108."
+                },
+                {
+                  "source_id": "delivery_2159",
+                  "detail": "Requested Square reference delivery and placement."
+                },
+                {
+                  "source_id": "outcome-report_4535",
+                  "detail": "Peer interactions include clicks and reactions; reporting window October 1–14."
+                },
+                {
+                  "source_id": "outcome-report_4536",
+                  "detail": "Peer objective is first verified merchant payment."
+                },
+                {
+                  "source_id": "outcome-report_4534",
+                  "detail": "Client paid outbound clicks cover October 8–14."
+                },
+                {
+                  "source_id": "ad_110",
+                  "detail": "Square copy and visual counter scene inspiring the new brief."
+                },
+                {
+                  "source_id": "ad_107",
+                  "detail": "Existing client copy, CTA and video scene for the proposed test."
+                }
+              ],
+              "rationale": "Fund $140 to ad_107 in scope_1223: $4.35 per checkout versus $5.60 for ad_108; both pass the 2% limit. No budget remains; the $140 scope cap binds. Square delivery_2159 cannot set an engagement target: its interactions include reactions, its window differs, and its verified-payment goal differs from assigned test checkouts. A matched metric, window and goal or new settled results could change the plan.",
+              "calc_result_ids": [
+                "calc_01",
+                "calc_02"
+              ]
+            }
+          }
+        }
+      ]
+    },
+    {
+      "kind": "tool_result",
+      "turn": 3,
+      "id": "call_962f65d859ee49a386114195f8e996d1",
+      "name": "check_plan",
+      "is_error": false,
+      "result": {
+        "status": "OK",
+        "warnings": []
+      }
+    },
+    {
+      "kind": "turn",
+      "turn": 4,
+      "model": "gpt-6.1-terra",
+      "stop_reason": "tool_use",
+      "text": null,
+      "tool_calls": [
+        {
+          "id": "call_e4552473ae54408eb9ce6694e218b499",
+          "name": "submit_plan",
+          "input": {
+            "plan": {
+              "allocations": [
+                {
+                  "ad_variant_id": "ad_107",
+                  "scope": {
+                    "scope_id": "scope_1223"
+                  },
+                  "allocation_usd": 140
+                }
+              ],
+              "decision_metrics": [
+                {
+                  "ad_variant_id": "ad_107",
+                  "primary": {
+                    "name": "cost_per_outcome",
+                    "status": "confirmed",
+                    "unit": "USD",
+                    "value": 4.35
+                  },
+                  "qualifying_outcomes": 108,
+                  "scope": {
+                    "scope_id": "scope_1223"
+                  },
+                  "secondary": {
+                    "limit": 2,
+                    "meets_limit": true,
+                    "name": "live_mode_misrouting_rate",
+                    "operator": "<=",
+                    "status": "confirmed",
+                    "unit": "percent",
+                    "value": 0
+                  },
+                  "spend_usd": 470.28
+                },
+                {
+                  "ad_variant_id": "ad_108",
+                  "primary": {
+                    "name": "cost_per_outcome",
+                    "status": "confirmed",
+                    "unit": "USD",
+                    "value": 5.6
+                  },
+                  "qualifying_outcomes": 84,
+                  "scope": {
+                    "scope_id": "scope_1223"
+                  },
+                  "secondary": {
+                    "limit": 2,
+                    "meets_limit": true,
+                    "name": "live_mode_misrouting_rate",
+                    "operator": "<=",
+                    "status": "confirmed",
+                    "unit": "percent",
+                    "value": 0
+                  },
+                  "spend_usd": 470.28
+                }
+              ],
+              "creative_recommendations": [
+                {
+                  "ad_variant_id": null,
+                  "element": "New creative brief",
+                  "proposed_change": "Show a merchant at a counter opening the assigned Payment Link and completing a test-mode checkout. Headline: Complete your first test checkout. CTA: Sign Up.",
+                  "reference": "Food counter with a worker and customers and a countertop checkout screen; on-image text: “Easy to set up. Ready to sell.”",
+                  "reason": "Adapt the reference peer's concrete merchant checkout scene to the assigned test exercise, not a live payment claim.",
+                  "source_id": "ad_110"
+                }
+              ],
+              "comparisons": [
+                {
+                  "status": "proposed",
+                  "comparison_id": null,
+                  "arms": [
+                    "Current scene",
+                    "Merchant-counter scene"
+                  ],
+                  "varied": [
+                    "Opening scene"
+                  ],
+                  "held_fixed": [
+                    "audience",
+                    "copy",
+                    "CTA",
+                    "offer",
+                    "placement"
+                  ],
+                  "decision_rule": "Choose lower confirmed cost per first completed assigned test-mode checkout, provided confirmed live-mode misrouting rate is at most 2 percent."
+                }
+              ],
+              "evidence_refs": [
+                {
+                  "source_id": "case_300",
+                  "detail": "$140 budget, eligible Eastern scope, 2% misrouting limit and first assigned test-mode checkout counting rule; delivery_2159 reference."
+                },
+                {
+                  "source_id": "outcome-report_4529",
+                  "detail": "Confirmed first completed assigned test-mode checkouts for ad_107."
+                },
+                {
+                  "source_id": "secondary-report_2197",
+                  "detail": "Confirmed misrouting for ad_107."
+                },
+                {
+                  "source_id": "outcome-report_4531",
+                  "detail": "Confirmed first completed assigned test-mode checkouts for ad_108."
+                },
+                {
+                  "source_id": "secondary-report_2198",
+                  "detail": "Confirmed misrouting for ad_108."
+                },
+                {
+                  "source_id": "delivery_2159",
+                  "detail": "Requested Square reference delivery and placement."
+                },
+                {
+                  "source_id": "outcome-report_4535",
+                  "detail": "Peer interactions include clicks and reactions; reporting window October 1–14."
+                },
+                {
+                  "source_id": "outcome-report_4536",
+                  "detail": "Peer objective is first verified merchant payment."
+                },
+                {
+                  "source_id": "outcome-report_4534",
+                  "detail": "Client paid outbound clicks cover October 8–14."
+                },
+                {
+                  "source_id": "ad_110",
+                  "detail": "Square copy and visual counter scene inspiring the new brief."
+                },
+                {
+                  "source_id": "ad_107",
+                  "detail": "Existing client copy, CTA and video scene for the proposed test."
+                }
+              ],
+              "rationale": "Fund $140 to ad_107 in scope_1223: $4.35 per checkout versus $5.60 for ad_108; both pass the 2% limit. No budget remains; the $140 scope cap binds. Square delivery_2159 cannot set an engagement target: its interactions include reactions, its window differs, and its verified-payment goal differs from assigned test checkouts. A matched metric, window and goal or new settled results could change the plan.",
+              "calc_result_ids": [
+                "calc_01",
+                "calc_02"
+              ]
+            }
+          }
+        }
+      ]
+    },
+    {
+      "kind": "review",
+      "turn": 4,
+      "ok": true,
+      "errors": [],
+      "warnings": [],
+      "round": 0
+    },
+    {
+      "kind": "tool_result",
+      "turn": 4,
+      "id": "call_e4552473ae54408eb9ce6694e218b499",
+      "name": "submit_plan",
+      "is_error": false,
+      "result": {
+        "status": "accepted"
+      }
+    },
+    {
+      "kind": "evidence_completed",
+      "added": [
+        "delivery_2156",
+        "scope_1223"
+      ]
+    },
+    {
+      "kind": "final",
+      "status": "accepted",
+      "turns": 4,
+      "validation": []
+    }
+  ],
+  "final_row": {
+    "case_id": "case_300",
+    "allocations_json": "[{\"ad_variant_id\":\"ad_107\",\"scope\":{\"scope_id\":\"scope_1223\"},\"allocation_usd\":140}]",
+    "unallocated_budget_usd": "0",
+    "decision_metrics_json": "[{\"ad_variant_id\":\"ad_107\",\"scope\":{\"scope_id\":\"scope_1223\"},\"primary\":{\"name\":\"cost_per_outcome\",\"value\":4.35,\"unit\":\"USD\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"live_mode_misrouting_rate\",\"value\":0.0,\"unit\":\"percent\",\"status\":\"confirmed\",\"operator\":\"<=\",\"limit\":2,\"meets_limit\":true},\"spend_usd\":470.28,\"qualifying_outcomes\":108.0},{\"ad_variant_id\":\"ad_108\",\"scope\":{\"scope_id\":\"scope_1223\"},\"primary\":{\"name\":\"cost_per_outcome\",\"value\":5.6,\"unit\":\"USD\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"live_mode_misrouting_rate\",\"value\":0.0,\"unit\":\"percent\",\"status\":\"confirmed\",\"operator\":\"<=\",\"limit\":2,\"meets_limit\":true},\"spend_usd\":470.28,\"qualifying_outcomes\":84.0}]",
+    "creative_recommendations_json": "[{\"ad_variant_id\":null,\"element\":\"New creative brief\",\"proposed_change\":\"Show a merchant at a counter opening the assigned Payment Link and completing a test-mode checkout. Headline: Complete your first test checkout. CTA: Sign Up.\",\"reference\":\"Food counter with a worker and customers and a countertop checkout screen; on-image text: “Easy to set up. Ready to sell.”\",\"reason\":\"Adapt the reference peer's concrete merchant checkout scene to the assigned test exercise, not a live payment claim.\",\"source_id\":\"ad_110\"}]",
+    "comparisons_json": "[{\"status\":\"proposed\",\"comparison_id\":null,\"arms\":[\"Current scene\",\"Merchant-counter scene\"],\"varied\":[\"Opening scene\"],\"held_fixed\":[\"audience\",\"copy\",\"CTA\",\"offer\",\"placement\"],\"decision_rule\":\"Choose lower confirmed cost per first completed assigned test-mode checkout, provided confirmed live-mode misrouting rate is at most 2 percent.\"}]",
+    "evidence_refs_json": "[{\"source_id\":\"case_300\",\"detail\":\"$140 budget, eligible Eastern scope, 2% misrouting limit and first assigned test-mode checkout counting rule; delivery_2159 reference.\"},{\"source_id\":\"outcome-report_4529\",\"detail\":\"Confirmed first completed assigned test-mode checkouts for ad_107.\"},{\"source_id\":\"secondary-report_2197\",\"detail\":\"Confirmed misrouting for ad_107.\"},{\"source_id\":\"outcome-report_4531\",\"detail\":\"Confirmed first completed assigned test-mode checkouts for ad_108.\"},{\"source_id\":\"secondary-report_2198\",\"detail\":\"Confirmed misrouting for ad_108.\"},{\"source_id\":\"delivery_2159\",\"detail\":\"Requested Square reference delivery and placement.\"},{\"source_id\":\"outcome-report_4535\",\"detail\":\"Peer interactions include clicks and reactions; reporting window October 1–14.\"},{\"source_id\":\"outcome-report_4536\",\"detail\":\"Peer objective is first verified merchant payment.\"},{\"source_id\":\"outcome-report_4534\",\"detail\":\"Client paid outbound clicks cover October 8–14.\"},{\"source_id\":\"ad_110\",\"detail\":\"Square copy and visual counter scene inspiring the new brief.\"},{\"source_id\":\"ad_107\",\"detail\":\"Existing client copy, CTA and video scene for the proposed test.\"},{\"source_id\":\"delivery_2156\",\"detail\":\"delivery behind the spend and outcomes of ad_107 in scope_1223\"},{\"source_id\":\"scope_1223\",\"detail\":\"shared scope cap for scope_1223\"}]",
+    "rationale": "Fund $140 to ad_107 in scope_1223: $4.35 per checkout versus $5.60 for ad_108; both pass the 2% limit. No budget remains; the $140 scope cap binds. Square delivery_2159 cannot set an engagement target: its interactions include reactions, its window differs, and its verified-payment goal differs from assigned test checkouts. A matched metric, window and goal or new settled results could change the plan."
+  }
+}

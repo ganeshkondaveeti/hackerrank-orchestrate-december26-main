@@ -1,0 +1,881 @@
+{
+  "case_id": "case_607",
+  "run_id": "20261213T082651Z-d322f2",
+  "calls": [
+    {
+      "role": "understand",
+      "model": "gpt-6.1-terra",
+      "case_id": "case_607",
+      "input_tokens": 353,
+      "output_tokens": 201,
+      "cache_creation_input_tokens": 0,
+      "cache_read_input_tokens": 2027,
+      "batch": false,
+      "cache_hit": false,
+      "latency_ms": 3681,
+      "stop_reason": "end_turn",
+      "prompt_hash": "723941c4cd0e909a7b7756c5b3257bbd2bec1cff50dcbef699853d83c22a46ba",
+      "run_id": "20261213T082651Z-d322f2"
+    },
+    {
+      "role": "agent",
+      "model": "gpt-6.1-terra",
+      "case_id": "case_607",
+      "input_tokens": 1125,
+      "output_tokens": 134,
+      "cache_creation_input_tokens": 0,
+      "cache_read_input_tokens": 4642,
+      "batch": false,
+      "cache_hit": false,
+      "latency_ms": 2401,
+      "stop_reason": "tool_use",
+      "prompt_hash": "3092ad3f14dbac895f1737bd0bab33d91d03a7b7072d5de99301ce9721e423ab",
+      "run_id": "20261213T082651Z-d322f2"
+    },
+    {
+      "role": "agent",
+      "model": "gpt-6.1-terra",
+      "case_id": "case_607",
+      "input_tokens": 1137,
+      "output_tokens": 133,
+      "cache_creation_input_tokens": 0,
+      "cache_read_input_tokens": 5764,
+      "batch": false,
+      "cache_hit": false,
+      "latency_ms": 2412,
+      "stop_reason": "tool_use",
+      "prompt_hash": "fbdafbfad0a998291431961d94019f6b682be863b57dadc975cd92aea8675e8f",
+      "run_id": "20261213T082651Z-d322f2"
+    },
+    {
+      "role": "agent",
+      "model": "gpt-6.1-terra",
+      "case_id": "case_607",
+      "input_tokens": 685,
+      "output_tokens": 619,
+      "cache_creation_input_tokens": 0,
+      "cache_read_input_tokens": 6898,
+      "batch": false,
+      "cache_hit": false,
+      "latency_ms": 7933,
+      "stop_reason": "tool_use",
+      "prompt_hash": "f786b00af8f609a4a23e6f28232d5029a5931c93595f081f932817593698a683",
+      "run_id": "20261213T082651Z-d322f2"
+    },
+    {
+      "role": "agent",
+      "model": "gpt-6.1-terra",
+      "case_id": "case_607",
+      "input_tokens": 613,
+      "output_tokens": 591,
+      "cache_creation_input_tokens": 0,
+      "cache_read_input_tokens": 7580,
+      "batch": false,
+      "cache_hit": false,
+      "latency_ms": 7400,
+      "stop_reason": "tool_use",
+      "prompt_hash": "0ad64271244ef9b9d3bb0508250c833105ef1010ea2bdb9de42593d41a6e15e0",
+      "run_id": "20261213T082651Z-d322f2"
+    }
+  ],
+  "notes": [],
+  "request": {
+    "case_id": "case_607",
+    "campaign_id": "campaign_08",
+    "question": "A past campaign report looks stronger. Does it give us a usable benchmark for this client, and where should we spend for first completed eligible trade-in estimates? Use delivery_2356 as the reference extract for this review. Count the first completed trade-in estimate for a supported device and condition.",
+    "as_of": "2026-11-08",
+    "decision_deadline": "2026-11-12",
+    "budget_usd": 155.0,
+    "objective": "cost_per_outcome",
+    "success_event": "first_completed_eligible_trade_in_estimate",
+    "outcome_value_usd": null,
+    "incentive_cost_usd": null,
+    "secondary_metric": "invalid_estimate_rate",
+    "secondary_operator": "<=",
+    "secondary_limit_pct": 8.0,
+    "request_set": "scored",
+    "source_id": "case_607"
+  },
+  "facts": {
+    "asks": [
+      {
+        "kind": "peer_benchmark_check",
+        "description": "Does the past campaign report provide a usable benchmark for this client? Use delivery_2356 as the reference extract."
+      },
+      {
+        "kind": "allocation",
+        "description": "Where should we spend for first completed eligible trade-in estimates?"
+      }
+    ],
+    "value_terms": [],
+    "test_pricing": null,
+    "result_needed_by": null,
+    "directives": {
+      "single_lead": false,
+      "max_placements": null,
+      "named_markets": [],
+      "fill_to_cap": false,
+      "reserve_usd": null,
+      "single_block": false,
+      "other": []
+    },
+    "block_quotes": [],
+    "projection_rule": null,
+    "counting_rule": "Count the first completed trade-in estimate for a supported device and condition.",
+    "named_ads": [],
+    "named_scopes": [],
+    "stated_secondary_window_days": null
+  },
+  "overview": "# Campaign block\ncampaign_id: campaign_08\nbrand: Apple\nheadline: Get more shoppers to price a phone trade-in\nabout: Encourage owners of eligible iPhones and Android phones in California and New York to complete a trade-in estimate when considering an iPhone 18 Pro upgrade.\nprimary metric: Cost per completed eligible trade-in estimate.\nqualifying outcome: Count the first completed estimate in the campaign’s trade-in flow for a supported device and condition.\ntotal budget usd: 780 | testing allowance usd: 390\ndecision deadline: Within four days of the reporting cutoff and before the modeled trade-in values change.\n\n## Campaign ads (ad_id | media | cta | copy)\n- ad_37 | image | Check trade-in value | Save on a new iPhone 18 Pro by trading in your Android phone.\n- ad_38 | image | Shop Now | Thinking about an upgrade? Check the trade-in estimate for your current iPhone based on its model and condition.\n- ad_39 | image | Shop Now | Save on a new iPhone 18 Pro by trading in your Android phone.\n- ad_40 | image | Shop Now | Save on a new iPhone 18 Pro by trading in your current iPhone.\n- ad_154 | image | Check trade-in value | Check whether your Android model qualifies before starting an estimate.\nSave on a new iPhone 18 Pro by trading in your Android phone.\n- ad_155 | image | Learn More | Check whether your Android model qualifies before starting an estimate.\nSave on a new iPhone 18 Pro by trading in your Android phone.\n- ad_214 | image | Check trade-in value | Check your current phone model and condition for an eligible trade-in estimate.\n- ad_215 | image | Check trade-in value | Check your current phone model and condition for an eligible trade-in estimate.\n\n## Peer ads, benchmarks only, never funded (ad_id | brand | media | cta | copy)\n- none\n\n# Case block\ncase_id: case_607 | as_of: 2026-11-08 | decision_deadline: 2026-11-12\nbudget_usd: 155 | objective: cost_per_outcome | success_event: first_completed_eligible_trade_in_estimate\noutcome_value_usd: - | incentive_cost_usd: -\nsecondary: invalid_estimate_rate <= 8 percent\nquestion: A past campaign report looks stronger. Does it give us a usable benchmark for this client, and where should we spend for first completed eligible trade-in estimates? Use delivery_2356 as the reference extract for this review. Count the first completed trade-in estimate for a supported device and condition.\n\n## Request facts (checked against the case)\n{\"asks\":[{\"kind\":\"peer_benchmark_check\",\"description\":\"Does the past campaign report provide a usable benchmark for this client? Use delivery_2356 as the reference extract.\"},{\"kind\":\"allocation\",\"description\":\"Where should we spend for first completed eligible trade-in estimates?\"}],\"counting_rule\":\"Count the first completed trade-in estimate for a supported device and condition.\"}\n\n## Client scopes (scope_id | eligible | scope cap usd | country | region | audience | platform | channel | device | os | language | age band)\n- scope_1366 | no | - | US | California | iPhone shoppers comparing trade-in values for an upgrade | Facebook | facebook_feed | mobile | iOS | en-US | 18+\n- scope_1367 | yes | 155 | US | California | iPhone shoppers comparing trade-in values for an upgrade | Facebook | facebook_feed | mobile | iOS | en-US | 18+\n- scope_1368 | no | - | US | New York | iPhone shoppers comparing trade-in values for an upgrade | Facebook | facebook_feed | mobile | Android | en-US | 18+\n\n## Deliveries (delivery_id | ad | scope | date | spend usd | impressions | clicks | first_completed_eligible_trade_in_estimate: status count report | invalid_estimate_rate: status numerator/denominator report)\n- delivery_2353 | ad_37 | scope_1367 | 2026-10-28 | 903.21 | 70136 | 1727 | confirmed 165 outcome-report_4941 | confirmed 22/407 secondary-report_2365\n- delivery_2354 | ad_38 | scope_1367 | 2026-10-28 | 903.21 | 85910 | 1860 | confirmed 121 outcome-report_4943 | confirmed 33/561 secondary-report_2366\n- delivery_2355 | ad_38 | scope_1368 | 2026-09-30 | 1063.7 | 77244 | 2090 | confirmed 275 outcome-report_4945 | confirmed 35/715 secondary-report_2367\n- delivery_2356 | ad_37 | scope_1366 | 2026-10-07 | 852.94 | 99495 | 2189 | unavailable - - | unavailable -/- -\n\n## Ad limits (limit_id | ad | scope | state | max spend usd | remaining capacity | effective | reason)\n- none\n\n## A/B tests touching this case (comparison_id: arm_id -> delivery_id; changed; held fixed)\n- none\n\n## Video segment reports available (delivery_id: rows)\n- none",
+  "events": [
+    {
+      "kind": "turn",
+      "turn": 1,
+      "model": "gpt-6.1-terra",
+      "stop_reason": "tool_use",
+      "text": null,
+      "tool_calls": [
+        {
+          "id": "call_77ce524fe4f14c989cf98a82f1f267fb",
+          "name": "compute_all_pairs",
+          "input": {}
+        },
+        {
+          "id": "call_b8852b47cef1465aa58fb2afae0d409e",
+          "name": "get_outcomes",
+          "input": {
+            "delivery_id": "delivery_2356"
+          }
+        },
+        {
+          "id": "call_5e7a7ac36cf343b18bc19cf3aadb009f",
+          "name": "list_peer_ads",
+          "input": {
+            "campaign_id": "campaign_08"
+          }
+        },
+        {
+          "id": "call_f72546ad8c744dd69519f9da4f78cc12",
+          "name": "list_case_scopes",
+          "input": {
+            "case_id": "case_607"
+          }
+        },
+        {
+          "id": "call_c274201aa2d04afe80a68855d7727726",
+          "name": "get_ad_limits",
+          "input": {
+            "scope_id": "scope_1367"
+          }
+        }
+      ]
+    },
+    {
+      "kind": "tool_result",
+      "turn": 1,
+      "id": "call_77ce524fe4f14c989cf98a82f1f267fb",
+      "name": "compute_all_pairs",
+      "is_error": false,
+      "result": {
+        "budget_usd": 155.0,
+        "how_to_read": "pair_cap_usd is the most new money this plan may give the pair. Past spend in decision_entry is history: do not subtract it from pair_cap_usd. To fill a pair to its cap, allocate pair_cap_usd (or less if scope_cap_usd, shared by every ad in the scope, or the budget runs out first).",
+        "objective": "cost_per_outcome",
+        "pairs": [
+          {
+            "ad_id": "ad_37",
+            "binding": "scope_cap",
+            "blockers": [],
+            "decision_entry": {
+              "ad_variant_id": "ad_37",
+              "primary": {
+                "name": "cost_per_outcome",
+                "status": "confirmed",
+                "unit": "USD",
+                "value": 5.47
+              },
+              "qualifying_outcomes": 165,
+              "scope": {
+                "scope_id": "scope_1367"
+              },
+              "secondary": {
+                "limit": 8,
+                "meets_limit": true,
+                "name": "invalid_estimate_rate",
+                "operator": "<=",
+                "status": "confirmed",
+                "unit": "percent",
+                "value": 5.41
+              },
+              "spend_usd": 903.21
+            },
+            "fundable": true,
+            "notes": [],
+            "pair_cap_usd": 155.0,
+            "rank_value": {
+              "exact": 5.474,
+              "order": "lower is better",
+              "status": "confirmed",
+              "value": 5.47
+            },
+            "result_id": "calc_01",
+            "scope_cap_usd": 155.0,
+            "scope_id": "scope_1367",
+            "upcoming_limits": []
+          },
+          {
+            "ad_id": "ad_38",
+            "binding": "scope_cap",
+            "blockers": [],
+            "decision_entry": {
+              "ad_variant_id": "ad_38",
+              "primary": {
+                "name": "cost_per_outcome",
+                "status": "confirmed",
+                "unit": "USD",
+                "value": 7.46
+              },
+              "qualifying_outcomes": 121,
+              "scope": {
+                "scope_id": "scope_1367"
+              },
+              "secondary": {
+                "limit": 8,
+                "meets_limit": true,
+                "name": "invalid_estimate_rate",
+                "operator": "<=",
+                "status": "confirmed",
+                "unit": "percent",
+                "value": 5.88
+              },
+              "spend_usd": 903.21
+            },
+            "fundable": true,
+            "notes": [],
+            "pair_cap_usd": 155.0,
+            "rank_value": {
+              "exact": 7.464545454545455,
+              "order": "lower is better",
+              "status": "confirmed",
+              "value": 7.46
+            },
+            "result_id": "calc_02",
+            "scope_cap_usd": 155.0,
+            "scope_id": "scope_1367",
+            "upcoming_limits": []
+          }
+        ]
+      }
+    },
+    {
+      "kind": "tool_result",
+      "turn": 1,
+      "id": "call_b8852b47cef1465aa58fb2afae0d409e",
+      "name": "get_outcomes",
+      "is_error": false,
+      "result": {
+        "as_of": "2026-11-08",
+        "delivery_id": "delivery_2356",
+        "snapshots": [
+          {
+            "count": 308,
+            "delivery_id": "delivery_2356",
+            "event": "landing_engaged_session",
+            "measurement_definition": "Engaged sessions. The final day is a partial export. Reporting window 2026-10-01 through 2026-10-07.",
+            "report_id": "outcome-report_4947",
+            "reported_on": "2026-10-08",
+            "settles_on": null,
+            "source_id": "outcome-report_4947",
+            "stage": "funnel",
+            "status": "confirmed"
+          },
+          {
+            "count": 11583,
+            "delivery_id": "delivery_2356",
+            "event": "landing_page_session",
+            "measurement_definition": "Session denominator for this dashboard. The final day is incomplete.",
+            "report_id": "outcome-report_4948",
+            "reported_on": "2026-10-08",
+            "settles_on": null,
+            "source_id": "outcome-report_4948",
+            "stage": "funnel",
+            "status": "confirmed"
+          }
+        ]
+      }
+    },
+    {
+      "kind": "tool_result",
+      "turn": 1,
+      "id": "call_5e7a7ac36cf343b18bc19cf3aadb009f",
+      "name": "list_peer_ads",
+      "is_error": false,
+      "result": {
+        "as_of": "2026-11-08",
+        "peer_ads": []
+      }
+    },
+    {
+      "kind": "tool_result",
+      "turn": 1,
+      "id": "call_f72546ad8c744dd69519f9da4f78cc12",
+      "name": "list_case_scopes",
+      "is_error": false,
+      "result": {
+        "case_id": "case_607",
+        "scopes": [
+          {
+            "age_band": "18+",
+            "audience": "iPhone shoppers comparing trade-in values for an upgrade",
+            "case_id": "case_607",
+            "channel": "facebook_feed",
+            "country": "US",
+            "device": "mobile",
+            "eligible": false,
+            "language": "en-US",
+            "max_spend_usd": null,
+            "os": "iOS",
+            "platform": "Facebook",
+            "region": "California",
+            "scope_id": "scope_1366",
+            "source_id": "scope_1366"
+          },
+          {
+            "age_band": "18+",
+            "audience": "iPhone shoppers comparing trade-in values for an upgrade",
+            "case_id": "case_607",
+            "channel": "facebook_feed",
+            "country": "US",
+            "device": "mobile",
+            "eligible": true,
+            "language": "en-US",
+            "max_spend_usd": 155.0,
+            "os": "iOS",
+            "platform": "Facebook",
+            "region": "California",
+            "scope_id": "scope_1367",
+            "source_id": "scope_1367"
+          },
+          {
+            "age_band": "18+",
+            "audience": "iPhone shoppers comparing trade-in values for an upgrade",
+            "case_id": "case_607",
+            "channel": "facebook_feed",
+            "country": "US",
+            "device": "mobile",
+            "eligible": false,
+            "language": "en-US",
+            "max_spend_usd": null,
+            "os": "Android",
+            "platform": "Facebook",
+            "region": "New York",
+            "scope_id": "scope_1368",
+            "source_id": "scope_1368"
+          }
+        ]
+      }
+    },
+    {
+      "kind": "tool_result",
+      "turn": 1,
+      "id": "call_c274201aa2d04afe80a68855d7727726",
+      "name": "get_ad_limits",
+      "is_error": false,
+      "result": {
+        "as_of": "2026-11-08",
+        "limits": []
+      }
+    },
+    {
+      "kind": "turn",
+      "turn": 2,
+      "model": "gpt-6.1-terra",
+      "stop_reason": "tool_use",
+      "text": null,
+      "tool_calls": [
+        {
+          "id": "call_1315fe72825045568c21d9eadfeb6b18",
+          "name": "get_secondary",
+          "input": {
+            "delivery_id": "delivery_2356",
+            "metric": "invalid_estimate_rate"
+          }
+        },
+        {
+          "id": "call_b3f20674083249f2a6d6c15650aa3d70",
+          "name": "compute_metrics",
+          "input": {
+            "delivery_ids": [
+              "delivery_2356"
+            ],
+            "metrics": [
+              "primary",
+              "secondary",
+              "funnel",
+              "ctr"
+            ]
+          }
+        },
+        {
+          "id": "call_108305bbe0a346d7bbbc18858d84d6b0",
+          "name": "list_deliveries",
+          "input": {
+            "ad_id": "ad_37"
+          }
+        }
+      ]
+    },
+    {
+      "kind": "tool_result",
+      "turn": 2,
+      "id": "call_1315fe72825045568c21d9eadfeb6b18",
+      "name": "get_secondary",
+      "is_error": false,
+      "result": {
+        "as_of": "2026-11-08",
+        "snapshot": {
+          "delivery_id": "delivery_2356",
+          "denominator": null,
+          "metric": "invalid_estimate_rate",
+          "numerator": null,
+          "report_id": null,
+          "reported_on": null,
+          "settles_on": null,
+          "source_id": null,
+          "stated_window_days": null,
+          "status": "unavailable",
+          "window_days": null
+        }
+      }
+    },
+    {
+      "kind": "tool_result",
+      "turn": 2,
+      "id": "call_b3f20674083249f2a6d6c15650aa3d70",
+      "name": "compute_metrics",
+      "is_error": false,
+      "result": {
+        "cohort": {
+          "pooled": false,
+          "settled_delivery_ids": [],
+          "settled_outcomes": null,
+          "settled_spend_usd": null,
+          "status": "unavailable",
+          "unsettled": [
+            {
+              "delivery_id": "delivery_2356",
+              "spend_usd": 852.94,
+              "status": "unavailable"
+            }
+          ]
+        },
+        "metrics": [
+          {
+            "exact": null,
+            "name": "cost_per_outcome",
+            "role": "primary",
+            "sources": [
+              "delivery_2356"
+            ],
+            "status": "unavailable",
+            "unit": "USD",
+            "value": null
+          },
+          {
+            "exact": null,
+            "limit": 8,
+            "name": "invalid_estimate_rate",
+            "operator": "<=",
+            "sources": [
+              "delivery_2356"
+            ],
+            "status": "unavailable",
+            "unit": "percent",
+            "value": null
+          },
+          {
+            "name": "funnel",
+            "steps": [
+              {
+                "count": 11583,
+                "event": "landing_page_session",
+                "sources": [
+                  "outcome-report_4948"
+                ],
+                "stage": "funnel",
+                "status": "confirmed",
+                "step_rate_pct": null
+              },
+              {
+                "count": 308,
+                "event": "landing_engaged_session",
+                "sources": [
+                  "outcome-report_4947"
+                ],
+                "stage": "funnel",
+                "status": "confirmed",
+                "step_rate_pct": 2.66
+              }
+            ]
+          },
+          {
+            "clicks": 2189,
+            "exact": 2.2001105583195137,
+            "impressions": 99495,
+            "name": "ctr",
+            "sources": [
+              "delivery_2356"
+            ],
+            "status": "confirmed",
+            "unit": "percent",
+            "value": 2.2
+          }
+        ],
+        "notes": [],
+        "objective": "cost_per_outcome",
+        "result_id": "calc_03",
+        "selection": {
+          "ad_id": null,
+          "delivery_ids": [
+            "delivery_2356"
+          ],
+          "scope_id": null
+        }
+      }
+    },
+    {
+      "kind": "tool_result",
+      "turn": 2,
+      "id": "call_108305bbe0a346d7bbbc18858d84d6b0",
+      "name": "list_deliveries",
+      "is_error": false,
+      "result": {
+        "as_of": "2026-11-08",
+        "deliveries": [
+          {
+            "ad_id": "ad_37",
+            "clicks": 1727,
+            "delivery_date": "2026-10-28",
+            "delivery_id": "delivery_2353",
+            "impressions": 70136,
+            "interactions": 2618,
+            "scope_id": "scope_1367",
+            "source_id": "delivery_2353",
+            "spend_usd": 903.21,
+            "video_starts": null
+          },
+          {
+            "ad_id": "ad_37",
+            "clicks": 2189,
+            "delivery_date": "2026-10-07",
+            "delivery_id": "delivery_2356",
+            "impressions": 99495,
+            "interactions": 3454,
+            "scope_id": "scope_1366",
+            "source_id": "delivery_2356",
+            "spend_usd": 852.94,
+            "video_starts": null
+          }
+        ]
+      }
+    },
+    {
+      "kind": "turn",
+      "turn": 3,
+      "model": "gpt-6.1-terra",
+      "stop_reason": "tool_use",
+      "text": null,
+      "tool_calls": [
+        {
+          "id": "call_d6f835f25b7f45e6bc74a881d90a921a",
+          "name": "check_plan",
+          "input": {
+            "plan": {
+              "allocations": [
+                {
+                  "ad_variant_id": "ad_37",
+                  "scope": {
+                    "scope_id": "scope_1367"
+                  },
+                  "allocation_usd": 155
+                }
+              ],
+              "decision_metrics": [
+                {
+                  "ad_variant_id": "ad_37",
+                  "primary": {
+                    "name": "cost_per_outcome",
+                    "status": "confirmed",
+                    "unit": "USD",
+                    "value": 5.47
+                  },
+                  "qualifying_outcomes": 165,
+                  "scope": {
+                    "scope_id": "scope_1367"
+                  },
+                  "secondary": {
+                    "limit": 8,
+                    "meets_limit": true,
+                    "name": "invalid_estimate_rate",
+                    "operator": "<=",
+                    "status": "confirmed",
+                    "unit": "percent",
+                    "value": 5.41
+                  },
+                  "spend_usd": 903.21
+                },
+                {
+                  "ad_variant_id": "ad_38",
+                  "primary": {
+                    "name": "cost_per_outcome",
+                    "status": "confirmed",
+                    "unit": "USD",
+                    "value": 7.46
+                  },
+                  "qualifying_outcomes": 121,
+                  "scope": {
+                    "scope_id": "scope_1367"
+                  },
+                  "secondary": {
+                    "limit": 8,
+                    "meets_limit": true,
+                    "name": "invalid_estimate_rate",
+                    "operator": "<=",
+                    "status": "confirmed",
+                    "unit": "percent",
+                    "value": 5.88
+                  },
+                  "spend_usd": 903.21
+                }
+              ],
+              "creative_recommendations": [],
+              "comparisons": [],
+              "evidence_refs": [
+                {
+                  "source_id": "case_607",
+                  "detail": "$155 budget, eligible first completed estimate and invalid estimate rate at most 8%."
+                },
+                {
+                  "source_id": "scope_1367",
+                  "detail": "Eligible California Facebook feed scope with $155 shared cap."
+                },
+                {
+                  "source_id": "scope_1366",
+                  "detail": "Ineligible historical scope with otherwise matching visible placement and audience dimensions."
+                },
+                {
+                  "source_id": "outcome-report_4941",
+                  "detail": "ad_37 confirmed eligible estimates."
+                },
+                {
+                  "source_id": "secondary-report_2365",
+                  "detail": "ad_37 invalid estimate rate."
+                },
+                {
+                  "source_id": "outcome-report_4943",
+                  "detail": "ad_38 confirmed eligible estimates."
+                },
+                {
+                  "source_id": "secondary-report_2366",
+                  "detail": "ad_38 invalid estimate rate."
+                },
+                {
+                  "source_id": "delivery_2356",
+                  "detail": "Reference extract: qualifying outcome and invalid-estimate rate unavailable."
+                },
+                {
+                  "source_id": "outcome-report_4947",
+                  "detail": "Historical engaged sessions, not eligible estimates; last day partial."
+                },
+                {
+                  "source_id": "outcome-report_4948",
+                  "detail": "Historical landing-page session denominator; last day incomplete."
+                }
+              ],
+              "rationale": "Allocate $155 to ad_37 in eligible scope_1367: its $5.47 per estimate beats ad_38's $7.46, and both pass the 8% invalid-rate limit. None remains unallocated. delivery_2356 is not a usable outcome benchmark: it reports engaged sessions, not eligible estimates, has an incomplete final day and lacks invalid-rate data; comparable complete outcome and quality data could change that assessment.",
+              "calc_result_ids": [
+                "calc_01",
+                "calc_02",
+                "calc_03"
+              ]
+            }
+          }
+        }
+      ]
+    },
+    {
+      "kind": "tool_result",
+      "turn": 3,
+      "id": "call_d6f835f25b7f45e6bc74a881d90a921a",
+      "name": "check_plan",
+      "is_error": false,
+      "result": {
+        "status": "OK",
+        "warnings": []
+      }
+    },
+    {
+      "kind": "turn",
+      "turn": 4,
+      "model": "gpt-6.1-terra",
+      "stop_reason": "tool_use",
+      "text": null,
+      "tool_calls": [
+        {
+          "id": "call_14644327558e43a9a5965623abcb676c",
+          "name": "submit_plan",
+          "input": {
+            "plan": {
+              "allocations": [
+                {
+                  "ad_variant_id": "ad_37",
+                  "scope": {
+                    "scope_id": "scope_1367"
+                  },
+                  "allocation_usd": 155
+                }
+              ],
+              "decision_metrics": [
+                {
+                  "ad_variant_id": "ad_37",
+                  "primary": {
+                    "name": "cost_per_outcome",
+                    "status": "confirmed",
+                    "unit": "USD",
+                    "value": 5.47
+                  },
+                  "qualifying_outcomes": 165,
+                  "scope": {
+                    "scope_id": "scope_1367"
+                  },
+                  "secondary": {
+                    "limit": 8,
+                    "meets_limit": true,
+                    "name": "invalid_estimate_rate",
+                    "operator": "<=",
+                    "status": "confirmed",
+                    "unit": "percent",
+                    "value": 5.41
+                  },
+                  "spend_usd": 903.21
+                },
+                {
+                  "ad_variant_id": "ad_38",
+                  "primary": {
+                    "name": "cost_per_outcome",
+                    "status": "confirmed",
+                    "unit": "USD",
+                    "value": 7.46
+                  },
+                  "qualifying_outcomes": 121,
+                  "scope": {
+                    "scope_id": "scope_1367"
+                  },
+                  "secondary": {
+                    "limit": 8,
+                    "meets_limit": true,
+                    "name": "invalid_estimate_rate",
+                    "operator": "<=",
+                    "status": "confirmed",
+                    "unit": "percent",
+                    "value": 5.88
+                  },
+                  "spend_usd": 903.21
+                }
+              ],
+              "creative_recommendations": [],
+              "comparisons": [],
+              "evidence_refs": [
+                {
+                  "source_id": "case_607",
+                  "detail": "$155 budget, eligible first completed estimate and invalid estimate rate at most 8%."
+                },
+                {
+                  "source_id": "scope_1367",
+                  "detail": "Eligible California Facebook feed scope with $155 shared cap."
+                },
+                {
+                  "source_id": "scope_1366",
+                  "detail": "Ineligible historical scope with otherwise matching visible placement and audience dimensions."
+                },
+                {
+                  "source_id": "outcome-report_4941",
+                  "detail": "ad_37 confirmed eligible estimates."
+                },
+                {
+                  "source_id": "secondary-report_2365",
+                  "detail": "ad_37 invalid estimate rate."
+                },
+                {
+                  "source_id": "outcome-report_4943",
+                  "detail": "ad_38 confirmed eligible estimates."
+                },
+                {
+                  "source_id": "secondary-report_2366",
+                  "detail": "ad_38 invalid estimate rate."
+                },
+                {
+                  "source_id": "delivery_2356",
+                  "detail": "Reference extract: qualifying outcome and invalid-estimate rate unavailable."
+                },
+                {
+                  "source_id": "outcome-report_4947",
+                  "detail": "Historical engaged sessions, not eligible estimates; last day partial."
+                },
+                {
+                  "source_id": "outcome-report_4948",
+                  "detail": "Historical landing-page session denominator; last day incomplete."
+                }
+              ],
+              "rationale": "Allocate $155 to ad_37 in eligible scope_1367: its $5.47 per estimate beats ad_38's $7.46, and both pass the 8% invalid-rate limit. None remains unallocated. delivery_2356 is not a usable outcome benchmark: it reports engaged sessions, not eligible estimates, has an incomplete final day and lacks invalid-rate data; comparable complete outcome and quality data could change that assessment.",
+              "calc_result_ids": [
+                "calc_01",
+                "calc_02",
+                "calc_03"
+              ]
+            }
+          }
+        }
+      ]
+    },
+    {
+      "kind": "review",
+      "turn": 4,
+      "ok": true,
+      "errors": [],
+      "warnings": [],
+      "round": 0
+    },
+    {
+      "kind": "tool_result",
+      "turn": 4,
+      "id": "call_14644327558e43a9a5965623abcb676c",
+      "name": "submit_plan",
+      "is_error": false,
+      "result": {
+        "status": "accepted"
+      }
+    },
+    {
+      "kind": "evidence_completed",
+      "added": [
+        "delivery_2353"
+      ]
+    },
+    {
+      "kind": "final",
+      "status": "accepted",
+      "turns": 4,
+      "validation": []
+    }
+  ],
+  "final_row": {
+    "case_id": "case_607",
+    "allocations_json": "[{\"ad_variant_id\":\"ad_37\",\"scope\":{\"scope_id\":\"scope_1367\"},\"allocation_usd\":155}]",
+    "unallocated_budget_usd": "0",
+    "decision_metrics_json": "[{\"ad_variant_id\":\"ad_37\",\"scope\":{\"scope_id\":\"scope_1367\"},\"primary\":{\"name\":\"cost_per_outcome\",\"value\":5.47,\"unit\":\"USD\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"invalid_estimate_rate\",\"value\":5.41,\"unit\":\"percent\",\"status\":\"confirmed\",\"operator\":\"<=\",\"limit\":8,\"meets_limit\":true},\"spend_usd\":903.21,\"qualifying_outcomes\":165.0},{\"ad_variant_id\":\"ad_38\",\"scope\":{\"scope_id\":\"scope_1367\"},\"primary\":{\"name\":\"cost_per_outcome\",\"value\":7.46,\"unit\":\"USD\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"invalid_estimate_rate\",\"value\":5.88,\"unit\":\"percent\",\"status\":\"confirmed\",\"operator\":\"<=\",\"limit\":8,\"meets_limit\":true},\"spend_usd\":903.21,\"qualifying_outcomes\":121.0}]",
+    "creative_recommendations_json": "[]",
+    "comparisons_json": "[]",
+    "evidence_refs_json": "[{\"source_id\":\"case_607\",\"detail\":\"$155 budget, eligible first completed estimate and invalid estimate rate at most 8%.\"},{\"source_id\":\"scope_1367\",\"detail\":\"Eligible California Facebook feed scope with $155 shared cap.\"},{\"source_id\":\"scope_1366\",\"detail\":\"Ineligible historical scope with otherwise matching visible placement and audience dimensions.\"},{\"source_id\":\"outcome-report_4941\",\"detail\":\"ad_37 confirmed eligible estimates.\"},{\"source_id\":\"secondary-report_2365\",\"detail\":\"ad_37 invalid estimate rate.\"},{\"source_id\":\"outcome-report_4943\",\"detail\":\"ad_38 confirmed eligible estimates.\"},{\"source_id\":\"secondary-report_2366\",\"detail\":\"ad_38 invalid estimate rate.\"},{\"source_id\":\"delivery_2356\",\"detail\":\"Reference extract: qualifying outcome and invalid-estimate rate unavailable.\"},{\"source_id\":\"outcome-report_4947\",\"detail\":\"Historical engaged sessions, not eligible estimates; last day partial.\"},{\"source_id\":\"outcome-report_4948\",\"detail\":\"Historical landing-page session denominator; last day incomplete.\"},{\"source_id\":\"delivery_2353\",\"detail\":\"delivery behind the spend and outcomes of ad_37 in scope_1367\"}]",
+    "rationale": "Allocate $155 to ad_37 in eligible scope_1367: its $5.47 per estimate beats ad_38's $7.46, and both pass the 8% invalid-rate limit. None remains unallocated. delivery_2356 is not a usable outcome benchmark: it reports engaged sessions, not eligible estimates, has an incomplete final day and lacks invalid-rate data; comparable complete outcome and quality data could change that assessment."
+  }
+}

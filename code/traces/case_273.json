@@ -1,0 +1,960 @@
+{
+  "case_id": "case_273",
+  "run_id": "20261213T082651Z-d322f2",
+  "calls": [
+    {
+      "role": "understand",
+      "model": "gpt-6.1-terra",
+      "case_id": "case_273",
+      "input_tokens": 329,
+      "output_tokens": 206,
+      "cache_creation_input_tokens": 0,
+      "cache_read_input_tokens": 2027,
+      "batch": false,
+      "cache_hit": false,
+      "latency_ms": 3932,
+      "stop_reason": "end_turn",
+      "prompt_hash": "1a4f7e5aa31d104804389ed02e474f37c4c7a3b3b38702ae32f761a120c27c70",
+      "run_id": "20261213T082651Z-d322f2"
+    },
+    {
+      "role": "agent",
+      "model": "gpt-6.1-terra",
+      "case_id": "case_273",
+      "input_tokens": 1100,
+      "output_tokens": 146,
+      "cache_creation_input_tokens": 0,
+      "cache_read_input_tokens": 4642,
+      "batch": false,
+      "cache_hit": false,
+      "latency_ms": 2996,
+      "stop_reason": "tool_use",
+      "prompt_hash": "86ff262736456858eb31678c592982c57087641baf350731bf5b5ce851447b8a",
+      "run_id": "20261213T082651Z-d322f2"
+    },
+    {
+      "role": "agent",
+      "model": "gpt-6.1-terra",
+      "case_id": "case_273",
+      "input_tokens": 1323,
+      "output_tokens": 153,
+      "cache_creation_input_tokens": 0,
+      "cache_read_input_tokens": 5739,
+      "batch": false,
+      "cache_hit": false,
+      "latency_ms": 2916,
+      "stop_reason": "tool_use",
+      "prompt_hash": "7cd7eb06d42d1b863ddf23e6440a97f0136f2f12e2bbaa234111439a46a7687b",
+      "run_id": "20261213T082651Z-d322f2"
+    },
+    {
+      "role": "agent",
+      "model": "gpt-6.1-terra",
+      "case_id": "case_273",
+      "input_tokens": 1071,
+      "output_tokens": 689,
+      "cache_creation_input_tokens": 0,
+      "cache_read_input_tokens": 7059,
+      "batch": false,
+      "cache_hit": false,
+      "latency_ms": 8940,
+      "stop_reason": "tool_use",
+      "prompt_hash": "d34a3c12391ffd6479fda7a668dbf612f3fa56ed856bc0e5bed54c89a3b93f90",
+      "run_id": "20261213T082651Z-d322f2"
+    },
+    {
+      "role": "agent",
+      "model": "gpt-6.1-terra",
+      "case_id": "case_273",
+      "input_tokens": 652,
+      "output_tokens": 630,
+      "cache_creation_input_tokens": 0,
+      "cache_read_input_tokens": 8127,
+      "batch": false,
+      "cache_hit": false,
+      "latency_ms": 8249,
+      "stop_reason": "tool_use",
+      "prompt_hash": "b9031e268464c6d0355cde95e7051ea2e6ed9404f823825b8dc47b903472c78d",
+      "run_id": "20261213T082651Z-d322f2"
+    }
+  ],
+  "notes": [],
+  "request": {
+    "case_id": "case_273",
+    "campaign_id": "campaign_11",
+    "question": "A past campaign report looks stronger. Does it give us a usable benchmark for this client, and where should we spend for net contribution from retained eligible playsets? Use delivery_2128 as the reference extract for this review. Count paid, fulfilled orders for eligible playsets that customers keep through the return window.",
+    "as_of": "2026-12-20",
+    "decision_deadline": "2026-12-23",
+    "budget_usd": 125.0,
+    "objective": "net_value",
+    "success_event": "retained_eligible_playset_order",
+    "outcome_value_usd": 26.0,
+    "incentive_cost_usd": null,
+    "secondary_metric": "late_gift_delivery_rate",
+    "secondary_operator": "<=",
+    "secondary_limit_pct": 8.0,
+    "request_set": "scored",
+    "source_id": "case_273"
+  },
+  "facts": {
+    "asks": [
+      {
+        "kind": "peer_benchmark_check",
+        "description": "Determine whether the stronger past campaign report is a usable benchmark for this client, using delivery_2128 as the reference extract."
+      },
+      {
+        "kind": "allocation",
+        "description": "Recommend where to spend for net contribution from retained eligible playsets."
+      }
+    ],
+    "value_terms": [],
+    "test_pricing": null,
+    "result_needed_by": null,
+    "directives": {
+      "single_lead": false,
+      "max_placements": null,
+      "named_markets": [],
+      "fill_to_cap": false,
+      "reserve_usd": null,
+      "single_block": false,
+      "other": []
+    },
+    "block_quotes": [],
+    "projection_rule": null,
+    "counting_rule": "Paid, fulfilled orders for eligible playsets that customers keep through the return window.",
+    "named_ads": [],
+    "named_scopes": [],
+    "stated_secondary_window_days": null
+  },
+  "overview": "# Campaign block\ncampaign_id: campaign_11\nbrand: Barnes & Noble\nheadline: Sell Calico Critters playsets through Barnes & Noble\nabout: Sell Calico Critters Cozy Cottage and Country Home playsets through Barnes & Noble during the gift-shopping window. The campaign targets adult gift shoppers in eligible delivery areas in the US Northeast and Midwest.\nprimary metric: Net contribution from fulfilled playset orders after returns and ad spend.\nqualifying outcome: One paid, fulfilled Barnes & Noble order containing an eligible playset after the exercise return window.\ntotal budget usd: 440 | testing allowance usd: 220\ndecision deadline: Within three days of the reporting cutoff and before the last eligible gift-delivery date.\n\n## Campaign ads (ad_id | media | cta | copy)\n- ad_50 | video | Shop now | Shopping for a Calico Critters fan? Take a closer look at the Cozy Cottage playset and check delivery before you order.\n- ad_51 | video | Shop Now | Set the scene for a new story with the Calico Critters Country Home playset. See what comes in the set at Barnes & Noble.\n- ad_52 | video | Shop now | Discover the Calico Critters Red Roof Cozy Cottage—your new home-sweet-home in Calico Village! 🏡✨\n- ad_53 | video | Shop Now | Welcome to imaginative learning! 🏠 The Red Roof Country Home playset inspires creative storytelling, nurturing social skills & emotional intelligence.\n- ad_159 | video | Shop now | Check when the Cozy Cottage playset can arrive before ordering.\nShopping for a Calico Critters fan? Take a closer look at the Cozy Cottage playset and check delivery before you order.\n\n## Peer ads, benchmarks only, never funded (ad_id | brand | media | cta | copy)\n- none\n\n# Case block\ncase_id: case_273 | as_of: 2026-12-20 | decision_deadline: 2026-12-23\nbudget_usd: 125 | objective: net_value | success_event: retained_eligible_playset_order\noutcome_value_usd: 26 | incentive_cost_usd: -\nsecondary: late_gift_delivery_rate <= 8 percent\nquestion: A past campaign report looks stronger. Does it give us a usable benchmark for this client, and where should we spend for net contribution from retained eligible playsets? Use delivery_2128 as the reference extract for this review. Count paid, fulfilled orders for eligible playsets that customers keep through the return window.\n\n## Request facts (checked against the case)\n{\"asks\":[{\"kind\":\"peer_benchmark_check\",\"description\":\"Determine whether the stronger past campaign report is a usable benchmark for this client, using delivery_2128 as the reference extract.\"},{\"kind\":\"allocation\",\"description\":\"Recommend where to spend for net contribution from retained eligible playsets.\"}],\"counting_rule\":\"Paid, fulfilled orders for eligible playsets that customers keep through the return window.\"}\n\n## Client scopes (scope_id | eligible | scope cap usd | country | region | audience | platform | channel | device | os | language | age band)\n- scope_1198 | no | - | US | Northeast | Playset shoppers checking delivery before the holiday | Facebook | facebook_feed | mobile | iOS | en-US | 18+\n- scope_1199 | yes | 125 | US | Northeast | Playset shoppers checking delivery before the holiday | Facebook | facebook_feed | mobile | iOS | en-US | 18+\n- scope_1200 | no | - | US | Midwest | Playset shoppers checking delivery before the holiday | Facebook | facebook_feed | mobile | Android | en-US | 18+\n\n## Deliveries (delivery_id | ad | scope | date | spend usd | impressions | clicks | retained_eligible_playset_order: status count report | late_gift_delivery_rate: status numerator/denominator report)\n- delivery_2125 | ad_50 | scope_1199 | 2026-12-09 | 2037.12 | 119840 | 2080 | confirmed 288 outcome-report_4463 | confirmed 32/720 secondary-report_2173\n- delivery_2126 | ad_51 | scope_1199 | 2026-12-09 | 2037.12 | 149672 | 3019 | confirmed 224 outcome-report_4465 | confirmed 48/736 secondary-report_2174\n- delivery_2127 | ad_51 | scope_1200 | 2026-11-11 | 2399.2 | 126677 | 6163 | confirmed 448 outcome-report_4467 | confirmed 112/2032 secondary-report_2175\n- delivery_2128 | ad_50 | scope_1198 | 2026-11-18 | 1924 | 122272 | 3200 | unavailable - - | unavailable -/- -\n\n## Ad limits (limit_id | ad | scope | state | max spend usd | remaining capacity | effective | reason)\n- none\n\n## A/B tests touching this case (comparison_id: arm_id -> delivery_id; changed; held fixed)\n- none\n\n## Video segment reports available (delivery_id: rows)\n- none",
+  "events": [
+    {
+      "kind": "turn",
+      "turn": 1,
+      "model": "gpt-6.1-terra",
+      "stop_reason": "tool_use",
+      "text": null,
+      "tool_calls": [
+        {
+          "id": "call_59ebd8ccac4c44e68d9996ca6fd792f4",
+          "name": "compute_all_pairs",
+          "input": {}
+        },
+        {
+          "id": "call_77eb5aa4701e4519bf7c69ea9e0d8881",
+          "name": "get_outcomes",
+          "input": {
+            "delivery_id": "delivery_2128"
+          }
+        },
+        {
+          "id": "call_9c0a57d2b11241258d622eab5aab4a60",
+          "name": "list_peer_ads",
+          "input": {
+            "campaign_id": "campaign_11"
+          }
+        },
+        {
+          "id": "call_84935d0f112e4a429d6ceeb8a6b42a1a",
+          "name": "list_case_scopes",
+          "input": {
+            "case_id": "case_273"
+          }
+        },
+        {
+          "id": "call_814607affb0040159c6c47b01a8ea33e",
+          "name": "get_ad_limits",
+          "input": {}
+        },
+        {
+          "id": "call_7409ea4493f246e0919f45f7eed78020",
+          "name": "get_brief",
+          "input": {
+            "campaign_id": "campaign_11"
+          }
+        }
+      ]
+    },
+    {
+      "kind": "tool_result",
+      "turn": 1,
+      "id": "call_59ebd8ccac4c44e68d9996ca6fd792f4",
+      "name": "compute_all_pairs",
+      "is_error": false,
+      "result": {
+        "budget_usd": 125.0,
+        "how_to_read": "pair_cap_usd is the most new money this plan may give the pair. Past spend in decision_entry is history: do not subtract it from pair_cap_usd. To fill a pair to its cap, allocate pair_cap_usd (or less if scope_cap_usd, shared by every ad in the scope, or the budget runs out first).",
+        "objective": "net_value",
+        "pairs": [
+          {
+            "ad_id": "ad_50",
+            "binding": "scope_cap",
+            "blockers": [],
+            "decision_entry": {
+              "ad_variant_id": "ad_50",
+              "primary": {
+                "name": "net_value",
+                "status": "confirmed",
+                "unit": "USD",
+                "value": 5450.88
+              },
+              "qualifying_outcomes": 288,
+              "scope": {
+                "scope_id": "scope_1199"
+              },
+              "secondary": {
+                "limit": 8,
+                "meets_limit": true,
+                "name": "late_gift_delivery_rate",
+                "operator": "<=",
+                "status": "confirmed",
+                "unit": "percent",
+                "value": 4.44
+              },
+              "spend_usd": 2037.12
+            },
+            "fundable": true,
+            "notes": [],
+            "pair_cap_usd": 125.0,
+            "rank_value": {
+              "exact": 2.6757775683317626,
+              "order": "higher is better",
+              "status": "confirmed",
+              "value": 2.68
+            },
+            "result_id": "calc_01",
+            "scope_cap_usd": 125.0,
+            "scope_id": "scope_1199",
+            "upcoming_limits": []
+          },
+          {
+            "ad_id": "ad_51",
+            "binding": "scope_cap",
+            "blockers": [],
+            "decision_entry": {
+              "ad_variant_id": "ad_51",
+              "primary": {
+                "name": "net_value",
+                "status": "confirmed",
+                "unit": "USD",
+                "value": 3786.88
+              },
+              "qualifying_outcomes": 224,
+              "scope": {
+                "scope_id": "scope_1199"
+              },
+              "secondary": {
+                "limit": 8,
+                "meets_limit": true,
+                "name": "late_gift_delivery_rate",
+                "operator": "<=",
+                "status": "confirmed",
+                "unit": "percent",
+                "value": 6.52
+              },
+              "spend_usd": 2037.12
+            },
+            "fundable": true,
+            "notes": [],
+            "pair_cap_usd": 125.0,
+            "rank_value": {
+              "exact": 1.8589381087024819,
+              "order": "higher is better",
+              "status": "confirmed",
+              "value": 1.86
+            },
+            "result_id": "calc_02",
+            "scope_cap_usd": 125.0,
+            "scope_id": "scope_1199",
+            "upcoming_limits": []
+          }
+        ]
+      }
+    },
+    {
+      "kind": "tool_result",
+      "turn": 1,
+      "id": "call_77eb5aa4701e4519bf7c69ea9e0d8881",
+      "name": "get_outcomes",
+      "is_error": false,
+      "result": {
+        "as_of": "2026-12-20",
+        "delivery_id": "delivery_2128",
+        "snapshots": [
+          {
+            "count": 512,
+            "delivery_id": "delivery_2128",
+            "event": "landing_engaged_session",
+            "measurement_definition": "Engaged sessions. The final day is a partial export. Reporting window 2026-11-12 through 2026-11-18.",
+            "report_id": "outcome-report_4469",
+            "reported_on": "2026-11-19",
+            "settles_on": null,
+            "source_id": "outcome-report_4469",
+            "stage": "funnel",
+            "status": "confirmed"
+          },
+          {
+            "count": 15552,
+            "delivery_id": "delivery_2128",
+            "event": "landing_page_session",
+            "measurement_definition": "Session denominator for this dashboard. The final day is incomplete.",
+            "report_id": "outcome-report_4470",
+            "reported_on": "2026-11-19",
+            "settles_on": null,
+            "source_id": "outcome-report_4470",
+            "stage": "funnel",
+            "status": "confirmed"
+          }
+        ]
+      }
+    },
+    {
+      "kind": "tool_result",
+      "turn": 1,
+      "id": "call_9c0a57d2b11241258d622eab5aab4a60",
+      "name": "list_peer_ads",
+      "is_error": false,
+      "result": {
+        "as_of": "2026-12-20",
+        "peer_ads": []
+      }
+    },
+    {
+      "kind": "tool_result",
+      "turn": 1,
+      "id": "call_84935d0f112e4a429d6ceeb8a6b42a1a",
+      "name": "list_case_scopes",
+      "is_error": false,
+      "result": {
+        "case_id": "case_273",
+        "scopes": [
+          {
+            "age_band": "18+",
+            "audience": "Playset shoppers checking delivery before the holiday",
+            "case_id": "case_273",
+            "channel": "facebook_feed",
+            "country": "US",
+            "device": "mobile",
+            "eligible": false,
+            "language": "en-US",
+            "max_spend_usd": null,
+            "os": "iOS",
+            "platform": "Facebook",
+            "region": "Northeast",
+            "scope_id": "scope_1198",
+            "source_id": "scope_1198"
+          },
+          {
+            "age_band": "18+",
+            "audience": "Playset shoppers checking delivery before the holiday",
+            "case_id": "case_273",
+            "channel": "facebook_feed",
+            "country": "US",
+            "device": "mobile",
+            "eligible": true,
+            "language": "en-US",
+            "max_spend_usd": 125.0,
+            "os": "iOS",
+            "platform": "Facebook",
+            "region": "Northeast",
+            "scope_id": "scope_1199",
+            "source_id": "scope_1199"
+          },
+          {
+            "age_band": "18+",
+            "audience": "Playset shoppers checking delivery before the holiday",
+            "case_id": "case_273",
+            "channel": "facebook_feed",
+            "country": "US",
+            "device": "mobile",
+            "eligible": false,
+            "language": "en-US",
+            "max_spend_usd": null,
+            "os": "Android",
+            "platform": "Facebook",
+            "region": "Midwest",
+            "scope_id": "scope_1200",
+            "source_id": "scope_1200"
+          }
+        ]
+      }
+    },
+    {
+      "kind": "tool_result",
+      "turn": 1,
+      "id": "call_814607affb0040159c6c47b01a8ea33e",
+      "name": "get_ad_limits",
+      "is_error": false,
+      "result": {
+        "as_of": "2026-12-20",
+        "limits": []
+      }
+    },
+    {
+      "kind": "tool_result",
+      "turn": 1,
+      "id": "call_7409ea4493f246e0919f45f7eed78020",
+      "name": "get_brief",
+      "is_error": false,
+      "result": {
+        "brief": {
+          "about": "Sell Calico Critters Cozy Cottage and Country Home playsets through Barnes & Noble during the gift-shopping window. The campaign targets adult gift shoppers in eligible delivery areas in the US Northeast and Midwest.",
+          "brand": "Barnes & Noble",
+          "campaign_id": "campaign_11",
+          "decision_deadline_text": "Within three days of the reporting cutoff and before the last eligible gift-delivery date.",
+          "headline": "Sell Calico Critters playsets through Barnes & Noble",
+          "primary_metric_text": "Net contribution from fulfilled playset orders after returns and ad spend.",
+          "qualifying_outcome": "One paid, fulfilled Barnes & Noble order containing an eligible playset after the exercise return window.",
+          "source_id": "campaign_11",
+          "testing_allowance_usd": 220.0,
+          "total_budget_usd": 440.0
+        }
+      }
+    },
+    {
+      "kind": "turn",
+      "turn": 2,
+      "model": "gpt-6.1-terra",
+      "stop_reason": "tool_use",
+      "text": null,
+      "tool_calls": [
+        {
+          "id": "call_223f2502e8cb41a6957c01cc749c382c",
+          "name": "list_deliveries",
+          "input": {}
+        },
+        {
+          "id": "call_165a2d812b054ba4be0f94cb7f24b933",
+          "name": "get_outcomes",
+          "input": {
+            "delivery_id": "delivery_2125"
+          }
+        },
+        {
+          "id": "call_ea79199447864932b21b157d48b04e99",
+          "name": "get_outcomes",
+          "input": {
+            "delivery_id": "delivery_2126"
+          }
+        },
+        {
+          "id": "call_b42fd5261d314f36b45271d0bb6d0419",
+          "name": "compute_metrics",
+          "input": {
+            "delivery_ids": [
+              "delivery_2128"
+            ],
+            "metrics": [
+              "funnel"
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "kind": "tool_result",
+      "turn": 2,
+      "id": "call_223f2502e8cb41a6957c01cc749c382c",
+      "name": "list_deliveries",
+      "is_error": false,
+      "result": {
+        "as_of": "2026-12-20",
+        "deliveries": [
+          {
+            "ad_id": "ad_50",
+            "clicks": 2080,
+            "delivery_date": "2026-12-09",
+            "delivery_id": "delivery_2125",
+            "impressions": 119840,
+            "interactions": 2864,
+            "scope_id": "scope_1199",
+            "source_id": "delivery_2125",
+            "spend_usd": 2037.12,
+            "video_starts": 39504
+          },
+          {
+            "ad_id": "ad_51",
+            "clicks": 3019,
+            "delivery_date": "2026-12-09",
+            "delivery_id": "delivery_2126",
+            "impressions": 149672,
+            "interactions": 3805,
+            "scope_id": "scope_1199",
+            "source_id": "delivery_2126",
+            "spend_usd": 2037.12,
+            "video_starts": 38256
+          },
+          {
+            "ad_id": "ad_51",
+            "clicks": 6163,
+            "delivery_date": "2026-11-11",
+            "delivery_id": "delivery_2127",
+            "impressions": 126677,
+            "interactions": 7409,
+            "scope_id": "scope_1200",
+            "source_id": "delivery_2127",
+            "spend_usd": 2399.2,
+            "video_starts": 37360
+          },
+          {
+            "ad_id": "ad_50",
+            "clicks": 3200,
+            "delivery_date": "2026-11-18",
+            "delivery_id": "delivery_2128",
+            "impressions": 122272,
+            "interactions": 5664,
+            "scope_id": "scope_1198",
+            "source_id": "delivery_2128",
+            "spend_usd": 1924.0,
+            "video_starts": 38784
+          }
+        ]
+      }
+    },
+    {
+      "kind": "tool_result",
+      "turn": 2,
+      "id": "call_165a2d812b054ba4be0f94cb7f24b933",
+      "name": "get_outcomes",
+      "is_error": false,
+      "result": {
+        "as_of": "2026-12-20",
+        "delivery_id": "delivery_2125",
+        "snapshots": [
+          {
+            "count": 2080,
+            "delivery_id": "delivery_2125",
+            "event": "outbound_click",
+            "measurement_definition": "Paid outbound clicks. Reporting window 2026-12-03 through 2026-12-09.",
+            "report_id": "outcome-report_4468",
+            "reported_on": "2026-12-10",
+            "settles_on": null,
+            "source_id": "outcome-report_4468",
+            "stage": "funnel",
+            "status": "confirmed"
+          },
+          {
+            "count": 720,
+            "delivery_id": "delivery_2125",
+            "event": "playset_order_placed",
+            "measurement_definition": null,
+            "report_id": "outcome-report_4462",
+            "reported_on": "2026-12-10",
+            "settles_on": null,
+            "source_id": "outcome-report_4462",
+            "stage": "funnel",
+            "status": "confirmed"
+          },
+          {
+            "count": 288,
+            "delivery_id": "delivery_2125",
+            "event": "retained_eligible_playset_order",
+            "measurement_definition": null,
+            "report_id": "outcome-report_4463",
+            "reported_on": "2026-12-16",
+            "settles_on": null,
+            "source_id": "outcome-report_4463",
+            "stage": "outcome",
+            "status": "confirmed"
+          }
+        ]
+      }
+    },
+    {
+      "kind": "tool_result",
+      "turn": 2,
+      "id": "call_ea79199447864932b21b157d48b04e99",
+      "name": "get_outcomes",
+      "is_error": false,
+      "result": {
+        "as_of": "2026-12-20",
+        "delivery_id": "delivery_2126",
+        "snapshots": [
+          {
+            "count": 736,
+            "delivery_id": "delivery_2126",
+            "event": "playset_order_placed",
+            "measurement_definition": null,
+            "report_id": "outcome-report_4464",
+            "reported_on": "2026-12-12",
+            "settles_on": null,
+            "source_id": "outcome-report_4464",
+            "stage": "funnel",
+            "status": "confirmed"
+          },
+          {
+            "count": 224,
+            "delivery_id": "delivery_2126",
+            "event": "retained_eligible_playset_order",
+            "measurement_definition": null,
+            "report_id": "outcome-report_4465",
+            "reported_on": "2026-12-16",
+            "settles_on": null,
+            "source_id": "outcome-report_4465",
+            "stage": "outcome",
+            "status": "confirmed"
+          }
+        ]
+      }
+    },
+    {
+      "kind": "tool_result",
+      "turn": 2,
+      "id": "call_b42fd5261d314f36b45271d0bb6d0419",
+      "name": "compute_metrics",
+      "is_error": false,
+      "result": {
+        "cohort": {
+          "pooled": false,
+          "settled_delivery_ids": [],
+          "settled_outcomes": null,
+          "settled_spend_usd": null,
+          "status": "unavailable",
+          "unsettled": [
+            {
+              "delivery_id": "delivery_2128",
+              "spend_usd": 1924.0,
+              "status": "unavailable"
+            }
+          ]
+        },
+        "metrics": [
+          {
+            "name": "funnel",
+            "steps": [
+              {
+                "count": 15552,
+                "event": "landing_page_session",
+                "sources": [
+                  "outcome-report_4470"
+                ],
+                "stage": "funnel",
+                "status": "confirmed",
+                "step_rate_pct": null
+              },
+              {
+                "count": 512,
+                "event": "landing_engaged_session",
+                "sources": [
+                  "outcome-report_4469"
+                ],
+                "stage": "funnel",
+                "status": "confirmed",
+                "step_rate_pct": 3.29
+              }
+            ]
+          }
+        ],
+        "notes": [],
+        "objective": "net_value",
+        "result_id": "calc_03",
+        "selection": {
+          "ad_id": null,
+          "delivery_ids": [
+            "delivery_2128"
+          ],
+          "scope_id": null
+        }
+      }
+    },
+    {
+      "kind": "turn",
+      "turn": 3,
+      "model": "gpt-6.1-terra",
+      "stop_reason": "tool_use",
+      "text": null,
+      "tool_calls": [
+        {
+          "id": "call_a9e2428faecb43f0ba8573ab0801c7f9",
+          "name": "check_plan",
+          "input": {
+            "plan": {
+              "allocations": [
+                {
+                  "ad_variant_id": "ad_50",
+                  "scope": {
+                    "scope_id": "scope_1199"
+                  },
+                  "allocation_usd": 125
+                }
+              ],
+              "decision_metrics": [
+                {
+                  "ad_variant_id": "ad_50",
+                  "primary": {
+                    "name": "net_value",
+                    "status": "confirmed",
+                    "unit": "USD",
+                    "value": 5450.88
+                  },
+                  "qualifying_outcomes": 288,
+                  "scope": {
+                    "scope_id": "scope_1199"
+                  },
+                  "secondary": {
+                    "limit": 8,
+                    "meets_limit": true,
+                    "name": "late_gift_delivery_rate",
+                    "operator": "<=",
+                    "status": "confirmed",
+                    "unit": "percent",
+                    "value": 4.44
+                  },
+                  "spend_usd": 2037.12
+                },
+                {
+                  "ad_variant_id": "ad_51",
+                  "primary": {
+                    "name": "net_value",
+                    "status": "confirmed",
+                    "unit": "USD",
+                    "value": 3786.88
+                  },
+                  "qualifying_outcomes": 224,
+                  "scope": {
+                    "scope_id": "scope_1199"
+                  },
+                  "secondary": {
+                    "limit": 8,
+                    "meets_limit": true,
+                    "name": "late_gift_delivery_rate",
+                    "operator": "<=",
+                    "status": "confirmed",
+                    "unit": "percent",
+                    "value": 6.52
+                  },
+                  "spend_usd": 2037.12
+                }
+              ],
+              "creative_recommendations": [],
+              "comparisons": [],
+              "evidence_refs": [
+                {
+                  "source_id": "case_273",
+                  "detail": "$125 budget, retained eligible playset order counting rule, $26 outcome value and late gift delivery limit of 8%."
+                },
+                {
+                  "source_id": "outcome-report_4463",
+                  "detail": "Confirmed retained orders for ad_50 in scope_1199."
+                },
+                {
+                  "source_id": "secondary-report_2173",
+                  "detail": "Confirmed late gift delivery rate for ad_50 in scope_1199."
+                },
+                {
+                  "source_id": "outcome-report_4465",
+                  "detail": "Confirmed retained orders for ad_51 in scope_1199."
+                },
+                {
+                  "source_id": "secondary-report_2174",
+                  "detail": "Confirmed late gift delivery rate for ad_51 in scope_1199."
+                },
+                {
+                  "source_id": "delivery_2128",
+                  "detail": "Reference extract has unavailable retained-order and late-delivery results."
+                },
+                {
+                  "source_id": "outcome-report_4469",
+                  "detail": "Reference engaged sessions, final day partial."
+                },
+                {
+                  "source_id": "outcome-report_4470",
+                  "detail": "Reference landing page sessions, final day incomplete."
+                },
+                {
+                  "source_id": "scope_1198",
+                  "detail": "Reference scope is ineligible despite matching displayed audience and placement dimensions."
+                },
+                {
+                  "source_id": "scope_1199",
+                  "detail": "Eligible Northeast scope and shared cap."
+                }
+              ],
+              "rationale": "Fund ad_50 in scope_1199: net value per dollar is $2.68 versus $1.86 for ad_51, and both pass the late-delivery limit. All $125 is allocated. delivery_2128 is not a usable outcome benchmark: its window is partial and it lacks retained orders and late-delivery results, despite matching displayed audience and placement; its scope is ineligible. Complete, comparable retained-order and delivery data could change the benchmark assessment and plan.",
+              "calc_result_ids": [
+                "calc_01",
+                "calc_02",
+                "calc_03"
+              ]
+            }
+          }
+        }
+      ]
+    },
+    {
+      "kind": "tool_result",
+      "turn": 3,
+      "id": "call_a9e2428faecb43f0ba8573ab0801c7f9",
+      "name": "check_plan",
+      "is_error": false,
+      "result": {
+        "status": "OK",
+        "warnings": []
+      }
+    },
+    {
+      "kind": "turn",
+      "turn": 4,
+      "model": "gpt-6.1-terra",
+      "stop_reason": "tool_use",
+      "text": null,
+      "tool_calls": [
+        {
+          "id": "call_c52c9f9c962047199253cc3b22660412",
+          "name": "submit_plan",
+          "input": {
+            "plan": {
+              "allocations": [
+                {
+                  "ad_variant_id": "ad_50",
+                  "scope": {
+                    "scope_id": "scope_1199"
+                  },
+                  "allocation_usd": 125
+                }
+              ],
+              "decision_metrics": [
+                {
+                  "ad_variant_id": "ad_50",
+                  "primary": {
+                    "name": "net_value",
+                    "status": "confirmed",
+                    "unit": "USD",
+                    "value": 5450.88
+                  },
+                  "qualifying_outcomes": 288,
+                  "scope": {
+                    "scope_id": "scope_1199"
+                  },
+                  "secondary": {
+                    "limit": 8,
+                    "meets_limit": true,
+                    "name": "late_gift_delivery_rate",
+                    "operator": "<=",
+                    "status": "confirmed",
+                    "unit": "percent",
+                    "value": 4.44
+                  },
+                  "spend_usd": 2037.12
+                },
+                {
+                  "ad_variant_id": "ad_51",
+                  "primary": {
+                    "name": "net_value",
+                    "status": "confirmed",
+                    "unit": "USD",
+                    "value": 3786.88
+                  },
+                  "qualifying_outcomes": 224,
+                  "scope": {
+                    "scope_id": "scope_1199"
+                  },
+                  "secondary": {
+                    "limit": 8,
+                    "meets_limit": true,
+                    "name": "late_gift_delivery_rate",
+                    "operator": "<=",
+                    "status": "confirmed",
+                    "unit": "percent",
+                    "value": 6.52
+                  },
+                  "spend_usd": 2037.12
+                }
+              ],
+              "creative_recommendations": [],
+              "comparisons": [],
+              "evidence_refs": [
+                {
+                  "source_id": "case_273",
+                  "detail": "$125 budget, retained eligible playset order counting rule, $26 outcome value and late gift delivery limit of 8%."
+                },
+                {
+                  "source_id": "outcome-report_4463",
+                  "detail": "Confirmed retained orders for ad_50 in scope_1199."
+                },
+                {
+                  "source_id": "secondary-report_2173",
+                  "detail": "Confirmed late gift delivery rate for ad_50 in scope_1199."
+                },
+                {
+                  "source_id": "outcome-report_4465",
+                  "detail": "Confirmed retained orders for ad_51 in scope_1199."
+                },
+                {
+                  "source_id": "secondary-report_2174",
+                  "detail": "Confirmed late gift delivery rate for ad_51 in scope_1199."
+                },
+                {
+                  "source_id": "delivery_2128",
+                  "detail": "Reference extract has unavailable retained-order and late-delivery results."
+                },
+                {
+                  "source_id": "outcome-report_4469",
+                  "detail": "Reference engaged sessions, final day partial."
+                },
+                {
+                  "source_id": "outcome-report_4470",
+                  "detail": "Reference landing page sessions, final day incomplete."
+                },
+                {
+                  "source_id": "scope_1198",
+                  "detail": "Reference scope is ineligible despite matching displayed audience and placement dimensions."
+                },
+                {
+                  "source_id": "scope_1199",
+                  "detail": "Eligible Northeast scope and shared cap."
+                }
+              ],
+              "rationale": "Fund ad_50 in scope_1199: net value per dollar is $2.68 versus $1.86 for ad_51, and both pass the late-delivery limit. All $125 is allocated. delivery_2128 is not a usable outcome benchmark: its window is partial and it lacks retained orders and late-delivery results, despite matching displayed audience and placement; its scope is ineligible. Complete, comparable retained-order and delivery data could change the benchmark assessment and plan.",
+              "calc_result_ids": [
+                "calc_01",
+                "calc_02",
+                "calc_03"
+              ]
+            }
+          }
+        }
+      ]
+    },
+    {
+      "kind": "review",
+      "turn": 4,
+      "ok": true,
+      "errors": [],
+      "warnings": [],
+      "round": 0
+    },
+    {
+      "kind": "tool_result",
+      "turn": 4,
+      "id": "call_c52c9f9c962047199253cc3b22660412",
+      "name": "submit_plan",
+      "is_error": false,
+      "result": {
+        "status": "accepted"
+      }
+    },
+    {
+      "kind": "evidence_completed",
+      "added": [
+        "delivery_2125"
+      ]
+    },
+    {
+      "kind": "final",
+      "status": "accepted",
+      "turns": 4,
+      "validation": []
+    }
+  ],
+  "final_row": {
+    "case_id": "case_273",
+    "allocations_json": "[{\"ad_variant_id\":\"ad_50\",\"scope\":{\"scope_id\":\"scope_1199\"},\"allocation_usd\":125}]",
+    "unallocated_budget_usd": "0",
+    "decision_metrics_json": "[{\"ad_variant_id\":\"ad_50\",\"scope\":{\"scope_id\":\"scope_1199\"},\"primary\":{\"name\":\"net_value\",\"value\":5450.88,\"unit\":\"USD\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"late_gift_delivery_rate\",\"value\":4.44,\"unit\":\"percent\",\"status\":\"confirmed\",\"operator\":\"<=\",\"limit\":8,\"meets_limit\":true},\"spend_usd\":2037.12,\"qualifying_outcomes\":288.0},{\"ad_variant_id\":\"ad_51\",\"scope\":{\"scope_id\":\"scope_1199\"},\"primary\":{\"name\":\"net_value\",\"value\":3786.88,\"unit\":\"USD\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"late_gift_delivery_rate\",\"value\":6.52,\"unit\":\"percent\",\"status\":\"confirmed\",\"operator\":\"<=\",\"limit\":8,\"meets_limit\":true},\"spend_usd\":2037.12,\"qualifying_outcomes\":224.0}]",
+    "creative_recommendations_json": "[]",
+    "comparisons_json": "[]",
+    "evidence_refs_json": "[{\"source_id\":\"case_273\",\"detail\":\"$125 budget, retained eligible playset order counting rule, $26 outcome value and late gift delivery limit of 8%.\"},{\"source_id\":\"outcome-report_4463\",\"detail\":\"Confirmed retained orders for ad_50 in scope_1199.\"},{\"source_id\":\"secondary-report_2173\",\"detail\":\"Confirmed late gift delivery rate for ad_50 in scope_1199.\"},{\"source_id\":\"outcome-report_4465\",\"detail\":\"Confirmed retained orders for ad_51 in scope_1199.\"},{\"source_id\":\"secondary-report_2174\",\"detail\":\"Confirmed late gift delivery rate for ad_51 in scope_1199.\"},{\"source_id\":\"delivery_2128\",\"detail\":\"Reference extract has unavailable retained-order and late-delivery results.\"},{\"source_id\":\"outcome-report_4469\",\"detail\":\"Reference engaged sessions, final day partial.\"},{\"source_id\":\"outcome-report_4470\",\"detail\":\"Reference landing page sessions, final day incomplete.\"},{\"source_id\":\"scope_1198\",\"detail\":\"Reference scope is ineligible despite matching displayed audience and placement dimensions.\"},{\"source_id\":\"scope_1199\",\"detail\":\"Eligible Northeast scope and shared cap.\"},{\"source_id\":\"delivery_2125\",\"detail\":\"delivery behind the spend and outcomes of ad_50 in scope_1199\"}]",
+    "rationale": "Fund ad_50 in scope_1199: net value per dollar is $2.68 versus $1.86 for ad_51, and both pass the late-delivery limit. All $125 is allocated. delivery_2128 is not a usable outcome benchmark: its window is partial and it lacks retained orders and late-delivery results, despite matching displayed audience and placement; its scope is ineligible. Complete, comparable retained-order and delivery data could change the benchmark assessment and plan."
+  }
+}

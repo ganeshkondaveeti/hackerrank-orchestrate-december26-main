@@ -1,0 +1,659 @@
+{
+  "case_id": "case_366",
+  "run_id": "20261213T082651Z-d322f2",
+  "calls": [
+    {
+      "role": "understand",
+      "model": "gpt-6.1-terra",
+      "case_id": "case_366",
+      "input_tokens": 361,
+      "output_tokens": 266,
+      "cache_creation_input_tokens": 0,
+      "cache_read_input_tokens": 2027,
+      "batch": false,
+      "cache_hit": false,
+      "latency_ms": 4401,
+      "stop_reason": "end_turn",
+      "prompt_hash": "4a41f9ec04b5613e3472f590daaad33889a159eab62d766cb28aaa610a324c37",
+      "run_id": "20261213T082651Z-d322f2"
+    },
+    {
+      "role": "agent",
+      "model": "gpt-6.1-terra",
+      "case_id": "case_366",
+      "input_tokens": 1245,
+      "output_tokens": 189,
+      "cache_creation_input_tokens": 0,
+      "cache_read_input_tokens": 4642,
+      "batch": false,
+      "cache_hit": false,
+      "latency_ms": 3431,
+      "stop_reason": "tool_use",
+      "prompt_hash": "7f38d2a4f945edf3ea43134e865a8826347483e3d6499fe454af7c071e2719e0",
+      "run_id": "20261213T082651Z-d322f2"
+    },
+    {
+      "role": "agent",
+      "model": "gpt-6.1-terra",
+      "case_id": "case_366",
+      "input_tokens": 1306,
+      "output_tokens": 719,
+      "cache_creation_input_tokens": 0,
+      "cache_read_input_tokens": 5884,
+      "batch": false,
+      "cache_hit": false,
+      "latency_ms": 9238,
+      "stop_reason": "tool_use",
+      "prompt_hash": "357657b695b893e3c9aabdb9c7e8e44e6bf3d72248aa2cb8d9104329c1125675",
+      "run_id": "20261213T082651Z-d322f2"
+    },
+    {
+      "role": "agent",
+      "model": "gpt-6.1-terra",
+      "case_id": "case_366",
+      "input_tokens": 536,
+      "output_tokens": 514,
+      "cache_creation_input_tokens": 0,
+      "cache_read_input_tokens": 7187,
+      "batch": false,
+      "cache_hit": false,
+      "latency_ms": 6891,
+      "stop_reason": "tool_use",
+      "prompt_hash": "3d2f039663c0cf35d6e91ac74a364c72853d2fb43b2815fe13c1d545af06284b",
+      "run_id": "20261213T082651Z-d322f2"
+    }
+  ],
+  "notes": [],
+  "request": {
+    "case_id": "case_366",
+    "campaign_id": "campaign_06",
+    "question": "The client asks whether to revise the next creative after a disappointing launch for households with four active lines and completed ports. What can we commit now, and what should happen to the test? Account note: Recommend a follow-up creative test for ad_28 only if the current cohort has a settled count of zero. Credit one eligible household when four distinct lines are active and the required transfers are complete within seven days of the ad click.",
+    "as_of": "2026-03-11",
+    "decision_deadline": "2026-03-15",
+    "budget_usd": 145.0,
+    "objective": "cost_per_outcome",
+    "success_event": "four_distinct_lines_active_and_ports_complete",
+    "outcome_value_usd": null,
+    "incentive_cost_usd": null,
+    "secondary_metric": "number_transfer_failure_rate",
+    "secondary_operator": "<=",
+    "secondary_limit_pct": 10.0,
+    "request_set": "scored",
+    "source_id": "case_366"
+  },
+  "facts": {
+    "asks": [
+      {
+        "kind": "creative_brief",
+        "description": "What can be committed now about revising the next creative after the disappointing launch?"
+      },
+      {
+        "kind": "opening_test",
+        "description": "What should happen to the test? Recommend a follow-up creative test for ad_28 only if the current cohort has a settled count of 0."
+      }
+    ],
+    "value_terms": [],
+    "test_pricing": null,
+    "result_needed_by": null,
+    "directives": {
+      "single_lead": false,
+      "max_placements": null,
+      "named_markets": [],
+      "fill_to_cap": false,
+      "reserve_usd": null,
+      "single_block": false,
+      "other": []
+    },
+    "block_quotes": [],
+    "projection_rule": null,
+    "counting_rule": "Credit 1 eligible household when 4 distinct lines are active and the required transfers are complete within 7 days of the ad click.",
+    "named_ads": [
+      "ad_28"
+    ],
+    "named_scopes": [],
+    "stated_secondary_window_days": null
+  },
+  "overview": "# Campaign block\ncampaign_id: campaign_06\nbrand: AT&T\nheadline: Switch the whole household\nabout: Get households in Dallas–Fort Worth and Houston to switch to AT&T and activate four lines while keeping their existing phones. The promotion applies to households with four eligible, compatible, unlocked phones.\nprimary metric: Cost per household with all four lines active. Divide campaign spend for the tested delivery dates by the number of qualifying households from those dates. Use cohorts whose seven-day activation window has closed. For zero qualifying households, report spend and zero outcomes and leave the ratio blank.\nqualifying outcome: One eligible household activates four distinct lines on the promoted plan within seven days of an attributed ad click. Confirm that all four lines are active and that any required number transfers are complete. Count each household once.\ntotal budget usd: 700 | testing allowance usd: 350\ndecision deadline: Within four days of the reporting cutoff.\n\n## Campaign ads (ad_id | media | cta | copy)\n- ad_28 | image | Shop Now | Bring four eligible phones and see whether your household qualifies for the advertised AT&T unlimited plan. Review the terms before transferring your numbers.\n- ad_29 | video | Learn More | Moving four lines to AT&T? Check which of your household's unlocked phones work with the offer before you switch.\n- ad_30 | video | Learn More | Get a hold of this deal. Learn how to get AT&T unlimited starting at $25/mo per line for 4 lines when you bring your phone.\n- ad_31 | image | Shop Now | Get a hold of this deal. Learn how to get AT&T unlimited starting at $25/mo per line for 4 lines when you bring your phone.\n- ad_151 | image | Shop Now | Check all four devices before you start switching your household.\nBring four eligible phones and see whether your household qualifies for the advertised AT&T unlimited plan. Review the terms before transferring your numbers.\n- ad_152 | image | Learn More | Check all four devices before you start switching your household.\nBring four eligible phones and see whether your household qualifies for the advertised AT&T unlimited plan. Review the terms before transferring your numbers.\n- ad_196 | video | Learn More | Check which of your household’s unlocked phones qualify before transferring four lines.\n- ad_197 | video | Shop Now | Check which of your household’s unlocked phones qualify before transferring four lines.\n\n## Peer ads, benchmarks only, never funded (ad_id | brand | media | cta | copy)\n- none\n\n# Case block\ncase_id: case_366 | as_of: 2026-03-11 | decision_deadline: 2026-03-15\nbudget_usd: 145 | objective: cost_per_outcome | success_event: four_distinct_lines_active_and_ports_complete\noutcome_value_usd: - | incentive_cost_usd: -\nsecondary: number_transfer_failure_rate <= 10 percent\nquestion: The client asks whether to revise the next creative after a disappointing launch for households with four active lines and completed ports. What can we commit now, and what should happen to the test? Account note: Recommend a follow-up creative test for ad_28 only if the current cohort has a settled count of zero. Credit one eligible household when four distinct lines are active and the required transfers are complete within seven days of the ad click.\n\n## Request facts (checked against the case)\n{\"asks\":[{\"kind\":\"creative_brief\",\"description\":\"What can be committed now about revising the next creative after the disappointing launch?\"},{\"kind\":\"opening_test\",\"description\":\"What should happen to the test? Recommend a follow-up creative test for ad_28 only if the current cohort has a settled count of 0.\"}],\"counting_rule\":\"Credit 1 eligible household when 4 distinct lines are active and the required transfers are complete within 7 days of the ad click.\",\"named_ads\":[\"ad_28\"]}\n\n## Client scopes (scope_id | eligible | scope cap usd | country | region | audience | platform | channel | device | os | language | age band)\n- scope_517 | yes | - | US | Dallas–Fort Worth | Households that priced four lines on the plan calculator | Instagram | instagram_feed | mobile | iOS | en-US | 35-54\n- scope_518 | no | - | US | Houston | Households that priced four lines on the plan calculator | Instagram | instagram_feed | mobile | Android | en-US | 35-54\n\n## Deliveries (delivery_id | ad | scope | date | spend usd | impressions | clicks | four_distinct_lines_active_and_ports_complete: status count report | number_transfer_failure_rate: status numerator/denominator report)\n- delivery_1101 | ad_28 | scope_517 | 2026-02-25 | 518.6 | 45205 | 1624 | pending - outcome-report_2291 | confirmed 50/635 secondary-report_1170\n- delivery_1102 | ad_29 | scope_517 | 2026-02-25 | 615.8 | 46393 | 2357 | confirmed 60 outcome-report_2290 | confirmed 40/530 secondary-report_1171\n- delivery_1103 | ad_28 | scope_518 | 2026-02-16 | 259.3 | 20146 | 751 | confirmed 10 outcome-report_2294 | confirmed 24/292 secondary-report_1172\n\n## Ad limits (limit_id | ad | scope | state | max spend usd | remaining capacity | effective | reason)\n- ad-limit_106 | ad_29 | scope_517 | current | 72 | - | 2026-03-10 | Current approved ceiling for this delivery line.\n\n## A/B tests touching this case (comparison_id: arm_id -> delivery_id; changed; held fixed)\n- none\n\n## Video segment reports available (delivery_id: rows)\n- none",
+  "events": [
+    {
+      "kind": "turn",
+      "turn": 1,
+      "model": "gpt-6.1-terra",
+      "stop_reason": "tool_use",
+      "text": null,
+      "tool_calls": [
+        {
+          "id": "call_71e52378621e4fc2b552d2873e834cd9",
+          "name": "compute_all_pairs",
+          "input": {}
+        },
+        {
+          "id": "call_0fe22d7687134d519684a7fa6e3d8c0b",
+          "name": "get_outcomes",
+          "input": {
+            "delivery_id": "delivery_1101"
+          }
+        },
+        {
+          "id": "call_865d87da53e749a4be726684df9e7acc",
+          "name": "get_ad_limits",
+          "input": {}
+        },
+        {
+          "id": "call_48dff2afa7aa4fce8436c22bfd7009f7",
+          "name": "get_creative",
+          "input": {
+            "ad_id": "ad_28"
+          }
+        },
+        {
+          "id": "call_c14d139f56b04085b98fc59ff699cbd8",
+          "name": "inspect_media",
+          "input": {
+            "ad_id": "ad_28",
+            "focus": "Describe the visual and on-image text relevant to whether to revise the next creative."
+          }
+        }
+      ]
+    },
+    {
+      "kind": "tool_result",
+      "turn": 1,
+      "id": "call_71e52378621e4fc2b552d2873e834cd9",
+      "name": "compute_all_pairs",
+      "is_error": false,
+      "result": {
+        "budget_usd": 145.0,
+        "how_to_read": "pair_cap_usd is the most new money this plan may give the pair. Past spend in decision_entry is history: do not subtract it from pair_cap_usd. To fill a pair to its cap, allocate pair_cap_usd (or less if scope_cap_usd, shared by every ad in the scope, or the budget runs out first).",
+        "objective": "cost_per_outcome",
+        "pairs": [
+          {
+            "ad_id": "ad_28",
+            "binding": null,
+            "blockers": [
+              "primary pending"
+            ],
+            "decision_entry": {
+              "ad_variant_id": "ad_28",
+              "primary": {
+                "name": "cost_per_outcome",
+                "status": "pending",
+                "unit": "USD",
+                "value": null
+              },
+              "scope": {
+                "scope_id": "scope_517"
+              },
+              "secondary": {
+                "limit": 10,
+                "meets_limit": true,
+                "name": "number_transfer_failure_rate",
+                "operator": "<=",
+                "status": "confirmed",
+                "unit": "percent",
+                "value": 7.87
+              }
+            },
+            "fundable": false,
+            "notes": [],
+            "pair_cap_usd": null,
+            "rank_value": {
+              "exact": null,
+              "order": "lower is better",
+              "status": "pending",
+              "value": null
+            },
+            "result_id": "calc_01",
+            "scope_cap_usd": null,
+            "scope_id": "scope_517",
+            "upcoming_limits": []
+          },
+          {
+            "ad_id": "ad_29",
+            "binding": "ad_limit",
+            "blockers": [],
+            "decision_entry": {
+              "ad_variant_id": "ad_29",
+              "primary": {
+                "name": "cost_per_outcome",
+                "status": "confirmed",
+                "unit": "USD",
+                "value": 10.26
+              },
+              "qualifying_outcomes": 60,
+              "scope": {
+                "scope_id": "scope_517"
+              },
+              "secondary": {
+                "limit": 10,
+                "meets_limit": true,
+                "name": "number_transfer_failure_rate",
+                "operator": "<=",
+                "status": "confirmed",
+                "unit": "percent",
+                "value": 7.55
+              },
+              "spend_usd": 615.8
+            },
+            "fundable": true,
+            "notes": [],
+            "pair_cap_usd": 72.0,
+            "rank_value": {
+              "exact": 10.263333333333334,
+              "order": "lower is better",
+              "status": "confirmed",
+              "value": 10.26
+            },
+            "result_id": "calc_02",
+            "scope_cap_usd": null,
+            "scope_id": "scope_517",
+            "upcoming_limits": []
+          }
+        ]
+      }
+    },
+    {
+      "kind": "tool_result",
+      "turn": 1,
+      "id": "call_0fe22d7687134d519684a7fa6e3d8c0b",
+      "name": "get_outcomes",
+      "is_error": false,
+      "result": {
+        "as_of": "2026-03-11",
+        "delivery_id": "delivery_1101",
+        "snapshots": [
+          {
+            "count": 0,
+            "delivery_id": "delivery_1101",
+            "event": "dashboard_display_count",
+            "measurement_definition": "Dashboard placeholder. The signed qualifying outcome report controls the decision.",
+            "report_id": "outcome-report_2295",
+            "reported_on": "2026-03-11",
+            "settles_on": null,
+            "source_id": "outcome-report_2295",
+            "stage": "funnel",
+            "status": "confirmed"
+          },
+          {
+            "count": 635,
+            "delivery_id": "delivery_1101",
+            "event": "household_switch_started",
+            "measurement_definition": null,
+            "report_id": "outcome-report_2288",
+            "reported_on": "2026-03-01",
+            "settles_on": null,
+            "source_id": "outcome-report_2288",
+            "stage": "funnel",
+            "status": "confirmed"
+          },
+          {
+            "count": null,
+            "delivery_id": "delivery_1101",
+            "event": "four_distinct_lines_active_and_ports_complete",
+            "measurement_definition": "Qualification review still open for this cohort.",
+            "report_id": "outcome-report_2291",
+            "reported_on": "2026-03-08",
+            "settles_on": "2026-03-16",
+            "source_id": "outcome-report_2291",
+            "stage": "outcome",
+            "status": "pending"
+          }
+        ]
+      }
+    },
+    {
+      "kind": "tool_result",
+      "turn": 1,
+      "id": "call_865d87da53e749a4be726684df9e7acc",
+      "name": "get_ad_limits",
+      "is_error": false,
+      "result": {
+        "as_of": "2026-03-11",
+        "limits": [
+          {
+            "ad_id": "ad_29",
+            "effective_on": "2026-03-10",
+            "hard_stop": false,
+            "limit_id": "ad-limit_106",
+            "max_spend_usd": 72.0,
+            "reason": "Current approved ceiling for this delivery line.",
+            "remaining_capacity": null,
+            "reported_on": "2026-03-10",
+            "scope_id": "scope_517",
+            "source_id": "ad-limit_106",
+            "state": "current"
+          }
+        ]
+      }
+    },
+    {
+      "kind": "tool_result",
+      "turn": 1,
+      "id": "call_48dff2afa7aa4fce8436c22bfd7009f7",
+      "name": "get_creative",
+      "is_error": false,
+      "result": {
+        "ad_copy": "Bring four eligible phones and see whether your household qualifies for the advertised AT&T unlimited plan. Review the terms before transferring your numbers.",
+        "ad_id": "ad_28",
+        "ad_source": "campaign",
+        "brand": "AT&T",
+        "campaign_id": "campaign_06",
+        "cta": "Shop Now",
+        "file": "bring-your-phone-still-1448495016928983.jpg",
+        "media_type": "image",
+        "notes": []
+      }
+    },
+    {
+      "kind": "tool_result",
+      "turn": 1,
+      "id": "call_c14d139f56b04085b98fc59ff699cbd8",
+      "name": "inspect_media",
+      "is_error": false,
+      "result": {
+        "ad_copy": "Bring four eligible phones and see whether your household qualifies for the advertised AT&T unlimited plan. Review the terms before transferring your numbers.",
+        "ad_id": "ad_28",
+        "cta": "Shop Now",
+        "focus": "Describe the visual and on-image text relevant to whether to revise the next creative.",
+        "media_type": "image",
+        "notes": [],
+        "reading": {
+          "elements": [
+            "AT&T logo",
+            "Unlimited service offer and monthly price",
+            "Fine-print terms",
+            "Hands holding colorful smartphones",
+            "Blue background"
+          ],
+          "notable_details": [
+            "The offer is shown as $25 per month per line for four lines.",
+            "No button or QR code is visible."
+          ],
+          "on_image_text": [
+            "AT&T",
+            "Learn how to get",
+            "AT&T unlimited\nstarting at",
+            "$25\nmo\nper line",
+            "for 4 lines",
+            "AT&T may temporarily slow data speeds if the network is busy.\nTaxes & fees extra. Terms & restr's apply."
+          ],
+          "people": "Several people's hands and arms; no faces shown.",
+          "product_visible": true,
+          "store_or_market_named": null,
+          "summary": "An AT&T ad promotes unlimited service starting at $25 per month per line for four lines. Several hands hold colorful smartphones against a blue background, and the text invites viewers to learn how to get the offer.",
+          "text_language": "English"
+        }
+      }
+    },
+    {
+      "kind": "turn",
+      "turn": 2,
+      "model": "gpt-6.1-terra",
+      "stop_reason": "tool_use",
+      "text": null,
+      "tool_calls": [
+        {
+          "id": "call_b5df234dd6c34dbbbb40c415048f6d1a",
+          "name": "check_plan",
+          "input": {
+            "plan": {
+              "allocations": [
+                {
+                  "ad_variant_id": "ad_29",
+                  "scope": {
+                    "scope_id": "scope_517"
+                  },
+                  "allocation_usd": 72
+                }
+              ],
+              "decision_metrics": [
+                {
+                  "ad_variant_id": "ad_28",
+                  "primary": {
+                    "name": "cost_per_outcome",
+                    "status": "pending",
+                    "unit": "USD",
+                    "value": null
+                  },
+                  "scope": {
+                    "scope_id": "scope_517"
+                  },
+                  "secondary": {
+                    "limit": 10,
+                    "meets_limit": true,
+                    "name": "number_transfer_failure_rate",
+                    "operator": "<=",
+                    "status": "confirmed",
+                    "unit": "percent",
+                    "value": 7.87
+                  }
+                },
+                {
+                  "ad_variant_id": "ad_29",
+                  "primary": {
+                    "name": "cost_per_outcome",
+                    "status": "confirmed",
+                    "unit": "USD",
+                    "value": 10.26
+                  },
+                  "qualifying_outcomes": 60,
+                  "scope": {
+                    "scope_id": "scope_517"
+                  },
+                  "secondary": {
+                    "limit": 10,
+                    "meets_limit": true,
+                    "name": "number_transfer_failure_rate",
+                    "operator": "<=",
+                    "status": "confirmed",
+                    "unit": "percent",
+                    "value": 7.55
+                  },
+                  "spend_usd": 615.8
+                }
+              ],
+              "creative_recommendations": [],
+              "comparisons": [],
+              "evidence_refs": [
+                {
+                  "source_id": "case_366",
+                  "detail": "Budget, eligible Dallas–Fort Worth scope, 10% transfer-failure limit, deadline and conditional test directive."
+                },
+                {
+                  "source_id": "outcome-report_2291",
+                  "detail": "ad_28 qualifying outcome pending; review settles March 16."
+                },
+                {
+                  "source_id": "outcome-report_2295",
+                  "detail": "Dashboard zero is a placeholder, not the qualifying outcome count."
+                },
+                {
+                  "source_id": "secondary-report_1170",
+                  "detail": "ad_28 transfer failure results."
+                },
+                {
+                  "source_id": "outcome-report_2290",
+                  "detail": "ad_29 confirmed qualifying households."
+                },
+                {
+                  "source_id": "secondary-report_1171",
+                  "detail": "ad_29 transfer failure results."
+                },
+                {
+                  "source_id": "ad-limit_106",
+                  "detail": "Current $72 limit for ad_29 in scope_517."
+                }
+              ],
+              "rationale": "Commit $72 to ad_29 in Dallas–Fort Worth; leave $73 unallocated because its $72 ad limit binds and ad_28's qualifying count is pending. Defer revising ad_28 and any follow-up test: the dashboard zero is a placeholder, not a settled qualifying count; review settles March 16, after the March 15 decision deadline. Recommend a test only if the settled count is zero; otherwise reassess using confirmed results.",
+              "calc_result_ids": [
+                "calc_01",
+                "calc_02"
+              ]
+            }
+          }
+        }
+      ]
+    },
+    {
+      "kind": "tool_result",
+      "turn": 2,
+      "id": "call_b5df234dd6c34dbbbb40c415048f6d1a",
+      "name": "check_plan",
+      "is_error": false,
+      "result": {
+        "status": "OK",
+        "warnings": []
+      }
+    },
+    {
+      "kind": "turn",
+      "turn": 3,
+      "model": "gpt-6.1-terra",
+      "stop_reason": "tool_use",
+      "text": null,
+      "tool_calls": [
+        {
+          "id": "call_0ac3004cbcd34a47b3cc94d3459bcc0c",
+          "name": "submit_plan",
+          "input": {
+            "plan": {
+              "allocations": [
+                {
+                  "ad_variant_id": "ad_29",
+                  "scope": {
+                    "scope_id": "scope_517"
+                  },
+                  "allocation_usd": 72
+                }
+              ],
+              "decision_metrics": [
+                {
+                  "ad_variant_id": "ad_28",
+                  "primary": {
+                    "name": "cost_per_outcome",
+                    "status": "pending",
+                    "unit": "USD",
+                    "value": null
+                  },
+                  "scope": {
+                    "scope_id": "scope_517"
+                  },
+                  "secondary": {
+                    "limit": 10,
+                    "meets_limit": true,
+                    "name": "number_transfer_failure_rate",
+                    "operator": "<=",
+                    "status": "confirmed",
+                    "unit": "percent",
+                    "value": 7.87
+                  }
+                },
+                {
+                  "ad_variant_id": "ad_29",
+                  "primary": {
+                    "name": "cost_per_outcome",
+                    "status": "confirmed",
+                    "unit": "USD",
+                    "value": 10.26
+                  },
+                  "qualifying_outcomes": 60,
+                  "scope": {
+                    "scope_id": "scope_517"
+                  },
+                  "secondary": {
+                    "limit": 10,
+                    "meets_limit": true,
+                    "name": "number_transfer_failure_rate",
+                    "operator": "<=",
+                    "status": "confirmed",
+                    "unit": "percent",
+                    "value": 7.55
+                  },
+                  "spend_usd": 615.8
+                }
+              ],
+              "creative_recommendations": [],
+              "comparisons": [],
+              "evidence_refs": [
+                {
+                  "source_id": "case_366",
+                  "detail": "Budget, eligible Dallas–Fort Worth scope, 10% transfer-failure limit, deadline and conditional test directive."
+                },
+                {
+                  "source_id": "outcome-report_2291",
+                  "detail": "ad_28 qualifying outcome pending; review settles March 16."
+                },
+                {
+                  "source_id": "outcome-report_2295",
+                  "detail": "Dashboard zero is a placeholder, not the qualifying outcome count."
+                },
+                {
+                  "source_id": "secondary-report_1170",
+                  "detail": "ad_28 transfer failure results."
+                },
+                {
+                  "source_id": "outcome-report_2290",
+                  "detail": "ad_29 confirmed qualifying households."
+                },
+                {
+                  "source_id": "secondary-report_1171",
+                  "detail": "ad_29 transfer failure results."
+                },
+                {
+                  "source_id": "ad-limit_106",
+                  "detail": "Current $72 limit for ad_29 in scope_517."
+                }
+              ],
+              "rationale": "Commit $72 to ad_29 in Dallas–Fort Worth; leave $73 unallocated because its $72 ad limit binds and ad_28's qualifying count is pending. Defer revising ad_28 and any follow-up test: the dashboard zero is a placeholder, not a settled qualifying count; review settles March 16, after the March 15 decision deadline. Recommend a test only if the settled count is zero; otherwise reassess using confirmed results.",
+              "calc_result_ids": [
+                "calc_01",
+                "calc_02"
+              ]
+            }
+          }
+        }
+      ]
+    },
+    {
+      "kind": "review",
+      "turn": 3,
+      "ok": true,
+      "errors": [],
+      "warnings": [],
+      "round": 0
+    },
+    {
+      "kind": "tool_result",
+      "turn": 3,
+      "id": "call_0ac3004cbcd34a47b3cc94d3459bcc0c",
+      "name": "submit_plan",
+      "is_error": false,
+      "result": {
+        "status": "accepted"
+      }
+    },
+    {
+      "kind": "evidence_completed",
+      "added": [
+        "delivery_1101",
+        "delivery_1102"
+      ]
+    },
+    {
+      "kind": "final",
+      "status": "accepted",
+      "turns": 3,
+      "validation": []
+    }
+  ],
+  "final_row": {
+    "case_id": "case_366",
+    "allocations_json": "[{\"ad_variant_id\":\"ad_29\",\"scope\":{\"scope_id\":\"scope_517\"},\"allocation_usd\":72}]",
+    "unallocated_budget_usd": "73",
+    "decision_metrics_json": "[{\"ad_variant_id\":\"ad_28\",\"scope\":{\"scope_id\":\"scope_517\"},\"primary\":{\"name\":\"cost_per_outcome\",\"value\":null,\"unit\":\"USD\",\"status\":\"pending\"},\"secondary\":{\"name\":\"number_transfer_failure_rate\",\"value\":7.87,\"unit\":\"percent\",\"status\":\"confirmed\",\"operator\":\"<=\",\"limit\":10,\"meets_limit\":true}},{\"ad_variant_id\":\"ad_29\",\"scope\":{\"scope_id\":\"scope_517\"},\"primary\":{\"name\":\"cost_per_outcome\",\"value\":10.26,\"unit\":\"USD\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"number_transfer_failure_rate\",\"value\":7.55,\"unit\":\"percent\",\"status\":\"confirmed\",\"operator\":\"<=\",\"limit\":10,\"meets_limit\":true},\"spend_usd\":615.8,\"qualifying_outcomes\":60.0}]",
+    "creative_recommendations_json": "[]",
+    "comparisons_json": "[]",
+    "evidence_refs_json": "[{\"source_id\":\"case_366\",\"detail\":\"Budget, eligible Dallas–Fort Worth scope, 10% transfer-failure limit, deadline and conditional test directive.\"},{\"source_id\":\"outcome-report_2291\",\"detail\":\"ad_28 qualifying outcome pending; review settles March 16.\"},{\"source_id\":\"outcome-report_2295\",\"detail\":\"Dashboard zero is a placeholder, not the qualifying outcome count.\"},{\"source_id\":\"secondary-report_1170\",\"detail\":\"ad_28 transfer failure results.\"},{\"source_id\":\"outcome-report_2290\",\"detail\":\"ad_29 confirmed qualifying households.\"},{\"source_id\":\"secondary-report_1171\",\"detail\":\"ad_29 transfer failure results.\"},{\"source_id\":\"ad-limit_106\",\"detail\":\"Current $72 limit for ad_29 in scope_517.\"},{\"source_id\":\"delivery_1101\",\"detail\":\"ad_28 in scope_517: four_distinct_lines_active_and_ports_complete pending on this delivery\"},{\"source_id\":\"delivery_1102\",\"detail\":\"delivery behind the spend and outcomes of ad_29 in scope_517\"}]",
+    "rationale": "Commit $72 to ad_29 in Dallas–Fort Worth; leave $73 unallocated because its $72 ad limit binds and ad_28's qualifying count is pending. Defer revising ad_28 and any follow-up test: the dashboard zero is a placeholder, not a settled qualifying count; review settles March 16, after the March 15 decision deadline. Recommend a test only if the settled count is zero; otherwise reassess using confirmed results."
+  }
+}

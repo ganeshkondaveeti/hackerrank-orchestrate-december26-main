@@ -1,0 +1,759 @@
+{
+  "case_id": "case_214",
+  "run_id": "20261213T082651Z-d322f2",
+  "calls": [
+    {
+      "role": "understand",
+      "model": "gpt-6.1-terra",
+      "case_id": "case_214",
+      "input_tokens": 378,
+      "output_tokens": 200,
+      "cache_creation_input_tokens": 0,
+      "cache_read_input_tokens": 2027,
+      "batch": false,
+      "cache_hit": false,
+      "latency_ms": 3762,
+      "stop_reason": "end_turn",
+      "prompt_hash": "46d6fb9ebe9e82e1b46dd8bfb95b0d414a3ecd90f718ae4ca7e786ce5c608ea7",
+      "run_id": "20261213T082651Z-d322f2"
+    },
+    {
+      "role": "agent",
+      "model": "gpt-6.1-terra",
+      "case_id": "case_214",
+      "input_tokens": 1560,
+      "output_tokens": 48,
+      "cache_creation_input_tokens": 0,
+      "cache_read_input_tokens": 4642,
+      "batch": false,
+      "cache_hit": false,
+      "latency_ms": 1804,
+      "stop_reason": "tool_use",
+      "prompt_hash": "5b3b9b42ef0649a0ea2257e1ff942919329eb90fb4a67123c143bfc6b4046111",
+      "run_id": "20261213T082651Z-d322f2"
+    },
+    {
+      "role": "agent",
+      "model": "gpt-6.1-terra",
+      "case_id": "case_214",
+      "input_tokens": 500,
+      "output_tokens": 213,
+      "cache_creation_input_tokens": 0,
+      "cache_read_input_tokens": 6199,
+      "batch": false,
+      "cache_hit": false,
+      "latency_ms": 3857,
+      "stop_reason": "tool_use",
+      "prompt_hash": "f2dd410f0837e569bb3634373813b20a566a2897688c5dfc224ea72e18c7f80b",
+      "run_id": "20261213T082651Z-d322f2"
+    },
+    {
+      "role": "agent",
+      "model": "gpt-6.1-terra",
+      "case_id": "case_214",
+      "input_tokens": 818,
+      "output_tokens": 603,
+      "cache_creation_input_tokens": 0,
+      "cache_read_input_tokens": 6696,
+      "batch": false,
+      "cache_hit": false,
+      "latency_ms": 7884,
+      "stop_reason": "tool_use",
+      "prompt_hash": "72506584f1cf172c06330b3698f4d65dba83c8e5db735a0a3a34ee5c7d57ecf0",
+      "run_id": "20261213T082651Z-d322f2"
+    },
+    {
+      "role": "agent",
+      "model": "gpt-6.1-terra",
+      "case_id": "case_214",
+      "input_tokens": 596,
+      "output_tokens": 574,
+      "cache_creation_input_tokens": 0,
+      "cache_read_input_tokens": 7511,
+      "batch": false,
+      "cache_hit": false,
+      "latency_ms": 7369,
+      "stop_reason": "tool_use",
+      "prompt_hash": "ee2814655e4260c15ec594004248f53cf51a28135ae62cab44b359a004d9d9b8",
+      "run_id": "20261213T082651Z-d322f2"
+    }
+  ],
+  "notes": [],
+  "request": {
+    "case_id": "case_214",
+    "campaign_id": "campaign_19",
+    "question": "Where would the next spend be backed by the most efficient qualified delivery for first paid delivered eligible app orders? Explain which breakdown matters. A first app order counts after an attributed ad click if the order is paid, delivered, and eligible.",
+    "as_of": "2026-11-20",
+    "decision_deadline": "2026-11-23",
+    "budget_usd": 120.0,
+    "objective": "cost_per_outcome",
+    "success_event": "first_paid_delivered_eligible_app_order",
+    "outcome_value_usd": null,
+    "incentive_cost_usd": null,
+    "secondary_metric": "first_order_delivery_failure_rate",
+    "secondary_operator": "<=",
+    "secondary_limit_pct": 10.0,
+    "request_set": "scored",
+    "source_id": "case_214"
+  },
+  "facts": {
+    "asks": [
+      {
+        "kind": "allocation",
+        "description": "Identify where next spend would be backed by the most efficient qualified delivery for first paid, delivered, eligible app orders."
+      },
+      {
+        "kind": "other",
+        "description": "Explain which breakdown matters."
+      }
+    ],
+    "value_terms": [],
+    "test_pricing": null,
+    "result_needed_by": null,
+    "directives": {
+      "single_lead": false,
+      "max_placements": null,
+      "named_markets": [],
+      "fill_to_cap": false,
+      "reserve_usd": null,
+      "single_block": false,
+      "other": []
+    },
+    "block_quotes": [],
+    "projection_rule": null,
+    "counting_rule": "A first app order after an attributed ad click counts if it is paid, delivered, and eligible.",
+    "named_ads": [],
+    "named_scopes": [],
+    "stated_secondary_window_days": null
+  },
+  "overview": "# Campaign block\ncampaign_id: campaign_19\nbrand: Flipkart\nheadline: Turn a Flipkart app visit into a first order\nabout: Get eligible new Flipkart shoppers in Hyderabad and Pune to complete their first app order. The campaign’s first-order offer applies in serviceable pin codes.\nprimary metric: Cost per completed first app order.\nqualifying outcome: The first paid, delivered eligible app order after an attributed ad click.\ntotal budget usd: 670 | testing allowance usd: 330\ndecision deadline: Within three days of the reporting cutoff and before the app offer changes.\n\n## Campaign ads (ad_id | media | cta | copy)\n- ad_85 | image | Shop Now | New to Flipkart? Check the first-order offer in the app and shop styles that can be delivered to your PIN code.\n- ad_86 | image | Shop Now | Start with something for your home. Check delivery to your PIN code and review the first-order offer in the Flipkart app.\n- ad_87 | image | See first-order offer | New to Flipkart? Check the first-order offer in the app and shop styles that can be delivered to your PIN code.\n- ad_89 | image | Shop Now | Lifestyle Must-Haves from ₹199 New user offer: Get 10% off upto Rs 100 on your first order!\n- ad_90 | image | Shop Now | Must-Haves from ₹199 New user offer: Get 10% off upto Rs 100 on your first\n- ad_171 | image | Shop Now | Check delivery for your PIN code before browsing the first-order offer.\nNew to Flipkart? Check the first-order offer in the app and shop styles that can be delivered to your PIN code.\n- ad_172 | image | Learn More | Check delivery for your PIN code before browsing the first-order offer.\nNew to Flipkart? Check the first-order offer in the app and shop styles that can be delivered to your PIN code.\n- ad_189 | image | Shop Now | ఫ్లిప్‌కార్ట్‌లో కొత్తవారా? యాప్‌లో మొదటి ఆర్డర్ ఆఫర్ చూసి, మీ పిన్‌కోడ్‌కు డెలివరీ అయ్యే స్టైల్స్‌ను ఎంచుకోండి.\n- ad_190 | image | Learn More | ఫ్లిప్‌కార్ట్‌లో కొత్తవారా? యాప్‌లో మొదటి ఆర్డర్ ఆఫర్ చూసి, మీ పిన్‌కోడ్‌కు డెలివరీ అయ్యే స్టైల్స్‌ను ఎంచుకోండి.\n- ad_216 | image | Shop Now | New to Flipkart? Check the first-order offer in the app and shop styles that can be delivered to your PIN code.\n- ad_217 | image | Shop Now | ఫ్లిప్‌కార్ట్‌లో కొత్తవారా? యాప్‌లో మొదటి ఆర్డర్ ఆఫర్ చూసి, మీ పిన్‌కోడ్‌కు డెలివరీ అయ్యే స్టైల్స్‌ను ఎంచుకోండి.\n\n## Peer ads, benchmarks only, never funded (ad_id | brand | media | cta | copy)\n- ad_88 | Meesho | image | Shop Now | Prices too good to scroll away 😎 Come back and shop your favourite items starting at just Rs.99. ✅COD ✅ Easy returns\n- ad_91 | Meesho | image | Shop Now | Another reason to try Meesho? 🤩 Get up to 35% off on your first order! Also enjoy 🚚 Free Delivery 💸 Cash-on-delivery ↩️ Easy returns\n\n# Case block\ncase_id: case_214 | as_of: 2026-11-20 | decision_deadline: 2026-11-23\nbudget_usd: 120 | objective: cost_per_outcome | success_event: first_paid_delivered_eligible_app_order\noutcome_value_usd: - | incentive_cost_usd: -\nsecondary: first_order_delivery_failure_rate <= 10 percent\nquestion: Where would the next spend be backed by the most efficient qualified delivery for first paid delivered eligible app orders? Explain which breakdown matters. A first app order counts after an attributed ad click if the order is paid, delivered, and eligible.\n\n## Request facts (checked against the case)\n{\"asks\":[{\"kind\":\"allocation\",\"description\":\"Identify where next spend would be backed by the most efficient qualified delivery for first paid, delivered, eligible app orders.\"},{\"kind\":\"other\",\"description\":\"Explain which breakdown matters.\"}],\"counting_rule\":\"A first app order after an attributed ad click counts if it is paid, delivered, and eligible.\"}\n\n## Client scopes (scope_id | eligible | scope cap usd | country | region | audience | platform | channel | device | os | language | age band)\n- scope_777 | no | - | IN | Hyderabad | New app shoppers who saved an eligible clothing item | Facebook | app_acquisition | mobile | iOS | en-IN | 25-44\n- scope_778 | yes | 120 | IN | Hyderabad | New app shoppers who saved an eligible clothing item | Facebook | app_acquisition | mobile | Android | en-IN | 25-44\n- scope_779 | no | - | IN | Pune | New app shoppers who saved an eligible clothing item | Facebook | facebook_feed | mobile | Android | en-IN | 25-44\n\n## Deliveries (delivery_id | ad | scope | date | spend usd | impressions | clicks | first_paid_delivered_eligible_app_order: status count report | first_order_delivery_failure_rate: status numerator/denominator report)\n- delivery_1505 | ad_85 | scope_777 | 2026-04-19 | 956.3 | 226914 | 6384 | confirmed 190 outcome-report_3166 | confirmed 90/1220 secondary-report_1574\n- delivery_1506 | ad_86 | scope_777 | 2026-04-19 | 956.3 | 151076 | 5137 | confirmed 110 outcome-report_3168 | confirmed 60/820 secondary-report_1575\n- delivery_1507 | ad_85 | scope_778 | 2026-04-19 | 956.3 | 136699 | 4079 | confirmed 100 outcome-report_3170 | confirmed 40/580 secondary-report_1576\n- delivery_1508 | ad_86 | scope_778 | 2026-04-19 | 956.3 | 203549 | 8381 | confirmed 230 outcome-report_3172 | confirmed 150/1940 secondary-report_1577\n- delivery_1509 | ad_85 | scope_779 | 2026-04-19 | 2549.9 | 496802 | 19011 | confirmed 220 outcome-report_3174 | confirmed 140/1860 secondary-report_1578\n- delivery_1510 | ad_86 | scope_779 | 2026-04-19 | 1806.2 | 230459 | 5449 | confirmed 310 outcome-report_3176 | confirmed 60/740 secondary-report_1579\n\n## Ad limits (limit_id | ad | scope | state | max spend usd | remaining capacity | effective | reason)\n- none\n\n## A/B tests touching this case (comparison_id: arm_id -> delivery_id; changed; held fixed)\n- none\n\n## Video segment reports available (delivery_id: rows)\n- none",
+  "events": [
+    {
+      "kind": "turn",
+      "turn": 1,
+      "model": "gpt-6.1-terra",
+      "stop_reason": "tool_use",
+      "text": null,
+      "tool_calls": [
+        {
+          "id": "call_dff6ee88e7dc431fbc2f2a9dd58ba565",
+          "name": "compute_all_pairs",
+          "input": {}
+        }
+      ]
+    },
+    {
+      "kind": "tool_result",
+      "turn": 1,
+      "id": "call_dff6ee88e7dc431fbc2f2a9dd58ba565",
+      "name": "compute_all_pairs",
+      "is_error": false,
+      "result": {
+        "budget_usd": 120.0,
+        "how_to_read": "pair_cap_usd is the most new money this plan may give the pair. Past spend in decision_entry is history: do not subtract it from pair_cap_usd. To fill a pair to its cap, allocate pair_cap_usd (or less if scope_cap_usd, shared by every ad in the scope, or the budget runs out first).",
+        "objective": "cost_per_outcome",
+        "pairs": [
+          {
+            "ad_id": "ad_85",
+            "binding": "scope_cap",
+            "blockers": [],
+            "decision_entry": {
+              "ad_variant_id": "ad_85",
+              "primary": {
+                "name": "cost_per_outcome",
+                "status": "confirmed",
+                "unit": "USD",
+                "value": 9.56
+              },
+              "qualifying_outcomes": 100,
+              "scope": {
+                "scope_id": "scope_778"
+              },
+              "secondary": {
+                "limit": 10,
+                "meets_limit": true,
+                "name": "first_order_delivery_failure_rate",
+                "operator": "<=",
+                "status": "confirmed",
+                "unit": "percent",
+                "value": 6.9
+              },
+              "spend_usd": 956.3
+            },
+            "fundable": true,
+            "notes": [],
+            "pair_cap_usd": 120.0,
+            "rank_value": {
+              "exact": 9.563,
+              "order": "lower is better",
+              "status": "confirmed",
+              "value": 9.56
+            },
+            "result_id": "calc_01",
+            "scope_cap_usd": 120.0,
+            "scope_id": "scope_778",
+            "upcoming_limits": []
+          },
+          {
+            "ad_id": "ad_86",
+            "binding": "scope_cap",
+            "blockers": [],
+            "decision_entry": {
+              "ad_variant_id": "ad_86",
+              "primary": {
+                "name": "cost_per_outcome",
+                "status": "confirmed",
+                "unit": "USD",
+                "value": 4.16
+              },
+              "qualifying_outcomes": 230,
+              "scope": {
+                "scope_id": "scope_778"
+              },
+              "secondary": {
+                "limit": 10,
+                "meets_limit": true,
+                "name": "first_order_delivery_failure_rate",
+                "operator": "<=",
+                "status": "confirmed",
+                "unit": "percent",
+                "value": 7.73
+              },
+              "spend_usd": 956.3
+            },
+            "fundable": true,
+            "notes": [],
+            "pair_cap_usd": 120.0,
+            "rank_value": {
+              "exact": 4.157826086956522,
+              "order": "lower is better",
+              "status": "confirmed",
+              "value": 4.16
+            },
+            "result_id": "calc_02",
+            "scope_cap_usd": 120.0,
+            "scope_id": "scope_778",
+            "upcoming_limits": []
+          }
+        ]
+      }
+    },
+    {
+      "kind": "turn",
+      "turn": 2,
+      "model": "gpt-6.1-terra",
+      "stop_reason": "tool_use",
+      "text": null,
+      "tool_calls": [
+        {
+          "id": "call_91ca53cc1064440fa6fd83c483100f4a",
+          "name": "get_ad_limits",
+          "input": {
+            "ad_id": "ad_86",
+            "scope_id": "scope_778"
+          }
+        },
+        {
+          "id": "call_949e6363c5544edea68a74934e94dcaf",
+          "name": "compute_metrics",
+          "input": {
+            "ad_id": "ad_85",
+            "scope_id": "scope_777",
+            "metrics": [
+              "primary"
+            ]
+          }
+        },
+        {
+          "id": "call_38b70d5c972d4df2b5415333e3999585",
+          "name": "compute_metrics",
+          "input": {
+            "ad_id": "ad_86",
+            "scope_id": "scope_777",
+            "metrics": [
+              "primary"
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "kind": "tool_result",
+      "turn": 2,
+      "id": "call_91ca53cc1064440fa6fd83c483100f4a",
+      "name": "get_ad_limits",
+      "is_error": false,
+      "result": {
+        "as_of": "2026-11-20",
+        "limits": []
+      }
+    },
+    {
+      "kind": "tool_result",
+      "turn": 2,
+      "id": "call_949e6363c5544edea68a74934e94dcaf",
+      "name": "compute_metrics",
+      "is_error": false,
+      "result": {
+        "caps": {
+          "binding": null,
+          "capacity_cap_usd": null,
+          "current_ad_limit": null,
+          "eligible": false,
+          "hard_stop": false,
+          "notes": [],
+          "pair_cap_usd": null,
+          "scope_cap_usd": null,
+          "sources": [
+            "case_214",
+            "scope_777"
+          ],
+          "upcoming_limits": []
+        },
+        "cohort": {
+          "pooled": false,
+          "settled_delivery_ids": [
+            "delivery_1505"
+          ],
+          "settled_outcomes": 190,
+          "settled_spend_usd": 956.3,
+          "status": "confirmed",
+          "unsettled": []
+        },
+        "decision_entry": {
+          "ad_variant_id": "ad_85",
+          "primary": {
+            "name": "cost_per_outcome",
+            "status": "confirmed",
+            "unit": "USD",
+            "value": 5.03
+          },
+          "qualifying_outcomes": 190,
+          "scope": {
+            "scope_id": "scope_777"
+          },
+          "secondary": {
+            "limit": 10,
+            "meets_limit": true,
+            "name": "first_order_delivery_failure_rate",
+            "operator": "<=",
+            "status": "confirmed",
+            "unit": "percent",
+            "value": 7.38
+          },
+          "spend_usd": 956.3
+        },
+        "metrics": [
+          {
+            "exact": 5.033157894736842,
+            "name": "cost_per_outcome",
+            "role": "primary",
+            "sources": [
+              "delivery_1505",
+              "outcome-report_3166"
+            ],
+            "status": "confirmed",
+            "unit": "USD",
+            "value": 5.03
+          }
+        ],
+        "notes": [],
+        "objective": "cost_per_outcome",
+        "rank_value": {
+          "exact": 5.033157894736842,
+          "order": "lower is better",
+          "status": "confirmed",
+          "value": 5.03
+        },
+        "result_id": "calc_03",
+        "selection": {
+          "ad_id": "ad_85",
+          "delivery_ids": [
+            "delivery_1505"
+          ],
+          "scope_id": "scope_777"
+        }
+      }
+    },
+    {
+      "kind": "tool_result",
+      "turn": 2,
+      "id": "call_38b70d5c972d4df2b5415333e3999585",
+      "name": "compute_metrics",
+      "is_error": false,
+      "result": {
+        "caps": {
+          "binding": null,
+          "capacity_cap_usd": null,
+          "current_ad_limit": null,
+          "eligible": false,
+          "hard_stop": false,
+          "notes": [],
+          "pair_cap_usd": null,
+          "scope_cap_usd": null,
+          "sources": [
+            "case_214",
+            "scope_777"
+          ],
+          "upcoming_limits": []
+        },
+        "cohort": {
+          "pooled": false,
+          "settled_delivery_ids": [
+            "delivery_1506"
+          ],
+          "settled_outcomes": 110,
+          "settled_spend_usd": 956.3,
+          "status": "confirmed",
+          "unsettled": []
+        },
+        "decision_entry": {
+          "ad_variant_id": "ad_86",
+          "primary": {
+            "name": "cost_per_outcome",
+            "status": "confirmed",
+            "unit": "USD",
+            "value": 8.69
+          },
+          "qualifying_outcomes": 110,
+          "scope": {
+            "scope_id": "scope_777"
+          },
+          "secondary": {
+            "limit": 10,
+            "meets_limit": true,
+            "name": "first_order_delivery_failure_rate",
+            "operator": "<=",
+            "status": "confirmed",
+            "unit": "percent",
+            "value": 7.32
+          },
+          "spend_usd": 956.3
+        },
+        "metrics": [
+          {
+            "exact": 8.693636363636363,
+            "name": "cost_per_outcome",
+            "role": "primary",
+            "sources": [
+              "delivery_1506",
+              "outcome-report_3168"
+            ],
+            "status": "confirmed",
+            "unit": "USD",
+            "value": 8.69
+          }
+        ],
+        "notes": [],
+        "objective": "cost_per_outcome",
+        "rank_value": {
+          "exact": 8.693636363636363,
+          "order": "lower is better",
+          "status": "confirmed",
+          "value": 8.69
+        },
+        "result_id": "calc_04",
+        "selection": {
+          "ad_id": "ad_86",
+          "delivery_ids": [
+            "delivery_1506"
+          ],
+          "scope_id": "scope_777"
+        }
+      }
+    },
+    {
+      "kind": "turn",
+      "turn": 3,
+      "model": "gpt-6.1-terra",
+      "stop_reason": "tool_use",
+      "text": null,
+      "tool_calls": [
+        {
+          "id": "call_43ac839678674b018d66cd92dec08d52",
+          "name": "check_plan",
+          "input": {
+            "plan": {
+              "allocations": [
+                {
+                  "ad_variant_id": "ad_86",
+                  "scope": {
+                    "scope_id": "scope_778"
+                  },
+                  "allocation_usd": 120
+                }
+              ],
+              "decision_metrics": [
+                {
+                  "ad_variant_id": "ad_85",
+                  "primary": {
+                    "name": "cost_per_outcome",
+                    "status": "confirmed",
+                    "unit": "USD",
+                    "value": 9.56
+                  },
+                  "qualifying_outcomes": 100,
+                  "scope": {
+                    "scope_id": "scope_778"
+                  },
+                  "secondary": {
+                    "limit": 10,
+                    "meets_limit": true,
+                    "name": "first_order_delivery_failure_rate",
+                    "operator": "<=",
+                    "status": "confirmed",
+                    "unit": "percent",
+                    "value": 6.9
+                  },
+                  "spend_usd": 956.3
+                },
+                {
+                  "ad_variant_id": "ad_86",
+                  "primary": {
+                    "name": "cost_per_outcome",
+                    "status": "confirmed",
+                    "unit": "USD",
+                    "value": 4.16
+                  },
+                  "qualifying_outcomes": 230,
+                  "scope": {
+                    "scope_id": "scope_778"
+                  },
+                  "secondary": {
+                    "limit": 10,
+                    "meets_limit": true,
+                    "name": "first_order_delivery_failure_rate",
+                    "operator": "<=",
+                    "status": "confirmed",
+                    "unit": "percent",
+                    "value": 7.73
+                  },
+                  "spend_usd": 956.3
+                }
+              ],
+              "creative_recommendations": [],
+              "comparisons": [],
+              "evidence_refs": [
+                {
+                  "source_id": "case_214",
+                  "detail": "$120 budget; eligible placements and 10% maximum delivery failure rate."
+                },
+                {
+                  "source_id": "scope_778",
+                  "detail": "Eligible Hyderabad Android app-acquisition placement; $120 shared cap."
+                },
+                {
+                  "source_id": "scope_777",
+                  "detail": "Hyderabad iOS placement is ineligible; shows the OS breakdown."
+                },
+                {
+                  "source_id": "outcome-report_3170",
+                  "detail": "ad_85 Android confirmed qualifying orders."
+                },
+                {
+                  "source_id": "secondary-report_1576",
+                  "detail": "ad_85 Android delivery failure rate."
+                },
+                {
+                  "source_id": "outcome-report_3172",
+                  "detail": "ad_86 Android confirmed qualifying orders."
+                },
+                {
+                  "source_id": "secondary-report_1577",
+                  "detail": "ad_86 Android delivery failure rate."
+                },
+                {
+                  "source_id": "outcome-report_3166",
+                  "detail": "ad_85 iOS confirmed qualifying orders for OS breakdown."
+                },
+                {
+                  "source_id": "outcome-report_3168",
+                  "detail": "ad_86 iOS confirmed qualifying orders for OS breakdown."
+                }
+              ],
+              "rationale": "Allocate $120 to ad_86 in Hyderabad Android scope_778: $4.16 per qualified order versus $9.56 for ad_85, with both passing the failure limit. OS matters: the ineligible Hyderabad iOS scope_777 reverses the ranking, at $5.03 for ad_85 versus $8.69 for ad_86. Nothing remains; new confirmed results or eligibility changes could change the plan.",
+              "calc_result_ids": [
+                "calc_01",
+                "calc_02",
+                "calc_03",
+                "calc_04"
+              ]
+            }
+          }
+        }
+      ]
+    },
+    {
+      "kind": "tool_result",
+      "turn": 3,
+      "id": "call_43ac839678674b018d66cd92dec08d52",
+      "name": "check_plan",
+      "is_error": false,
+      "result": {
+        "status": "OK",
+        "warnings": []
+      }
+    },
+    {
+      "kind": "turn",
+      "turn": 4,
+      "model": "gpt-6.1-terra",
+      "stop_reason": "tool_use",
+      "text": null,
+      "tool_calls": [
+        {
+          "id": "call_6649248656194d919d6cf9a00506a1bb",
+          "name": "submit_plan",
+          "input": {
+            "plan": {
+              "allocations": [
+                {
+                  "ad_variant_id": "ad_86",
+                  "scope": {
+                    "scope_id": "scope_778"
+                  },
+                  "allocation_usd": 120
+                }
+              ],
+              "decision_metrics": [
+                {
+                  "ad_variant_id": "ad_85",
+                  "primary": {
+                    "name": "cost_per_outcome",
+                    "status": "confirmed",
+                    "unit": "USD",
+                    "value": 9.56
+                  },
+                  "qualifying_outcomes": 100,
+                  "scope": {
+                    "scope_id": "scope_778"
+                  },
+                  "secondary": {
+                    "limit": 10,
+                    "meets_limit": true,
+                    "name": "first_order_delivery_failure_rate",
+                    "operator": "<=",
+                    "status": "confirmed",
+                    "unit": "percent",
+                    "value": 6.9
+                  },
+                  "spend_usd": 956.3
+                },
+                {
+                  "ad_variant_id": "ad_86",
+                  "primary": {
+                    "name": "cost_per_outcome",
+                    "status": "confirmed",
+                    "unit": "USD",
+                    "value": 4.16
+                  },
+                  "qualifying_outcomes": 230,
+                  "scope": {
+                    "scope_id": "scope_778"
+                  },
+                  "secondary": {
+                    "limit": 10,
+                    "meets_limit": true,
+                    "name": "first_order_delivery_failure_rate",
+                    "operator": "<=",
+                    "status": "confirmed",
+                    "unit": "percent",
+                    "value": 7.73
+                  },
+                  "spend_usd": 956.3
+                }
+              ],
+              "creative_recommendations": [],
+              "comparisons": [],
+              "evidence_refs": [
+                {
+                  "source_id": "case_214",
+                  "detail": "$120 budget; eligible placements and 10% maximum delivery failure rate."
+                },
+                {
+                  "source_id": "scope_778",
+                  "detail": "Eligible Hyderabad Android app-acquisition placement; $120 shared cap."
+                },
+                {
+                  "source_id": "scope_777",
+                  "detail": "Hyderabad iOS placement is ineligible; shows the OS breakdown."
+                },
+                {
+                  "source_id": "outcome-report_3170",
+                  "detail": "ad_85 Android confirmed qualifying orders."
+                },
+                {
+                  "source_id": "secondary-report_1576",
+                  "detail": "ad_85 Android delivery failure rate."
+                },
+                {
+                  "source_id": "outcome-report_3172",
+                  "detail": "ad_86 Android confirmed qualifying orders."
+                },
+                {
+                  "source_id": "secondary-report_1577",
+                  "detail": "ad_86 Android delivery failure rate."
+                },
+                {
+                  "source_id": "outcome-report_3166",
+                  "detail": "ad_85 iOS confirmed qualifying orders for OS breakdown."
+                },
+                {
+                  "source_id": "outcome-report_3168",
+                  "detail": "ad_86 iOS confirmed qualifying orders for OS breakdown."
+                }
+              ],
+              "rationale": "Allocate $120 to ad_86 in Hyderabad Android scope_778: $4.16 per qualified order versus $9.56 for ad_85, with both passing the failure limit. OS matters: the ineligible Hyderabad iOS scope_777 reverses the ranking, at $5.03 for ad_85 versus $8.69 for ad_86. Nothing remains; new confirmed results or eligibility changes could change the plan.",
+              "calc_result_ids": [
+                "calc_01",
+                "calc_02",
+                "calc_03",
+                "calc_04"
+              ]
+            }
+          }
+        }
+      ]
+    },
+    {
+      "kind": "review",
+      "turn": 4,
+      "ok": true,
+      "errors": [],
+      "warnings": [],
+      "round": 0
+    },
+    {
+      "kind": "tool_result",
+      "turn": 4,
+      "id": "call_6649248656194d919d6cf9a00506a1bb",
+      "name": "submit_plan",
+      "is_error": false,
+      "result": {
+        "status": "accepted"
+      }
+    },
+    {
+      "kind": "evidence_completed",
+      "added": [
+        "delivery_1508"
+      ]
+    },
+    {
+      "kind": "final",
+      "status": "accepted",
+      "turns": 4,
+      "validation": []
+    }
+  ],
+  "final_row": {
+    "case_id": "case_214",
+    "allocations_json": "[{\"ad_variant_id\":\"ad_86\",\"scope\":{\"scope_id\":\"scope_778\"},\"allocation_usd\":120}]",
+    "unallocated_budget_usd": "0",
+    "decision_metrics_json": "[{\"ad_variant_id\":\"ad_85\",\"scope\":{\"scope_id\":\"scope_778\"},\"primary\":{\"name\":\"cost_per_outcome\",\"value\":9.56,\"unit\":\"USD\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"first_order_delivery_failure_rate\",\"value\":6.9,\"unit\":\"percent\",\"status\":\"confirmed\",\"operator\":\"<=\",\"limit\":10,\"meets_limit\":true},\"spend_usd\":956.3,\"qualifying_outcomes\":100.0},{\"ad_variant_id\":\"ad_86\",\"scope\":{\"scope_id\":\"scope_778\"},\"primary\":{\"name\":\"cost_per_outcome\",\"value\":4.16,\"unit\":\"USD\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"first_order_delivery_failure_rate\",\"value\":7.73,\"unit\":\"percent\",\"status\":\"confirmed\",\"operator\":\"<=\",\"limit\":10,\"meets_limit\":true},\"spend_usd\":956.3,\"qualifying_outcomes\":230.0}]",
+    "creative_recommendations_json": "[]",
+    "comparisons_json": "[]",
+    "evidence_refs_json": "[{\"source_id\":\"case_214\",\"detail\":\"$120 budget; eligible placements and 10% maximum delivery failure rate.\"},{\"source_id\":\"scope_778\",\"detail\":\"Eligible Hyderabad Android app-acquisition placement; $120 shared cap.\"},{\"source_id\":\"scope_777\",\"detail\":\"Hyderabad iOS placement is ineligible; shows the OS breakdown.\"},{\"source_id\":\"outcome-report_3170\",\"detail\":\"ad_85 Android confirmed qualifying orders.\"},{\"source_id\":\"secondary-report_1576\",\"detail\":\"ad_85 Android delivery failure rate.\"},{\"source_id\":\"outcome-report_3172\",\"detail\":\"ad_86 Android confirmed qualifying orders.\"},{\"source_id\":\"secondary-report_1577\",\"detail\":\"ad_86 Android delivery failure rate.\"},{\"source_id\":\"outcome-report_3166\",\"detail\":\"ad_85 iOS confirmed qualifying orders for OS breakdown.\"},{\"source_id\":\"outcome-report_3168\",\"detail\":\"ad_86 iOS confirmed qualifying orders for OS breakdown.\"},{\"source_id\":\"delivery_1508\",\"detail\":\"delivery behind the spend and outcomes of ad_86 in scope_778\"}]",
+    "rationale": "Allocate $120 to ad_86 in Hyderabad Android scope_778: $4.16 per qualified order versus $9.56 for ad_85, with both passing the failure limit. OS matters: the ineligible Hyderabad iOS scope_777 reverses the ranking, at $5.03 for ad_85 versus $8.69 for ad_86. Nothing remains; new confirmed results or eligibility changes could change the plan."
+  }
+}

@@ -1,0 +1,584 @@
+{
+  "case_id": "case_290",
+  "run_id": "20261213T082651Z-d322f2",
+  "calls": [
+    {
+      "role": "understand",
+      "model": "gpt-6.1-terra",
+      "case_id": "case_290",
+      "input_tokens": 273,
+      "output_tokens": 186,
+      "cache_creation_input_tokens": 0,
+      "cache_read_input_tokens": 2027,
+      "batch": false,
+      "cache_hit": false,
+      "latency_ms": 3498,
+      "stop_reason": "end_turn",
+      "prompt_hash": "70cf3c8cea0fd98887d1cc4eb10b3401e7bcf34e06192097d9927b3cf9479ab2",
+      "run_id": "20261213T082651Z-d322f2"
+    },
+    {
+      "role": "agent",
+      "model": "gpt-6.1-terra",
+      "case_id": "case_290",
+      "input_tokens": 1108,
+      "output_tokens": 59,
+      "cache_creation_input_tokens": 0,
+      "cache_read_input_tokens": 4642,
+      "batch": false,
+      "cache_hit": false,
+      "latency_ms": 1983,
+      "stop_reason": "tool_use",
+      "prompt_hash": "6fe9a6f27753e7c3a767205b436605854fe7662f555964cb0c46cbcdf1d06bc4",
+      "run_id": "20261213T082651Z-d322f2"
+    },
+    {
+      "role": "agent",
+      "model": "gpt-6.1-terra",
+      "case_id": "case_290",
+      "input_tokens": 960,
+      "output_tokens": 570,
+      "cache_creation_input_tokens": 0,
+      "cache_read_input_tokens": 5747,
+      "batch": false,
+      "cache_hit": false,
+      "latency_ms": 7546,
+      "stop_reason": "tool_use",
+      "prompt_hash": "95db3391388e24b83ca52eff39a28a92f18c4e6be4c055ce43c2a848c3e07be7",
+      "run_id": "20261213T082651Z-d322f2"
+    },
+    {
+      "role": "agent",
+      "model": "gpt-6.1-terra",
+      "case_id": "case_290",
+      "input_tokens": 565,
+      "output_tokens": 543,
+      "cache_creation_input_tokens": 0,
+      "cache_read_input_tokens": 6704,
+      "batch": false,
+      "cache_hit": false,
+      "latency_ms": 7247,
+      "stop_reason": "tool_use",
+      "prompt_hash": "7a831361c1b3c310ce1655954084a144dda642b203c4d6ed4a2fe72c6d4ec227",
+      "run_id": "20261213T082651Z-d322f2"
+    }
+  ],
+  "notes": [],
+  "request": {
+    "case_id": "case_290",
+    "campaign_id": "campaign_27",
+    "question": "Which additional spend can we actually use for retained orders containing a featured Creme Bar before the next operating cutoff? Count a paid and fulfilled order only if it retains a featured Creme Bar after returns and substitutions.",
+    "as_of": "2026-05-06",
+    "decision_deadline": "2026-05-10",
+    "budget_usd": 160.0,
+    "objective": "cost_per_outcome",
+    "success_event": "retained_order_with_featured_creme_bar",
+    "outcome_value_usd": null,
+    "incentive_cost_usd": null,
+    "secondary_metric": "featured_bar_substitution_rate",
+    "secondary_operator": "<=",
+    "secondary_limit_pct": 10.0,
+    "request_set": "scored",
+    "source_id": "case_290"
+  },
+  "facts": {
+    "asks": [
+      {
+        "kind": "allocation",
+        "description": "Determine which additional spend can be used for retained orders containing a featured Creme Bar before the next operating cutoff."
+      }
+    ],
+    "value_terms": [],
+    "test_pricing": null,
+    "result_needed_by": null,
+    "directives": {
+      "single_lead": false,
+      "max_placements": null,
+      "named_markets": [],
+      "fill_to_cap": false,
+      "reserve_usd": null,
+      "single_block": false,
+      "other": []
+    },
+    "block_quotes": [],
+    "projection_rule": null,
+    "counting_rule": "Count a paid and fulfilled order only if it retains a featured Creme Bar after returns and substitutions.",
+    "named_ads": [],
+    "named_scopes": [],
+    "stated_secondary_window_days": null
+  },
+  "overview": "# Campaign block\ncampaign_id: campaign_27\nbrand: Hershey’s\nheadline: Sell the new HERSHEY’S Creme Bars\nabout: Sell the featured Salted Caramel and Affogato HERSHEY’S Creme Bars through participating retailers in eligible delivery ZIP codes in the US Northeast and Midwest.\nprimary metric: Cost per retained order containing a Creme Bar.\nqualifying outcome: Count paid, fulfilled orders with at least one featured Creme Bar after returns and substitutions.\ntotal budget usd: 620 | testing allowance usd: 310\ndecision deadline: Within four days of the reporting cutoff and before the next retailer promotion.\n\n## Campaign ads (ad_id | media | cta | copy)\n- ad_127 | video | Shop Now | Pick up an Affogato HERSHEY’S Creme Bar on your next grocery order. Check availability at a participating retailer.\n- ad_128 | video | Shop Now | Trying the HERSHEY’S Creme Bars? Start with Salted Caramel, or look for Affogato at a participating retailer.\n- ad_129 | video | Shop Now | Salted Caramel or Affogato? Take your pick. New HERSHEY’S Creme Bars, available now.\n- ad_130 | video | Shop Now | Salted Caramel or Affogato? Take your pick. New HERSHEY’S Creme Bars, available now.\n- ad_183 | video | Shop Now | Look for the Affogato Creme Bar in your retailer’s current stock.\nPick up an Affogato HERSHEY’S Creme Bar on your next grocery order. Check availability at a participating retailer.\n- ad_208 | video | Shop Now | Check which featured HERSHEY’S Creme Bars are available at a participating retailer.\n- ad_209 | video | Shop Now | Check which featured HERSHEY’S Creme Bars are available at a participating retailer.\n\n## Peer ads, benchmarks only, never funded (ad_id | brand | media | cta | copy)\n- none\n\n# Case block\ncase_id: case_290 | as_of: 2026-05-06 | decision_deadline: 2026-05-10\nbudget_usd: 160 | objective: cost_per_outcome | success_event: retained_order_with_featured_creme_bar\noutcome_value_usd: - | incentive_cost_usd: -\nsecondary: featured_bar_substitution_rate <= 10 percent\nquestion: Which additional spend can we actually use for retained orders containing a featured Creme Bar before the next operating cutoff? Count a paid and fulfilled order only if it retains a featured Creme Bar after returns and substitutions.\n\n## Request facts (checked against the case)\n{\"asks\":[{\"kind\":\"allocation\",\"description\":\"Determine which additional spend can be used for retained orders containing a featured Creme Bar before the next operating cutoff.\"}],\"counting_rule\":\"Count a paid and fulfilled order only if it retains a featured Creme Bar after returns and substitutions.\"}\n\n## Client scopes (scope_id | eligible | scope cap usd | country | region | audience | platform | channel | device | os | language | age band)\n- scope_824 | yes | 160 | US | Northeast | Shoppers browsing both featured Creme Bar flavors | Instagram | instagram_feed | tablet | iPadOS | en-US | 18+\n- scope_825 | yes | 160 | US | Midwest | Shoppers browsing both featured Creme Bar flavors | Instagram | instagram_feed | mobile | Android | en-US | 18+\n\n## Deliveries (delivery_id | ad | scope | date | spend usd | impressions | clicks | retained_order_with_featured_creme_bar: status count report | featured_bar_substitution_rate: status numerator/denominator report)\n- delivery_1582 | ad_127 | scope_824 | 2026-04-20 | 1167.48 | 77409 | 1627 | confirmed 216 outcome-report_3329 | confirmed 27/423 secondary-report_1651\n- delivery_1583 | ad_128 | scope_825 | 2026-04-20 | 1167.48 | 92634 | 2629 | confirmed 162 outcome-report_3331 | confirmed 88/1160 secondary-report_1652\n\n## Ad limits (limit_id | ad | scope | state | max spend usd | remaining capacity | effective | reason)\n- ad-limit_252 | ad_127 | scope_824 | superseded | 160 | - | 2026-04-30 | Provisional allocation before review of participating retailer stock for featured flavors.\n- ad-limit_253 | ad_127 | scope_824 | current | 0 | 0 | 2026-05-05 | Updated operations approval for participating retailer stock for featured flavors. Availability is local and cannot be transferred.\n- ad-limit_254 | ad_127 | scope_824 | upcoming | 160 | - | 2026-05-11 | Next release for participating retailer stock for featured flavors.\n- ad-limit_255 | ad_128 | scope_825 | current | 80 | - | 2026-05-05 | Approved local backup capacity.\n\n## A/B tests touching this case (comparison_id: arm_id -> delivery_id; changed; held fixed)\n- none\n\n## Video segment reports available (delivery_id: rows)\n- none",
+  "events": [
+    {
+      "kind": "turn",
+      "turn": 1,
+      "model": "gpt-6.1-terra",
+      "stop_reason": "tool_use",
+      "text": null,
+      "tool_calls": [
+        {
+          "id": "call_f6bc73a290ac4ab19a05707dae507ce3",
+          "name": "compute_all_pairs",
+          "input": {}
+        },
+        {
+          "id": "call_05ea3a8c2a444a1cad1c0564d6d38c44",
+          "name": "get_ad_limits",
+          "input": {}
+        }
+      ]
+    },
+    {
+      "kind": "tool_result",
+      "turn": 1,
+      "id": "call_f6bc73a290ac4ab19a05707dae507ce3",
+      "name": "compute_all_pairs",
+      "is_error": false,
+      "result": {
+        "budget_usd": 160.0,
+        "how_to_read": "pair_cap_usd is the most new money this plan may give the pair. Past spend in decision_entry is history: do not subtract it from pair_cap_usd. To fill a pair to its cap, allocate pair_cap_usd (or less if scope_cap_usd, shared by every ad in the scope, or the budget runs out first).",
+        "objective": "cost_per_outcome",
+        "pairs": [
+          {
+            "ad_id": "ad_127",
+            "binding": "ad_limit",
+            "blockers": [
+              "hard stop"
+            ],
+            "decision_entry": {
+              "ad_variant_id": "ad_127",
+              "primary": {
+                "name": "cost_per_outcome",
+                "status": "confirmed",
+                "unit": "USD",
+                "value": 5.41
+              },
+              "qualifying_outcomes": 216,
+              "scope": {
+                "scope_id": "scope_824"
+              },
+              "secondary": {
+                "limit": 10,
+                "meets_limit": true,
+                "name": "featured_bar_substitution_rate",
+                "operator": "<=",
+                "status": "confirmed",
+                "unit": "percent",
+                "value": 6.38
+              },
+              "spend_usd": 1167.48
+            },
+            "fundable": false,
+            "notes": [],
+            "pair_cap_usd": 0.0,
+            "rank_value": {
+              "exact": 5.405,
+              "order": "lower is better",
+              "status": "confirmed",
+              "value": 5.41
+            },
+            "result_id": "calc_01",
+            "scope_cap_usd": 160.0,
+            "scope_id": "scope_824",
+            "upcoming_limits": [
+              {
+                "effective_on": "2026-05-11",
+                "limit_id": "ad-limit_254",
+                "max_spend_usd": 160.0,
+                "reason": "Next release for participating retailer stock for featured flavors.",
+                "remaining_capacity": null
+              }
+            ]
+          },
+          {
+            "ad_id": "ad_128",
+            "binding": "ad_limit",
+            "blockers": [],
+            "decision_entry": {
+              "ad_variant_id": "ad_128",
+              "primary": {
+                "name": "cost_per_outcome",
+                "status": "confirmed",
+                "unit": "USD",
+                "value": 7.21
+              },
+              "qualifying_outcomes": 162,
+              "scope": {
+                "scope_id": "scope_825"
+              },
+              "secondary": {
+                "limit": 10,
+                "meets_limit": true,
+                "name": "featured_bar_substitution_rate",
+                "operator": "<=",
+                "status": "confirmed",
+                "unit": "percent",
+                "value": 7.59
+              },
+              "spend_usd": 1167.48
+            },
+            "fundable": true,
+            "notes": [],
+            "pair_cap_usd": 80.0,
+            "rank_value": {
+              "exact": 7.206666666666667,
+              "order": "lower is better",
+              "status": "confirmed",
+              "value": 7.21
+            },
+            "result_id": "calc_02",
+            "scope_cap_usd": 160.0,
+            "scope_id": "scope_825",
+            "upcoming_limits": []
+          }
+        ]
+      }
+    },
+    {
+      "kind": "tool_result",
+      "turn": 1,
+      "id": "call_05ea3a8c2a444a1cad1c0564d6d38c44",
+      "name": "get_ad_limits",
+      "is_error": false,
+      "result": {
+        "as_of": "2026-05-06",
+        "limits": [
+          {
+            "ad_id": "ad_127",
+            "effective_on": "2026-04-30",
+            "hard_stop": false,
+            "limit_id": "ad-limit_252",
+            "max_spend_usd": 160.0,
+            "reason": "Provisional allocation before review of participating retailer stock for featured flavors.",
+            "remaining_capacity": null,
+            "reported_on": "2026-04-30",
+            "scope_id": "scope_824",
+            "source_id": "ad-limit_252",
+            "state": "superseded"
+          },
+          {
+            "ad_id": "ad_127",
+            "effective_on": "2026-05-05",
+            "hard_stop": true,
+            "limit_id": "ad-limit_253",
+            "max_spend_usd": 0.0,
+            "reason": "Updated operations approval for participating retailer stock for featured flavors. Availability is local and cannot be transferred.",
+            "remaining_capacity": 0,
+            "reported_on": "2026-05-05",
+            "scope_id": "scope_824",
+            "source_id": "ad-limit_253",
+            "state": "current"
+          },
+          {
+            "ad_id": "ad_127",
+            "effective_on": "2026-05-11",
+            "hard_stop": false,
+            "limit_id": "ad-limit_254",
+            "max_spend_usd": 160.0,
+            "reason": "Next release for participating retailer stock for featured flavors.",
+            "remaining_capacity": null,
+            "reported_on": "2026-05-06",
+            "scope_id": "scope_824",
+            "source_id": "ad-limit_254",
+            "state": "upcoming"
+          },
+          {
+            "ad_id": "ad_128",
+            "effective_on": "2026-05-05",
+            "hard_stop": false,
+            "limit_id": "ad-limit_255",
+            "max_spend_usd": 80.0,
+            "reason": "Approved local backup capacity.",
+            "remaining_capacity": null,
+            "reported_on": "2026-05-05",
+            "scope_id": "scope_825",
+            "source_id": "ad-limit_255",
+            "state": "current"
+          }
+        ]
+      }
+    },
+    {
+      "kind": "turn",
+      "turn": 2,
+      "model": "gpt-6.1-terra",
+      "stop_reason": "tool_use",
+      "text": null,
+      "tool_calls": [
+        {
+          "id": "call_9010101616e745a9b8d603c9711d4787",
+          "name": "check_plan",
+          "input": {
+            "plan": {
+              "allocations": [
+                {
+                  "ad_variant_id": "ad_128",
+                  "scope": {
+                    "scope_id": "scope_825"
+                  },
+                  "allocation_usd": 80
+                }
+              ],
+              "decision_metrics": [
+                {
+                  "ad_variant_id": "ad_127",
+                  "primary": {
+                    "name": "cost_per_outcome",
+                    "status": "confirmed",
+                    "unit": "USD",
+                    "value": 5.41
+                  },
+                  "qualifying_outcomes": 216,
+                  "scope": {
+                    "scope_id": "scope_824"
+                  },
+                  "secondary": {
+                    "limit": 10,
+                    "meets_limit": true,
+                    "name": "featured_bar_substitution_rate",
+                    "operator": "<=",
+                    "status": "confirmed",
+                    "unit": "percent",
+                    "value": 6.38
+                  },
+                  "spend_usd": 1167.48
+                },
+                {
+                  "ad_variant_id": "ad_128",
+                  "primary": {
+                    "name": "cost_per_outcome",
+                    "status": "confirmed",
+                    "unit": "USD",
+                    "value": 7.21
+                  },
+                  "qualifying_outcomes": 162,
+                  "scope": {
+                    "scope_id": "scope_825"
+                  },
+                  "secondary": {
+                    "limit": 10,
+                    "meets_limit": true,
+                    "name": "featured_bar_substitution_rate",
+                    "operator": "<=",
+                    "status": "confirmed",
+                    "unit": "percent",
+                    "value": 7.59
+                  },
+                  "spend_usd": 1167.48
+                }
+              ],
+              "creative_recommendations": [],
+              "comparisons": [],
+              "evidence_refs": [
+                {
+                  "source_id": "case_290",
+                  "detail": "Budget, deadline, retained-order definition and substitution-rate limit."
+                },
+                {
+                  "source_id": "outcome-report_3329",
+                  "detail": "Confirmed retained orders for ad_127 in scope_824."
+                },
+                {
+                  "source_id": "secondary-report_1651",
+                  "detail": "Confirmed substitution rate for ad_127 in scope_824."
+                },
+                {
+                  "source_id": "outcome-report_3331",
+                  "detail": "Confirmed retained orders for ad_128 in scope_825."
+                },
+                {
+                  "source_id": "secondary-report_1652",
+                  "detail": "Confirmed substitution rate for ad_128 in scope_825."
+                },
+                {
+                  "source_id": "ad-limit_253",
+                  "detail": "Current zero-capacity hard stop for ad_127 in scope_824."
+                },
+                {
+                  "source_id": "ad-limit_254",
+                  "detail": "Next ad_127 release occurs after the deadline."
+                },
+                {
+                  "source_id": "ad-limit_255",
+                  "detail": "Current $80 local capacity for ad_128 in scope_825."
+                }
+              ],
+              "rationale": "Fund ad_128 in Midwest scope_825 for $80: its confirmed substitution rate passes and its current ad limit is $80. Leave $80 unallocated: ad_127 in Northeast scope_824 has a $0 hard stop despite lower cost per retained order. Earlier local stock approval could change the plan; its next release is May 11, after the cutoff.",
+              "calc_result_ids": [
+                "calc_01",
+                "calc_02"
+              ]
+            }
+          }
+        }
+      ]
+    },
+    {
+      "kind": "tool_result",
+      "turn": 2,
+      "id": "call_9010101616e745a9b8d603c9711d4787",
+      "name": "check_plan",
+      "is_error": false,
+      "result": {
+        "status": "OK",
+        "warnings": []
+      }
+    },
+    {
+      "kind": "turn",
+      "turn": 3,
+      "model": "gpt-6.1-terra",
+      "stop_reason": "tool_use",
+      "text": null,
+      "tool_calls": [
+        {
+          "id": "call_b2547d264db44ca689ecc28a540cf14f",
+          "name": "submit_plan",
+          "input": {
+            "plan": {
+              "allocations": [
+                {
+                  "ad_variant_id": "ad_128",
+                  "scope": {
+                    "scope_id": "scope_825"
+                  },
+                  "allocation_usd": 80
+                }
+              ],
+              "decision_metrics": [
+                {
+                  "ad_variant_id": "ad_127",
+                  "primary": {
+                    "name": "cost_per_outcome",
+                    "status": "confirmed",
+                    "unit": "USD",
+                    "value": 5.41
+                  },
+                  "qualifying_outcomes": 216,
+                  "scope": {
+                    "scope_id": "scope_824"
+                  },
+                  "secondary": {
+                    "limit": 10,
+                    "meets_limit": true,
+                    "name": "featured_bar_substitution_rate",
+                    "operator": "<=",
+                    "status": "confirmed",
+                    "unit": "percent",
+                    "value": 6.38
+                  },
+                  "spend_usd": 1167.48
+                },
+                {
+                  "ad_variant_id": "ad_128",
+                  "primary": {
+                    "name": "cost_per_outcome",
+                    "status": "confirmed",
+                    "unit": "USD",
+                    "value": 7.21
+                  },
+                  "qualifying_outcomes": 162,
+                  "scope": {
+                    "scope_id": "scope_825"
+                  },
+                  "secondary": {
+                    "limit": 10,
+                    "meets_limit": true,
+                    "name": "featured_bar_substitution_rate",
+                    "operator": "<=",
+                    "status": "confirmed",
+                    "unit": "percent",
+                    "value": 7.59
+                  },
+                  "spend_usd": 1167.48
+                }
+              ],
+              "creative_recommendations": [],
+              "comparisons": [],
+              "evidence_refs": [
+                {
+                  "source_id": "case_290",
+                  "detail": "Budget, deadline, retained-order definition and substitution-rate limit."
+                },
+                {
+                  "source_id": "outcome-report_3329",
+                  "detail": "Confirmed retained orders for ad_127 in scope_824."
+                },
+                {
+                  "source_id": "secondary-report_1651",
+                  "detail": "Confirmed substitution rate for ad_127 in scope_824."
+                },
+                {
+                  "source_id": "outcome-report_3331",
+                  "detail": "Confirmed retained orders for ad_128 in scope_825."
+                },
+                {
+                  "source_id": "secondary-report_1652",
+                  "detail": "Confirmed substitution rate for ad_128 in scope_825."
+                },
+                {
+                  "source_id": "ad-limit_253",
+                  "detail": "Current zero-capacity hard stop for ad_127 in scope_824."
+                },
+                {
+                  "source_id": "ad-limit_254",
+                  "detail": "Next ad_127 release occurs after the deadline."
+                },
+                {
+                  "source_id": "ad-limit_255",
+                  "detail": "Current $80 local capacity for ad_128 in scope_825."
+                }
+              ],
+              "rationale": "Fund ad_128 in Midwest scope_825 for $80: its confirmed substitution rate passes and its current ad limit is $80. Leave $80 unallocated: ad_127 in Northeast scope_824 has a $0 hard stop despite lower cost per retained order. Earlier local stock approval could change the plan; its next release is May 11, after the cutoff.",
+              "calc_result_ids": [
+                "calc_01",
+                "calc_02"
+              ]
+            }
+          }
+        }
+      ]
+    },
+    {
+      "kind": "review",
+      "turn": 3,
+      "ok": true,
+      "errors": [],
+      "warnings": [],
+      "round": 0
+    },
+    {
+      "kind": "tool_result",
+      "turn": 3,
+      "id": "call_b2547d264db44ca689ecc28a540cf14f",
+      "name": "submit_plan",
+      "is_error": false,
+      "result": {
+        "status": "accepted"
+      }
+    },
+    {
+      "kind": "evidence_completed",
+      "added": [
+        "delivery_1583",
+        "scope_825"
+      ]
+    },
+    {
+      "kind": "final",
+      "status": "accepted",
+      "turns": 3,
+      "validation": []
+    }
+  ],
+  "final_row": {
+    "case_id": "case_290",
+    "allocations_json": "[{\"ad_variant_id\":\"ad_128\",\"scope\":{\"scope_id\":\"scope_825\"},\"allocation_usd\":80}]",
+    "unallocated_budget_usd": "80",
+    "decision_metrics_json": "[{\"ad_variant_id\":\"ad_127\",\"scope\":{\"scope_id\":\"scope_824\"},\"primary\":{\"name\":\"cost_per_outcome\",\"value\":5.41,\"unit\":\"USD\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"featured_bar_substitution_rate\",\"value\":6.38,\"unit\":\"percent\",\"status\":\"confirmed\",\"operator\":\"<=\",\"limit\":10,\"meets_limit\":true},\"spend_usd\":1167.48,\"qualifying_outcomes\":216.0},{\"ad_variant_id\":\"ad_128\",\"scope\":{\"scope_id\":\"scope_825\"},\"primary\":{\"name\":\"cost_per_outcome\",\"value\":7.21,\"unit\":\"USD\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"featured_bar_substitution_rate\",\"value\":7.59,\"unit\":\"percent\",\"status\":\"confirmed\",\"operator\":\"<=\",\"limit\":10,\"meets_limit\":true},\"spend_usd\":1167.48,\"qualifying_outcomes\":162.0}]",
+    "creative_recommendations_json": "[]",
+    "comparisons_json": "[]",
+    "evidence_refs_json": "[{\"source_id\":\"case_290\",\"detail\":\"Budget, deadline, retained-order definition and substitution-rate limit.\"},{\"source_id\":\"outcome-report_3329\",\"detail\":\"Confirmed retained orders for ad_127 in scope_824.\"},{\"source_id\":\"secondary-report_1651\",\"detail\":\"Confirmed substitution rate for ad_127 in scope_824.\"},{\"source_id\":\"outcome-report_3331\",\"detail\":\"Confirmed retained orders for ad_128 in scope_825.\"},{\"source_id\":\"secondary-report_1652\",\"detail\":\"Confirmed substitution rate for ad_128 in scope_825.\"},{\"source_id\":\"ad-limit_253\",\"detail\":\"Current zero-capacity hard stop for ad_127 in scope_824.\"},{\"source_id\":\"ad-limit_254\",\"detail\":\"Next ad_127 release occurs after the deadline.\"},{\"source_id\":\"ad-limit_255\",\"detail\":\"Current $80 local capacity for ad_128 in scope_825.\"},{\"source_id\":\"delivery_1583\",\"detail\":\"delivery behind the spend and outcomes of ad_128 in scope_825\"},{\"source_id\":\"scope_825\",\"detail\":\"shared scope cap for scope_825\"}]",
+    "rationale": "Fund ad_128 in Midwest scope_825 for $80: its confirmed substitution rate passes and its current ad limit is $80. Leave $80 unallocated: ad_127 in Northeast scope_824 has a $0 hard stop despite lower cost per retained order. Earlier local stock approval could change the plan; its next release is May 11, after the cutoff."
+  }
+}

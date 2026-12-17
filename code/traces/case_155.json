@@ -1,0 +1,605 @@
+{
+  "case_id": "case_155",
+  "run_id": "20261213T082651Z-d322f2",
+  "calls": [
+    {
+      "role": "understand",
+      "model": "gpt-6.1-terra",
+      "case_id": "case_155",
+      "input_tokens": 261,
+      "output_tokens": 181,
+      "cache_creation_input_tokens": 0,
+      "cache_read_input_tokens": 2027,
+      "batch": false,
+      "cache_hit": false,
+      "latency_ms": 3604,
+      "stop_reason": "end_turn",
+      "prompt_hash": "2cc91d731e397562cd8344d159b7647d59b2ba832c53cb6e46a1d644f54c8da0",
+      "run_id": "20261213T082651Z-d322f2"
+    },
+    {
+      "role": "agent",
+      "model": "gpt-6.1-terra",
+      "case_id": "case_155",
+      "input_tokens": 899,
+      "output_tokens": 108,
+      "cache_creation_input_tokens": 0,
+      "cache_read_input_tokens": 4642,
+      "batch": false,
+      "cache_hit": false,
+      "latency_ms": 2144,
+      "stop_reason": "tool_use",
+      "prompt_hash": "79658b6e6caf9909b6aa1e8426a7ae41c29e20747cd245c9f841dc61c24b7260",
+      "run_id": "20261213T082651Z-d322f2"
+    },
+    {
+      "role": "agent",
+      "model": "gpt-6.1-terra",
+      "case_id": "case_155",
+      "input_tokens": 939,
+      "output_tokens": 662,
+      "cache_creation_input_tokens": 0,
+      "cache_read_input_tokens": 5538,
+      "batch": false,
+      "cache_hit": false,
+      "latency_ms": 8225,
+      "stop_reason": "tool_use",
+      "prompt_hash": "8129dc0aa33673820635d5c7ffe2853188c7a2c7eed364e1ca8d0ab8fc2c41c4",
+      "run_id": "20261213T082651Z-d322f2"
+    },
+    {
+      "role": "agent",
+      "model": "gpt-6.1-terra",
+      "case_id": "case_155",
+      "input_tokens": 588,
+      "output_tokens": 566,
+      "cache_creation_input_tokens": 0,
+      "cache_read_input_tokens": 6474,
+      "batch": false,
+      "cache_hit": false,
+      "latency_ms": 7201,
+      "stop_reason": "tool_use",
+      "prompt_hash": "ea5950d4902fb81e89e8fbfc2cfbf7450ef400f68b94aa07570e6cc7f5fc289a",
+      "run_id": "20261213T082651Z-d322f2"
+    }
+  ],
+  "notes": [],
+  "request": {
+    "case_id": "case_155",
+    "campaign_id": "campaign_26",
+    "question": "The client asks why featured Coastal Collection orders placed and the final result disagree. Where should the next $155 go? Use paid, fulfilled orders for a featured Coastal Collection product after accounting for returns.",
+    "as_of": "2026-06-19",
+    "decision_deadline": "2026-06-22",
+    "budget_usd": 155.0,
+    "objective": "net_value",
+    "success_event": "retained_eligible_coastal_collection_order",
+    "outcome_value_usd": 42.0,
+    "incentive_cost_usd": null,
+    "secondary_metric": "coastal_collection_return_rate",
+    "secondary_operator": "<=",
+    "secondary_limit_pct": 8.0,
+    "request_set": "scored",
+    "source_id": "case_155"
+  },
+  "facts": {
+    "asks": [
+      {
+        "kind": "other",
+        "description": "Explain why featured Coastal Collection orders placed and the final result disagree."
+      },
+      {
+        "kind": "allocation",
+        "description": "Where should the next $155 go?"
+      }
+    ],
+    "value_terms": [],
+    "test_pricing": null,
+    "result_needed_by": null,
+    "directives": {
+      "single_lead": false,
+      "max_placements": null,
+      "named_markets": [],
+      "fill_to_cap": false,
+      "reserve_usd": null,
+      "single_block": false,
+      "other": []
+    },
+    "block_quotes": [],
+    "projection_rule": null,
+    "counting_rule": "Paid, fulfilled orders for a featured Coastal Collection product after accounting for returns.",
+    "named_ads": [],
+    "named_scopes": [],
+    "stated_secondary_window_days": null
+  },
+  "overview": "# Campaign block\ncampaign_id: campaign_26\nbrand: Bose\nheadline: Sell the Bose Coastal Collection before it sells out\nabout: Sell limited-edition Bose Coastal Collection headphones and earbuds in New York and Massachusetts, while accounting for available stock and returns.\nprimary metric: Net contribution from eligible orders after returns and ad spend.\nqualifying outcome: A paid, fulfilled order for one of the featured Coastal Collection SKUs, with returns accounted for.\ntotal budget usd: 690 | testing allowance usd: 340\ndecision deadline: Within three days of the reporting cutoff and before the next stock allocation.\n\n## Campaign ads (ad_id | media | cta | copy)\n- ad_123 | image | Shop Now | Looking for the open-ear option? Check availability for Bose Sport Open Earbuds in the Coastal Collection.\n- ad_124 | video | Check availability | QuietComfort Headphones (2nd Gen). Limited-edition Coastal Collection. Limited-edition Coastal Collection\n- ad_125 | image | Shop Now | Shop Sport Open Earbuds in the limited-edition Coastal Collection. Limited-edition Coastal Collection\n- ad_126 | video | Shop Now | QuietComfort Headphones (2nd Gen). Limited-edition Coastal Collection. Limited-edition Coastal Collection\n- ad_182 | image | Shop Now | Check availability for the Coastal Collection open earbuds first.\nLooking for the open-ear option? Check availability for Bose Sport Open Earbuds in the Coastal Collection.\n\n## Peer ads, benchmarks only, never funded (ad_id | brand | media | cta | copy)\n- none\n\n# Case block\ncase_id: case_155 | as_of: 2026-06-19 | decision_deadline: 2026-06-22\nbudget_usd: 155 | objective: net_value | success_event: retained_eligible_coastal_collection_order\noutcome_value_usd: 42 | incentive_cost_usd: -\nsecondary: coastal_collection_return_rate <= 8 percent\nquestion: The client asks why featured Coastal Collection orders placed and the final result disagree. Where should the next $155 go? Use paid, fulfilled orders for a featured Coastal Collection product after accounting for returns.\n\n## Request facts (checked against the case)\n{\"asks\":[{\"kind\":\"other\",\"description\":\"Explain why featured Coastal Collection orders placed and the final result disagree.\"},{\"kind\":\"allocation\",\"description\":\"Where should the next $155 go?\"}],\"counting_rule\":\"Paid, fulfilled orders for a featured Coastal Collection product after accounting for returns.\"}\n\n## Client scopes (scope_id | eligible | scope cap usd | country | region | audience | platform | channel | device | os | language | age band)\n- scope_398 | yes | 155 | US | New York | Audio shoppers comparing available Coastal Collection colors | Instagram | instagram_feed | mobile | iOS | en-US | 55+\n- scope_399 | no | - | JP | Osaka | Audio shoppers comparing available Coastal Collection colors | Instagram | instagram_feed | mobile | Android | en-US | 55+\n\n## Deliveries (delivery_id | ad | scope | date | spend usd | impressions | clicks | retained_eligible_coastal_collection_order: status count report | coastal_collection_return_rate: status numerator/denominator report)\n- delivery_920 | ad_123 | scope_398 | 2026-06-05 | 856.88 | 74486 | 2071 | confirmed 160 outcome-report_1872 | confirmed 28/488 secondary-report_989\n- delivery_921 | ad_124 | scope_398 | 2026-06-05 | 856.88 | 47662 | 871 | confirmed 112 outcome-report_1874 | confirmed 12/190 secondary-report_990\n- delivery_922 | ad_123 | scope_399 | 2026-06-05 | 856.88 | 69813 | 1494 | confirmed 200 outcome-report_1877 | confirmed 21/384 secondary-report_991\n\n## Ad limits (limit_id | ad | scope | state | max spend usd | remaining capacity | effective | reason)\n- none\n\n## A/B tests touching this case (comparison_id: arm_id -> delivery_id; changed; held fixed)\n- none\n\n## Video segment reports available (delivery_id: rows)\n- none",
+  "events": [
+    {
+      "kind": "turn",
+      "turn": 1,
+      "model": "gpt-6.1-terra",
+      "stop_reason": "tool_use",
+      "text": null,
+      "tool_calls": [
+        {
+          "id": "call_c688969bcf4b4e8fbc15cd13ee24d9f5",
+          "name": "compute_all_pairs",
+          "input": {}
+        },
+        {
+          "id": "call_07fc34a8982e41a98cdbe5a3d5707fca",
+          "name": "get_outcomes",
+          "input": {
+            "delivery_id": "delivery_920"
+          }
+        },
+        {
+          "id": "call_f116c4c3400e4338ba687b60e54935b1",
+          "name": "get_outcomes",
+          "input": {
+            "delivery_id": "delivery_921"
+          }
+        },
+        {
+          "id": "call_48908a902f7b4180a396b694f5a89e41",
+          "name": "get_ad_limits",
+          "input": {}
+        }
+      ]
+    },
+    {
+      "kind": "tool_result",
+      "turn": 1,
+      "id": "call_c688969bcf4b4e8fbc15cd13ee24d9f5",
+      "name": "compute_all_pairs",
+      "is_error": false,
+      "result": {
+        "budget_usd": 155.0,
+        "how_to_read": "pair_cap_usd is the most new money this plan may give the pair. Past spend in decision_entry is history: do not subtract it from pair_cap_usd. To fill a pair to its cap, allocate pair_cap_usd (or less if scope_cap_usd, shared by every ad in the scope, or the budget runs out first).",
+        "objective": "net_value",
+        "pairs": [
+          {
+            "ad_id": "ad_123",
+            "binding": "scope_cap",
+            "blockers": [],
+            "decision_entry": {
+              "ad_variant_id": "ad_123",
+              "primary": {
+                "name": "net_value",
+                "status": "confirmed",
+                "unit": "USD",
+                "value": 5863.12
+              },
+              "qualifying_outcomes": 160,
+              "scope": {
+                "scope_id": "scope_398"
+              },
+              "secondary": {
+                "limit": 8,
+                "meets_limit": true,
+                "name": "coastal_collection_return_rate",
+                "operator": "<=",
+                "status": "confirmed",
+                "unit": "percent",
+                "value": 5.74
+              },
+              "spend_usd": 856.88
+            },
+            "fundable": true,
+            "notes": [],
+            "pair_cap_usd": 155.0,
+            "rank_value": {
+              "exact": 6.8424050042012885,
+              "order": "higher is better",
+              "status": "confirmed",
+              "value": 6.84
+            },
+            "result_id": "calc_01",
+            "scope_cap_usd": 155.0,
+            "scope_id": "scope_398",
+            "upcoming_limits": []
+          },
+          {
+            "ad_id": "ad_124",
+            "binding": "scope_cap",
+            "blockers": [],
+            "decision_entry": {
+              "ad_variant_id": "ad_124",
+              "primary": {
+                "name": "net_value",
+                "status": "confirmed",
+                "unit": "USD",
+                "value": 3847.12
+              },
+              "qualifying_outcomes": 112,
+              "scope": {
+                "scope_id": "scope_398"
+              },
+              "secondary": {
+                "limit": 8,
+                "meets_limit": true,
+                "name": "coastal_collection_return_rate",
+                "operator": "<=",
+                "status": "confirmed",
+                "unit": "percent",
+                "value": 6.32
+              },
+              "spend_usd": 856.88
+            },
+            "fundable": true,
+            "notes": [],
+            "pair_cap_usd": 155.0,
+            "rank_value": {
+              "exact": 4.489683502940902,
+              "order": "higher is better",
+              "status": "confirmed",
+              "value": 4.49
+            },
+            "result_id": "calc_02",
+            "scope_cap_usd": 155.0,
+            "scope_id": "scope_398",
+            "upcoming_limits": []
+          }
+        ]
+      }
+    },
+    {
+      "kind": "tool_result",
+      "turn": 1,
+      "id": "call_07fc34a8982e41a98cdbe5a3d5707fca",
+      "name": "get_outcomes",
+      "is_error": false,
+      "result": {
+        "as_of": "2026-06-19",
+        "delivery_id": "delivery_920",
+        "snapshots": [
+          {
+            "count": 488,
+            "delivery_id": "delivery_920",
+            "event": "coastal_order_placed",
+            "measurement_definition": null,
+            "report_id": "outcome-report_1871",
+            "reported_on": "2026-06-09",
+            "settles_on": null,
+            "source_id": "outcome-report_1871",
+            "stage": "funnel",
+            "status": "confirmed"
+          },
+          {
+            "count": 160,
+            "delivery_id": "delivery_920",
+            "event": "retained_eligible_coastal_collection_order",
+            "measurement_definition": null,
+            "report_id": "outcome-report_1872",
+            "reported_on": "2026-06-16",
+            "settles_on": null,
+            "source_id": "outcome-report_1872",
+            "stage": "outcome",
+            "status": "confirmed"
+          }
+        ]
+      }
+    },
+    {
+      "kind": "tool_result",
+      "turn": 1,
+      "id": "call_f116c4c3400e4338ba687b60e54935b1",
+      "name": "get_outcomes",
+      "is_error": false,
+      "result": {
+        "as_of": "2026-06-19",
+        "delivery_id": "delivery_921",
+        "snapshots": [
+          {
+            "count": 190,
+            "delivery_id": "delivery_921",
+            "event": "coastal_order_placed",
+            "measurement_definition": null,
+            "report_id": "outcome-report_1873",
+            "reported_on": "2026-06-09",
+            "settles_on": null,
+            "source_id": "outcome-report_1873",
+            "stage": "funnel",
+            "status": "confirmed"
+          },
+          {
+            "count": 112,
+            "delivery_id": "delivery_921",
+            "event": "retained_eligible_coastal_collection_order",
+            "measurement_definition": null,
+            "report_id": "outcome-report_1874",
+            "reported_on": "2026-06-16",
+            "settles_on": null,
+            "source_id": "outcome-report_1874",
+            "stage": "outcome",
+            "status": "confirmed"
+          }
+        ]
+      }
+    },
+    {
+      "kind": "tool_result",
+      "turn": 1,
+      "id": "call_48908a902f7b4180a396b694f5a89e41",
+      "name": "get_ad_limits",
+      "is_error": false,
+      "result": {
+        "as_of": "2026-06-19",
+        "limits": []
+      }
+    },
+    {
+      "kind": "turn",
+      "turn": 2,
+      "model": "gpt-6.1-terra",
+      "stop_reason": "tool_use",
+      "text": null,
+      "tool_calls": [
+        {
+          "id": "call_8152f463b5c34e0bb64850f9fcad8344",
+          "name": "check_plan",
+          "input": {
+            "plan": {
+              "allocations": [
+                {
+                  "ad_variant_id": "ad_123",
+                  "scope": {
+                    "scope_id": "scope_398"
+                  },
+                  "allocation_usd": 155
+                }
+              ],
+              "decision_metrics": [
+                {
+                  "ad_variant_id": "ad_123",
+                  "primary": {
+                    "name": "net_value",
+                    "status": "confirmed",
+                    "unit": "USD",
+                    "value": 5863.12
+                  },
+                  "qualifying_outcomes": 160,
+                  "scope": {
+                    "scope_id": "scope_398"
+                  },
+                  "secondary": {
+                    "limit": 8,
+                    "meets_limit": true,
+                    "name": "coastal_collection_return_rate",
+                    "operator": "<=",
+                    "status": "confirmed",
+                    "unit": "percent",
+                    "value": 5.74
+                  },
+                  "spend_usd": 856.88
+                },
+                {
+                  "ad_variant_id": "ad_124",
+                  "primary": {
+                    "name": "net_value",
+                    "status": "confirmed",
+                    "unit": "USD",
+                    "value": 3847.12
+                  },
+                  "qualifying_outcomes": 112,
+                  "scope": {
+                    "scope_id": "scope_398"
+                  },
+                  "secondary": {
+                    "limit": 8,
+                    "meets_limit": true,
+                    "name": "coastal_collection_return_rate",
+                    "operator": "<=",
+                    "status": "confirmed",
+                    "unit": "percent",
+                    "value": 6.32
+                  },
+                  "spend_usd": 856.88
+                }
+              ],
+              "creative_recommendations": [],
+              "comparisons": [],
+              "evidence_refs": [
+                {
+                  "source_id": "case_155",
+                  "detail": "$155 budget, eligible New York scope, retained paid and fulfilled featured-SKU orders, $42 outcome value and return-rate limit of 8%."
+                },
+                {
+                  "source_id": "outcome-report_1871",
+                  "detail": "ad_123 placed orders: 488."
+                },
+                {
+                  "source_id": "outcome-report_1872",
+                  "detail": "ad_123 retained qualifying orders: 160."
+                },
+                {
+                  "source_id": "secondary-report_989",
+                  "detail": "ad_123 confirmed return rate: 28 of 488."
+                },
+                {
+                  "source_id": "outcome-report_1873",
+                  "detail": "ad_124 placed orders: 190."
+                },
+                {
+                  "source_id": "outcome-report_1874",
+                  "detail": "ad_124 retained qualifying orders: 112."
+                },
+                {
+                  "source_id": "secondary-report_990",
+                  "detail": "ad_124 confirmed return rate: 12 of 190."
+                }
+              ],
+              "rationale": "Allocate $155 to ad_123 in New York scope_398: its net value per dollar is 6.84 versus ad_124's 4.49, and both meet the return limit. Placed orders are a broader funnel count: ad_123 has 488 placed versus 160 qualifying, and ad_124 190 versus 112; qualifying orders must be paid, fulfilled, featured-SKU and retained after returns, but the reports do not break down the gaps. No budget remains; a change in settled outcomes or return rates could change the plan.",
+              "calc_result_ids": [
+                "calc_01",
+                "calc_02"
+              ]
+            }
+          }
+        }
+      ]
+    },
+    {
+      "kind": "tool_result",
+      "turn": 2,
+      "id": "call_8152f463b5c34e0bb64850f9fcad8344",
+      "name": "check_plan",
+      "is_error": false,
+      "result": {
+        "status": "OK",
+        "warnings": []
+      }
+    },
+    {
+      "kind": "turn",
+      "turn": 3,
+      "model": "gpt-6.1-terra",
+      "stop_reason": "tool_use",
+      "text": null,
+      "tool_calls": [
+        {
+          "id": "call_9adddbb9cc27450b8356a6ba736c7f73",
+          "name": "submit_plan",
+          "input": {
+            "plan": {
+              "allocations": [
+                {
+                  "ad_variant_id": "ad_123",
+                  "scope": {
+                    "scope_id": "scope_398"
+                  },
+                  "allocation_usd": 155
+                }
+              ],
+              "decision_metrics": [
+                {
+                  "ad_variant_id": "ad_123",
+                  "primary": {
+                    "name": "net_value",
+                    "status": "confirmed",
+                    "unit": "USD",
+                    "value": 5863.12
+                  },
+                  "qualifying_outcomes": 160,
+                  "scope": {
+                    "scope_id": "scope_398"
+                  },
+                  "secondary": {
+                    "limit": 8,
+                    "meets_limit": true,
+                    "name": "coastal_collection_return_rate",
+                    "operator": "<=",
+                    "status": "confirmed",
+                    "unit": "percent",
+                    "value": 5.74
+                  },
+                  "spend_usd": 856.88
+                },
+                {
+                  "ad_variant_id": "ad_124",
+                  "primary": {
+                    "name": "net_value",
+                    "status": "confirmed",
+                    "unit": "USD",
+                    "value": 3847.12
+                  },
+                  "qualifying_outcomes": 112,
+                  "scope": {
+                    "scope_id": "scope_398"
+                  },
+                  "secondary": {
+                    "limit": 8,
+                    "meets_limit": true,
+                    "name": "coastal_collection_return_rate",
+                    "operator": "<=",
+                    "status": "confirmed",
+                    "unit": "percent",
+                    "value": 6.32
+                  },
+                  "spend_usd": 856.88
+                }
+              ],
+              "creative_recommendations": [],
+              "comparisons": [],
+              "evidence_refs": [
+                {
+                  "source_id": "case_155",
+                  "detail": "$155 budget, eligible New York scope, retained paid and fulfilled featured-SKU orders, $42 outcome value and return-rate limit of 8%."
+                },
+                {
+                  "source_id": "outcome-report_1871",
+                  "detail": "ad_123 placed orders: 488."
+                },
+                {
+                  "source_id": "outcome-report_1872",
+                  "detail": "ad_123 retained qualifying orders: 160."
+                },
+                {
+                  "source_id": "secondary-report_989",
+                  "detail": "ad_123 confirmed return rate: 28 of 488."
+                },
+                {
+                  "source_id": "outcome-report_1873",
+                  "detail": "ad_124 placed orders: 190."
+                },
+                {
+                  "source_id": "outcome-report_1874",
+                  "detail": "ad_124 retained qualifying orders: 112."
+                },
+                {
+                  "source_id": "secondary-report_990",
+                  "detail": "ad_124 confirmed return rate: 12 of 190."
+                }
+              ],
+              "rationale": "Allocate $155 to ad_123 in New York scope_398: its net value per dollar is 6.84 versus ad_124's 4.49, and both meet the return limit. Placed orders are a broader funnel count: ad_123 has 488 placed versus 160 qualifying, and ad_124 190 versus 112; qualifying orders must be paid, fulfilled, featured-SKU and retained after returns, but the reports do not break down the gaps. No budget remains; a change in settled outcomes or return rates could change the plan.",
+              "calc_result_ids": [
+                "calc_01",
+                "calc_02"
+              ]
+            }
+          }
+        }
+      ]
+    },
+    {
+      "kind": "review",
+      "turn": 3,
+      "ok": true,
+      "errors": [],
+      "warnings": [],
+      "round": 0
+    },
+    {
+      "kind": "tool_result",
+      "turn": 3,
+      "id": "call_9adddbb9cc27450b8356a6ba736c7f73",
+      "name": "submit_plan",
+      "is_error": false,
+      "result": {
+        "status": "accepted"
+      }
+    },
+    {
+      "kind": "evidence_completed",
+      "added": [
+        "delivery_920",
+        "scope_398"
+      ]
+    },
+    {
+      "kind": "final",
+      "status": "accepted",
+      "turns": 3,
+      "validation": []
+    }
+  ],
+  "final_row": {
+    "case_id": "case_155",
+    "allocations_json": "[{\"ad_variant_id\":\"ad_123\",\"scope\":{\"scope_id\":\"scope_398\"},\"allocation_usd\":155}]",
+    "unallocated_budget_usd": "0",
+    "decision_metrics_json": "[{\"ad_variant_id\":\"ad_123\",\"scope\":{\"scope_id\":\"scope_398\"},\"primary\":{\"name\":\"net_value\",\"value\":5863.12,\"unit\":\"USD\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"coastal_collection_return_rate\",\"value\":5.74,\"unit\":\"percent\",\"status\":\"confirmed\",\"operator\":\"<=\",\"limit\":8,\"meets_limit\":true},\"spend_usd\":856.88,\"qualifying_outcomes\":160.0},{\"ad_variant_id\":\"ad_124\",\"scope\":{\"scope_id\":\"scope_398\"},\"primary\":{\"name\":\"net_value\",\"value\":3847.12,\"unit\":\"USD\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"coastal_collection_return_rate\",\"value\":6.32,\"unit\":\"percent\",\"status\":\"confirmed\",\"operator\":\"<=\",\"limit\":8,\"meets_limit\":true},\"spend_usd\":856.88,\"qualifying_outcomes\":112.0}]",
+    "creative_recommendations_json": "[]",
+    "comparisons_json": "[]",
+    "evidence_refs_json": "[{\"source_id\":\"case_155\",\"detail\":\"$155 budget, eligible New York scope, retained paid and fulfilled featured-SKU orders, $42 outcome value and return-rate limit of 8%.\"},{\"source_id\":\"outcome-report_1871\",\"detail\":\"ad_123 placed orders: 488.\"},{\"source_id\":\"outcome-report_1872\",\"detail\":\"ad_123 retained qualifying orders: 160.\"},{\"source_id\":\"secondary-report_989\",\"detail\":\"ad_123 confirmed return rate: 28 of 488.\"},{\"source_id\":\"outcome-report_1873\",\"detail\":\"ad_124 placed orders: 190.\"},{\"source_id\":\"outcome-report_1874\",\"detail\":\"ad_124 retained qualifying orders: 112.\"},{\"source_id\":\"secondary-report_990\",\"detail\":\"ad_124 confirmed return rate: 12 of 190.\"},{\"source_id\":\"delivery_920\",\"detail\":\"delivery behind the spend and outcomes of ad_123 in scope_398\"},{\"source_id\":\"scope_398\",\"detail\":\"shared scope cap for scope_398\"}]",
+    "rationale": "Allocate $155 to ad_123 in New York scope_398: its net value per dollar is 6.84 versus ad_124's 4.49, and both meet the return limit. Placed orders are a broader funnel count: ad_123 has 488 placed versus 160 qualifying, and ad_124 190 versus 112; qualifying orders must be paid, fulfilled, featured-SKU and retained after returns, but the reports do not break down the gaps. No budget remains; a change in settled outcomes or return rates could change the plan."
+  }
+}

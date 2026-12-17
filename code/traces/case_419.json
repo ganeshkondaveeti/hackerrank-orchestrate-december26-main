@@ -1,0 +1,726 @@
+{
+  "case_id": "case_419",
+  "run_id": "20261213T082651Z-d322f2",
+  "calls": [
+    {
+      "role": "understand",
+      "model": "gpt-6.1-terra",
+      "case_id": "case_419",
+      "input_tokens": 317,
+      "output_tokens": 150,
+      "cache_creation_input_tokens": 0,
+      "cache_read_input_tokens": 2027,
+      "batch": false,
+      "cache_hit": false,
+      "latency_ms": 2956,
+      "stop_reason": "end_turn",
+      "prompt_hash": "877bb0d6aa4ec63222d022a5702d596259f68f58be219567739a19701dae1eb9",
+      "run_id": "20261213T082651Z-d322f2"
+    },
+    {
+      "role": "agent",
+      "model": "gpt-6.1-terra",
+      "case_id": "case_419",
+      "input_tokens": 1137,
+      "output_tokens": 109,
+      "cache_creation_input_tokens": 0,
+      "cache_read_input_tokens": 4642,
+      "batch": false,
+      "cache_hit": false,
+      "latency_ms": 2692,
+      "stop_reason": "tool_use",
+      "prompt_hash": "a297b028b2365eea30b360c28d61ebaa1393c6ab6e99d56f961b32f999635987",
+      "run_id": "20261213T082651Z-d322f2"
+    },
+    {
+      "role": "agent",
+      "model": "gpt-6.1-terra",
+      "case_id": "case_419",
+      "input_tokens": 1134,
+      "output_tokens": 733,
+      "cache_creation_input_tokens": 0,
+      "cache_read_input_tokens": 5776,
+      "batch": false,
+      "cache_hit": false,
+      "latency_ms": 9270,
+      "stop_reason": "tool_use",
+      "prompt_hash": "4d74f3bf4b767f237d03a5860ad35a654782ff2edf9ad69d8e2f0d4d9d4d26c0",
+      "run_id": "20261213T082651Z-d322f2"
+    },
+    {
+      "role": "agent",
+      "model": "gpt-6.1-terra",
+      "case_id": "case_419",
+      "input_tokens": 714,
+      "output_tokens": 692,
+      "cache_creation_input_tokens": 0,
+      "cache_read_input_tokens": 6907,
+      "batch": false,
+      "cache_hit": false,
+      "latency_ms": 9060,
+      "stop_reason": "tool_use",
+      "prompt_hash": "242a7fff64f9dc576866fc39cf317274e2877804ba5294c352783a95a6e6d314",
+      "run_id": "20261213T082651Z-d322f2"
+    }
+  ],
+  "notes": [],
+  "request": {
+    "case_id": "case_419",
+    "campaign_id": "campaign_01",
+    "question": "The latest performance deck credits one creative for verified eligible kit requests. Which version should we fund, where, and how much? Account note: Use the available room in each approved market where the delivery-level results support it. Count each eligible wall-anchoring kit request once, after fulfillment confirms it.",
+    "as_of": "2026-01-28",
+    "decision_deadline": "2026-01-31",
+    "budget_usd": 120.0,
+    "objective": "cost_per_outcome",
+    "success_event": "confirmed_eligible_kit_request",
+    "outcome_value_usd": null,
+    "incentive_cost_usd": null,
+    "secondary_metric": "kit_eligibility_rejection_rate",
+    "secondary_operator": "<=",
+    "secondary_limit_pct": 12.0,
+    "request_set": "scored",
+    "source_id": "case_419"
+  },
+  "facts": {
+    "asks": [
+      {
+        "kind": "allocation",
+        "description": "Choose which creative version to fund, where, and how much, using available room in each approved market where delivery-level results support it."
+      }
+    ],
+    "value_terms": [],
+    "test_pricing": null,
+    "result_needed_by": null,
+    "directives": {
+      "single_lead": false,
+      "max_placements": null,
+      "named_markets": [],
+      "fill_to_cap": true,
+      "reserve_usd": null,
+      "single_block": false,
+      "other": []
+    },
+    "block_quotes": [],
+    "projection_rule": null,
+    "counting_rule": "Count each eligible wall-anchoring kit request once, after fulfillment confirms it.",
+    "named_ads": [],
+    "named_scopes": [],
+    "stated_secondary_window_days": null
+  },
+  "overview": "# Campaign block\ncampaign_id: campaign_01\nbrand: IKEA\nheadline: Get the free wall-anchoring kit\nabout: Encourage adults in New York City and Chicago who own an eligible IKEA chest of drawers or dresser to request a free wall-anchoring kit for missing or replacement hardware.\nprimary metric: Cost per unique, eligible, confirmed kit request.\nqualifying outcome: The exercise’s fulfillment log confirms an eligible kit request. Count each request once.\ntotal budget usd: 600 | testing allowance usd: 300\ndecision deadline: Within 72 hours of the reporting cutoff.\n\n## Campaign ads (ad_id | media | cta | copy)\n- ad_01 | image | Learn More | Own an eligible IKEA dresser and need a replacement wall anchor? Check your model and request the free anchoring kit.\n- ad_02 | image | Learn More | Get your free kit Safer homes start here\n- ad_03 | image | Learn More | Looking after little ones also means keeping them safe. Anchoring helps. Safer homes start here\n- ad_04 | image | Learn More | Looking after little ones also means keeping them safe. Anchoring helps. Safer homes start here\n- ad_05 | image | Learn More | Anchoring furniture keeps homes safer Make your home safer Safer homes start here\n- ad_143 | image | Learn More | Check your dresser model before requesting the free anchoring kit.\nOwn an eligible IKEA dresser and need a replacement wall anchor? Check your model and request the free anchoring kit.\n- ad_144 | image | See Details | Check your dresser model before requesting the free anchoring kit.\nOwn an eligible IKEA dresser and need a replacement wall anchor? Check your model and request the free anchoring kit.\n- ad_212 | image | Learn More | Check your dresser model before you request IKEA’s free wall-anchoring kit.\n- ad_213 | image | Learn More | Check your dresser model before you request IKEA’s free wall-anchoring kit.\n\n## Peer ads, benchmarks only, never funded (ad_id | brand | media | cta | copy)\n- none\n\n# Case block\ncase_id: case_419 | as_of: 2026-01-28 | decision_deadline: 2026-01-31\nbudget_usd: 120 | objective: cost_per_outcome | success_event: confirmed_eligible_kit_request\noutcome_value_usd: - | incentive_cost_usd: -\nsecondary: kit_eligibility_rejection_rate <= 12 percent\nquestion: The latest performance deck credits one creative for verified eligible kit requests. Which version should we fund, where, and how much? Account note: Use the available room in each approved market where the delivery-level results support it. Count each eligible wall-anchoring kit request once, after fulfillment confirms it.\n\n## Request facts (checked against the case)\n{\"asks\":[{\"kind\":\"allocation\",\"description\":\"Choose which creative version to fund, where, and how much, using available room in each approved market where delivery-level results support it.\"}],\"directives\":{\"fill_to_cap\":true},\"counting_rule\":\"Count each eligible wall-anchoring kit request once, after fulfillment confirms it.\"}\n\n## Client scopes (scope_id | eligible | scope cap usd | country | region | audience | platform | channel | device | os | language | age band)\n- scope_906 | yes | 60 | US | New York City | Dresser owners who opened the model checker | Google Ads | google_display | mobile | iOS | en-US | 25-44\n- scope_907 | yes | 35 | US | Chicago | Dresser owners who opened the model checker | Google Ads | google_display | mobile | Android | en-US | 25-44\n\n## Deliveries (delivery_id | ad | scope | date | spend usd | impressions | clicks | confirmed_eligible_kit_request: status count report | kit_eligibility_rejection_rate: status numerator/denominator report)\n- delivery_1702 | ad_01 | scope_906 | 2025-02-18 | 224.19 | 24007 | 972 | confirmed 63 outcome-report_3577 | confirmed 35/370 secondary-report_1771\n- delivery_1703 | ad_05 | scope_906 | 2025-02-18 | 224.19 | 25179 | 695 | confirmed 45 outcome-report_3579 | confirmed 21/224 secondary-report_1772\n- delivery_1704 | ad_05 | scope_907 | 2025-02-18 | 238.2 | 22009 | 656 | confirmed 36 outcome-report_3581 | confirmed 22/226 secondary-report_1773\n\n## Ad limits (limit_id | ad | scope | state | max spend usd | remaining capacity | effective | reason)\n- ad-limit_332 | ad_01 | scope_906 | current | 60 | - | 2026-01-27 | Placement approval for this variant and segment.\n- ad-limit_333 | ad_05 | scope_906 | current | 60 | - | 2026-01-27 | Placement approval for this variant and segment.\n\n## A/B tests touching this case (comparison_id: arm_id -> delivery_id; changed; held fixed)\n- none\n\n## Video segment reports available (delivery_id: rows)\n- none",
+  "events": [
+    {
+      "kind": "turn",
+      "turn": 1,
+      "model": "gpt-6.1-terra",
+      "stop_reason": "tool_use",
+      "text": null,
+      "tool_calls": [
+        {
+          "id": "call_5bcf7ef10c074f14bab033612fcf1bc1",
+          "name": "compute_all_pairs",
+          "input": {}
+        },
+        {
+          "id": "call_6cbb9c74a26443fe9a41735a9f0f40b8",
+          "name": "get_ad_limits",
+          "input": {}
+        },
+        {
+          "id": "call_2628eb5cd8974830b681c0a0536f5ef2",
+          "name": "list_case_scopes",
+          "input": {
+            "case_id": "case_419"
+          }
+        }
+      ]
+    },
+    {
+      "kind": "tool_result",
+      "turn": 1,
+      "id": "call_5bcf7ef10c074f14bab033612fcf1bc1",
+      "name": "compute_all_pairs",
+      "is_error": false,
+      "result": {
+        "budget_usd": 120.0,
+        "how_to_read": "pair_cap_usd is the most new money this plan may give the pair. Past spend in decision_entry is history: do not subtract it from pair_cap_usd. To fill a pair to its cap, allocate pair_cap_usd (or less if scope_cap_usd, shared by every ad in the scope, or the budget runs out first).",
+        "objective": "cost_per_outcome",
+        "pairs": [
+          {
+            "ad_id": "ad_01",
+            "binding": "scope_cap",
+            "blockers": [],
+            "decision_entry": {
+              "ad_variant_id": "ad_01",
+              "primary": {
+                "name": "cost_per_outcome",
+                "status": "confirmed",
+                "unit": "USD",
+                "value": 3.56
+              },
+              "qualifying_outcomes": 63,
+              "scope": {
+                "scope_id": "scope_906"
+              },
+              "secondary": {
+                "limit": 12,
+                "meets_limit": true,
+                "name": "kit_eligibility_rejection_rate",
+                "operator": "<=",
+                "status": "confirmed",
+                "unit": "percent",
+                "value": 9.46
+              },
+              "spend_usd": 224.19
+            },
+            "fundable": true,
+            "notes": [],
+            "pair_cap_usd": 60.0,
+            "rank_value": {
+              "exact": 3.5585714285714287,
+              "order": "lower is better",
+              "status": "confirmed",
+              "value": 3.56
+            },
+            "result_id": "calc_01",
+            "scope_cap_usd": 60.0,
+            "scope_id": "scope_906",
+            "upcoming_limits": []
+          },
+          {
+            "ad_id": "ad_05",
+            "binding": "scope_cap",
+            "blockers": [],
+            "decision_entry": {
+              "ad_variant_id": "ad_05",
+              "primary": {
+                "name": "cost_per_outcome",
+                "status": "confirmed",
+                "unit": "USD",
+                "value": 4.98
+              },
+              "qualifying_outcomes": 45,
+              "scope": {
+                "scope_id": "scope_906"
+              },
+              "secondary": {
+                "limit": 12,
+                "meets_limit": true,
+                "name": "kit_eligibility_rejection_rate",
+                "operator": "<=",
+                "status": "confirmed",
+                "unit": "percent",
+                "value": 9.38
+              },
+              "spend_usd": 224.19
+            },
+            "fundable": true,
+            "notes": [],
+            "pair_cap_usd": 60.0,
+            "rank_value": {
+              "exact": 4.982,
+              "order": "lower is better",
+              "status": "confirmed",
+              "value": 4.98
+            },
+            "result_id": "calc_02",
+            "scope_cap_usd": 60.0,
+            "scope_id": "scope_906",
+            "upcoming_limits": []
+          },
+          {
+            "ad_id": "ad_05",
+            "binding": "scope_cap",
+            "blockers": [],
+            "decision_entry": {
+              "ad_variant_id": "ad_05",
+              "primary": {
+                "name": "cost_per_outcome",
+                "status": "confirmed",
+                "unit": "USD",
+                "value": 6.62
+              },
+              "qualifying_outcomes": 36,
+              "scope": {
+                "scope_id": "scope_907"
+              },
+              "secondary": {
+                "limit": 12,
+                "meets_limit": true,
+                "name": "kit_eligibility_rejection_rate",
+                "operator": "<=",
+                "status": "confirmed",
+                "unit": "percent",
+                "value": 9.73
+              },
+              "spend_usd": 238.2
+            },
+            "fundable": true,
+            "notes": [],
+            "pair_cap_usd": 35.0,
+            "rank_value": {
+              "exact": 6.616666666666666,
+              "order": "lower is better",
+              "status": "confirmed",
+              "value": 6.62
+            },
+            "result_id": "calc_03",
+            "scope_cap_usd": 35.0,
+            "scope_id": "scope_907",
+            "upcoming_limits": []
+          }
+        ]
+      }
+    },
+    {
+      "kind": "tool_result",
+      "turn": 1,
+      "id": "call_6cbb9c74a26443fe9a41735a9f0f40b8",
+      "name": "get_ad_limits",
+      "is_error": false,
+      "result": {
+        "as_of": "2026-01-28",
+        "limits": [
+          {
+            "ad_id": "ad_01",
+            "effective_on": "2026-01-27",
+            "hard_stop": false,
+            "limit_id": "ad-limit_332",
+            "max_spend_usd": 60.0,
+            "reason": "Placement approval for this variant and segment.",
+            "remaining_capacity": null,
+            "reported_on": "2026-01-27",
+            "scope_id": "scope_906",
+            "source_id": "ad-limit_332",
+            "state": "current"
+          },
+          {
+            "ad_id": "ad_05",
+            "effective_on": "2026-01-27",
+            "hard_stop": false,
+            "limit_id": "ad-limit_333",
+            "max_spend_usd": 60.0,
+            "reason": "Placement approval for this variant and segment.",
+            "remaining_capacity": null,
+            "reported_on": "2026-01-27",
+            "scope_id": "scope_906",
+            "source_id": "ad-limit_333",
+            "state": "current"
+          }
+        ]
+      }
+    },
+    {
+      "kind": "tool_result",
+      "turn": 1,
+      "id": "call_2628eb5cd8974830b681c0a0536f5ef2",
+      "name": "list_case_scopes",
+      "is_error": false,
+      "result": {
+        "case_id": "case_419",
+        "scopes": [
+          {
+            "age_band": "25-44",
+            "audience": "Dresser owners who opened the model checker",
+            "case_id": "case_419",
+            "channel": "google_display",
+            "country": "US",
+            "device": "mobile",
+            "eligible": true,
+            "language": "en-US",
+            "max_spend_usd": 60.0,
+            "os": "iOS",
+            "platform": "Google Ads",
+            "region": "New York City",
+            "scope_id": "scope_906",
+            "source_id": "scope_906"
+          },
+          {
+            "age_band": "25-44",
+            "audience": "Dresser owners who opened the model checker",
+            "case_id": "case_419",
+            "channel": "google_display",
+            "country": "US",
+            "device": "mobile",
+            "eligible": true,
+            "language": "en-US",
+            "max_spend_usd": 35.0,
+            "os": "Android",
+            "platform": "Google Ads",
+            "region": "Chicago",
+            "scope_id": "scope_907",
+            "source_id": "scope_907"
+          }
+        ]
+      }
+    },
+    {
+      "kind": "turn",
+      "turn": 2,
+      "model": "gpt-6.1-terra",
+      "stop_reason": "tool_use",
+      "text": null,
+      "tool_calls": [
+        {
+          "id": "call_02bc669f5687491d98580fabe13edfda",
+          "name": "check_plan",
+          "input": {
+            "plan": {
+              "allocations": [
+                {
+                  "ad_variant_id": "ad_01",
+                  "scope": {
+                    "scope_id": "scope_906"
+                  },
+                  "allocation_usd": 60
+                },
+                {
+                  "ad_variant_id": "ad_05",
+                  "scope": {
+                    "scope_id": "scope_907"
+                  },
+                  "allocation_usd": 35
+                }
+              ],
+              "decision_metrics": [
+                {
+                  "ad_variant_id": "ad_01",
+                  "primary": {
+                    "name": "cost_per_outcome",
+                    "status": "confirmed",
+                    "unit": "USD",
+                    "value": 3.56
+                  },
+                  "qualifying_outcomes": 63,
+                  "scope": {
+                    "scope_id": "scope_906"
+                  },
+                  "secondary": {
+                    "limit": 12,
+                    "meets_limit": true,
+                    "name": "kit_eligibility_rejection_rate",
+                    "operator": "<=",
+                    "status": "confirmed",
+                    "unit": "percent",
+                    "value": 9.46
+                  },
+                  "spend_usd": 224.19
+                },
+                {
+                  "ad_variant_id": "ad_05",
+                  "primary": {
+                    "name": "cost_per_outcome",
+                    "status": "confirmed",
+                    "unit": "USD",
+                    "value": 4.98
+                  },
+                  "qualifying_outcomes": 45,
+                  "scope": {
+                    "scope_id": "scope_906"
+                  },
+                  "secondary": {
+                    "limit": 12,
+                    "meets_limit": true,
+                    "name": "kit_eligibility_rejection_rate",
+                    "operator": "<=",
+                    "status": "confirmed",
+                    "unit": "percent",
+                    "value": 9.38
+                  },
+                  "spend_usd": 224.19
+                },
+                {
+                  "ad_variant_id": "ad_05",
+                  "primary": {
+                    "name": "cost_per_outcome",
+                    "status": "confirmed",
+                    "unit": "USD",
+                    "value": 6.62
+                  },
+                  "qualifying_outcomes": 36,
+                  "scope": {
+                    "scope_id": "scope_907"
+                  },
+                  "secondary": {
+                    "limit": 12,
+                    "meets_limit": true,
+                    "name": "kit_eligibility_rejection_rate",
+                    "operator": "<=",
+                    "status": "confirmed",
+                    "unit": "percent",
+                    "value": 9.73
+                  },
+                  "spend_usd": 238.2
+                }
+              ],
+              "creative_recommendations": [],
+              "comparisons": [],
+              "evidence_refs": [
+                {
+                  "source_id": "case_419",
+                  "detail": "Budget, confirmed unique eligible requests, 12% rejection limit and fill-to-cap directive."
+                },
+                {
+                  "source_id": "scope_906",
+                  "detail": "Eligible New York City placement and scope cap."
+                },
+                {
+                  "source_id": "scope_907",
+                  "detail": "Eligible Chicago placement and scope cap."
+                },
+                {
+                  "source_id": "outcome-report_3577",
+                  "detail": "ad_01 New York confirmed requests."
+                },
+                {
+                  "source_id": "secondary-report_1771",
+                  "detail": "ad_01 New York rejection rate."
+                },
+                {
+                  "source_id": "outcome-report_3579",
+                  "detail": "ad_05 New York confirmed requests."
+                },
+                {
+                  "source_id": "secondary-report_1772",
+                  "detail": "ad_05 New York rejection rate."
+                },
+                {
+                  "source_id": "outcome-report_3581",
+                  "detail": "ad_05 Chicago confirmed requests."
+                },
+                {
+                  "source_id": "secondary-report_1773",
+                  "detail": "ad_05 Chicago rejection rate."
+                },
+                {
+                  "source_id": "ad-limit_332",
+                  "detail": "Current ad_01 New York limit."
+                },
+                {
+                  "source_id": "ad-limit_333",
+                  "detail": "Current ad_05 New York limit."
+                }
+              ],
+              "rationale": "Fund ad_01 in New York and ad_05 in Chicago: both meet the rejection limit, and ad_01 has the lowest confirmed cost in New York. Leave $25 unallocated because the $60 New York and $35 Chicago scope caps bind. Additional approved scope capacity or changed confirmed results could change the plan.",
+              "calc_result_ids": [
+                "calc_01",
+                "calc_02",
+                "calc_03"
+              ]
+            }
+          }
+        }
+      ]
+    },
+    {
+      "kind": "tool_result",
+      "turn": 2,
+      "id": "call_02bc669f5687491d98580fabe13edfda",
+      "name": "check_plan",
+      "is_error": false,
+      "result": {
+        "status": "OK",
+        "warnings": []
+      }
+    },
+    {
+      "kind": "turn",
+      "turn": 3,
+      "model": "gpt-6.1-terra",
+      "stop_reason": "tool_use",
+      "text": null,
+      "tool_calls": [
+        {
+          "id": "call_023931fe0b27403f9d3473d2f7d53941",
+          "name": "submit_plan",
+          "input": {
+            "plan": {
+              "allocations": [
+                {
+                  "ad_variant_id": "ad_01",
+                  "scope": {
+                    "scope_id": "scope_906"
+                  },
+                  "allocation_usd": 60
+                },
+                {
+                  "ad_variant_id": "ad_05",
+                  "scope": {
+                    "scope_id": "scope_907"
+                  },
+                  "allocation_usd": 35
+                }
+              ],
+              "decision_metrics": [
+                {
+                  "ad_variant_id": "ad_01",
+                  "primary": {
+                    "name": "cost_per_outcome",
+                    "status": "confirmed",
+                    "unit": "USD",
+                    "value": 3.56
+                  },
+                  "qualifying_outcomes": 63,
+                  "scope": {
+                    "scope_id": "scope_906"
+                  },
+                  "secondary": {
+                    "limit": 12,
+                    "meets_limit": true,
+                    "name": "kit_eligibility_rejection_rate",
+                    "operator": "<=",
+                    "status": "confirmed",
+                    "unit": "percent",
+                    "value": 9.46
+                  },
+                  "spend_usd": 224.19
+                },
+                {
+                  "ad_variant_id": "ad_05",
+                  "primary": {
+                    "name": "cost_per_outcome",
+                    "status": "confirmed",
+                    "unit": "USD",
+                    "value": 4.98
+                  },
+                  "qualifying_outcomes": 45,
+                  "scope": {
+                    "scope_id": "scope_906"
+                  },
+                  "secondary": {
+                    "limit": 12,
+                    "meets_limit": true,
+                    "name": "kit_eligibility_rejection_rate",
+                    "operator": "<=",
+                    "status": "confirmed",
+                    "unit": "percent",
+                    "value": 9.38
+                  },
+                  "spend_usd": 224.19
+                },
+                {
+                  "ad_variant_id": "ad_05",
+                  "primary": {
+                    "name": "cost_per_outcome",
+                    "status": "confirmed",
+                    "unit": "USD",
+                    "value": 6.62
+                  },
+                  "qualifying_outcomes": 36,
+                  "scope": {
+                    "scope_id": "scope_907"
+                  },
+                  "secondary": {
+                    "limit": 12,
+                    "meets_limit": true,
+                    "name": "kit_eligibility_rejection_rate",
+                    "operator": "<=",
+                    "status": "confirmed",
+                    "unit": "percent",
+                    "value": 9.73
+                  },
+                  "spend_usd": 238.2
+                }
+              ],
+              "creative_recommendations": [],
+              "comparisons": [],
+              "evidence_refs": [
+                {
+                  "source_id": "case_419",
+                  "detail": "Budget, confirmed unique eligible requests, 12% rejection limit and fill-to-cap directive."
+                },
+                {
+                  "source_id": "scope_906",
+                  "detail": "Eligible New York City placement and scope cap."
+                },
+                {
+                  "source_id": "scope_907",
+                  "detail": "Eligible Chicago placement and scope cap."
+                },
+                {
+                  "source_id": "outcome-report_3577",
+                  "detail": "ad_01 New York confirmed requests."
+                },
+                {
+                  "source_id": "secondary-report_1771",
+                  "detail": "ad_01 New York rejection rate."
+                },
+                {
+                  "source_id": "outcome-report_3579",
+                  "detail": "ad_05 New York confirmed requests."
+                },
+                {
+                  "source_id": "secondary-report_1772",
+                  "detail": "ad_05 New York rejection rate."
+                },
+                {
+                  "source_id": "outcome-report_3581",
+                  "detail": "ad_05 Chicago confirmed requests."
+                },
+                {
+                  "source_id": "secondary-report_1773",
+                  "detail": "ad_05 Chicago rejection rate."
+                },
+                {
+                  "source_id": "ad-limit_332",
+                  "detail": "Current ad_01 New York limit."
+                },
+                {
+                  "source_id": "ad-limit_333",
+                  "detail": "Current ad_05 New York limit."
+                }
+              ],
+              "rationale": "Fund ad_01 in New York and ad_05 in Chicago: both meet the rejection limit, and ad_01 has the lowest confirmed cost in New York. Leave $25 unallocated because the $60 New York and $35 Chicago scope caps bind. Additional approved scope capacity or changed confirmed results could change the plan.",
+              "calc_result_ids": [
+                "calc_01",
+                "calc_02",
+                "calc_03"
+              ]
+            }
+          }
+        }
+      ]
+    },
+    {
+      "kind": "review",
+      "turn": 3,
+      "ok": true,
+      "errors": [],
+      "warnings": [],
+      "round": 0
+    },
+    {
+      "kind": "tool_result",
+      "turn": 3,
+      "id": "call_023931fe0b27403f9d3473d2f7d53941",
+      "name": "submit_plan",
+      "is_error": false,
+      "result": {
+        "status": "accepted"
+      }
+    },
+    {
+      "kind": "evidence_completed",
+      "added": [
+        "delivery_1702",
+        "delivery_1704"
+      ]
+    },
+    {
+      "kind": "final",
+      "status": "accepted",
+      "turns": 3,
+      "validation": []
+    }
+  ],
+  "final_row": {
+    "case_id": "case_419",
+    "allocations_json": "[{\"ad_variant_id\":\"ad_01\",\"scope\":{\"scope_id\":\"scope_906\"},\"allocation_usd\":60},{\"ad_variant_id\":\"ad_05\",\"scope\":{\"scope_id\":\"scope_907\"},\"allocation_usd\":35}]",
+    "unallocated_budget_usd": "25",
+    "decision_metrics_json": "[{\"ad_variant_id\":\"ad_01\",\"scope\":{\"scope_id\":\"scope_906\"},\"primary\":{\"name\":\"cost_per_outcome\",\"value\":3.56,\"unit\":\"USD\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"kit_eligibility_rejection_rate\",\"value\":9.46,\"unit\":\"percent\",\"status\":\"confirmed\",\"operator\":\"<=\",\"limit\":12,\"meets_limit\":true},\"spend_usd\":224.19,\"qualifying_outcomes\":63.0},{\"ad_variant_id\":\"ad_05\",\"scope\":{\"scope_id\":\"scope_906\"},\"primary\":{\"name\":\"cost_per_outcome\",\"value\":4.98,\"unit\":\"USD\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"kit_eligibility_rejection_rate\",\"value\":9.38,\"unit\":\"percent\",\"status\":\"confirmed\",\"operator\":\"<=\",\"limit\":12,\"meets_limit\":true},\"spend_usd\":224.19,\"qualifying_outcomes\":45.0},{\"ad_variant_id\":\"ad_05\",\"scope\":{\"scope_id\":\"scope_907\"},\"primary\":{\"name\":\"cost_per_outcome\",\"value\":6.62,\"unit\":\"USD\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"kit_eligibility_rejection_rate\",\"value\":9.73,\"unit\":\"percent\",\"status\":\"confirmed\",\"operator\":\"<=\",\"limit\":12,\"meets_limit\":true},\"spend_usd\":238.2,\"qualifying_outcomes\":36.0}]",
+    "creative_recommendations_json": "[]",
+    "comparisons_json": "[]",
+    "evidence_refs_json": "[{\"source_id\":\"case_419\",\"detail\":\"Budget, confirmed unique eligible requests, 12% rejection limit and fill-to-cap directive.\"},{\"source_id\":\"scope_906\",\"detail\":\"Eligible New York City placement and scope cap.\"},{\"source_id\":\"scope_907\",\"detail\":\"Eligible Chicago placement and scope cap.\"},{\"source_id\":\"outcome-report_3577\",\"detail\":\"ad_01 New York confirmed requests.\"},{\"source_id\":\"secondary-report_1771\",\"detail\":\"ad_01 New York rejection rate.\"},{\"source_id\":\"outcome-report_3579\",\"detail\":\"ad_05 New York confirmed requests.\"},{\"source_id\":\"secondary-report_1772\",\"detail\":\"ad_05 New York rejection rate.\"},{\"source_id\":\"outcome-report_3581\",\"detail\":\"ad_05 Chicago confirmed requests.\"},{\"source_id\":\"secondary-report_1773\",\"detail\":\"ad_05 Chicago rejection rate.\"},{\"source_id\":\"ad-limit_332\",\"detail\":\"Current ad_01 New York limit.\"},{\"source_id\":\"ad-limit_333\",\"detail\":\"Current ad_05 New York limit.\"},{\"source_id\":\"delivery_1702\",\"detail\":\"delivery behind the spend and outcomes of ad_01 in scope_906\"},{\"source_id\":\"delivery_1704\",\"detail\":\"delivery behind the spend and outcomes of ad_05 in scope_907\"}]",
+    "rationale": "Fund ad_01 in New York and ad_05 in Chicago: both meet the rejection limit, and ad_01 has the lowest confirmed cost in New York. Leave $25 unallocated because the $60 New York and $35 Chicago scope caps bind. Additional approved scope capacity or changed confirmed results could change the plan."
+  }
+}

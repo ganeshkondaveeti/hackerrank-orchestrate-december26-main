@@ -1,0 +1,50 @@
+{
+  "id": "SYN-13",
+  "base_case": "case_32",
+  "changes": {
+    "question_appends": "The retailer sells one complete $30 block; project outcomes as floor(block / historical spend x historical outcomes)."
+  },
+  "edge_cases": [
+    "EC-REQ-15"
+  ],
+  "note": "floor(30 / 36 x 18) = 15, status projected",
+  "facts": {},
+  "expected": {
+    "pairs": {
+      "ad_101/scope_123": {
+        "primary_status": "confirmed",
+        "primary_value": 3.0,
+        "secondary_status": "confirmed",
+        "secondary_value": 3.0,
+        "meets_limit": true,
+        "fundable": true,
+        "rank_value": 3.0,
+        "pair_cap_usd": 40.0,
+        "current_limit_id": null
+      },
+      "ad_102/scope_123": {
+        "primary_status": "confirmed",
+        "primary_value": 2.0,
+        "secondary_status": "confirmed",
+        "secondary_value": 2.0,
+        "meets_limit": true,
+        "fundable": true,
+        "rank_value": 2.0,
+        "pair_cap_usd": 40.0,
+        "current_limit_id": null
+      }
+    },
+    "block": {
+      "pair": "ad_102/scope_123",
+      "block_usd": 30.0,
+      "projected": 15.0,
+      "status": "projected"
+    },
+    "hand_checked": {
+      "ad_102/scope_123": {
+        "projected": 15.0,
+        "why": "30 / 36 x 18 = 15"
+      }
+    }
+  }
+}

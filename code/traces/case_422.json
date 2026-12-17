@@ -1,0 +1,520 @@
+{
+  "case_id": "case_422",
+  "run_id": "20261213T082651Z-d322f2",
+  "calls": [
+    {
+      "role": "understand",
+      "model": "gpt-6.1-terra",
+      "case_id": "case_422",
+      "input_tokens": 270,
+      "output_tokens": 160,
+      "cache_creation_input_tokens": 0,
+      "cache_read_input_tokens": 2027,
+      "batch": false,
+      "cache_hit": false,
+      "latency_ms": 3420,
+      "stop_reason": "end_turn",
+      "prompt_hash": "3a34b1a265d9186ccbf7919a09c5ec4435139916291f9fc8219118cc22658eb1",
+      "run_id": "20261213T082651Z-d322f2"
+    },
+    {
+      "role": "agent",
+      "model": "gpt-6.1-terra",
+      "case_id": "case_422",
+      "input_tokens": 1007,
+      "output_tokens": 71,
+      "cache_creation_input_tokens": 0,
+      "cache_read_input_tokens": 4642,
+      "batch": false,
+      "cache_hit": false,
+      "latency_ms": 2111,
+      "stop_reason": "tool_use",
+      "prompt_hash": "fb3c03e8f4a548baee33c8950f1008b35501988a49e9157ef7b3271d461dc438",
+      "run_id": "20261213T082651Z-d322f2"
+    },
+    {
+      "role": "agent",
+      "model": "gpt-6.1-terra",
+      "case_id": "case_422",
+      "input_tokens": 637,
+      "output_tokens": 517,
+      "cache_creation_input_tokens": 0,
+      "cache_read_input_tokens": 5646,
+      "batch": false,
+      "cache_hit": false,
+      "latency_ms": 7062,
+      "stop_reason": "tool_use",
+      "prompt_hash": "c56e5e6b8a06a408b183915ad77b2fc0d2f7c9d704ad002f15db7c6e69c6a190",
+      "run_id": "20261213T082651Z-d322f2"
+    },
+    {
+      "role": "agent",
+      "model": "gpt-6.1-terra",
+      "case_id": "case_422",
+      "input_tokens": 516,
+      "output_tokens": 494,
+      "cache_creation_input_tokens": 0,
+      "cache_read_input_tokens": 6280,
+      "batch": false,
+      "cache_hit": false,
+      "latency_ms": 6755,
+      "stop_reason": "tool_use",
+      "prompt_hash": "0df4d7f4cdb1208d8fedd58f649773949882b07b4359ead068a26db9ac350f66",
+      "run_id": "20261213T082651Z-d322f2"
+    }
+  ],
+  "notes": [],
+  "request": {
+    "case_id": "case_422",
+    "campaign_id": "campaign_01",
+    "question": "Can we commit the last $120 today? The client needs verified eligible kit requests and wants a plan before the booking deadline. Require at least 9 confirmed outcomes before funding an unproven option. Count each eligible wall-anchoring kit request once, after fulfillment confirms it.",
+    "as_of": "2026-01-27",
+    "decision_deadline": "2026-01-30",
+    "budget_usd": 120.0,
+    "objective": "cost_per_outcome",
+    "success_event": "confirmed_eligible_kit_request",
+    "outcome_value_usd": null,
+    "incentive_cost_usd": null,
+    "secondary_metric": "kit_eligibility_rejection_rate",
+    "secondary_operator": "<=",
+    "secondary_limit_pct": 12.0,
+    "request_set": "scored",
+    "source_id": "case_422"
+  },
+  "facts": {
+    "asks": [
+      {
+        "kind": "allocation",
+        "description": "Can we commit the last $120 today? Provide a plan for verified eligible kit requests before the booking deadline."
+      }
+    ],
+    "value_terms": [],
+    "test_pricing": null,
+    "result_needed_by": null,
+    "directives": {
+      "single_lead": false,
+      "max_placements": null,
+      "named_markets": [],
+      "fill_to_cap": false,
+      "reserve_usd": null,
+      "single_block": false,
+      "other": [
+        "Require at least 9 confirmed outcomes before funding an unproven option."
+      ]
+    },
+    "block_quotes": [],
+    "projection_rule": null,
+    "counting_rule": "Count each eligible wall-anchoring kit request once, after fulfillment confirms it.",
+    "named_ads": [],
+    "named_scopes": [],
+    "stated_secondary_window_days": null
+  },
+  "overview": "# Campaign block\ncampaign_id: campaign_01\nbrand: IKEA\nheadline: Get the free wall-anchoring kit\nabout: Encourage adults in New York City and Chicago who own an eligible IKEA chest of drawers or dresser to request a free wall-anchoring kit for missing or replacement hardware.\nprimary metric: Cost per unique, eligible, confirmed kit request.\nqualifying outcome: The exercise’s fulfillment log confirms an eligible kit request. Count each request once.\ntotal budget usd: 600 | testing allowance usd: 300\ndecision deadline: Within 72 hours of the reporting cutoff.\n\n## Campaign ads (ad_id | media | cta | copy)\n- ad_01 | image | Learn More | Own an eligible IKEA dresser and need a replacement wall anchor? Check your model and request the free anchoring kit.\n- ad_02 | image | Learn More | Get your free kit Safer homes start here\n- ad_03 | image | Learn More | Looking after little ones also means keeping them safe. Anchoring helps. Safer homes start here\n- ad_04 | image | Learn More | Looking after little ones also means keeping them safe. Anchoring helps. Safer homes start here\n- ad_05 | image | Learn More | Anchoring furniture keeps homes safer Make your home safer Safer homes start here\n- ad_143 | image | Learn More | Check your dresser model before requesting the free anchoring kit.\nOwn an eligible IKEA dresser and need a replacement wall anchor? Check your model and request the free anchoring kit.\n- ad_144 | image | See Details | Check your dresser model before requesting the free anchoring kit.\nOwn an eligible IKEA dresser and need a replacement wall anchor? Check your model and request the free anchoring kit.\n- ad_212 | image | Learn More | Check your dresser model before you request IKEA’s free wall-anchoring kit.\n- ad_213 | image | Learn More | Check your dresser model before you request IKEA’s free wall-anchoring kit.\n\n## Peer ads, benchmarks only, never funded (ad_id | brand | media | cta | copy)\n- none\n\n# Case block\ncase_id: case_422 | as_of: 2026-01-27 | decision_deadline: 2026-01-30\nbudget_usd: 120 | objective: cost_per_outcome | success_event: confirmed_eligible_kit_request\noutcome_value_usd: - | incentive_cost_usd: -\nsecondary: kit_eligibility_rejection_rate <= 12 percent\nquestion: Can we commit the last $120 today? The client needs verified eligible kit requests and wants a plan before the booking deadline. Require at least 9 confirmed outcomes before funding an unproven option. Count each eligible wall-anchoring kit request once, after fulfillment confirms it.\n\n## Request facts (checked against the case)\n{\"asks\":[{\"kind\":\"allocation\",\"description\":\"Can we commit the last $120 today? Provide a plan for verified eligible kit requests before the booking deadline.\"}],\"directives\":{\"other\":[\"Require at least 9 confirmed outcomes before funding an unproven option.\"]},\"counting_rule\":\"Count each eligible wall-anchoring kit request once, after fulfillment confirms it.\"}\n\n## Client scopes (scope_id | eligible | scope cap usd | country | region | audience | platform | channel | device | os | language | age band)\n- scope_547 | yes | - | US | New York City | Dresser owners who opened the model checker | Facebook | facebook_feed | mobile | iOS | en-US | 45-54\n\n## Deliveries (delivery_id | ad | scope | date | spend usd | impressions | clicks | confirmed_eligible_kit_request: status count report | kit_eligibility_rejection_rate: status numerator/denominator report)\n- delivery_1146 | ad_01 | scope_547 | 2026-01-16 | 83.53 | 6680 | 253 | confirmed 20 outcome-report_2393 | confirmed 10/105 secondary-report_1215\n- delivery_1147 | ad_05 | scope_547 | 2026-01-16 | 83.53 | 8179 | 325 | confirmed 11 outcome-report_2391 | confirmed 8/81 secondary-report_1216\n\n## Ad limits (limit_id | ad | scope | state | max spend usd | remaining capacity | effective | reason)\n- ad-limit_111 | ad_05 | scope_547 | current | 60 | - | 2026-01-26 | Current approved ceiling for this delivery line.\n\n## A/B tests touching this case (comparison_id: arm_id -> delivery_id; changed; held fixed)\n- none\n\n## Video segment reports available (delivery_id: rows)\n- none",
+  "events": [
+    {
+      "kind": "turn",
+      "turn": 1,
+      "model": "gpt-6.1-terra",
+      "stop_reason": "tool_use",
+      "text": null,
+      "tool_calls": [
+        {
+          "id": "call_8e2a464a7f7645c5be9d4ce800272dca",
+          "name": "compute_all_pairs",
+          "input": {}
+        },
+        {
+          "id": "call_eee4cc362a0f44d7a21852e82cc3839a",
+          "name": "get_ad_limits",
+          "input": {}
+        }
+      ]
+    },
+    {
+      "kind": "tool_result",
+      "turn": 1,
+      "id": "call_8e2a464a7f7645c5be9d4ce800272dca",
+      "name": "compute_all_pairs",
+      "is_error": false,
+      "result": {
+        "budget_usd": 120.0,
+        "how_to_read": "pair_cap_usd is the most new money this plan may give the pair. Past spend in decision_entry is history: do not subtract it from pair_cap_usd. To fill a pair to its cap, allocate pair_cap_usd (or less if scope_cap_usd, shared by every ad in the scope, or the budget runs out first).",
+        "objective": "cost_per_outcome",
+        "pairs": [
+          {
+            "ad_id": "ad_01",
+            "binding": null,
+            "blockers": [],
+            "decision_entry": {
+              "ad_variant_id": "ad_01",
+              "primary": {
+                "name": "cost_per_outcome",
+                "status": "confirmed",
+                "unit": "USD",
+                "value": 4.18
+              },
+              "qualifying_outcomes": 20,
+              "scope": {
+                "scope_id": "scope_547"
+              },
+              "secondary": {
+                "limit": 12,
+                "meets_limit": true,
+                "name": "kit_eligibility_rejection_rate",
+                "operator": "<=",
+                "status": "confirmed",
+                "unit": "percent",
+                "value": 9.52
+              },
+              "spend_usd": 83.53
+            },
+            "fundable": true,
+            "notes": [],
+            "pair_cap_usd": null,
+            "rank_value": {
+              "exact": 4.1765,
+              "order": "lower is better",
+              "status": "confirmed",
+              "value": 4.18
+            },
+            "result_id": "calc_01",
+            "scope_cap_usd": null,
+            "scope_id": "scope_547",
+            "upcoming_limits": []
+          },
+          {
+            "ad_id": "ad_05",
+            "binding": "ad_limit",
+            "blockers": [],
+            "decision_entry": {
+              "ad_variant_id": "ad_05",
+              "primary": {
+                "name": "cost_per_outcome",
+                "status": "confirmed",
+                "unit": "USD",
+                "value": 7.59
+              },
+              "qualifying_outcomes": 11,
+              "scope": {
+                "scope_id": "scope_547"
+              },
+              "secondary": {
+                "limit": 12,
+                "meets_limit": true,
+                "name": "kit_eligibility_rejection_rate",
+                "operator": "<=",
+                "status": "confirmed",
+                "unit": "percent",
+                "value": 9.88
+              },
+              "spend_usd": 83.53
+            },
+            "fundable": true,
+            "notes": [],
+            "pair_cap_usd": 60.0,
+            "rank_value": {
+              "exact": 7.593636363636364,
+              "order": "lower is better",
+              "status": "confirmed",
+              "value": 7.59
+            },
+            "result_id": "calc_02",
+            "scope_cap_usd": null,
+            "scope_id": "scope_547",
+            "upcoming_limits": []
+          }
+        ]
+      }
+    },
+    {
+      "kind": "tool_result",
+      "turn": 1,
+      "id": "call_eee4cc362a0f44d7a21852e82cc3839a",
+      "name": "get_ad_limits",
+      "is_error": false,
+      "result": {
+        "as_of": "2026-01-27",
+        "limits": [
+          {
+            "ad_id": "ad_05",
+            "effective_on": "2026-01-26",
+            "hard_stop": false,
+            "limit_id": "ad-limit_111",
+            "max_spend_usd": 60.0,
+            "reason": "Current approved ceiling for this delivery line.",
+            "remaining_capacity": null,
+            "reported_on": "2026-01-26",
+            "scope_id": "scope_547",
+            "source_id": "ad-limit_111",
+            "state": "current"
+          }
+        ]
+      }
+    },
+    {
+      "kind": "turn",
+      "turn": 2,
+      "model": "gpt-6.1-terra",
+      "stop_reason": "tool_use",
+      "text": null,
+      "tool_calls": [
+        {
+          "id": "call_b0acac9f739b4370bc1f09c1c2ff694d",
+          "name": "check_plan",
+          "input": {
+            "plan": {
+              "allocations": [
+                {
+                  "ad_variant_id": "ad_01",
+                  "scope": {
+                    "scope_id": "scope_547"
+                  },
+                  "allocation_usd": 120
+                }
+              ],
+              "decision_metrics": [
+                {
+                  "ad_variant_id": "ad_01",
+                  "primary": {
+                    "name": "cost_per_outcome",
+                    "status": "confirmed",
+                    "unit": "USD",
+                    "value": 4.18
+                  },
+                  "qualifying_outcomes": 20,
+                  "scope": {
+                    "scope_id": "scope_547"
+                  },
+                  "secondary": {
+                    "limit": 12,
+                    "meets_limit": true,
+                    "name": "kit_eligibility_rejection_rate",
+                    "operator": "<=",
+                    "status": "confirmed",
+                    "unit": "percent",
+                    "value": 9.52
+                  },
+                  "spend_usd": 83.53
+                },
+                {
+                  "ad_variant_id": "ad_05",
+                  "primary": {
+                    "name": "cost_per_outcome",
+                    "status": "confirmed",
+                    "unit": "USD",
+                    "value": 7.59
+                  },
+                  "qualifying_outcomes": 11,
+                  "scope": {
+                    "scope_id": "scope_547"
+                  },
+                  "secondary": {
+                    "limit": 12,
+                    "meets_limit": true,
+                    "name": "kit_eligibility_rejection_rate",
+                    "operator": "<=",
+                    "status": "confirmed",
+                    "unit": "percent",
+                    "value": 9.88
+                  },
+                  "spend_usd": 83.53
+                }
+              ],
+              "creative_recommendations": [],
+              "comparisons": [],
+              "evidence_refs": [
+                {
+                  "source_id": "case_422",
+                  "detail": "$120 budget; at least nine confirmed outcomes; rejection rate at most 12%; count each eligible request once after fulfillment confirmation."
+                },
+                {
+                  "source_id": "outcome-report_2393",
+                  "detail": "ad_01 confirmed eligible kit requests in scope_547."
+                },
+                {
+                  "source_id": "secondary-report_1215",
+                  "detail": "ad_01 eligibility rejection rate in scope_547."
+                },
+                {
+                  "source_id": "outcome-report_2391",
+                  "detail": "ad_05 confirmed eligible kit requests in scope_547."
+                },
+                {
+                  "source_id": "secondary-report_1216",
+                  "detail": "ad_05 eligibility rejection rate in scope_547."
+                },
+                {
+                  "source_id": "ad-limit_111",
+                  "detail": "Current $60 ad_05 ceiling."
+                }
+              ],
+              "rationale": "Allocate all $120 to ad_01 in scope_547: its confirmed cost per request is lower and its rejection rate passes. Both ads have at least 9 confirmed outcomes; ad_05 is less efficient and has a $60 limit. Nothing remains unallocated; reconsider if confirmed outcomes, rejection rates or limits change.",
+              "calc_result_ids": [
+                "calc_01",
+                "calc_02"
+              ]
+            }
+          }
+        }
+      ]
+    },
+    {
+      "kind": "tool_result",
+      "turn": 2,
+      "id": "call_b0acac9f739b4370bc1f09c1c2ff694d",
+      "name": "check_plan",
+      "is_error": false,
+      "result": {
+        "status": "OK",
+        "warnings": []
+      }
+    },
+    {
+      "kind": "turn",
+      "turn": 3,
+      "model": "gpt-6.1-terra",
+      "stop_reason": "tool_use",
+      "text": null,
+      "tool_calls": [
+        {
+          "id": "call_25c28f187d794d21a85150fd337c2c98",
+          "name": "submit_plan",
+          "input": {
+            "plan": {
+              "allocations": [
+                {
+                  "ad_variant_id": "ad_01",
+                  "scope": {
+                    "scope_id": "scope_547"
+                  },
+                  "allocation_usd": 120
+                }
+              ],
+              "decision_metrics": [
+                {
+                  "ad_variant_id": "ad_01",
+                  "primary": {
+                    "name": "cost_per_outcome",
+                    "status": "confirmed",
+                    "unit": "USD",
+                    "value": 4.18
+                  },
+                  "qualifying_outcomes": 20,
+                  "scope": {
+                    "scope_id": "scope_547"
+                  },
+                  "secondary": {
+                    "limit": 12,
+                    "meets_limit": true,
+                    "name": "kit_eligibility_rejection_rate",
+                    "operator": "<=",
+                    "status": "confirmed",
+                    "unit": "percent",
+                    "value": 9.52
+                  },
+                  "spend_usd": 83.53
+                },
+                {
+                  "ad_variant_id": "ad_05",
+                  "primary": {
+                    "name": "cost_per_outcome",
+                    "status": "confirmed",
+                    "unit": "USD",
+                    "value": 7.59
+                  },
+                  "qualifying_outcomes": 11,
+                  "scope": {
+                    "scope_id": "scope_547"
+                  },
+                  "secondary": {
+                    "limit": 12,
+                    "meets_limit": true,
+                    "name": "kit_eligibility_rejection_rate",
+                    "operator": "<=",
+                    "status": "confirmed",
+                    "unit": "percent",
+                    "value": 9.88
+                  },
+                  "spend_usd": 83.53
+                }
+              ],
+              "creative_recommendations": [],
+              "comparisons": [],
+              "evidence_refs": [
+                {
+                  "source_id": "case_422",
+                  "detail": "$120 budget; at least nine confirmed outcomes; rejection rate at most 12%; count each eligible request once after fulfillment confirmation."
+                },
+                {
+                  "source_id": "outcome-report_2393",
+                  "detail": "ad_01 confirmed eligible kit requests in scope_547."
+                },
+                {
+                  "source_id": "secondary-report_1215",
+                  "detail": "ad_01 eligibility rejection rate in scope_547."
+                },
+                {
+                  "source_id": "outcome-report_2391",
+                  "detail": "ad_05 confirmed eligible kit requests in scope_547."
+                },
+                {
+                  "source_id": "secondary-report_1216",
+                  "detail": "ad_05 eligibility rejection rate in scope_547."
+                },
+                {
+                  "source_id": "ad-limit_111",
+                  "detail": "Current $60 ad_05 ceiling."
+                }
+              ],
+              "rationale": "Allocate all $120 to ad_01 in scope_547: its confirmed cost per request is lower and its rejection rate passes. Both ads have at least 9 confirmed outcomes; ad_05 is less efficient and has a $60 limit. Nothing remains unallocated; reconsider if confirmed outcomes, rejection rates or limits change.",
+              "calc_result_ids": [
+                "calc_01",
+                "calc_02"
+              ]
+            }
+          }
+        }
+      ]
+    },
+    {
+      "kind": "review",
+      "turn": 3,
+      "ok": true,
+      "errors": [],
+      "warnings": [],
+      "round": 0
+    },
+    {
+      "kind": "tool_result",
+      "turn": 3,
+      "id": "call_25c28f187d794d21a85150fd337c2c98",
+      "name": "submit_plan",
+      "is_error": false,
+      "result": {
+        "status": "accepted"
+      }
+    },
+    {
+      "kind": "evidence_completed",
+      "added": [
+        "delivery_1146"
+      ]
+    },
+    {
+      "kind": "final",
+      "status": "accepted",
+      "turns": 3,
+      "validation": []
+    }
+  ],
+  "final_row": {
+    "case_id": "case_422",
+    "allocations_json": "[{\"ad_variant_id\":\"ad_01\",\"scope\":{\"scope_id\":\"scope_547\"},\"allocation_usd\":120}]",
+    "unallocated_budget_usd": "0",
+    "decision_metrics_json": "[{\"ad_variant_id\":\"ad_01\",\"scope\":{\"scope_id\":\"scope_547\"},\"primary\":{\"name\":\"cost_per_outcome\",\"value\":4.18,\"unit\":\"USD\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"kit_eligibility_rejection_rate\",\"value\":9.52,\"unit\":\"percent\",\"status\":\"confirmed\",\"operator\":\"<=\",\"limit\":12,\"meets_limit\":true},\"spend_usd\":83.53,\"qualifying_outcomes\":20.0},{\"ad_variant_id\":\"ad_05\",\"scope\":{\"scope_id\":\"scope_547\"},\"primary\":{\"name\":\"cost_per_outcome\",\"value\":7.59,\"unit\":\"USD\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"kit_eligibility_rejection_rate\",\"value\":9.88,\"unit\":\"percent\",\"status\":\"confirmed\",\"operator\":\"<=\",\"limit\":12,\"meets_limit\":true},\"spend_usd\":83.53,\"qualifying_outcomes\":11.0}]",
+    "creative_recommendations_json": "[]",
+    "comparisons_json": "[]",
+    "evidence_refs_json": "[{\"source_id\":\"case_422\",\"detail\":\"$120 budget; at least nine confirmed outcomes; rejection rate at most 12%; count each eligible request once after fulfillment confirmation.\"},{\"source_id\":\"outcome-report_2393\",\"detail\":\"ad_01 confirmed eligible kit requests in scope_547.\"},{\"source_id\":\"secondary-report_1215\",\"detail\":\"ad_01 eligibility rejection rate in scope_547.\"},{\"source_id\":\"outcome-report_2391\",\"detail\":\"ad_05 confirmed eligible kit requests in scope_547.\"},{\"source_id\":\"secondary-report_1216\",\"detail\":\"ad_05 eligibility rejection rate in scope_547.\"},{\"source_id\":\"ad-limit_111\",\"detail\":\"Current $60 ad_05 ceiling.\"},{\"source_id\":\"delivery_1146\",\"detail\":\"delivery behind the spend and outcomes of ad_01 in scope_547\"}]",
+    "rationale": "Allocate all $120 to ad_01 in scope_547: its confirmed cost per request is lower and its rejection rate passes. Both ads have at least 9 confirmed outcomes; ad_05 is less efficient and has a $60 limit. Nothing remains unallocated; reconsider if confirmed outcomes, rejection rates or limits change."
+  }
+}

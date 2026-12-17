@@ -1,0 +1,1082 @@
+{
+  "case_id": "case_294",
+  "run_id": "20261213T082651Z-d322f2",
+  "calls": [
+    {
+      "role": "understand",
+      "model": "gpt-6.1-terra",
+      "case_id": "case_294",
+      "input_tokens": 329,
+      "output_tokens": 212,
+      "cache_creation_input_tokens": 0,
+      "cache_read_input_tokens": 2027,
+      "batch": false,
+      "cache_hit": false,
+      "latency_ms": 3864,
+      "stop_reason": "end_turn",
+      "prompt_hash": "e3053902d97fa1f94cd9643e06a4ff3b1032421f0f623e83712f27aded2311f5",
+      "run_id": "20261213T082651Z-d322f2"
+    },
+    {
+      "role": "agent",
+      "model": "gpt-6.1-terra",
+      "case_id": "case_294",
+      "input_tokens": 1276,
+      "output_tokens": 244,
+      "cache_creation_input_tokens": 0,
+      "cache_read_input_tokens": 4642,
+      "batch": false,
+      "cache_hit": false,
+      "latency_ms": 4186,
+      "stop_reason": "tool_use",
+      "prompt_hash": "b2a713488b7546744ad709463334248dd46c845e2a819a44fb4ee2d80bfb5f23",
+      "run_id": "20261213T082651Z-d322f2"
+    },
+    {
+      "role": "ab_text",
+      "model": "gpt-6.1-terra",
+      "case_id": "case_294",
+      "input_tokens": 826,
+      "output_tokens": 99,
+      "cache_creation_input_tokens": 0,
+      "cache_read_input_tokens": 0,
+      "batch": false,
+      "cache_hit": false,
+      "latency_ms": 2308,
+      "stop_reason": "end_turn",
+      "prompt_hash": "432cf14e00aea328c84163eff90fad29c14359ebddc090d816ac017b42482e1a",
+      "run_id": "20261213T082651Z-d322f2"
+    },
+    {
+      "role": "agent",
+      "model": "gpt-6.1-terra",
+      "case_id": "case_294",
+      "input_tokens": 3091,
+      "output_tokens": 1021,
+      "cache_creation_input_tokens": 0,
+      "cache_read_input_tokens": 5915,
+      "batch": false,
+      "cache_hit": false,
+      "latency_ms": 12488,
+      "stop_reason": "tool_use",
+      "prompt_hash": "bb010350ff5a6a970aa15c028d248cb2b21576476fc91cfb30b6d1cc4195ef29",
+      "run_id": "20261213T082651Z-d322f2"
+    },
+    {
+      "role": "agent",
+      "model": "gpt-6.1-terra",
+      "case_id": "case_294",
+      "input_tokens": 909,
+      "output_tokens": 887,
+      "cache_creation_input_tokens": 0,
+      "cache_read_input_tokens": 9003,
+      "batch": false,
+      "cache_hit": false,
+      "latency_ms": 11266,
+      "stop_reason": "tool_use",
+      "prompt_hash": "abdd9f4ef4ca30d6edb4aad3c9679a89c96c0e1237dd21cb876a33c22b3c729a",
+      "run_id": "20261213T082651Z-d322f2"
+    }
+  ],
+  "notes": [],
+  "request": {
+    "case_id": "case_294",
+    "campaign_id": "campaign_06",
+    "question": "The account team credits a single creative edit for the improvement in households with four active lines and completed ports. What can we claim and where could we repeat it? Credit one eligible household when four distinct lines are active and the required transfers are complete within seven days of the ad click.",
+    "as_of": "2026-03-14",
+    "decision_deadline": "2026-03-18",
+    "budget_usd": 145.0,
+    "objective": "cost_per_outcome",
+    "success_event": "four_distinct_lines_active_and_ports_complete",
+    "outcome_value_usd": null,
+    "incentive_cost_usd": null,
+    "secondary_metric": "number_transfer_failure_rate",
+    "secondary_operator": "<=",
+    "secondary_limit_pct": 10.0,
+    "request_set": "scored",
+    "source_id": "case_294"
+  },
+  "facts": {
+    "asks": [
+      {
+        "kind": "creative_brief",
+        "description": "Assess what can be claimed about the creative edit's improvement and where it could be repeated."
+      }
+    ],
+    "value_terms": [],
+    "test_pricing": null,
+    "result_needed_by": null,
+    "directives": {
+      "single_lead": false,
+      "max_placements": null,
+      "named_markets": [],
+      "fill_to_cap": false,
+      "reserve_usd": null,
+      "single_block": false,
+      "other": []
+    },
+    "block_quotes": [],
+    "projection_rule": null,
+    "counting_rule": "Credit 1 eligible household when 4 distinct lines are active and required transfers are complete within 7 days of the ad click.",
+    "named_ads": [],
+    "named_scopes": [],
+    "stated_secondary_window_days": null
+  },
+  "overview": "# Campaign block\ncampaign_id: campaign_06\nbrand: AT&T\nheadline: Switch the whole household\nabout: Get households in Dallas–Fort Worth and Houston to switch to AT&T and activate four lines while keeping their existing phones. The promotion applies to households with four eligible, compatible, unlocked phones.\nprimary metric: Cost per household with all four lines active. Divide campaign spend for the tested delivery dates by the number of qualifying households from those dates. Use cohorts whose seven-day activation window has closed. For zero qualifying households, report spend and zero outcomes and leave the ratio blank.\nqualifying outcome: One eligible household activates four distinct lines on the promoted plan within seven days of an attributed ad click. Confirm that all four lines are active and that any required number transfers are complete. Count each household once.\ntotal budget usd: 700 | testing allowance usd: 350\ndecision deadline: Within four days of the reporting cutoff.\n\n## Campaign ads (ad_id | media | cta | copy)\n- ad_28 | image | Shop Now | Bring four eligible phones and see whether your household qualifies for the advertised AT&T unlimited plan. Review the terms before transferring your numbers.\n- ad_29 | video | Learn More | Moving four lines to AT&T? Check which of your household's unlocked phones work with the offer before you switch.\n- ad_30 | video | Learn More | Get a hold of this deal. Learn how to get AT&T unlimited starting at $25/mo per line for 4 lines when you bring your phone.\n- ad_31 | image | Shop Now | Get a hold of this deal. Learn how to get AT&T unlimited starting at $25/mo per line for 4 lines when you bring your phone.\n- ad_151 | image | Shop Now | Check all four devices before you start switching your household.\nBring four eligible phones and see whether your household qualifies for the advertised AT&T unlimited plan. Review the terms before transferring your numbers.\n- ad_152 | image | Learn More | Check all four devices before you start switching your household.\nBring four eligible phones and see whether your household qualifies for the advertised AT&T unlimited plan. Review the terms before transferring your numbers.\n- ad_196 | video | Learn More | Check which of your household’s unlocked phones qualify before transferring four lines.\n- ad_197 | video | Shop Now | Check which of your household’s unlocked phones qualify before transferring four lines.\n\n## Peer ads, benchmarks only, never funded (ad_id | brand | media | cta | copy)\n- none\n\n# Case block\ncase_id: case_294 | as_of: 2026-03-14 | decision_deadline: 2026-03-18\nbudget_usd: 145 | objective: cost_per_outcome | success_event: four_distinct_lines_active_and_ports_complete\noutcome_value_usd: - | incentive_cost_usd: -\nsecondary: number_transfer_failure_rate <= 10 percent\nquestion: The account team credits a single creative edit for the improvement in households with four active lines and completed ports. What can we claim and where could we repeat it? Credit one eligible household when four distinct lines are active and the required transfers are complete within seven days of the ad click.\n\n## Request facts (checked against the case)\n{\"asks\":[{\"kind\":\"creative_brief\",\"description\":\"Assess what can be claimed about the creative edit's improvement and where it could be repeated.\"}],\"counting_rule\":\"Credit 1 eligible household when 4 distinct lines are active and required transfers are complete within 7 days of the ad click.\"}\n\n## Client scopes (scope_id | eligible | scope cap usd | country | region | audience | platform | channel | device | os | language | age band)\n- scope_150 | yes | 145 | US | Dallas–Fort Worth | Households checking whether four unlocked phones can switch | Instagram | instagram_feed | mobile | iOS | en-US | 35-44\n- scope_151 | no | - | US | Houston | Households checking whether four unlocked phones can switch | Instagram | instagram_feed | mobile | Android | en-US | 35-44\n\n## Deliveries (delivery_id | ad | scope | date | spend usd | impressions | clicks | four_distinct_lines_active_and_ports_complete: status count report | number_transfer_failure_rate: status numerator/denominator report)\n- delivery_558 | ad_28 | scope_150 | 2026-03-01 | 621.54 | 46485 | 1366 | confirmed 78 outcome-report_1172 | confirmed 21/245 secondary-report_648\n- delivery_559 | ad_152 | scope_150 | 2026-03-01 | 621.54 | 46485 | 1779 | confirmed 162 outcome-report_1174 | confirmed 33/381 secondary-report_649\n- delivery_560 | ad_29 | scope_151 | 2026-03-01 | 528.3 | 47726 | 2320 | confirmed 192 outcome-report_1176 | confirmed 48/564 secondary-report_650\n\n## Ad limits (limit_id | ad | scope | state | max spend usd | remaining capacity | effective | reason)\n- none\n\n## A/B tests touching this case (comparison_id: arm_id -> delivery_id; changed; held fixed)\n- ab-test_294: arm_01 -> delivery_558, arm_02 -> delivery_559; changed: This is the AT&T control in Dallas–Fort Worth. The caption opens with “Bring four eligible phones and see whether your household qualifies for the advertised AT&T unlimited…” The button reads “Shop Now”. Arm B contains the change. Added an opening line to the existing ad copy. The CTA changed from “Shop Now” to “Learn More”.; held fixed: Both arms shared audience eligibility, platform and placement, delivery dates, media asset, offer, original body copy, and total arm spend. The AT&T control ran on Instagram feed in Dallas–Fort Worth on 2026-03-01.\n\n## Video segment reports available (delivery_id: rows)\n- none",
+  "events": [
+    {
+      "kind": "turn",
+      "turn": 1,
+      "model": "gpt-6.1-terra",
+      "stop_reason": "tool_use",
+      "text": null,
+      "tool_calls": [
+        {
+          "id": "call_334a37179d6f45e8bcd8e103d51644a5",
+          "name": "compute_all_pairs",
+          "input": {}
+        },
+        {
+          "id": "call_a2759c8bdb2249a5a74885674ca6910c",
+          "name": "analyze_ab_test",
+          "input": {
+            "comparison_id": "ab-test_294"
+          }
+        },
+        {
+          "id": "call_9ac03087ad4d4acfbc2806d13b2b9bad",
+          "name": "get_ab_test",
+          "input": {
+            "comparison_id": "ab-test_294"
+          }
+        },
+        {
+          "id": "call_37405b949e464338bba7d4e20613639d",
+          "name": "get_creative",
+          "input": {
+            "ad_id": "ad_28"
+          }
+        },
+        {
+          "id": "call_9d21099fb0de4cccaff15356c541bdf2",
+          "name": "get_creative",
+          "input": {
+            "ad_id": "ad_152"
+          }
+        },
+        {
+          "id": "call_89762f41032f4e598196fb713faf45b6",
+          "name": "inspect_media",
+          "input": {
+            "ad_id": "ad_28",
+            "focus": "Identify the shared visual asset and any visible text for assessing the comparison and where it can be repeated."
+          }
+        },
+        {
+          "id": "call_0ea825a3d3c24091ba9022ba2e88b2ea",
+          "name": "inspect_media",
+          "input": {
+            "ad_id": "ad_152",
+            "focus": "Identify the visual asset and any visible text for assessing the comparison and where it can be repeated."
+          }
+        },
+        {
+          "id": "call_718130d508324021b4be8d31dd241a7e",
+          "name": "get_ad_limits",
+          "input": {}
+        },
+        {
+          "id": "call_a3a3224925ae4a4cb8d14c06509f2be7",
+          "name": "list_case_scopes",
+          "input": {
+            "case_id": "case_294"
+          }
+        }
+      ]
+    },
+    {
+      "kind": "tool_result",
+      "turn": 1,
+      "id": "call_334a37179d6f45e8bcd8e103d51644a5",
+      "name": "compute_all_pairs",
+      "is_error": false,
+      "result": {
+        "budget_usd": 145.0,
+        "how_to_read": "pair_cap_usd is the most new money this plan may give the pair. Past spend in decision_entry is history: do not subtract it from pair_cap_usd. To fill a pair to its cap, allocate pair_cap_usd (or less if scope_cap_usd, shared by every ad in the scope, or the budget runs out first).",
+        "objective": "cost_per_outcome",
+        "pairs": [
+          {
+            "ad_id": "ad_152",
+            "binding": "scope_cap",
+            "blockers": [],
+            "decision_entry": {
+              "ad_variant_id": "ad_152",
+              "primary": {
+                "name": "cost_per_outcome",
+                "status": "confirmed",
+                "unit": "USD",
+                "value": 3.84
+              },
+              "qualifying_outcomes": 162,
+              "scope": {
+                "scope_id": "scope_150"
+              },
+              "secondary": {
+                "limit": 10,
+                "meets_limit": true,
+                "name": "number_transfer_failure_rate",
+                "operator": "<=",
+                "status": "confirmed",
+                "unit": "percent",
+                "value": 8.66
+              },
+              "spend_usd": 621.54
+            },
+            "fundable": true,
+            "notes": [],
+            "pair_cap_usd": 145.0,
+            "rank_value": {
+              "exact": 3.8366666666666664,
+              "order": "lower is better",
+              "status": "confirmed",
+              "value": 3.84
+            },
+            "result_id": "calc_01",
+            "scope_cap_usd": 145.0,
+            "scope_id": "scope_150",
+            "upcoming_limits": []
+          },
+          {
+            "ad_id": "ad_28",
+            "binding": "scope_cap",
+            "blockers": [],
+            "decision_entry": {
+              "ad_variant_id": "ad_28",
+              "primary": {
+                "name": "cost_per_outcome",
+                "status": "confirmed",
+                "unit": "USD",
+                "value": 7.97
+              },
+              "qualifying_outcomes": 78,
+              "scope": {
+                "scope_id": "scope_150"
+              },
+              "secondary": {
+                "limit": 10,
+                "meets_limit": true,
+                "name": "number_transfer_failure_rate",
+                "operator": "<=",
+                "status": "confirmed",
+                "unit": "percent",
+                "value": 8.57
+              },
+              "spend_usd": 621.54
+            },
+            "fundable": true,
+            "notes": [],
+            "pair_cap_usd": 145.0,
+            "rank_value": {
+              "exact": 7.968461538461538,
+              "order": "lower is better",
+              "status": "confirmed",
+              "value": 7.97
+            },
+            "result_id": "calc_02",
+            "scope_cap_usd": 145.0,
+            "scope_id": "scope_150",
+            "upcoming_limits": []
+          }
+        ]
+      }
+    },
+    {
+      "kind": "tool_result",
+      "turn": 1,
+      "id": "call_a2759c8bdb2249a5a74885674ca6910c",
+      "name": "analyze_ab_test",
+      "is_error": false,
+      "result": {
+        "arms": [
+          {
+            "arm_id": "arm_01",
+            "assignment_method": "Arm A drew its control group at random from “Households checking whether four unlocked phones can switch”. AT&T ran this ad in Dallas–Fort Worth on 2026-03-01.",
+            "changed_element": "This is the AT&T control in Dallas–Fort Worth. The caption opens with “Bring four eligible phones and see whether your household qualifies for the advertised AT&T unlimited…” The button reads “Shop Now”. Arm B contains the change. Added an opening line to the existing ad copy. The CTA changed from “Shop Now” to “Learn More”.",
+            "deliveries": [
+              {
+                "ad_id": "ad_28",
+                "client_scope": true,
+                "delivery_date": "2026-03-01",
+                "delivery_id": "delivery_558",
+                "media_type": "image",
+                "scope_id": "scope_150",
+                "spend_usd": 621.54
+              }
+            ],
+            "held_fixed": "Both arms shared audience eligibility, platform and placement, delivery dates, media asset, offer, original body copy, and total arm spend. The AT&T control ran on Instagram feed in Dallas–Fort Worth on 2026-03-01.",
+            "metrics": {
+              "cohort_status": "confirmed",
+              "confirmed_outcomes": {
+                "status": "confirmed",
+                "unit": "count",
+                "value": 78.0
+              },
+              "cost_per_outcome": {
+                "status": "confirmed",
+                "unit": "USD",
+                "value": 7.97
+              },
+              "ctr": {
+                "status": "confirmed",
+                "unit": "percent",
+                "value": 2.94
+              },
+              "notes": [],
+              "primary": {
+                "name": "cost_per_outcome",
+                "status": "confirmed",
+                "unit": "USD",
+                "value": 7.97
+              },
+              "result_id": "calc_03",
+              "secondary": {
+                "denominator": 245,
+                "limit": 10,
+                "meets_limit": true,
+                "name": "number_transfer_failure_rate",
+                "numerator": 21,
+                "operator": "<=",
+                "status": "confirmed",
+                "unit": "percent",
+                "value": 8.57,
+                "window_days": [
+                  3
+                ]
+              }
+            },
+            "reported_on": "2026-03-11"
+          },
+          {
+            "arm_id": "arm_02",
+            "assignment_method": "Arm B received a randomized share of “Households checking whether four unlocked phones can switch”. AT&T ran this ad in Dallas–Fort Worth on 2026-03-01.",
+            "changed_element": "This is the AT&T treatment in Dallas–Fort Worth. The caption opens with “Check all four devices before you start switching your household.” The button reads “Learn More”. Added an opening line to the existing ad copy. The CTA changed from “Shop Now” to “Learn More”.",
+            "deliveries": [
+              {
+                "ad_id": "ad_152",
+                "client_scope": true,
+                "delivery_date": "2026-03-01",
+                "delivery_id": "delivery_559",
+                "media_type": "image",
+                "scope_id": "scope_150",
+                "spend_usd": 621.54
+              }
+            ],
+            "held_fixed": "Both arms shared audience eligibility, platform and placement, delivery dates, media asset, offer, original body copy, and total arm spend. The AT&T treatment ran on Instagram feed in Dallas–Fort Worth on 2026-03-01.",
+            "metrics": {
+              "cohort_status": "confirmed",
+              "confirmed_outcomes": {
+                "status": "confirmed",
+                "unit": "count",
+                "value": 162.0
+              },
+              "cost_per_outcome": {
+                "status": "confirmed",
+                "unit": "USD",
+                "value": 3.84
+              },
+              "ctr": {
+                "status": "confirmed",
+                "unit": "percent",
+                "value": 3.83
+              },
+              "notes": [],
+              "primary": {
+                "name": "cost_per_outcome",
+                "status": "confirmed",
+                "unit": "USD",
+                "value": 3.84
+              },
+              "result_id": "calc_04",
+              "secondary": {
+                "denominator": 381,
+                "limit": 10,
+                "meets_limit": true,
+                "name": "number_transfer_failure_rate",
+                "numerator": 33,
+                "operator": "<=",
+                "status": "confirmed",
+                "unit": "percent",
+                "value": 8.66,
+                "window_days": [
+                  3
+                ]
+              }
+            },
+            "reported_on": "2026-03-11"
+          }
+        ],
+        "comparison_id": "ab-test_294",
+        "design": {
+          "assignment_note": "Both arms were randomly assigned from the same audience.",
+          "held_fixed": [
+            "Audience eligibility",
+            "Platform and placement",
+            "Delivery dates",
+            "Media asset",
+            "Offer",
+            "Original body copy",
+            "Total arm spend"
+          ],
+          "isolates_single_element": false,
+          "randomized": true,
+          "reason": "Two elements varied: the opening line and the CTA.",
+          "varied": [
+            "Opening line added to the copy",
+            "CTA changed from “Shop Now” to “Learn More”"
+          ]
+        },
+        "notes": [],
+        "objective": "cost_per_outcome",
+        "result_id": "calc_05",
+        "secondary": {
+          "limit_pct": 10.0,
+          "metric": "number_transfer_failure_rate",
+          "operator": "<="
+        }
+      }
+    },
+    {
+      "kind": "tool_result",
+      "turn": 1,
+      "id": "call_9ac03087ad4d4acfbc2806d13b2b9bad",
+      "name": "get_ab_test",
+      "is_error": false,
+      "result": {
+        "as_of": "2026-03-14",
+        "comparisons": [
+          {
+            "arms": [
+              {
+                "arm_id": "arm_01",
+                "assignment_method": "Arm A drew its control group at random from “Households checking whether four unlocked phones can switch”. AT&T ran this ad in Dallas–Fort Worth on 2026-03-01.",
+                "changed_element": "This is the AT&T control in Dallas–Fort Worth. The caption opens with “Bring four eligible phones and see whether your household qualifies for the advertised AT&T unlimited…” The button reads “Shop Now”. Arm B contains the change. Added an opening line to the existing ad copy. The CTA changed from “Shop Now” to “Learn More”.",
+                "deliveries": [
+                  {
+                    "ad_id": "ad_28",
+                    "client_scope": true,
+                    "delivery_date": "2026-03-01",
+                    "delivery_id": "delivery_558",
+                    "media_type": "image",
+                    "scope_id": "scope_150",
+                    "spend_usd": 621.54
+                  }
+                ],
+                "held_fixed": "Both arms shared audience eligibility, platform and placement, delivery dates, media asset, offer, original body copy, and total arm spend. The AT&T control ran on Instagram feed in Dallas–Fort Worth on 2026-03-01.",
+                "reported_on": "2026-03-11"
+              },
+              {
+                "arm_id": "arm_02",
+                "assignment_method": "Arm B received a randomized share of “Households checking whether four unlocked phones can switch”. AT&T ran this ad in Dallas–Fort Worth on 2026-03-01.",
+                "changed_element": "This is the AT&T treatment in Dallas–Fort Worth. The caption opens with “Check all four devices before you start switching your household.” The button reads “Learn More”. Added an opening line to the existing ad copy. The CTA changed from “Shop Now” to “Learn More”.",
+                "deliveries": [
+                  {
+                    "ad_id": "ad_152",
+                    "client_scope": true,
+                    "delivery_date": "2026-03-01",
+                    "delivery_id": "delivery_559",
+                    "media_type": "image",
+                    "scope_id": "scope_150",
+                    "spend_usd": 621.54
+                  }
+                ],
+                "held_fixed": "Both arms shared audience eligibility, platform and placement, delivery dates, media asset, offer, original body copy, and total arm spend. The AT&T treatment ran on Instagram feed in Dallas–Fort Worth on 2026-03-01.",
+                "reported_on": "2026-03-11"
+              }
+            ],
+            "comparison_id": "ab-test_294"
+          }
+        ]
+      }
+    },
+    {
+      "kind": "tool_result",
+      "turn": 1,
+      "id": "call_37405b949e464338bba7d4e20613639d",
+      "name": "get_creative",
+      "is_error": false,
+      "result": {
+        "ad_copy": "Bring four eligible phones and see whether your household qualifies for the advertised AT&T unlimited plan. Review the terms before transferring your numbers.",
+        "ad_id": "ad_28",
+        "ad_source": "campaign",
+        "brand": "AT&T",
+        "campaign_id": "campaign_06",
+        "cta": "Shop Now",
+        "file": "bring-your-phone-still-1448495016928983.jpg",
+        "media_type": "image",
+        "notes": []
+      }
+    },
+    {
+      "kind": "tool_result",
+      "turn": 1,
+      "id": "call_9d21099fb0de4cccaff15356c541bdf2",
+      "name": "get_creative",
+      "is_error": false,
+      "result": {
+        "ad_copy": "Check all four devices before you start switching your household.\nBring four eligible phones and see whether your household qualifies for the advertised AT&T unlimited plan. Review the terms before transferring your numbers.",
+        "ad_id": "ad_152",
+        "ad_source": "campaign",
+        "brand": "AT&T",
+        "campaign_id": "campaign_06",
+        "cta": "Learn More",
+        "file": "bring-your-phone-still-1448495016928983.jpg",
+        "media_type": "image",
+        "notes": []
+      }
+    },
+    {
+      "kind": "tool_result",
+      "turn": 1,
+      "id": "call_89762f41032f4e598196fb713faf45b6",
+      "name": "inspect_media",
+      "is_error": false,
+      "result": {
+        "ad_copy": "Bring four eligible phones and see whether your household qualifies for the advertised AT&T unlimited plan. Review the terms before transferring your numbers.",
+        "ad_id": "ad_28",
+        "cta": "Shop Now",
+        "focus": "Identify the shared visual asset and any visible text for assessing the comparison and where it can be repeated.",
+        "media_type": "image",
+        "notes": [],
+        "reading": {
+          "elements": [
+            "AT&T logo",
+            "Unlimited service offer and monthly price",
+            "Fine-print terms",
+            "Hands holding colorful smartphones",
+            "Blue background"
+          ],
+          "notable_details": [
+            "The offer is shown as $25 per month per line for four lines.",
+            "No button or QR code is visible."
+          ],
+          "on_image_text": [
+            "AT&T",
+            "Learn how to get",
+            "AT&T unlimited\nstarting at",
+            "$25\nmo\nper line",
+            "for 4 lines",
+            "AT&T may temporarily slow data speeds if the network is busy.\nTaxes & fees extra. Terms & restr's apply."
+          ],
+          "people": "Several people's hands and arms; no faces shown.",
+          "product_visible": true,
+          "store_or_market_named": null,
+          "summary": "An AT&T ad promotes unlimited service starting at $25 per month per line for four lines. Several hands hold colorful smartphones against a blue background, and the text invites viewers to learn how to get the offer.",
+          "text_language": "English"
+        }
+      }
+    },
+    {
+      "kind": "tool_result",
+      "turn": 1,
+      "id": "call_0ea825a3d3c24091ba9022ba2e88b2ea",
+      "name": "inspect_media",
+      "is_error": false,
+      "result": {
+        "ad_copy": "Check all four devices before you start switching your household.\nBring four eligible phones and see whether your household qualifies for the advertised AT&T unlimited plan. Review the terms before transferring your numbers.",
+        "ad_id": "ad_152",
+        "cta": "Learn More",
+        "focus": "Identify the visual asset and any visible text for assessing the comparison and where it can be repeated.",
+        "media_type": "image",
+        "notes": [],
+        "reading": {
+          "elements": [
+            "AT&T logo",
+            "Unlimited service offer and monthly price",
+            "Fine-print terms",
+            "Hands holding colorful smartphones",
+            "Blue background"
+          ],
+          "notable_details": [
+            "The offer is shown as $25 per month per line for four lines.",
+            "No button or QR code is visible."
+          ],
+          "on_image_text": [
+            "AT&T",
+            "Learn how to get",
+            "AT&T unlimited\nstarting at",
+            "$25\nmo\nper line",
+            "for 4 lines",
+            "AT&T may temporarily slow data speeds if the network is busy.\nTaxes & fees extra. Terms & restr's apply."
+          ],
+          "people": "Several people's hands and arms; no faces shown.",
+          "product_visible": true,
+          "store_or_market_named": null,
+          "summary": "An AT&T ad promotes unlimited service starting at $25 per month per line for four lines. Several hands hold colorful smartphones against a blue background, and the text invites viewers to learn how to get the offer.",
+          "text_language": "English"
+        }
+      }
+    },
+    {
+      "kind": "tool_result",
+      "turn": 1,
+      "id": "call_718130d508324021b4be8d31dd241a7e",
+      "name": "get_ad_limits",
+      "is_error": false,
+      "result": {
+        "as_of": "2026-03-14",
+        "limits": []
+      }
+    },
+    {
+      "kind": "tool_result",
+      "turn": 1,
+      "id": "call_a3a3224925ae4a4cb8d14c06509f2be7",
+      "name": "list_case_scopes",
+      "is_error": false,
+      "result": {
+        "case_id": "case_294",
+        "scopes": [
+          {
+            "age_band": "35-44",
+            "audience": "Households checking whether four unlocked phones can switch",
+            "case_id": "case_294",
+            "channel": "instagram_feed",
+            "country": "US",
+            "device": "mobile",
+            "eligible": true,
+            "language": "en-US",
+            "max_spend_usd": 145.0,
+            "os": "iOS",
+            "platform": "Instagram",
+            "region": "Dallas–Fort Worth",
+            "scope_id": "scope_150",
+            "source_id": "scope_150"
+          },
+          {
+            "age_band": "35-44",
+            "audience": "Households checking whether four unlocked phones can switch",
+            "case_id": "case_294",
+            "channel": "instagram_feed",
+            "country": "US",
+            "device": "mobile",
+            "eligible": false,
+            "language": "en-US",
+            "max_spend_usd": null,
+            "os": "Android",
+            "platform": "Instagram",
+            "region": "Houston",
+            "scope_id": "scope_151",
+            "source_id": "scope_151"
+          }
+        ]
+      }
+    },
+    {
+      "kind": "turn",
+      "turn": 2,
+      "model": "gpt-6.1-terra",
+      "stop_reason": "tool_use",
+      "text": null,
+      "tool_calls": [
+        {
+          "id": "call_4dc8dc2a9dd94e9491bc017e453066b5",
+          "name": "check_plan",
+          "input": {
+            "plan": {
+              "allocations": [
+                {
+                  "ad_variant_id": "ad_152",
+                  "scope": {
+                    "scope_id": "scope_150"
+                  },
+                  "allocation_usd": 145
+                }
+              ],
+              "decision_metrics": [
+                {
+                  "ad_variant_id": "ad_152",
+                  "primary": {
+                    "name": "cost_per_outcome",
+                    "status": "confirmed",
+                    "unit": "USD",
+                    "value": 3.84
+                  },
+                  "qualifying_outcomes": 162,
+                  "scope": {
+                    "scope_id": "scope_150"
+                  },
+                  "secondary": {
+                    "limit": 10,
+                    "meets_limit": true,
+                    "name": "number_transfer_failure_rate",
+                    "operator": "<=",
+                    "status": "confirmed",
+                    "unit": "percent",
+                    "value": 8.66
+                  },
+                  "spend_usd": 621.54
+                },
+                {
+                  "ad_variant_id": "ad_28",
+                  "primary": {
+                    "name": "cost_per_outcome",
+                    "status": "confirmed",
+                    "unit": "USD",
+                    "value": 7.97
+                  },
+                  "qualifying_outcomes": 78,
+                  "scope": {
+                    "scope_id": "scope_150"
+                  },
+                  "secondary": {
+                    "limit": 10,
+                    "meets_limit": true,
+                    "name": "number_transfer_failure_rate",
+                    "operator": "<=",
+                    "status": "confirmed",
+                    "unit": "percent",
+                    "value": 8.57
+                  },
+                  "spend_usd": 621.54
+                }
+              ],
+              "creative_recommendations": [
+                {
+                  "ad_variant_id": "ad_152",
+                  "element": "Opening line and CTA",
+                  "proposed_change": "Repeat the complete ad in the eligible Dallas–Fort Worth Instagram feed; retain the opening line and Learn More CTA together, without attributing the result to either alone.",
+                  "reference": "Check all four devices before you start switching your household.",
+                  "reason": "The randomized comparison changed both the opening line and CTA, so it supports a whole-ad comparison only.",
+                  "source_id": "ad_152"
+                }
+              ],
+              "comparisons": [
+                {
+                  "status": "analyzed",
+                  "comparison_id": "ab-test_294",
+                  "arms": [
+                    "arm_01",
+                    "arm_02"
+                  ],
+                  "varied": [
+                    "Opening line",
+                    "CTA"
+                  ],
+                  "held_fixed": [
+                    "Audience eligibility",
+                    "Platform and placement",
+                    "Delivery dates",
+                    "Media asset",
+                    "Offer",
+                    "Original body copy",
+                    "Total arm spend"
+                  ],
+                  "finding": "Randomized whole-ad comparison: arm_01 (ad_28) had 78 confirmed households, $7.97 per household and 8.57% transfer failures; arm_02 (ad_152) had 162 confirmed households, $3.84 per household and 8.66% transfer failures. Both pass the 10% limit. Neither result is pending. Two elements changed, so the improvement cannot be credited to either alone."
+                },
+                {
+                  "status": "proposed",
+                  "comparison_id": null,
+                  "arms": [
+                    "Original opening",
+                    "Added opening"
+                  ],
+                  "varied": [
+                    "Opening line"
+                  ],
+                  "held_fixed": [
+                    "Audience eligibility",
+                    "Instagram feed placement",
+                    "Original body copy",
+                    "Shop Now CTA",
+                    "Offer",
+                    "Media asset"
+                  ],
+                  "decision_rule": "Randomize arms; prefer the lower confirmed cost per qualifying household among arms with confirmed number-transfer failure rate <= 10%."
+                }
+              ],
+              "evidence_refs": [
+                {
+                  "source_id": "case_294",
+                  "detail": "$145 budget, qualifying household definition and 10% transfer-failure limit."
+                },
+                {
+                  "source_id": "scope_150",
+                  "detail": "Eligible Dallas–Fort Worth Instagram feed, mobile iOS; $145 shared cap."
+                },
+                {
+                  "source_id": "scope_151",
+                  "detail": "Houston Android scope is ineligible."
+                },
+                {
+                  "source_id": "outcome-report_1172",
+                  "detail": "Confirmed ad_28 qualifying household outcomes."
+                },
+                {
+                  "source_id": "secondary-report_648",
+                  "detail": "Confirmed ad_28 transfer failures."
+                },
+                {
+                  "source_id": "outcome-report_1174",
+                  "detail": "Confirmed ad_152 qualifying household outcomes."
+                },
+                {
+                  "source_id": "secondary-report_649",
+                  "detail": "Confirmed ad_152 transfer failures."
+                },
+                {
+                  "source_id": "ab-test_294",
+                  "detail": "Randomized comparison changed the opening line and CTA together."
+                },
+                {
+                  "source_id": "ad_28",
+                  "detail": "Control copy, Shop Now CTA and image."
+                },
+                {
+                  "source_id": "ad_152",
+                  "detail": "Treatment opening line, Learn More CTA and image."
+                }
+              ],
+              "rationale": "Allocate $145 to ad_152 in eligible Dallas–Fort Worth Instagram feed: its confirmed cost per household is lower and it passes the transfer-failure limit. No budget remains; Houston is ineligible. The randomized result supports the combined ad, not a single edit; an isolated opening-line test could change the creative conclusion.",
+              "calc_result_ids": [
+                "calc_01",
+                "calc_02",
+                "calc_03",
+                "calc_04",
+                "calc_05"
+              ]
+            }
+          }
+        }
+      ]
+    },
+    {
+      "kind": "tool_result",
+      "turn": 2,
+      "id": "call_4dc8dc2a9dd94e9491bc017e453066b5",
+      "name": "check_plan",
+      "is_error": false,
+      "result": {
+        "status": "OK",
+        "warnings": []
+      }
+    },
+    {
+      "kind": "turn",
+      "turn": 3,
+      "model": "gpt-6.1-terra",
+      "stop_reason": "tool_use",
+      "text": null,
+      "tool_calls": [
+        {
+          "id": "call_d5f704ccb63f4a1fa4dedaf5c5ce8a27",
+          "name": "submit_plan",
+          "input": {
+            "plan": {
+              "allocations": [
+                {
+                  "ad_variant_id": "ad_152",
+                  "scope": {
+                    "scope_id": "scope_150"
+                  },
+                  "allocation_usd": 145
+                }
+              ],
+              "decision_metrics": [
+                {
+                  "ad_variant_id": "ad_152",
+                  "primary": {
+                    "name": "cost_per_outcome",
+                    "status": "confirmed",
+                    "unit": "USD",
+                    "value": 3.84
+                  },
+                  "qualifying_outcomes": 162,
+                  "scope": {
+                    "scope_id": "scope_150"
+                  },
+                  "secondary": {
+                    "limit": 10,
+                    "meets_limit": true,
+                    "name": "number_transfer_failure_rate",
+                    "operator": "<=",
+                    "status": "confirmed",
+                    "unit": "percent",
+                    "value": 8.66
+                  },
+                  "spend_usd": 621.54
+                },
+                {
+                  "ad_variant_id": "ad_28",
+                  "primary": {
+                    "name": "cost_per_outcome",
+                    "status": "confirmed",
+                    "unit": "USD",
+                    "value": 7.97
+                  },
+                  "qualifying_outcomes": 78,
+                  "scope": {
+                    "scope_id": "scope_150"
+                  },
+                  "secondary": {
+                    "limit": 10,
+                    "meets_limit": true,
+                    "name": "number_transfer_failure_rate",
+                    "operator": "<=",
+                    "status": "confirmed",
+                    "unit": "percent",
+                    "value": 8.57
+                  },
+                  "spend_usd": 621.54
+                }
+              ],
+              "creative_recommendations": [
+                {
+                  "ad_variant_id": "ad_152",
+                  "element": "Opening line and CTA",
+                  "proposed_change": "Repeat the complete ad in the eligible Dallas–Fort Worth Instagram feed; retain the opening line and Learn More CTA together, without attributing the result to either alone.",
+                  "reference": "Check all four devices before you start switching your household.",
+                  "reason": "The randomized comparison changed both the opening line and CTA, so it supports a whole-ad comparison only.",
+                  "source_id": "ad_152"
+                }
+              ],
+              "comparisons": [
+                {
+                  "status": "analyzed",
+                  "comparison_id": "ab-test_294",
+                  "arms": [
+                    "arm_01",
+                    "arm_02"
+                  ],
+                  "varied": [
+                    "Opening line",
+                    "CTA"
+                  ],
+                  "held_fixed": [
+                    "Audience eligibility",
+                    "Platform and placement",
+                    "Delivery dates",
+                    "Media asset",
+                    "Offer",
+                    "Original body copy",
+                    "Total arm spend"
+                  ],
+                  "finding": "Randomized whole-ad comparison: arm_01 (ad_28) had 78 confirmed households, $7.97 per household and 8.57% transfer failures; arm_02 (ad_152) had 162 confirmed households, $3.84 per household and 8.66% transfer failures. Both pass the 10% limit. Neither result is pending. Two elements changed, so the improvement cannot be credited to either alone."
+                },
+                {
+                  "status": "proposed",
+                  "comparison_id": null,
+                  "arms": [
+                    "Original opening",
+                    "Added opening"
+                  ],
+                  "varied": [
+                    "Opening line"
+                  ],
+                  "held_fixed": [
+                    "Audience eligibility",
+                    "Instagram feed placement",
+                    "Original body copy",
+                    "Shop Now CTA",
+                    "Offer",
+                    "Media asset"
+                  ],
+                  "decision_rule": "Randomize arms; prefer the lower confirmed cost per qualifying household among arms with confirmed number-transfer failure rate <= 10%."
+                }
+              ],
+              "evidence_refs": [
+                {
+                  "source_id": "case_294",
+                  "detail": "$145 budget, qualifying household definition and 10% transfer-failure limit."
+                },
+                {
+                  "source_id": "scope_150",
+                  "detail": "Eligible Dallas–Fort Worth Instagram feed, mobile iOS; $145 shared cap."
+                },
+                {
+                  "source_id": "scope_151",
+                  "detail": "Houston Android scope is ineligible."
+                },
+                {
+                  "source_id": "outcome-report_1172",
+                  "detail": "Confirmed ad_28 qualifying household outcomes."
+                },
+                {
+                  "source_id": "secondary-report_648",
+                  "detail": "Confirmed ad_28 transfer failures."
+                },
+                {
+                  "source_id": "outcome-report_1174",
+                  "detail": "Confirmed ad_152 qualifying household outcomes."
+                },
+                {
+                  "source_id": "secondary-report_649",
+                  "detail": "Confirmed ad_152 transfer failures."
+                },
+                {
+                  "source_id": "ab-test_294",
+                  "detail": "Randomized comparison changed the opening line and CTA together."
+                },
+                {
+                  "source_id": "ad_28",
+                  "detail": "Control copy, Shop Now CTA and image."
+                },
+                {
+                  "source_id": "ad_152",
+                  "detail": "Treatment opening line, Learn More CTA and image."
+                }
+              ],
+              "rationale": "Allocate $145 to ad_152 in eligible Dallas–Fort Worth Instagram feed: its confirmed cost per household is lower and it passes the transfer-failure limit. No budget remains; Houston is ineligible. The randomized result supports the combined ad, not a single edit; an isolated opening-line test could change the creative conclusion.",
+              "calc_result_ids": [
+                "calc_01",
+                "calc_02",
+                "calc_03",
+                "calc_04",
+                "calc_05"
+              ]
+            }
+          }
+        }
+      ]
+    },
+    {
+      "kind": "review",
+      "turn": 3,
+      "ok": true,
+      "errors": [],
+      "warnings": [],
+      "round": 0
+    },
+    {
+      "kind": "tool_result",
+      "turn": 3,
+      "id": "call_d5f704ccb63f4a1fa4dedaf5c5ce8a27",
+      "name": "submit_plan",
+      "is_error": false,
+      "result": {
+        "status": "accepted"
+      }
+    },
+    {
+      "kind": "evidence_completed",
+      "added": [
+        "delivery_559"
+      ]
+    },
+    {
+      "kind": "final",
+      "status": "accepted",
+      "turns": 3,
+      "validation": []
+    }
+  ],
+  "final_row": {
+    "case_id": "case_294",
+    "allocations_json": "[{\"ad_variant_id\":\"ad_152\",\"scope\":{\"scope_id\":\"scope_150\"},\"allocation_usd\":145}]",
+    "unallocated_budget_usd": "0",
+    "decision_metrics_json": "[{\"ad_variant_id\":\"ad_152\",\"scope\":{\"scope_id\":\"scope_150\"},\"primary\":{\"name\":\"cost_per_outcome\",\"value\":3.84,\"unit\":\"USD\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"number_transfer_failure_rate\",\"value\":8.66,\"unit\":\"percent\",\"status\":\"confirmed\",\"operator\":\"<=\",\"limit\":10,\"meets_limit\":true},\"spend_usd\":621.54,\"qualifying_outcomes\":162.0},{\"ad_variant_id\":\"ad_28\",\"scope\":{\"scope_id\":\"scope_150\"},\"primary\":{\"name\":\"cost_per_outcome\",\"value\":7.97,\"unit\":\"USD\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"number_transfer_failure_rate\",\"value\":8.57,\"unit\":\"percent\",\"status\":\"confirmed\",\"operator\":\"<=\",\"limit\":10,\"meets_limit\":true},\"spend_usd\":621.54,\"qualifying_outcomes\":78.0}]",
+    "creative_recommendations_json": "[{\"ad_variant_id\":\"ad_152\",\"element\":\"Opening line and CTA\",\"proposed_change\":\"Repeat the complete ad in the eligible Dallas–Fort Worth Instagram feed; retain the opening line and Learn More CTA together, without attributing the result to either alone.\",\"reference\":\"Check all four devices before you start switching your household.\",\"reason\":\"The randomized comparison changed both the opening line and CTA, so it supports a whole-ad comparison only.\",\"source_id\":\"ad_152\"}]",
+    "comparisons_json": "[{\"status\":\"analyzed\",\"comparison_id\":\"ab-test_294\",\"arms\":[\"arm_01\",\"arm_02\"],\"varied\":[\"Opening line\",\"CTA\"],\"held_fixed\":[\"Audience eligibility\",\"Platform and placement\",\"Delivery dates\",\"Media asset\",\"Offer\",\"Original body copy\",\"Total arm spend\"],\"finding\":\"Randomized whole-ad comparison: arm_01 (ad_28) had 78 confirmed households, $7.97 per household and 8.57% transfer failures; arm_02 (ad_152) had 162 confirmed households, $3.84 per household and 8.66% transfer failures. Both pass the 10% limit. Neither result is pending. Two elements changed, so the improvement cannot be credited to either alone.\"},{\"status\":\"proposed\",\"comparison_id\":null,\"arms\":[\"Original opening\",\"Added opening\"],\"varied\":[\"Opening line\"],\"held_fixed\":[\"Audience eligibility\",\"Instagram feed placement\",\"Original body copy\",\"Shop Now CTA\",\"Offer\",\"Media asset\"],\"decision_rule\":\"Randomize arms; prefer the lower confirmed cost per qualifying household among arms with confirmed number-transfer failure rate <= 10%.\"}]",
+    "evidence_refs_json": "[{\"source_id\":\"case_294\",\"detail\":\"$145 budget, qualifying household definition and 10% transfer-failure limit.\"},{\"source_id\":\"scope_150\",\"detail\":\"Eligible Dallas–Fort Worth Instagram feed, mobile iOS; $145 shared cap.\"},{\"source_id\":\"scope_151\",\"detail\":\"Houston Android scope is ineligible.\"},{\"source_id\":\"outcome-report_1172\",\"detail\":\"Confirmed ad_28 qualifying household outcomes.\"},{\"source_id\":\"secondary-report_648\",\"detail\":\"Confirmed ad_28 transfer failures.\"},{\"source_id\":\"outcome-report_1174\",\"detail\":\"Confirmed ad_152 qualifying household outcomes.\"},{\"source_id\":\"secondary-report_649\",\"detail\":\"Confirmed ad_152 transfer failures.\"},{\"source_id\":\"ab-test_294\",\"detail\":\"Randomized comparison changed the opening line and CTA together.\"},{\"source_id\":\"ad_28\",\"detail\":\"Control copy, Shop Now CTA and image.\"},{\"source_id\":\"ad_152\",\"detail\":\"Treatment opening line, Learn More CTA and image.\"},{\"source_id\":\"delivery_559\",\"detail\":\"delivery behind the spend and outcomes of ad_152 in scope_150\"}]",
+    "rationale": "Allocate $145 to ad_152 in eligible Dallas–Fort Worth Instagram feed: its confirmed cost per household is lower and it passes the transfer-failure limit. No budget remains; Houston is ineligible. The randomized result supports the combined ad, not a single edit; an isolated opening-line test could change the creative conclusion."
+  }
+}

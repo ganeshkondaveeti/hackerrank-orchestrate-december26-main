@@ -1,0 +1,680 @@
+{
+  "case_id": "case_63",
+  "run_id": "20261213T082651Z-d322f2",
+  "calls": [
+    {
+      "role": "understand",
+      "model": "gpt-6.1-terra",
+      "case_id": "case_63",
+      "input_tokens": 402,
+      "output_tokens": 314,
+      "cache_creation_input_tokens": 0,
+      "cache_read_input_tokens": 2027,
+      "batch": false,
+      "cache_hit": false,
+      "latency_ms": 4539,
+      "stop_reason": "end_turn",
+      "prompt_hash": "7bb3bccfd6593c4ab66091bfd42a730a8307dcde7166bed85b8715923918d276",
+      "run_id": "20261213T082651Z-d322f2"
+    },
+    {
+      "role": "agent",
+      "model": "gpt-6.1-terra",
+      "case_id": "case_63",
+      "input_tokens": 1519,
+      "output_tokens": 126,
+      "cache_creation_input_tokens": 0,
+      "cache_read_input_tokens": 4642,
+      "batch": false,
+      "cache_hit": false,
+      "latency_ms": 2243,
+      "stop_reason": "tool_use",
+      "prompt_hash": "94b82164bdbe349e0111456f5736e1bf3b17c295c89b34c4bc35b7812d513240",
+      "run_id": "20261213T082651Z-d322f2"
+    },
+    {
+      "role": "agent",
+      "model": "gpt-6.1-terra",
+      "case_id": "case_63",
+      "input_tokens": 1308,
+      "output_tokens": 599,
+      "cache_creation_input_tokens": 0,
+      "cache_read_input_tokens": 6158,
+      "batch": false,
+      "cache_hit": false,
+      "latency_ms": 7559,
+      "stop_reason": "tool_use",
+      "prompt_hash": "098dbe24336173bbb1396523c6e2060a6ae000def0f6b1131ace5a752e7037a8",
+      "run_id": "20261213T082651Z-d322f2"
+    },
+    {
+      "role": "agent",
+      "model": "gpt-6.1-terra",
+      "case_id": "case_63",
+      "input_tokens": 562,
+      "output_tokens": 540,
+      "cache_creation_input_tokens": 0,
+      "cache_read_input_tokens": 7463,
+      "batch": false,
+      "cache_hit": false,
+      "latency_ms": 7546,
+      "stop_reason": "tool_use",
+      "prompt_hash": "7c0f949022b56db11e4ea811c6438a8363a5bf7a0735a9efb5f1db9755fd0b57",
+      "run_id": "20261213T082651Z-d322f2"
+    }
+  ],
+  "notes": [],
+  "request": {
+    "case_id": "case_63",
+    "campaign_id": "campaign_06",
+    "question": "AT&T can book just one activation block in Dallas–Fort Worth. Which produces more completed four-line households before the cutoff for this offer? Use the signed block quotes and keep the household transfer-failure ceiling. Credit one eligible household when four distinct lines are active and required transfers finish within seven days of the ad click. Book at most one complete block at its signed amount. No partial blocks. For each block, divide its quoted budget by the historical spend on that ad and multiply by the qualifying outcomes from that same delivery. Round the projected count down to a whole outcome. Use the settled historical secondary rate to check eligibility.",
+    "as_of": "2026-03-13",
+    "decision_deadline": "2026-03-17",
+    "budget_usd": 145.0,
+    "objective": "max_confirmed_outcomes",
+    "success_event": "four_distinct_lines_active_and_ports_complete",
+    "outcome_value_usd": null,
+    "incentive_cost_usd": null,
+    "secondary_metric": "number_transfer_failure_rate",
+    "secondary_operator": "<=",
+    "secondary_limit_pct": 10.0,
+    "request_set": "scored",
+    "source_id": "case_63"
+  },
+  "facts": {
+    "asks": [
+      {
+        "kind": "allocation",
+        "description": "Choose at most 1 complete activation block in Dallas–Fort Worth that produces more completed 4-line households before the offer cutoff, subject to the transfer-failure ceiling."
+      },
+      {
+        "kind": "projection",
+        "description": "Project the completed household count for each block and check eligibility using the settled historical secondary rate."
+      }
+    ],
+    "value_terms": [],
+    "test_pricing": null,
+    "result_needed_by": null,
+    "directives": {
+      "single_lead": false,
+      "max_placements": 1,
+      "named_markets": [
+        "Dallas–Fort Worth"
+      ],
+      "fill_to_cap": false,
+      "reserve_usd": null,
+      "single_block": true,
+      "other": [
+        "Use signed block quotes",
+        "Keep the household transfer-failure ceiling"
+      ]
+    },
+    "block_quotes": [],
+    "projection_rule": "Divide each block's quoted budget by the historical spend on that ad and multiply by the qualifying outcomes from the same delivery; round down to a whole outcome.",
+    "counting_rule": "Credit 1 eligible household when 4 distinct lines are active and required transfers finish within 7 days of the ad click.",
+    "named_ads": [
+      "ad_28",
+      "ad_29"
+    ],
+    "named_scopes": [
+      "scope_345"
+    ],
+    "stated_secondary_window_days": null
+  },
+  "overview": "# Campaign block\ncampaign_id: campaign_06\nbrand: AT&T\nheadline: Switch the whole household\nabout: Get households in Dallas–Fort Worth and Houston to switch to AT&T and activate four lines while keeping their existing phones. The promotion applies to households with four eligible, compatible, unlocked phones.\nprimary metric: Cost per household with all four lines active. Divide campaign spend for the tested delivery dates by the number of qualifying households from those dates. Use cohorts whose seven-day activation window has closed. For zero qualifying households, report spend and zero outcomes and leave the ratio blank.\nqualifying outcome: One eligible household activates four distinct lines on the promoted plan within seven days of an attributed ad click. Confirm that all four lines are active and that any required number transfers are complete. Count each household once.\ntotal budget usd: 700 | testing allowance usd: 350\ndecision deadline: Within four days of the reporting cutoff.\n\n## Campaign ads (ad_id | media | cta | copy)\n- ad_28 | image | Shop Now | Bring four eligible phones and see whether your household qualifies for the advertised AT&T unlimited plan. Review the terms before transferring your numbers.\n- ad_29 | video | Learn More | Moving four lines to AT&T? Check which of your household's unlocked phones work with the offer before you switch.\n- ad_30 | video | Learn More | Get a hold of this deal. Learn how to get AT&T unlimited starting at $25/mo per line for 4 lines when you bring your phone.\n- ad_31 | image | Shop Now | Get a hold of this deal. Learn how to get AT&T unlimited starting at $25/mo per line for 4 lines when you bring your phone.\n- ad_151 | image | Shop Now | Check all four devices before you start switching your household.\nBring four eligible phones and see whether your household qualifies for the advertised AT&T unlimited plan. Review the terms before transferring your numbers.\n- ad_152 | image | Learn More | Check all four devices before you start switching your household.\nBring four eligible phones and see whether your household qualifies for the advertised AT&T unlimited plan. Review the terms before transferring your numbers.\n- ad_196 | video | Learn More | Check which of your household’s unlocked phones qualify before transferring four lines.\n- ad_197 | video | Shop Now | Check which of your household’s unlocked phones qualify before transferring four lines.\n\n## Peer ads, benchmarks only, never funded (ad_id | brand | media | cta | copy)\n- none\n\n# Case block\ncase_id: case_63 | as_of: 2026-03-13 | decision_deadline: 2026-03-17\nbudget_usd: 145 | objective: max_confirmed_outcomes | success_event: four_distinct_lines_active_and_ports_complete\noutcome_value_usd: - | incentive_cost_usd: -\nsecondary: number_transfer_failure_rate <= 10 percent\nquestion: AT&T can book just one activation block in Dallas–Fort Worth. Which produces more completed four-line households before the cutoff for this offer? Use the signed block quotes and keep the household transfer-failure ceiling. Credit one eligible household when four distinct lines are active and required transfers finish within seven days of the ad click. Book at most one complete block at its signed amount. No partial blocks. For each block, divide its quoted budget by the historical spend on that ad and multiply by the qualifying outcomes from that same delivery. Round the projected count down to a whole outcome. Use the settled historical secondary rate to check eligibility.\n\n## Request facts (checked against the case)\n{\"asks\":[{\"kind\":\"allocation\",\"description\":\"Choose at most 1 complete activation block in Dallas–Fort Worth that produces more completed 4-line households before the offer cutoff, subject to the transfer-failure ceiling.\"},{\"kind\":\"projection\",\"description\":\"Project the completed household count for each block and check eligibility using the settled historical secondary rate.\"}],\"directives\":{\"max_placements\":1,\"named_markets\":[\"Dallas–Fort Worth\"],\"single_block\":true,\"other\":[\"Use signed block quotes\",\"Keep the household transfer-failure ceiling\"]},\"projection_rule\":\"Divide each block's quoted budget by the historical spend on that ad and multiply by the qualifying outcomes from the same delivery; round down to a whole outcome.\",\"counting_rule\":\"Credit 1 eligible household when 4 distinct lines are active and required transfers finish within 7 days of the ad click.\",\"named_ads\":[\"ad_28\",\"ad_29\"],\"named_scopes\":[\"scope_345\"]}\n\n## Client scopes (scope_id | eligible | scope cap usd | country | region | audience | platform | channel | device | os | language | age band)\n- scope_345 | yes | - | US | Dallas–Fort Worth | Shoppers checking whether all four phones can switch together | Instagram | instagram_feed | mobile | iOS | en-US | 35-54\n- scope_346 | no | - | MX | Monterrey | Shoppers checking whether all four phones can switch together | Instagram | instagram_feed | mobile | Android | en-US | 35-54\n\n## Deliveries (delivery_id | ad | scope | date | spend usd | impressions | clicks | four_distinct_lines_active_and_ports_complete: status count report | number_transfer_failure_rate: status numerator/denominator report)\n- delivery_837 | ad_28 | scope_345 | 2026-02-13 | 414.16 | 31024 | 1242 | confirmed 48 outcome-report_1682 | confirmed 36/468 secondary-report_906\n- delivery_838 | ad_29 | scope_345 | 2026-02-13 | 414.16 | 28937 | 958 | confirmed 64 outcome-report_1681 | confirmed 20/268 secondary-report_907\n- delivery_839 | ad_28 | scope_346 | 2026-02-13 | 414.16 | 34935 | 827 | confirmed 108 outcome-report_1684 | confirmed 27/372 secondary-report_908\n\n## Ad limits (limit_id | ad | scope | state | max spend usd | remaining capacity | effective | reason)\n- ad-limit_708 | ad_28 | scope_345 | superseded | 137 | - | 2026-03-10 | Earlier provisional booking quote. The signed quote supersedes it.\n- ad-limit_707 | ad_28 | scope_345 | current | 131 | - | 2026-03-12 | Signed indivisible booking for the next flight: $131 total, one market and ad. This is the full block price, not a per-arm test fee. Capacity is already included in the quote. No partial placement.\n- ad-limit_709 | ad_29 | scope_345 | current | 62 | - | 2026-03-12 | Signed indivisible booking for the next flight: $62 total, one market and ad. This is the full block price, not a per-arm test fee. Capacity is already included in the quote. No partial placement.\n\n## A/B tests touching this case (comparison_id: arm_id -> delivery_id; changed; held fixed)\n- none\n\n## Video segment reports available (delivery_id: rows)\n- none",
+  "events": [
+    {
+      "kind": "turn",
+      "turn": 1,
+      "model": "gpt-6.1-terra",
+      "stop_reason": "tool_use",
+      "text": null,
+      "tool_calls": [
+        {
+          "id": "call_a604940737b34700840244eef079cec8",
+          "name": "compute_all_pairs",
+          "input": {}
+        },
+        {
+          "id": "call_2f6f655a2d6b4ee0ba6a4798f238e4fa",
+          "name": "project_block",
+          "input": {
+            "ad_id": "ad_28",
+            "scope_id": "scope_345",
+            "block_usd": 131
+          }
+        },
+        {
+          "id": "call_93e7e777d33343b2b456f1c454bcf4c3",
+          "name": "project_block",
+          "input": {
+            "ad_id": "ad_29",
+            "scope_id": "scope_345",
+            "block_usd": 62
+          }
+        },
+        {
+          "id": "call_a9a0b0dc51024144933659d0722f2b73",
+          "name": "get_ad_limits",
+          "input": {
+            "scope_id": "scope_345"
+          }
+        }
+      ]
+    },
+    {
+      "kind": "tool_result",
+      "turn": 1,
+      "id": "call_a604940737b34700840244eef079cec8",
+      "name": "compute_all_pairs",
+      "is_error": false,
+      "result": {
+        "budget_usd": 145.0,
+        "how_to_read": "pair_cap_usd is the most new money this plan may give the pair. Past spend in decision_entry is history: do not subtract it from pair_cap_usd. To fill a pair to its cap, allocate pair_cap_usd (or less if scope_cap_usd, shared by every ad in the scope, or the budget runs out first).",
+        "objective": "max_confirmed_outcomes",
+        "pairs": [
+          {
+            "ad_id": "ad_28",
+            "binding": "ad_limit",
+            "blockers": [],
+            "decision_entry": {
+              "ad_variant_id": "ad_28",
+              "primary": {
+                "name": "max_confirmed_outcomes",
+                "status": "confirmed",
+                "unit": "count",
+                "value": 48.0
+              },
+              "qualifying_outcomes": 48,
+              "scope": {
+                "scope_id": "scope_345"
+              },
+              "secondary": {
+                "limit": 10,
+                "meets_limit": true,
+                "name": "number_transfer_failure_rate",
+                "operator": "<=",
+                "status": "confirmed",
+                "unit": "percent",
+                "value": 7.69
+              },
+              "spend_usd": 414.16
+            },
+            "fundable": true,
+            "notes": [],
+            "pair_cap_usd": 131.0,
+            "rank_value": {
+              "exact": 0.11589723778249952,
+              "order": "higher is better",
+              "status": "confirmed",
+              "value": 0.12
+            },
+            "result_id": "calc_01",
+            "scope_cap_usd": null,
+            "scope_id": "scope_345",
+            "upcoming_limits": []
+          },
+          {
+            "ad_id": "ad_29",
+            "binding": "ad_limit",
+            "blockers": [],
+            "decision_entry": {
+              "ad_variant_id": "ad_29",
+              "primary": {
+                "name": "max_confirmed_outcomes",
+                "status": "confirmed",
+                "unit": "count",
+                "value": 64.0
+              },
+              "qualifying_outcomes": 64,
+              "scope": {
+                "scope_id": "scope_345"
+              },
+              "secondary": {
+                "limit": 10,
+                "meets_limit": true,
+                "name": "number_transfer_failure_rate",
+                "operator": "<=",
+                "status": "confirmed",
+                "unit": "percent",
+                "value": 7.46
+              },
+              "spend_usd": 414.16
+            },
+            "fundable": true,
+            "notes": [],
+            "pair_cap_usd": 62.0,
+            "rank_value": {
+              "exact": 0.15452965037666602,
+              "order": "higher is better",
+              "status": "confirmed",
+              "value": 0.15
+            },
+            "result_id": "calc_02",
+            "scope_cap_usd": null,
+            "scope_id": "scope_345",
+            "upcoming_limits": []
+          }
+        ]
+      }
+    },
+    {
+      "kind": "tool_result",
+      "turn": 1,
+      "id": "call_2f6f655a2d6b4ee0ba6a4798f238e4fa",
+      "name": "project_block",
+      "is_error": false,
+      "result": {
+        "projection": {
+          "block_usd": 131,
+          "exact": 15.0,
+          "historical_outcomes": 48,
+          "historical_spend_usd": 414.16,
+          "name": "projected_outcomes",
+          "sources": [
+            "delivery_837",
+            "outcome-report_1682"
+          ],
+          "status": "projected",
+          "unit": "count",
+          "value": 15.0
+        },
+        "result_id": "calc_03",
+        "secondary": {
+          "cushion_pp": 2.31,
+          "denominator": 468,
+          "exact": 7.6923076923076925,
+          "limit": 10,
+          "meets_limit": true,
+          "name": "number_transfer_failure_rate",
+          "numerator": 36,
+          "operator": "<=",
+          "sources": [
+            "delivery_837",
+            "secondary-report_906"
+          ],
+          "status": "confirmed",
+          "tolerance_numerator": 46,
+          "unit": "percent",
+          "value": 7.69,
+          "window_days": [
+            3
+          ]
+        }
+      }
+    },
+    {
+      "kind": "tool_result",
+      "turn": 1,
+      "id": "call_93e7e777d33343b2b456f1c454bcf4c3",
+      "name": "project_block",
+      "is_error": false,
+      "result": {
+        "projection": {
+          "block_usd": 62,
+          "exact": 9.0,
+          "historical_outcomes": 64,
+          "historical_spend_usd": 414.16,
+          "name": "projected_outcomes",
+          "sources": [
+            "delivery_838",
+            "outcome-report_1681"
+          ],
+          "status": "projected",
+          "unit": "count",
+          "value": 9.0
+        },
+        "result_id": "calc_04",
+        "secondary": {
+          "cushion_pp": 2.54,
+          "denominator": 268,
+          "exact": 7.462686567164179,
+          "limit": 10,
+          "meets_limit": true,
+          "name": "number_transfer_failure_rate",
+          "numerator": 20,
+          "operator": "<=",
+          "sources": [
+            "delivery_838",
+            "secondary-report_907"
+          ],
+          "status": "confirmed",
+          "tolerance_numerator": 26,
+          "unit": "percent",
+          "value": 7.46,
+          "window_days": [
+            3
+          ]
+        }
+      }
+    },
+    {
+      "kind": "tool_result",
+      "turn": 1,
+      "id": "call_a9a0b0dc51024144933659d0722f2b73",
+      "name": "get_ad_limits",
+      "is_error": false,
+      "result": {
+        "as_of": "2026-03-13",
+        "limits": [
+          {
+            "ad_id": "ad_28",
+            "effective_on": "2026-03-10",
+            "hard_stop": false,
+            "limit_id": "ad-limit_708",
+            "max_spend_usd": 137.0,
+            "reason": "Earlier provisional booking quote. The signed quote supersedes it.",
+            "remaining_capacity": null,
+            "reported_on": "2026-03-10",
+            "scope_id": "scope_345",
+            "source_id": "ad-limit_708",
+            "state": "superseded"
+          },
+          {
+            "ad_id": "ad_28",
+            "effective_on": "2026-03-12",
+            "hard_stop": false,
+            "limit_id": "ad-limit_707",
+            "max_spend_usd": 131.0,
+            "reason": "Signed indivisible booking for the next flight: $131 total, one market and ad. This is the full block price, not a per-arm test fee. Capacity is already included in the quote. No partial placement.",
+            "remaining_capacity": null,
+            "reported_on": "2026-03-12",
+            "scope_id": "scope_345",
+            "source_id": "ad-limit_707",
+            "state": "current"
+          },
+          {
+            "ad_id": "ad_29",
+            "effective_on": "2026-03-12",
+            "hard_stop": false,
+            "limit_id": "ad-limit_709",
+            "max_spend_usd": 62.0,
+            "reason": "Signed indivisible booking for the next flight: $62 total, one market and ad. This is the full block price, not a per-arm test fee. Capacity is already included in the quote. No partial placement.",
+            "remaining_capacity": null,
+            "reported_on": "2026-03-12",
+            "scope_id": "scope_345",
+            "source_id": "ad-limit_709",
+            "state": "current"
+          }
+        ]
+      }
+    },
+    {
+      "kind": "turn",
+      "turn": 2,
+      "model": "gpt-6.1-terra",
+      "stop_reason": "tool_use",
+      "text": null,
+      "tool_calls": [
+        {
+          "id": "call_2a945160a12448dba131e441bb9d0f66",
+          "name": "check_plan",
+          "input": {
+            "plan": {
+              "allocations": [
+                {
+                  "ad_variant_id": "ad_28",
+                  "scope": {
+                    "scope_id": "scope_345"
+                  },
+                  "allocation_usd": 131
+                }
+              ],
+              "decision_metrics": [
+                {
+                  "ad_variant_id": "ad_28",
+                  "primary": {
+                    "name": "max_confirmed_outcomes",
+                    "status": "confirmed",
+                    "unit": "count",
+                    "value": 48
+                  },
+                  "qualifying_outcomes": 48,
+                  "scope": {
+                    "scope_id": "scope_345"
+                  },
+                  "secondary": {
+                    "limit": 10,
+                    "meets_limit": true,
+                    "name": "number_transfer_failure_rate",
+                    "operator": "<=",
+                    "status": "confirmed",
+                    "unit": "percent",
+                    "value": 7.69
+                  },
+                  "spend_usd": 414.16
+                },
+                {
+                  "ad_variant_id": "ad_29",
+                  "primary": {
+                    "name": "max_confirmed_outcomes",
+                    "status": "confirmed",
+                    "unit": "count",
+                    "value": 64
+                  },
+                  "qualifying_outcomes": 64,
+                  "scope": {
+                    "scope_id": "scope_345"
+                  },
+                  "secondary": {
+                    "limit": 10,
+                    "meets_limit": true,
+                    "name": "number_transfer_failure_rate",
+                    "operator": "<=",
+                    "status": "confirmed",
+                    "unit": "percent",
+                    "value": 7.46
+                  },
+                  "spend_usd": 414.16
+                }
+              ],
+              "creative_recommendations": [],
+              "comparisons": [],
+              "evidence_refs": [
+                {
+                  "source_id": "case_63",
+                  "detail": "$145 budget, one complete block in Dallas–Fort Worth, projection rule, and transfer-failure ceiling of 10%."
+                },
+                {
+                  "source_id": "outcome-report_1682",
+                  "detail": "ad_28 confirmed historical qualifying households."
+                },
+                {
+                  "source_id": "secondary-report_906",
+                  "detail": "ad_28 settled transfer-failure rate."
+                },
+                {
+                  "source_id": "outcome-report_1681",
+                  "detail": "ad_29 confirmed historical qualifying households."
+                },
+                {
+                  "source_id": "secondary-report_907",
+                  "detail": "ad_29 settled transfer-failure rate."
+                },
+                {
+                  "source_id": "ad-limit_707",
+                  "detail": "Current signed indivisible $131 ad_28 block."
+                },
+                {
+                  "source_id": "ad-limit_709",
+                  "detail": "Current signed indivisible $62 ad_29 block."
+                }
+              ],
+              "rationale": "Book the $131 ad_28 Dallas–Fort Worth block: it projects 15 households versus 9 for the $62 ad_29 block, despite ad_29's better historical efficiency. Settled transfer-failure rates are 7.69% and 7.46%, respectively, both within the 10% ceiling. Leave $14 unallocated: only one complete block may be booked. Revised quotes, settled outcomes or failure rates could change the choice; projections are not confirmed outcomes.",
+              "calc_result_ids": [
+                "calc_01",
+                "calc_02",
+                "calc_03",
+                "calc_04"
+              ]
+            }
+          }
+        }
+      ]
+    },
+    {
+      "kind": "tool_result",
+      "turn": 2,
+      "id": "call_2a945160a12448dba131e441bb9d0f66",
+      "name": "check_plan",
+      "is_error": false,
+      "result": {
+        "status": "OK",
+        "warnings": []
+      }
+    },
+    {
+      "kind": "turn",
+      "turn": 3,
+      "model": "gpt-6.1-terra",
+      "stop_reason": "tool_use",
+      "text": null,
+      "tool_calls": [
+        {
+          "id": "call_35825823639c412eb714cc792a477b8f",
+          "name": "submit_plan",
+          "input": {
+            "plan": {
+              "allocations": [
+                {
+                  "ad_variant_id": "ad_28",
+                  "scope": {
+                    "scope_id": "scope_345"
+                  },
+                  "allocation_usd": 131
+                }
+              ],
+              "decision_metrics": [
+                {
+                  "ad_variant_id": "ad_28",
+                  "primary": {
+                    "name": "max_confirmed_outcomes",
+                    "status": "confirmed",
+                    "unit": "count",
+                    "value": 48
+                  },
+                  "qualifying_outcomes": 48,
+                  "scope": {
+                    "scope_id": "scope_345"
+                  },
+                  "secondary": {
+                    "limit": 10,
+                    "meets_limit": true,
+                    "name": "number_transfer_failure_rate",
+                    "operator": "<=",
+                    "status": "confirmed",
+                    "unit": "percent",
+                    "value": 7.69
+                  },
+                  "spend_usd": 414.16
+                },
+                {
+                  "ad_variant_id": "ad_29",
+                  "primary": {
+                    "name": "max_confirmed_outcomes",
+                    "status": "confirmed",
+                    "unit": "count",
+                    "value": 64
+                  },
+                  "qualifying_outcomes": 64,
+                  "scope": {
+                    "scope_id": "scope_345"
+                  },
+                  "secondary": {
+                    "limit": 10,
+                    "meets_limit": true,
+                    "name": "number_transfer_failure_rate",
+                    "operator": "<=",
+                    "status": "confirmed",
+                    "unit": "percent",
+                    "value": 7.46
+                  },
+                  "spend_usd": 414.16
+                }
+              ],
+              "creative_recommendations": [],
+              "comparisons": [],
+              "evidence_refs": [
+                {
+                  "source_id": "case_63",
+                  "detail": "$145 budget, one complete block in Dallas–Fort Worth, projection rule, and transfer-failure ceiling of 10%."
+                },
+                {
+                  "source_id": "outcome-report_1682",
+                  "detail": "ad_28 confirmed historical qualifying households."
+                },
+                {
+                  "source_id": "secondary-report_906",
+                  "detail": "ad_28 settled transfer-failure rate."
+                },
+                {
+                  "source_id": "outcome-report_1681",
+                  "detail": "ad_29 confirmed historical qualifying households."
+                },
+                {
+                  "source_id": "secondary-report_907",
+                  "detail": "ad_29 settled transfer-failure rate."
+                },
+                {
+                  "source_id": "ad-limit_707",
+                  "detail": "Current signed indivisible $131 ad_28 block."
+                },
+                {
+                  "source_id": "ad-limit_709",
+                  "detail": "Current signed indivisible $62 ad_29 block."
+                }
+              ],
+              "rationale": "Book the $131 ad_28 Dallas–Fort Worth block: it projects 15 households versus 9 for the $62 ad_29 block, despite ad_29's better historical efficiency. Settled transfer-failure rates are 7.69% and 7.46%, respectively, both within the 10% ceiling. Leave $14 unallocated: only one complete block may be booked. Revised quotes, settled outcomes or failure rates could change the choice; projections are not confirmed outcomes.",
+              "calc_result_ids": [
+                "calc_01",
+                "calc_02",
+                "calc_03",
+                "calc_04"
+              ]
+            }
+          }
+        }
+      ]
+    },
+    {
+      "kind": "review",
+      "turn": 3,
+      "ok": true,
+      "errors": [],
+      "warnings": [],
+      "round": 0
+    },
+    {
+      "kind": "tool_result",
+      "turn": 3,
+      "id": "call_35825823639c412eb714cc792a477b8f",
+      "name": "submit_plan",
+      "is_error": false,
+      "result": {
+        "status": "accepted"
+      }
+    },
+    {
+      "kind": "evidence_completed",
+      "added": [
+        "delivery_837"
+      ]
+    },
+    {
+      "kind": "final",
+      "status": "accepted",
+      "turns": 3,
+      "validation": []
+    }
+  ],
+  "final_row": {
+    "case_id": "case_63",
+    "allocations_json": "[{\"ad_variant_id\":\"ad_28\",\"scope\":{\"scope_id\":\"scope_345\"},\"allocation_usd\":131}]",
+    "unallocated_budget_usd": "14",
+    "decision_metrics_json": "[{\"ad_variant_id\":\"ad_28\",\"scope\":{\"scope_id\":\"scope_345\"},\"primary\":{\"name\":\"max_confirmed_outcomes\",\"value\":48.0,\"unit\":\"count\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"number_transfer_failure_rate\",\"value\":7.69,\"unit\":\"percent\",\"status\":\"confirmed\",\"operator\":\"<=\",\"limit\":10,\"meets_limit\":true},\"spend_usd\":414.16,\"qualifying_outcomes\":48.0},{\"ad_variant_id\":\"ad_29\",\"scope\":{\"scope_id\":\"scope_345\"},\"primary\":{\"name\":\"max_confirmed_outcomes\",\"value\":64.0,\"unit\":\"count\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"number_transfer_failure_rate\",\"value\":7.46,\"unit\":\"percent\",\"status\":\"confirmed\",\"operator\":\"<=\",\"limit\":10,\"meets_limit\":true},\"spend_usd\":414.16,\"qualifying_outcomes\":64.0}]",
+    "creative_recommendations_json": "[]",
+    "comparisons_json": "[]",
+    "evidence_refs_json": "[{\"source_id\":\"case_63\",\"detail\":\"$145 budget, one complete block in Dallas–Fort Worth, projection rule, and transfer-failure ceiling of 10%.\"},{\"source_id\":\"outcome-report_1682\",\"detail\":\"ad_28 confirmed historical qualifying households.\"},{\"source_id\":\"secondary-report_906\",\"detail\":\"ad_28 settled transfer-failure rate.\"},{\"source_id\":\"outcome-report_1681\",\"detail\":\"ad_29 confirmed historical qualifying households.\"},{\"source_id\":\"secondary-report_907\",\"detail\":\"ad_29 settled transfer-failure rate.\"},{\"source_id\":\"ad-limit_707\",\"detail\":\"Current signed indivisible $131 ad_28 block.\"},{\"source_id\":\"ad-limit_709\",\"detail\":\"Current signed indivisible $62 ad_29 block.\"},{\"source_id\":\"delivery_837\",\"detail\":\"delivery behind the spend and outcomes of ad_28 in scope_345\"}]",
+    "rationale": "Book the $131 ad_28 Dallas–Fort Worth block: it projects 15 households versus 9 for the $62 ad_29 block, despite ad_29's better historical efficiency. Settled transfer-failure rates are 7.69% and 7.46%, respectively, both within the 10% ceiling. Leave $14 unallocated: only one complete block may be booked. Revised quotes, settled outcomes or failure rates could change the choice; projections are not confirmed outcomes."
+  }
+}

@@ -1,0 +1,1392 @@
+{
+  "case_id": "case_28",
+  "run_id": "20261213T072718Z-d7c131",
+  "calls": [
+    {
+      "role": "understand",
+      "model": "gpt-6.1-terra",
+      "case_id": "case_28",
+      "input_tokens": 418,
+      "output_tokens": 325,
+      "cache_creation_input_tokens": 0,
+      "cache_read_input_tokens": 2027,
+      "batch": false,
+      "cache_hit": true,
+      "latency_ms": 7,
+      "stop_reason": "end_turn",
+      "prompt_hash": "ac7a5ab8af73d1ebc5569b89d512467f54fc3218951cb14eb594e8093dca62e5",
+      "run_id": "20261213T072718Z-d7c131"
+    },
+    {
+      "role": "agent",
+      "model": "gpt-6.1-terra",
+      "case_id": "case_28",
+      "input_tokens": 1902,
+      "output_tokens": 190,
+      "cache_creation_input_tokens": 0,
+      "cache_read_input_tokens": 4642,
+      "batch": false,
+      "cache_hit": false,
+      "latency_ms": 3366,
+      "stop_reason": "tool_use",
+      "prompt_hash": "73b517126e9330e2f54020ecc3190a06b744a216f0cfbd0cb417ee79e8a7b3b6",
+      "run_id": "20261213T072718Z-d7c131"
+    },
+    {
+      "role": "agent",
+      "model": "gpt-6.1-terra",
+      "case_id": "case_28",
+      "input_tokens": 1941,
+      "output_tokens": 101,
+      "cache_creation_input_tokens": 0,
+      "cache_read_input_tokens": 6541,
+      "batch": false,
+      "cache_hit": false,
+      "latency_ms": 2688,
+      "stop_reason": "tool_use",
+      "prompt_hash": "c97cc166fc7d542893a238a9f526b0c627f20d1818610919feea4f7d0ad7476c",
+      "run_id": "20261213T072718Z-d7c131"
+    },
+    {
+      "role": "agent",
+      "model": "gpt-6.1-terra",
+      "case_id": "case_28",
+      "input_tokens": 531,
+      "output_tokens": 1365,
+      "cache_creation_input_tokens": 0,
+      "cache_read_input_tokens": 8479,
+      "batch": false,
+      "cache_hit": false,
+      "latency_ms": 16433,
+      "stop_reason": "tool_use",
+      "prompt_hash": "a61e397f11116a702874aeadecf59f0efff6340574b51ac93fc6402cc4a3a118",
+      "run_id": "20261213T072718Z-d7c131"
+    },
+    {
+      "role": "agent",
+      "model": "gpt-6.1-terra",
+      "case_id": "case_28",
+      "input_tokens": 1308,
+      "output_tokens": 1286,
+      "cache_creation_input_tokens": 0,
+      "cache_read_input_tokens": 9007,
+      "batch": false,
+      "cache_hit": false,
+      "latency_ms": 16141,
+      "stop_reason": "tool_use",
+      "prompt_hash": "bc49680f71128266a3d729020ff2998246bc32a0d6f5c080cec9064394441561",
+      "run_id": "20261213T072718Z-d7c131"
+    }
+  ],
+  "notes": [],
+  "request": {
+    "case_id": "case_28",
+    "campaign_id": "campaign_27",
+    "question": "Hershey's is checking whether the next Northeast and Midwest Creme Bar buys have enough room for a substitution error. Commit only to the strongest eligible placements. For each booked cohort, test whether a second substitution inside the same reviewed sample would still meet the limit. Count a paid and fulfilled order only if it retains a featured Creme Bar after returns and substitutions.",
+    "as_of": "2026-05-18",
+    "decision_deadline": "2026-05-21",
+    "budget_usd": 177.0,
+    "objective": "cost_per_outcome",
+    "success_event": "retained_order_with_featured_creme_bar",
+    "outcome_value_usd": null,
+    "incentive_cost_usd": null,
+    "secondary_metric": "featured_bar_substitution_rate",
+    "secondary_operator": "<=",
+    "secondary_limit_pct": 9.0,
+    "request_set": "sample",
+    "source_id": "case_28"
+  },
+  "facts": {
+    "asks": [
+      {
+        "kind": "allocation",
+        "description": "Commit only to the strongest eligible Northeast and Midwest placements."
+      },
+      {
+        "kind": "sensitivity",
+        "description": "For each booked cohort, test whether a 2nd substitution in the same reviewed sample would still meet the limit."
+      }
+    ],
+    "value_terms": [],
+    "test_pricing": null,
+    "result_needed_by": null,
+    "directives": {
+      "single_lead": false,
+      "max_placements": null,
+      "named_markets": [
+        "Northeast",
+        "Midwest"
+      ],
+      "fill_to_cap": false,
+      "reserve_usd": null,
+      "single_block": false,
+      "other": [
+        "Commit only to the strongest eligible placements"
+      ]
+    },
+    "block_quotes": [],
+    "projection_rule": null,
+    "counting_rule": "Count a paid and fulfilled order only if it retains a featured Creme Bar after returns and substitutions.",
+    "named_ads": [
+      "ad_127",
+      "ad_128",
+      "ad_129",
+      "ad_130"
+    ],
+    "named_scopes": [
+      "scope_22",
+      "scope_62",
+      "scope_81",
+      "scope_86"
+    ],
+    "stated_secondary_window_days": null
+  },
+  "overview": "# Campaign block\ncampaign_id: campaign_27\nbrand: Hershey’s\nheadline: Sell the new HERSHEY’S Creme Bars\nabout: Sell the featured Salted Caramel and Affogato HERSHEY’S Creme Bars through participating retailers in eligible delivery ZIP codes in the US Northeast and Midwest.\nprimary metric: Cost per retained order containing a Creme Bar.\nqualifying outcome: Count paid, fulfilled orders with at least one featured Creme Bar after returns and substitutions.\ntotal budget usd: 620 | testing allowance usd: 310\ndecision deadline: Within four days of the reporting cutoff and before the next retailer promotion.\n\n## Campaign ads (ad_id | media | cta | copy)\n- ad_127 | video | Shop Now | Pick up an Affogato HERSHEY’S Creme Bar on your next grocery order. Check availability at a participating retailer.\n- ad_128 | video | Shop Now | Trying the HERSHEY’S Creme Bars? Start with Salted Caramel, or look for Affogato at a participating retailer.\n- ad_129 | video | Shop Now | Salted Caramel or Affogato? Take your pick. New HERSHEY’S Creme Bars, available now.\n- ad_130 | video | Shop Now | Salted Caramel or Affogato? Take your pick. New HERSHEY’S Creme Bars, available now.\n- ad_183 | video | Shop Now | Look for the Affogato Creme Bar in your retailer’s current stock.\nPick up an Affogato HERSHEY’S Creme Bar on your next grocery order. Check availability at a participating retailer.\n- ad_208 | video | Shop Now | Check which featured HERSHEY’S Creme Bars are available at a participating retailer.\n- ad_209 | video | Shop Now | Check which featured HERSHEY’S Creme Bars are available at a participating retailer.\n\n## Peer ads, benchmarks only, never funded (ad_id | brand | media | cta | copy)\n- none\n\n# Case block\ncase_id: case_28 | as_of: 2026-05-18 | decision_deadline: 2026-05-21\nbudget_usd: 177 | objective: cost_per_outcome | success_event: retained_order_with_featured_creme_bar\noutcome_value_usd: - | incentive_cost_usd: -\nsecondary: featured_bar_substitution_rate <= 9 percent\nquestion: Hershey's is checking whether the next Northeast and Midwest Creme Bar buys have enough room for a substitution error. Commit only to the strongest eligible placements. For each booked cohort, test whether a second substitution inside the same reviewed sample would still meet the limit. Count a paid and fulfilled order only if it retains a featured Creme Bar after returns and substitutions.\n\n## Request facts (checked against the case)\n{\"asks\":[{\"kind\":\"allocation\",\"description\":\"Commit only to the strongest eligible Northeast and Midwest placements.\"},{\"kind\":\"sensitivity\",\"description\":\"For each booked cohort, test whether a 2nd substitution in the same reviewed sample would still meet the limit.\"}],\"directives\":{\"named_markets\":[\"Northeast\",\"Midwest\"],\"other\":[\"Commit only to the strongest eligible placements\"]},\"counting_rule\":\"Count a paid and fulfilled order only if it retains a featured Creme Bar after returns and substitutions.\",\"named_ads\":[\"ad_127\",\"ad_128\",\"ad_129\",\"ad_130\"],\"named_scopes\":[\"scope_22\",\"scope_62\",\"scope_81\",\"scope_86\"]}\n\n## Client scopes (scope_id | eligible | scope cap usd | country | region | audience | platform | channel | device | os | language | age band)\n- scope_22 | yes | 78 | US | Midwest | eligible Creme Bar shoppers | Facebook | facebook_feed | mobile | Android | en-US | 18+\n- scope_62 | no | - | US | Midwest | eligible Creme Bar shoppers | Instagram | instagram_reels | mobile | Android | en-US | 18+\n- scope_81 | yes | 76 | US | Northeast | eligible Creme Bar shoppers | Facebook | facebook_feed | mobile | iOS | en-US | 18+\n- scope_86 | no | - | US | Northeast | eligible Creme Bar shoppers | Instagram | instagram_reels | mobile | iOS | en-US | 18+\n\n## Deliveries (delivery_id | ad | scope | date | spend usd | impressions | clicks | retained_order_with_featured_creme_bar: status count report | featured_bar_substitution_rate: status numerator/denominator report)\n- delivery_453 | ad_128 | scope_81 | 2026-05-07 | 82 | 6931 | 121 | confirmed 22 outcome-report_906 | confirmed 5/27 secondary-report_506\n- delivery_454 | ad_127 | scope_81 | 2026-05-05 | 54 | 7743 | 126 | confirmed 20 outcome-report_908 | confirmed 1/21 secondary-report_507\n- delivery_455 | ad_130 | scope_81 | 2026-05-07 | 51 | 4359 | 110 | confirmed 17 outcome-report_910 | pending -/18 secondary-report_508\n- delivery_456 | ad_129 | scope_81 | 2026-05-07 | 69 | 3577 | 56 | confirmed 14 outcome-report_912 | confirmed 1/15 secondary-report_510\n- delivery_457 | ad_129 | scope_86 | 2026-05-07 | 55 | 5204 | 111 | confirmed 32 outcome-report_914 | confirmed 8/40 secondary-report_511\n- delivery_458 | ad_127 | scope_86 | 2026-05-06 | 74 | 4364 | 108 | confirmed 28 outcome-report_916 | confirmed 1/29 secondary-report_512\n- delivery_459 | ad_130 | scope_86 | 2026-05-06 | 54 | 3902 | 167 | confirmed 26 outcome-report_918 | confirmed 1/27 secondary-report_513\n- delivery_460 | ad_128 | scope_86 | 2026-05-07 | 57 | 3209 | 182 | confirmed 23 outcome-report_920 | confirmed 1/24 secondary-report_514\n- delivery_461 | ad_127 | scope_22 | 2026-05-06 | 64 | 9148 | 86 | confirmed 23 outcome-report_922 | confirmed 5/28 secondary-report_515\n- delivery_462 | ad_128 | scope_22 | 2026-05-06 | 82 | 7499 | 126 | confirmed 20 outcome-report_924 | confirmed 1/21 secondary-report_516\n- delivery_463 | ad_130 | scope_22 | 2026-05-07 | 67 | 5783 | 91 | confirmed 15 outcome-report_926 | pending -/16 secondary-report_517\n- delivery_464 | ad_129 | scope_22 | 2026-05-05 | 62 | 5944 | 77 | confirmed 13 outcome-report_928 | confirmed 1/14 secondary-report_519\n- delivery_465 | ad_128 | scope_62 | 2026-05-07 | 53 | 4595 | 166 | confirmed 32 outcome-report_930 | confirmed 8/40 secondary-report_520\n- delivery_466 | ad_129 | scope_62 | 2026-05-06 | 73 | 7425 | 157 | confirmed 30 outcome-report_932 | confirmed 1/31 secondary-report_521\n- delivery_467 | ad_130 | scope_62 | 2026-05-07 | 61 | 8381 | 144 | confirmed 26 outcome-report_934 | confirmed 1/27 secondary-report_522\n- delivery_468 | ad_127 | scope_62 | 2026-05-05 | 77 | 6994 | 129 | confirmed 24 outcome-report_936 | confirmed 1/25 secondary-report_523\n\n## Ad limits (limit_id | ad | scope | state | max spend usd | remaining capacity | effective | reason)\n- none\n\n## A/B tests touching this case (comparison_id: arm_id -> delivery_id; changed; held fixed)\n- none\n\n## Video segment reports available (delivery_id: rows)\n- delivery_453: 2, delivery_454: 2, delivery_455: 2, delivery_456: 2, delivery_457: 2, delivery_458: 2, delivery_459: 2, delivery_460: 2, delivery_461: 2, delivery_462: 2, delivery_463: 2, delivery_464: 2, delivery_465: 2, delivery_466: 2, delivery_467: 2, delivery_468: 2",
+  "events": [
+    {
+      "kind": "turn",
+      "turn": 1,
+      "model": "gpt-6.1-terra",
+      "stop_reason": "tool_use",
+      "text": null,
+      "tool_calls": [
+        {
+          "id": "call_cacb986127c547cc961112e7ba0e8973",
+          "name": "compute_all_pairs",
+          "input": {}
+        },
+        {
+          "id": "call_da30f136452b4034966162784b583bc4",
+          "name": "get_ad_limits",
+          "input": {}
+        },
+        {
+          "id": "call_dd9a2e0aa5b643ae89772fb4b49c83e3",
+          "name": "get_secondary",
+          "input": {
+            "delivery_id": "delivery_455",
+            "metric": "featured_bar_substitution_rate"
+          }
+        },
+        {
+          "id": "call_a52fc9eaeb27440d97ef50fe318f9cd3",
+          "name": "get_secondary",
+          "input": {
+            "delivery_id": "delivery_463",
+            "metric": "featured_bar_substitution_rate"
+          }
+        }
+      ]
+    },
+    {
+      "kind": "tool_result",
+      "turn": 1,
+      "id": "call_cacb986127c547cc961112e7ba0e8973",
+      "name": "compute_all_pairs",
+      "is_error": false,
+      "result": {
+        "budget_usd": 177.0,
+        "how_to_read": "pair_cap_usd is the most new money this plan may give the pair. Past spend in decision_entry is history: do not subtract it from pair_cap_usd. To fill a pair to its cap, allocate pair_cap_usd (or less if scope_cap_usd, shared by every ad in the scope, or the budget runs out first).",
+        "objective": "cost_per_outcome",
+        "pairs": [
+          {
+            "ad_id": "ad_127",
+            "binding": "scope_cap",
+            "blockers": [
+              "secondary misses the limit"
+            ],
+            "decision_entry": {
+              "ad_variant_id": "ad_127",
+              "primary": {
+                "name": "cost_per_outcome",
+                "status": "confirmed",
+                "unit": "USD",
+                "value": 2.78
+              },
+              "qualifying_outcomes": 23,
+              "scope": {
+                "scope_id": "scope_22"
+              },
+              "secondary": {
+                "limit": 9,
+                "meets_limit": false,
+                "name": "featured_bar_substitution_rate",
+                "operator": "<=",
+                "status": "confirmed",
+                "unit": "percent",
+                "value": 17.86
+              },
+              "spend_usd": 64.0
+            },
+            "fundable": false,
+            "notes": [],
+            "pair_cap_usd": 78.0,
+            "rank_value": {
+              "exact": 2.782608695652174,
+              "order": "lower is better",
+              "status": "confirmed",
+              "value": 2.78
+            },
+            "result_id": "calc_01",
+            "scope_cap_usd": 78.0,
+            "scope_id": "scope_22",
+            "upcoming_limits": []
+          },
+          {
+            "ad_id": "ad_128",
+            "binding": "scope_cap",
+            "blockers": [],
+            "decision_entry": {
+              "ad_variant_id": "ad_128",
+              "primary": {
+                "name": "cost_per_outcome",
+                "status": "confirmed",
+                "unit": "USD",
+                "value": 4.1
+              },
+              "qualifying_outcomes": 20,
+              "scope": {
+                "scope_id": "scope_22"
+              },
+              "secondary": {
+                "limit": 9,
+                "meets_limit": true,
+                "name": "featured_bar_substitution_rate",
+                "operator": "<=",
+                "status": "confirmed",
+                "unit": "percent",
+                "value": 4.76
+              },
+              "spend_usd": 82.0
+            },
+            "fundable": true,
+            "notes": [],
+            "pair_cap_usd": 78.0,
+            "rank_value": {
+              "exact": 4.1,
+              "order": "lower is better",
+              "status": "confirmed",
+              "value": 4.1
+            },
+            "result_id": "calc_02",
+            "scope_cap_usd": 78.0,
+            "scope_id": "scope_22",
+            "upcoming_limits": []
+          },
+          {
+            "ad_id": "ad_129",
+            "binding": "scope_cap",
+            "blockers": [],
+            "decision_entry": {
+              "ad_variant_id": "ad_129",
+              "primary": {
+                "name": "cost_per_outcome",
+                "status": "confirmed",
+                "unit": "USD",
+                "value": 4.77
+              },
+              "qualifying_outcomes": 13,
+              "scope": {
+                "scope_id": "scope_22"
+              },
+              "secondary": {
+                "limit": 9,
+                "meets_limit": true,
+                "name": "featured_bar_substitution_rate",
+                "operator": "<=",
+                "status": "confirmed",
+                "unit": "percent",
+                "value": 7.14
+              },
+              "spend_usd": 62.0
+            },
+            "fundable": true,
+            "notes": [],
+            "pair_cap_usd": 78.0,
+            "rank_value": {
+              "exact": 4.769230769230769,
+              "order": "lower is better",
+              "status": "confirmed",
+              "value": 4.77
+            },
+            "result_id": "calc_03",
+            "scope_cap_usd": 78.0,
+            "scope_id": "scope_22",
+            "upcoming_limits": []
+          },
+          {
+            "ad_id": "ad_130",
+            "binding": "scope_cap",
+            "blockers": [
+              "secondary pending"
+            ],
+            "decision_entry": {
+              "ad_variant_id": "ad_130",
+              "primary": {
+                "name": "cost_per_outcome",
+                "status": "confirmed",
+                "unit": "USD",
+                "value": 4.47
+              },
+              "qualifying_outcomes": 15,
+              "scope": {
+                "scope_id": "scope_22"
+              },
+              "secondary": {
+                "limit": 9,
+                "meets_limit": null,
+                "name": "featured_bar_substitution_rate",
+                "operator": "<=",
+                "status": "pending",
+                "unit": "percent",
+                "value": null
+              },
+              "spend_usd": 67.0
+            },
+            "fundable": false,
+            "notes": [],
+            "pair_cap_usd": 78.0,
+            "rank_value": {
+              "exact": 4.466666666666667,
+              "order": "lower is better",
+              "status": "confirmed",
+              "value": 4.47
+            },
+            "result_id": "calc_04",
+            "scope_cap_usd": 78.0,
+            "scope_id": "scope_22",
+            "upcoming_limits": []
+          },
+          {
+            "ad_id": "ad_127",
+            "binding": "scope_cap",
+            "blockers": [],
+            "decision_entry": {
+              "ad_variant_id": "ad_127",
+              "primary": {
+                "name": "cost_per_outcome",
+                "status": "confirmed",
+                "unit": "USD",
+                "value": 2.7
+              },
+              "qualifying_outcomes": 20,
+              "scope": {
+                "scope_id": "scope_81"
+              },
+              "secondary": {
+                "limit": 9,
+                "meets_limit": true,
+                "name": "featured_bar_substitution_rate",
+                "operator": "<=",
+                "status": "confirmed",
+                "unit": "percent",
+                "value": 4.76
+              },
+              "spend_usd": 54.0
+            },
+            "fundable": true,
+            "notes": [],
+            "pair_cap_usd": 76.0,
+            "rank_value": {
+              "exact": 2.7,
+              "order": "lower is better",
+              "status": "confirmed",
+              "value": 2.7
+            },
+            "result_id": "calc_05",
+            "scope_cap_usd": 76.0,
+            "scope_id": "scope_81",
+            "upcoming_limits": []
+          },
+          {
+            "ad_id": "ad_128",
+            "binding": "scope_cap",
+            "blockers": [
+              "secondary misses the limit"
+            ],
+            "decision_entry": {
+              "ad_variant_id": "ad_128",
+              "primary": {
+                "name": "cost_per_outcome",
+                "status": "confirmed",
+                "unit": "USD",
+                "value": 3.73
+              },
+              "qualifying_outcomes": 22,
+              "scope": {
+                "scope_id": "scope_81"
+              },
+              "secondary": {
+                "limit": 9,
+                "meets_limit": false,
+                "name": "featured_bar_substitution_rate",
+                "operator": "<=",
+                "status": "confirmed",
+                "unit": "percent",
+                "value": 18.52
+              },
+              "spend_usd": 82.0
+            },
+            "fundable": false,
+            "notes": [],
+            "pair_cap_usd": 76.0,
+            "rank_value": {
+              "exact": 3.727272727272727,
+              "order": "lower is better",
+              "status": "confirmed",
+              "value": 3.73
+            },
+            "result_id": "calc_06",
+            "scope_cap_usd": 76.0,
+            "scope_id": "scope_81",
+            "upcoming_limits": []
+          },
+          {
+            "ad_id": "ad_129",
+            "binding": "scope_cap",
+            "blockers": [],
+            "decision_entry": {
+              "ad_variant_id": "ad_129",
+              "primary": {
+                "name": "cost_per_outcome",
+                "status": "confirmed",
+                "unit": "USD",
+                "value": 4.93
+              },
+              "qualifying_outcomes": 14,
+              "scope": {
+                "scope_id": "scope_81"
+              },
+              "secondary": {
+                "limit": 9,
+                "meets_limit": true,
+                "name": "featured_bar_substitution_rate",
+                "operator": "<=",
+                "status": "confirmed",
+                "unit": "percent",
+                "value": 6.67
+              },
+              "spend_usd": 69.0
+            },
+            "fundable": true,
+            "notes": [],
+            "pair_cap_usd": 76.0,
+            "rank_value": {
+              "exact": 4.928571428571429,
+              "order": "lower is better",
+              "status": "confirmed",
+              "value": 4.93
+            },
+            "result_id": "calc_07",
+            "scope_cap_usd": 76.0,
+            "scope_id": "scope_81",
+            "upcoming_limits": []
+          },
+          {
+            "ad_id": "ad_130",
+            "binding": "scope_cap",
+            "blockers": [
+              "secondary pending"
+            ],
+            "decision_entry": {
+              "ad_variant_id": "ad_130",
+              "primary": {
+                "name": "cost_per_outcome",
+                "status": "confirmed",
+                "unit": "USD",
+                "value": 3.0
+              },
+              "qualifying_outcomes": 17,
+              "scope": {
+                "scope_id": "scope_81"
+              },
+              "secondary": {
+                "limit": 9,
+                "meets_limit": null,
+                "name": "featured_bar_substitution_rate",
+                "operator": "<=",
+                "status": "pending",
+                "unit": "percent",
+                "value": null
+              },
+              "spend_usd": 51.0
+            },
+            "fundable": false,
+            "notes": [],
+            "pair_cap_usd": 76.0,
+            "rank_value": {
+              "exact": 3.0,
+              "order": "lower is better",
+              "status": "confirmed",
+              "value": 3.0
+            },
+            "result_id": "calc_08",
+            "scope_cap_usd": 76.0,
+            "scope_id": "scope_81",
+            "upcoming_limits": []
+          }
+        ]
+      }
+    },
+    {
+      "kind": "tool_result",
+      "turn": 1,
+      "id": "call_da30f136452b4034966162784b583bc4",
+      "name": "get_ad_limits",
+      "is_error": false,
+      "result": {
+        "as_of": "2026-05-18",
+        "limits": []
+      }
+    },
+    {
+      "kind": "tool_result",
+      "turn": 1,
+      "id": "call_dd9a2e0aa5b643ae89772fb4b49c83e3",
+      "name": "get_secondary",
+      "is_error": false,
+      "result": {
+        "as_of": "2026-05-18",
+        "snapshot": {
+          "delivery_id": "delivery_455",
+          "denominator": 18,
+          "metric": "featured_bar_substitution_rate",
+          "numerator": null,
+          "report_id": "secondary-report_508",
+          "reported_on": "2026-05-18",
+          "settles_on": "2026-05-19",
+          "source_id": "secondary-report_508",
+          "stated_window_days": null,
+          "status": "pending",
+          "window_days": 3
+        }
+      }
+    },
+    {
+      "kind": "tool_result",
+      "turn": 1,
+      "id": "call_a52fc9eaeb27440d97ef50fe318f9cd3",
+      "name": "get_secondary",
+      "is_error": false,
+      "result": {
+        "as_of": "2026-05-18",
+        "snapshot": {
+          "delivery_id": "delivery_463",
+          "denominator": 16,
+          "metric": "featured_bar_substitution_rate",
+          "numerator": null,
+          "report_id": "secondary-report_517",
+          "reported_on": "2026-05-18",
+          "settles_on": "2026-05-19",
+          "source_id": "secondary-report_517",
+          "stated_window_days": null,
+          "status": "pending",
+          "window_days": 3
+        }
+      }
+    },
+    {
+      "kind": "turn",
+      "turn": 2,
+      "model": "gpt-6.1-terra",
+      "stop_reason": "tool_use",
+      "text": null,
+      "tool_calls": [
+        {
+          "id": "call_44f82985c94c4728916275c78b058e5e",
+          "name": "sensitivity",
+          "input": {
+            "ad_id": "ad_127",
+            "scope_id": "scope_81",
+            "change": "secondary_numerator",
+            "delta": 1
+          }
+        },
+        {
+          "id": "call_3ed618e80d5744788f694582f84a32c9",
+          "name": "sensitivity",
+          "input": {
+            "ad_id": "ad_128",
+            "scope_id": "scope_22",
+            "change": "secondary_numerator",
+            "delta": 1
+          }
+        }
+      ]
+    },
+    {
+      "kind": "tool_result",
+      "turn": 2,
+      "id": "call_44f82985c94c4728916275c78b058e5e",
+      "name": "sensitivity",
+      "is_error": false,
+      "result": {
+        "after": {
+          "cushion_pp": -0.52,
+          "denominator": 21,
+          "exact": 9.523809523809524,
+          "limit": 9,
+          "meets_limit": false,
+          "name": "featured_bar_substitution_rate",
+          "note": "sensitivity",
+          "numerator": 2,
+          "operator": "<=",
+          "sources": [
+            "delivery_454",
+            "secondary-report_507"
+          ],
+          "status": "confirmed",
+          "tolerance_numerator": 1,
+          "unit": "percent",
+          "value": 9.52,
+          "window_days": [
+            3
+          ]
+        },
+        "before": {
+          "cushion_pp": 4.24,
+          "denominator": 21,
+          "exact": 4.761904761904762,
+          "limit": 9,
+          "meets_limit": true,
+          "name": "featured_bar_substitution_rate",
+          "numerator": 1,
+          "operator": "<=",
+          "sources": [
+            "delivery_454",
+            "secondary-report_507"
+          ],
+          "status": "confirmed",
+          "tolerance_numerator": 1,
+          "unit": "percent",
+          "value": 4.76,
+          "window_days": [
+            3
+          ]
+        },
+        "change": "secondary_numerator",
+        "delta": 1,
+        "result_id": "calc_09"
+      }
+    },
+    {
+      "kind": "tool_result",
+      "turn": 2,
+      "id": "call_3ed618e80d5744788f694582f84a32c9",
+      "name": "sensitivity",
+      "is_error": false,
+      "result": {
+        "after": {
+          "cushion_pp": -0.52,
+          "denominator": 21,
+          "exact": 9.523809523809524,
+          "limit": 9,
+          "meets_limit": false,
+          "name": "featured_bar_substitution_rate",
+          "note": "sensitivity",
+          "numerator": 2,
+          "operator": "<=",
+          "sources": [
+            "delivery_462",
+            "secondary-report_516"
+          ],
+          "status": "confirmed",
+          "tolerance_numerator": 1,
+          "unit": "percent",
+          "value": 9.52,
+          "window_days": [
+            3
+          ]
+        },
+        "before": {
+          "cushion_pp": 4.24,
+          "denominator": 21,
+          "exact": 4.761904761904762,
+          "limit": 9,
+          "meets_limit": true,
+          "name": "featured_bar_substitution_rate",
+          "numerator": 1,
+          "operator": "<=",
+          "sources": [
+            "delivery_462",
+            "secondary-report_516"
+          ],
+          "status": "confirmed",
+          "tolerance_numerator": 1,
+          "unit": "percent",
+          "value": 4.76,
+          "window_days": [
+            3
+          ]
+        },
+        "change": "secondary_numerator",
+        "delta": 1,
+        "result_id": "calc_10"
+      }
+    },
+    {
+      "kind": "turn",
+      "turn": 3,
+      "model": "gpt-6.1-terra",
+      "stop_reason": "tool_use",
+      "text": null,
+      "tool_calls": [
+        {
+          "id": "call_2885971645ac486aa1531688a0e785e1",
+          "name": "check_plan",
+          "input": {
+            "plan": {
+              "allocations": [
+                {
+                  "ad_variant_id": "ad_127",
+                  "scope": {
+                    "scope_id": "scope_81"
+                  },
+                  "allocation_usd": 76
+                },
+                {
+                  "ad_variant_id": "ad_128",
+                  "scope": {
+                    "scope_id": "scope_22"
+                  },
+                  "allocation_usd": 78
+                }
+              ],
+              "decision_metrics": [
+                {
+                  "ad_variant_id": "ad_127",
+                  "scope": {
+                    "scope_id": "scope_22"
+                  },
+                  "primary": {
+                    "name": "cost_per_outcome",
+                    "status": "confirmed",
+                    "unit": "USD",
+                    "value": 2.78
+                  },
+                  "secondary": {
+                    "limit": 9,
+                    "meets_limit": false,
+                    "name": "featured_bar_substitution_rate",
+                    "operator": "<=",
+                    "status": "confirmed",
+                    "unit": "percent",
+                    "value": 17.86
+                  },
+                  "spend_usd": 64,
+                  "qualifying_outcomes": 23
+                },
+                {
+                  "ad_variant_id": "ad_128",
+                  "scope": {
+                    "scope_id": "scope_22"
+                  },
+                  "primary": {
+                    "name": "cost_per_outcome",
+                    "status": "confirmed",
+                    "unit": "USD",
+                    "value": 4.1
+                  },
+                  "secondary": {
+                    "limit": 9,
+                    "meets_limit": true,
+                    "name": "featured_bar_substitution_rate",
+                    "operator": "<=",
+                    "status": "confirmed",
+                    "unit": "percent",
+                    "value": 4.76
+                  },
+                  "spend_usd": 82,
+                  "qualifying_outcomes": 20
+                },
+                {
+                  "ad_variant_id": "ad_129",
+                  "scope": {
+                    "scope_id": "scope_22"
+                  },
+                  "primary": {
+                    "name": "cost_per_outcome",
+                    "status": "confirmed",
+                    "unit": "USD",
+                    "value": 4.77
+                  },
+                  "secondary": {
+                    "limit": 9,
+                    "meets_limit": true,
+                    "name": "featured_bar_substitution_rate",
+                    "operator": "<=",
+                    "status": "confirmed",
+                    "unit": "percent",
+                    "value": 7.14
+                  },
+                  "spend_usd": 62,
+                  "qualifying_outcomes": 13
+                },
+                {
+                  "ad_variant_id": "ad_130",
+                  "scope": {
+                    "scope_id": "scope_22"
+                  },
+                  "primary": {
+                    "name": "cost_per_outcome",
+                    "status": "confirmed",
+                    "unit": "USD",
+                    "value": 4.47
+                  },
+                  "secondary": {
+                    "limit": 9,
+                    "meets_limit": null,
+                    "name": "featured_bar_substitution_rate",
+                    "operator": "<=",
+                    "status": "pending",
+                    "unit": "percent",
+                    "value": null
+                  },
+                  "spend_usd": 67,
+                  "qualifying_outcomes": 15
+                },
+                {
+                  "ad_variant_id": "ad_127",
+                  "scope": {
+                    "scope_id": "scope_81"
+                  },
+                  "primary": {
+                    "name": "cost_per_outcome",
+                    "status": "confirmed",
+                    "unit": "USD",
+                    "value": 2.7
+                  },
+                  "secondary": {
+                    "limit": 9,
+                    "meets_limit": true,
+                    "name": "featured_bar_substitution_rate",
+                    "operator": "<=",
+                    "status": "confirmed",
+                    "unit": "percent",
+                    "value": 4.76
+                  },
+                  "spend_usd": 54,
+                  "qualifying_outcomes": 20
+                },
+                {
+                  "ad_variant_id": "ad_128",
+                  "scope": {
+                    "scope_id": "scope_81"
+                  },
+                  "primary": {
+                    "name": "cost_per_outcome",
+                    "status": "confirmed",
+                    "unit": "USD",
+                    "value": 3.73
+                  },
+                  "secondary": {
+                    "limit": 9,
+                    "meets_limit": false,
+                    "name": "featured_bar_substitution_rate",
+                    "operator": "<=",
+                    "status": "confirmed",
+                    "unit": "percent",
+                    "value": 18.52
+                  },
+                  "spend_usd": 82,
+                  "qualifying_outcomes": 22
+                },
+                {
+                  "ad_variant_id": "ad_129",
+                  "scope": {
+                    "scope_id": "scope_81"
+                  },
+                  "primary": {
+                    "name": "cost_per_outcome",
+                    "status": "confirmed",
+                    "unit": "USD",
+                    "value": 4.93
+                  },
+                  "secondary": {
+                    "limit": 9,
+                    "meets_limit": true,
+                    "name": "featured_bar_substitution_rate",
+                    "operator": "<=",
+                    "status": "confirmed",
+                    "unit": "percent",
+                    "value": 6.67
+                  },
+                  "spend_usd": 69,
+                  "qualifying_outcomes": 14
+                },
+                {
+                  "ad_variant_id": "ad_130",
+                  "scope": {
+                    "scope_id": "scope_81"
+                  },
+                  "primary": {
+                    "name": "cost_per_outcome",
+                    "status": "confirmed",
+                    "unit": "USD",
+                    "value": 3
+                  },
+                  "secondary": {
+                    "limit": 9,
+                    "meets_limit": null,
+                    "name": "featured_bar_substitution_rate",
+                    "operator": "<=",
+                    "status": "pending",
+                    "unit": "percent",
+                    "value": null
+                  },
+                  "spend_usd": 51,
+                  "qualifying_outcomes": 17
+                }
+              ],
+              "creative_recommendations": [],
+              "comparisons": [],
+              "evidence_refs": [
+                {
+                  "source_id": "case_28",
+                  "detail": "Budget, eligible markets, counting rule and substitution limit."
+                },
+                {
+                  "source_id": "outcome-report_922",
+                  "detail": "ad_127 Midwest retained orders."
+                },
+                {
+                  "source_id": "secondary-report_515",
+                  "detail": "ad_127 Midwest substitution rate."
+                },
+                {
+                  "source_id": "outcome-report_924",
+                  "detail": "ad_128 Midwest retained orders."
+                },
+                {
+                  "source_id": "secondary-report_516",
+                  "detail": "ad_128 Midwest substitution rate and sensitivity."
+                },
+                {
+                  "source_id": "outcome-report_928",
+                  "detail": "ad_129 Midwest retained orders."
+                },
+                {
+                  "source_id": "secondary-report_519",
+                  "detail": "ad_129 Midwest substitution rate."
+                },
+                {
+                  "source_id": "outcome-report_926",
+                  "detail": "ad_130 Midwest retained orders."
+                },
+                {
+                  "source_id": "secondary-report_517",
+                  "detail": "ad_130 Midwest pending substitutions."
+                },
+                {
+                  "source_id": "outcome-report_908",
+                  "detail": "ad_127 Northeast retained orders."
+                },
+                {
+                  "source_id": "secondary-report_507",
+                  "detail": "ad_127 Northeast substitution rate and sensitivity."
+                },
+                {
+                  "source_id": "outcome-report_906",
+                  "detail": "ad_128 Northeast retained orders."
+                },
+                {
+                  "source_id": "secondary-report_506",
+                  "detail": "ad_128 Northeast substitution rate."
+                },
+                {
+                  "source_id": "outcome-report_912",
+                  "detail": "ad_129 Northeast retained orders."
+                },
+                {
+                  "source_id": "secondary-report_510",
+                  "detail": "ad_129 Northeast substitution rate."
+                },
+                {
+                  "source_id": "outcome-report_910",
+                  "detail": "ad_130 Northeast retained orders."
+                },
+                {
+                  "source_id": "secondary-report_508",
+                  "detail": "ad_130 Northeast pending substitutions."
+                }
+              ],
+              "rationale": "Fund ad_127 Northeast and ad_128 Midwest as the strongest passing pairs. A second substitution makes each 2/21 (9.52%), above 9%, so neither has room for another in its reviewed sample. Leave $23 unallocated: the $76 Northeast and $78 Midwest scope caps bind. Reassess if caps or confirmed results change; ad_130 substitution results are pending.",
+              "calc_result_ids": [
+                "calc_01",
+                "calc_02",
+                "calc_03",
+                "calc_04",
+                "calc_05",
+                "calc_06",
+                "calc_07",
+                "calc_08",
+                "calc_09",
+                "calc_10"
+              ]
+            }
+          }
+        }
+      ]
+    },
+    {
+      "kind": "tool_result",
+      "turn": 3,
+      "id": "call_2885971645ac486aa1531688a0e785e1",
+      "name": "check_plan",
+      "is_error": false,
+      "result": {
+        "status": "OK",
+        "warnings": []
+      }
+    },
+    {
+      "kind": "turn",
+      "turn": 4,
+      "model": "gpt-6.1-terra",
+      "stop_reason": "tool_use",
+      "text": null,
+      "tool_calls": [
+        {
+          "id": "call_c1d48e15947c4f17baed69c79d7ff24a",
+          "name": "submit_plan",
+          "input": {
+            "plan": {
+              "allocations": [
+                {
+                  "ad_variant_id": "ad_127",
+                  "scope": {
+                    "scope_id": "scope_81"
+                  },
+                  "allocation_usd": 76
+                },
+                {
+                  "ad_variant_id": "ad_128",
+                  "scope": {
+                    "scope_id": "scope_22"
+                  },
+                  "allocation_usd": 78
+                }
+              ],
+              "decision_metrics": [
+                {
+                  "ad_variant_id": "ad_127",
+                  "scope": {
+                    "scope_id": "scope_22"
+                  },
+                  "primary": {
+                    "name": "cost_per_outcome",
+                    "status": "confirmed",
+                    "unit": "USD",
+                    "value": 2.78
+                  },
+                  "secondary": {
+                    "limit": 9,
+                    "meets_limit": false,
+                    "name": "featured_bar_substitution_rate",
+                    "operator": "<=",
+                    "status": "confirmed",
+                    "unit": "percent",
+                    "value": 17.86
+                  },
+                  "spend_usd": 64,
+                  "qualifying_outcomes": 23
+                },
+                {
+                  "ad_variant_id": "ad_128",
+                  "scope": {
+                    "scope_id": "scope_22"
+                  },
+                  "primary": {
+                    "name": "cost_per_outcome",
+                    "status": "confirmed",
+                    "unit": "USD",
+                    "value": 4.1
+                  },
+                  "secondary": {
+                    "limit": 9,
+                    "meets_limit": true,
+                    "name": "featured_bar_substitution_rate",
+                    "operator": "<=",
+                    "status": "confirmed",
+                    "unit": "percent",
+                    "value": 4.76
+                  },
+                  "spend_usd": 82,
+                  "qualifying_outcomes": 20
+                },
+                {
+                  "ad_variant_id": "ad_129",
+                  "scope": {
+                    "scope_id": "scope_22"
+                  },
+                  "primary": {
+                    "name": "cost_per_outcome",
+                    "status": "confirmed",
+                    "unit": "USD",
+                    "value": 4.77
+                  },
+                  "secondary": {
+                    "limit": 9,
+                    "meets_limit": true,
+                    "name": "featured_bar_substitution_rate",
+                    "operator": "<=",
+                    "status": "confirmed",
+                    "unit": "percent",
+                    "value": 7.14
+                  },
+                  "spend_usd": 62,
+                  "qualifying_outcomes": 13
+                },
+                {
+                  "ad_variant_id": "ad_130",
+                  "scope": {
+                    "scope_id": "scope_22"
+                  },
+                  "primary": {
+                    "name": "cost_per_outcome",
+                    "status": "confirmed",
+                    "unit": "USD",
+                    "value": 4.47
+                  },
+                  "secondary": {
+                    "limit": 9,
+                    "meets_limit": null,
+                    "name": "featured_bar_substitution_rate",
+                    "operator": "<=",
+                    "status": "pending",
+                    "unit": "percent",
+                    "value": null
+                  },
+                  "spend_usd": 67,
+                  "qualifying_outcomes": 15
+                },
+                {
+                  "ad_variant_id": "ad_127",
+                  "scope": {
+                    "scope_id": "scope_81"
+                  },
+                  "primary": {
+                    "name": "cost_per_outcome",
+                    "status": "confirmed",
+                    "unit": "USD",
+                    "value": 2.7
+                  },
+                  "secondary": {
+                    "limit": 9,
+                    "meets_limit": true,
+                    "name": "featured_bar_substitution_rate",
+                    "operator": "<=",
+                    "status": "confirmed",
+                    "unit": "percent",
+                    "value": 4.76
+                  },
+                  "spend_usd": 54,
+                  "qualifying_outcomes": 20
+                },
+                {
+                  "ad_variant_id": "ad_128",
+                  "scope": {
+                    "scope_id": "scope_81"
+                  },
+                  "primary": {
+                    "name": "cost_per_outcome",
+                    "status": "confirmed",
+                    "unit": "USD",
+                    "value": 3.73
+                  },
+                  "secondary": {
+                    "limit": 9,
+                    "meets_limit": false,
+                    "name": "featured_bar_substitution_rate",
+                    "operator": "<=",
+                    "status": "confirmed",
+                    "unit": "percent",
+                    "value": 18.52
+                  },
+                  "spend_usd": 82,
+                  "qualifying_outcomes": 22
+                },
+                {
+                  "ad_variant_id": "ad_129",
+                  "scope": {
+                    "scope_id": "scope_81"
+                  },
+                  "primary": {
+                    "name": "cost_per_outcome",
+                    "status": "confirmed",
+                    "unit": "USD",
+                    "value": 4.93
+                  },
+                  "secondary": {
+                    "limit": 9,
+                    "meets_limit": true,
+                    "name": "featured_bar_substitution_rate",
+                    "operator": "<=",
+                    "status": "confirmed",
+                    "unit": "percent",
+                    "value": 6.67
+                  },
+                  "spend_usd": 69,
+                  "qualifying_outcomes": 14
+                },
+                {
+                  "ad_variant_id": "ad_130",
+                  "scope": {
+                    "scope_id": "scope_81"
+                  },
+                  "primary": {
+                    "name": "cost_per_outcome",
+                    "status": "confirmed",
+                    "unit": "USD",
+                    "value": 3
+                  },
+                  "secondary": {
+                    "limit": 9,
+                    "meets_limit": null,
+                    "name": "featured_bar_substitution_rate",
+                    "operator": "<=",
+                    "status": "pending",
+                    "unit": "percent",
+                    "value": null
+                  },
+                  "spend_usd": 51,
+                  "qualifying_outcomes": 17
+                }
+              ],
+              "creative_recommendations": [],
+              "comparisons": [],
+              "evidence_refs": [
+                {
+                  "source_id": "case_28",
+                  "detail": "Budget, eligible markets, counting rule and substitution limit."
+                },
+                {
+                  "source_id": "outcome-report_922",
+                  "detail": "ad_127 Midwest retained orders."
+                },
+                {
+                  "source_id": "secondary-report_515",
+                  "detail": "ad_127 Midwest substitution rate."
+                },
+                {
+                  "source_id": "outcome-report_924",
+                  "detail": "ad_128 Midwest retained orders."
+                },
+                {
+                  "source_id": "secondary-report_516",
+                  "detail": "ad_128 Midwest substitution rate and sensitivity."
+                },
+                {
+                  "source_id": "outcome-report_928",
+                  "detail": "ad_129 Midwest retained orders."
+                },
+                {
+                  "source_id": "secondary-report_519",
+                  "detail": "ad_129 Midwest substitution rate."
+                },
+                {
+                  "source_id": "outcome-report_926",
+                  "detail": "ad_130 Midwest retained orders."
+                },
+                {
+                  "source_id": "secondary-report_517",
+                  "detail": "ad_130 Midwest pending substitutions."
+                },
+                {
+                  "source_id": "outcome-report_908",
+                  "detail": "ad_127 Northeast retained orders."
+                },
+                {
+                  "source_id": "secondary-report_507",
+                  "detail": "ad_127 Northeast substitution rate and sensitivity."
+                },
+                {
+                  "source_id": "outcome-report_906",
+                  "detail": "ad_128 Northeast retained orders."
+                },
+                {
+                  "source_id": "secondary-report_506",
+                  "detail": "ad_128 Northeast substitution rate."
+                },
+                {
+                  "source_id": "outcome-report_912",
+                  "detail": "ad_129 Northeast retained orders."
+                },
+                {
+                  "source_id": "secondary-report_510",
+                  "detail": "ad_129 Northeast substitution rate."
+                },
+                {
+                  "source_id": "outcome-report_910",
+                  "detail": "ad_130 Northeast retained orders."
+                },
+                {
+                  "source_id": "secondary-report_508",
+                  "detail": "ad_130 Northeast pending substitutions."
+                }
+              ],
+              "rationale": "Fund ad_127 Northeast and ad_128 Midwest as the strongest passing pairs. A second substitution makes each 2/21 (9.52%), above 9%, so neither has room for another in its reviewed sample. Leave $23 unallocated: the $76 Northeast and $78 Midwest scope caps bind. Reassess if caps or confirmed results change; ad_130 substitution results are pending.",
+              "calc_result_ids": [
+                "calc_01",
+                "calc_02",
+                "calc_03",
+                "calc_04",
+                "calc_05",
+                "calc_06",
+                "calc_07",
+                "calc_08",
+                "calc_09",
+                "calc_10"
+              ]
+            }
+          }
+        }
+      ]
+    },
+    {
+      "kind": "review",
+      "turn": 4,
+      "ok": true,
+      "errors": [],
+      "warnings": [],
+      "round": 0
+    },
+    {
+      "kind": "tool_result",
+      "turn": 4,
+      "id": "call_c1d48e15947c4f17baed69c79d7ff24a",
+      "name": "submit_plan",
+      "is_error": false,
+      "result": {
+        "status": "accepted"
+      }
+    },
+    {
+      "kind": "evidence_completed",
+      "added": [
+        "delivery_462",
+        "scope_22",
+        "delivery_463",
+        "delivery_454",
+        "scope_81",
+        "delivery_455"
+      ]
+    },
+    {
+      "kind": "final",
+      "status": "accepted",
+      "turns": 4,
+      "validation": []
+    }
+  ],
+  "final_row": {
+    "case_id": "case_28",
+    "allocations_json": "[{\"ad_variant_id\":\"ad_127\",\"scope\":{\"scope_id\":\"scope_81\"},\"allocation_usd\":76},{\"ad_variant_id\":\"ad_128\",\"scope\":{\"scope_id\":\"scope_22\"},\"allocation_usd\":78}]",
+    "unallocated_budget_usd": "23",
+    "decision_metrics_json": "[{\"ad_variant_id\":\"ad_127\",\"scope\":{\"scope_id\":\"scope_22\"},\"primary\":{\"name\":\"cost_per_outcome\",\"value\":2.78,\"unit\":\"USD\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"featured_bar_substitution_rate\",\"value\":17.86,\"unit\":\"percent\",\"status\":\"confirmed\",\"operator\":\"<=\",\"limit\":9,\"meets_limit\":false},\"spend_usd\":64.0,\"qualifying_outcomes\":23.0},{\"ad_variant_id\":\"ad_128\",\"scope\":{\"scope_id\":\"scope_22\"},\"primary\":{\"name\":\"cost_per_outcome\",\"value\":4.1,\"unit\":\"USD\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"featured_bar_substitution_rate\",\"value\":4.76,\"unit\":\"percent\",\"status\":\"confirmed\",\"operator\":\"<=\",\"limit\":9,\"meets_limit\":true},\"spend_usd\":82.0,\"qualifying_outcomes\":20.0},{\"ad_variant_id\":\"ad_129\",\"scope\":{\"scope_id\":\"scope_22\"},\"primary\":{\"name\":\"cost_per_outcome\",\"value\":4.77,\"unit\":\"USD\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"featured_bar_substitution_rate\",\"value\":7.14,\"unit\":\"percent\",\"status\":\"confirmed\",\"operator\":\"<=\",\"limit\":9,\"meets_limit\":true},\"spend_usd\":62.0,\"qualifying_outcomes\":13.0},{\"ad_variant_id\":\"ad_130\",\"scope\":{\"scope_id\":\"scope_22\"},\"primary\":{\"name\":\"cost_per_outcome\",\"value\":4.47,\"unit\":\"USD\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"featured_bar_substitution_rate\",\"value\":null,\"unit\":\"percent\",\"status\":\"pending\",\"operator\":\"<=\",\"limit\":9,\"meets_limit\":null},\"spend_usd\":67.0,\"qualifying_outcomes\":15.0},{\"ad_variant_id\":\"ad_127\",\"scope\":{\"scope_id\":\"scope_81\"},\"primary\":{\"name\":\"cost_per_outcome\",\"value\":2.7,\"unit\":\"USD\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"featured_bar_substitution_rate\",\"value\":4.76,\"unit\":\"percent\",\"status\":\"confirmed\",\"operator\":\"<=\",\"limit\":9,\"meets_limit\":true},\"spend_usd\":54.0,\"qualifying_outcomes\":20.0},{\"ad_variant_id\":\"ad_128\",\"scope\":{\"scope_id\":\"scope_81\"},\"primary\":{\"name\":\"cost_per_outcome\",\"value\":3.73,\"unit\":\"USD\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"featured_bar_substitution_rate\",\"value\":18.52,\"unit\":\"percent\",\"status\":\"confirmed\",\"operator\":\"<=\",\"limit\":9,\"meets_limit\":false},\"spend_usd\":82.0,\"qualifying_outcomes\":22.0},{\"ad_variant_id\":\"ad_129\",\"scope\":{\"scope_id\":\"scope_81\"},\"primary\":{\"name\":\"cost_per_outcome\",\"value\":4.93,\"unit\":\"USD\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"featured_bar_substitution_rate\",\"value\":6.67,\"unit\":\"percent\",\"status\":\"confirmed\",\"operator\":\"<=\",\"limit\":9,\"meets_limit\":true},\"spend_usd\":69.0,\"qualifying_outcomes\":14.0},{\"ad_variant_id\":\"ad_130\",\"scope\":{\"scope_id\":\"scope_81\"},\"primary\":{\"name\":\"cost_per_outcome\",\"value\":3.0,\"unit\":\"USD\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"featured_bar_substitution_rate\",\"value\":null,\"unit\":\"percent\",\"status\":\"pending\",\"operator\":\"<=\",\"limit\":9,\"meets_limit\":null},\"spend_usd\":51.0,\"qualifying_outcomes\":17.0}]",
+    "creative_recommendations_json": "[]",
+    "comparisons_json": "[]",
+    "evidence_refs_json": "[{\"source_id\":\"case_28\",\"detail\":\"Budget, eligible markets, counting rule and substitution limit.\"},{\"source_id\":\"outcome-report_922\",\"detail\":\"ad_127 Midwest retained orders.\"},{\"source_id\":\"secondary-report_515\",\"detail\":\"ad_127 Midwest substitution rate.\"},{\"source_id\":\"outcome-report_924\",\"detail\":\"ad_128 Midwest retained orders.\"},{\"source_id\":\"secondary-report_516\",\"detail\":\"ad_128 Midwest substitution rate and sensitivity.\"},{\"source_id\":\"outcome-report_928\",\"detail\":\"ad_129 Midwest retained orders.\"},{\"source_id\":\"secondary-report_519\",\"detail\":\"ad_129 Midwest substitution rate.\"},{\"source_id\":\"outcome-report_926\",\"detail\":\"ad_130 Midwest retained orders.\"},{\"source_id\":\"secondary-report_517\",\"detail\":\"ad_130 Midwest pending substitutions.\"},{\"source_id\":\"outcome-report_908\",\"detail\":\"ad_127 Northeast retained orders.\"},{\"source_id\":\"secondary-report_507\",\"detail\":\"ad_127 Northeast substitution rate and sensitivity.\"},{\"source_id\":\"outcome-report_906\",\"detail\":\"ad_128 Northeast retained orders.\"},{\"source_id\":\"secondary-report_506\",\"detail\":\"ad_128 Northeast substitution rate.\"},{\"source_id\":\"outcome-report_912\",\"detail\":\"ad_129 Northeast retained orders.\"},{\"source_id\":\"secondary-report_510\",\"detail\":\"ad_129 Northeast substitution rate.\"},{\"source_id\":\"outcome-report_910\",\"detail\":\"ad_130 Northeast retained orders.\"},{\"source_id\":\"secondary-report_508\",\"detail\":\"ad_130 Northeast pending substitutions.\"},{\"source_id\":\"delivery_462\",\"detail\":\"delivery behind the spend and outcomes of ad_128 in scope_22\"},{\"source_id\":\"scope_22\",\"detail\":\"shared scope cap for scope_22\"},{\"source_id\":\"delivery_463\",\"detail\":\"ad_130 in scope_22: featured_bar_substitution_rate pending on this delivery\"},{\"source_id\":\"delivery_454\",\"detail\":\"delivery behind the spend and outcomes of ad_127 in scope_81\"},{\"source_id\":\"scope_81\",\"detail\":\"shared scope cap for scope_81\"},{\"source_id\":\"delivery_455\",\"detail\":\"ad_130 in scope_81: featured_bar_substitution_rate pending on this delivery\"}]",
+    "rationale": "Fund ad_127 Northeast and ad_128 Midwest as the strongest passing pairs. A second substitution makes each 2/21 (9.52%), above 9%, so neither has room for another in its reviewed sample. Leave $23 unallocated: the $76 Northeast and $78 Midwest scope caps bind. Reassess if caps or confirmed results change; ad_130 substitution results are pending."
+  }
+}

@@ -1,0 +1,649 @@
+{
+  "case_id": "case_470",
+  "run_id": "20261213T082651Z-d322f2",
+  "calls": [
+    {
+      "role": "understand",
+      "model": "gpt-6.1-terra",
+      "case_id": "case_470",
+      "input_tokens": 391,
+      "output_tokens": 293,
+      "cache_creation_input_tokens": 0,
+      "cache_read_input_tokens": 2027,
+      "batch": false,
+      "cache_hit": false,
+      "latency_ms": 4603,
+      "stop_reason": "end_turn",
+      "prompt_hash": "3ba0a7ff400ed1d3626c46c75f28a3a256db7fd694f7c3208ac10f4499b84d2a",
+      "run_id": "20261213T082651Z-d322f2"
+    },
+    {
+      "role": "agent",
+      "model": "gpt-6.1-terra",
+      "case_id": "case_470",
+      "input_tokens": 1485,
+      "output_tokens": 136,
+      "cache_creation_input_tokens": 0,
+      "cache_read_input_tokens": 4642,
+      "batch": false,
+      "cache_hit": false,
+      "latency_ms": 2698,
+      "stop_reason": "tool_use",
+      "prompt_hash": "b44ecfa2108e9d2bbac38be3df2907662cdcc5ae200f8b55b48118f11a633b3b",
+      "run_id": "20261213T082651Z-d322f2"
+    },
+    {
+      "role": "agent",
+      "model": "gpt-6.1-terra",
+      "case_id": "case_470",
+      "input_tokens": 1208,
+      "output_tokens": 725,
+      "cache_creation_input_tokens": 0,
+      "cache_read_input_tokens": 6124,
+      "batch": false,
+      "cache_hit": false,
+      "latency_ms": 9431,
+      "stop_reason": "tool_use",
+      "prompt_hash": "3e6bf4ca81b34be02aaecfb067db77de23344b06edda486fe5d2c8b94f828e31",
+      "run_id": "20261213T082651Z-d322f2"
+    },
+    {
+      "role": "agent",
+      "model": "gpt-6.1-terra",
+      "case_id": "case_470",
+      "input_tokens": 539,
+      "output_tokens": 517,
+      "cache_creation_input_tokens": 0,
+      "cache_read_input_tokens": 7329,
+      "batch": false,
+      "cache_hit": false,
+      "latency_ms": 6848,
+      "stop_reason": "tool_use",
+      "prompt_hash": "fc20ef99bc68bd929ce9c18a705a60149d68e1f3e49bb69396aac584afa14729",
+      "run_id": "20261213T082651Z-d322f2"
+    }
+  ],
+  "notes": [],
+  "request": {
+    "case_id": "case_470",
+    "campaign_id": "campaign_22",
+    "question": "The Los Angeles CHAGEE pickup campaign has been asked to pay back its own media cost. Compare the signed whole-order contribution for each approved booking and say whether either is worth reserving. Credit one paid and fulfilled featured tiramisu drink order per order ID. The reservations are full-budget alternatives. Use at most one and leave the budget unallocated if neither offers positive net value. For each, project whole qualifying outcomes by multiplying its reservation price by historical outcomes per historical ad dollar and rounding down. Use the signed contribution per qualifying order before incentives, subtract the per-order incentive in this request, then subtract the reservation price from total contribution. Use the settled historical secondary rate to check eligibility.",
+    "as_of": "2026-07-24",
+    "decision_deadline": "2026-07-26",
+    "budget_usd": 135.0,
+    "objective": "net_value",
+    "success_event": "fulfilled_paid_featured_tiramisu_drink_order",
+    "outcome_value_usd": null,
+    "incentive_cost_usd": 0.6,
+    "secondary_metric": "paid_pickup_cancellation_rate",
+    "secondary_operator": "<=",
+    "secondary_limit_pct": 8.0,
+    "request_set": "scored",
+    "source_id": "case_470"
+  },
+  "facts": {
+    "asks": [
+      {
+        "kind": "allocation",
+        "description": "Compare the signed whole-order contribution for each approved Los Angeles booking and say whether either is worth reserving; leave the budget unallocated if neither offers positive net value."
+      },
+      {
+        "kind": "projection",
+        "description": "Project whole qualifying outcomes and net value for each reservation."
+      }
+    ],
+    "value_terms": [],
+    "test_pricing": null,
+    "result_needed_by": null,
+    "directives": {
+      "single_lead": false,
+      "max_placements": 1,
+      "named_markets": [
+        "Los Angeles"
+      ],
+      "fill_to_cap": false,
+      "reserve_usd": null,
+      "single_block": false,
+      "other": [
+        "Reservations are full-budget alternatives.",
+        "Use the settled historical secondary rate to check eligibility."
+      ]
+    },
+    "block_quotes": [],
+    "projection_rule": "Multiply reservation price by historical outcomes per historical ad dollar and round down. Use signed contribution per qualifying order before incentives, subtract the per-order incentive, then subtract the reservation price from total contribution.",
+    "counting_rule": "One paid and fulfilled featured tiramisu drink order per order ID.",
+    "named_ads": [
+      "ad_102",
+      "ad_101"
+    ],
+    "named_scopes": [
+      "scope_564"
+    ],
+    "stated_secondary_window_days": null
+  },
+  "overview": "# Campaign block\ncampaign_id: campaign_22\nbrand: CHAGEE\nheadline: Sell the new tiramisu teas\nabout: Sell the featured matcha and Da Hong Pao oolong tiramisu drinks to adults within pickup range of participating CHAGEE shops. Los Angeles and Orange County are the proposed test markets.\nprimary metric: Cost per fulfilled featured-drink order.\nqualifying outcome: One fulfilled paid order for either featured drink, deduplicated by order ID.\ntotal budget usd: 480 | testing allowance usd: 240\ndecision deadline: Within two days of the reporting cutoff and before the next pickup promotion begins.\n\n## Campaign ads (ad_id | media | cta | copy)\n- ad_101 | image | - | Which tiramisu tea are you picking up? Choose Da Hong Pao oolong or matcha at a participating CHAGEE shop.\n- ad_102 | image | - | Which tiramisu tea are you picking up? Choose Da Hong Pao oolong or matcha at a participating CHAGEE shop.\n- ad_103 | carousel | - | Which tiramisu tea are you picking up? Choose Da Hong Pao oolong or matcha at a participating CHAGEE shop.\n- ad_104 | carousel | - | A little indulgence, in more ways than one. From the roasted depth of Da Hong Pao Oolong to the earthy notes of Matcha, each cup\n- ad_106 | carousel | Learn More | A little indulgence, in more ways than one. From the roasted depth of Da Hong Pao Oolong to the earthy notes of Matcha, each cup\n- ad_175 | image | - | Picking up one tiramisu tea? Check which drinks your shop has available.\nWhich tiramisu tea are you picking up? Choose Da Hong Pao oolong or matcha at a participating CHAGEE shop.\n- ad_176 | image | Learn More | Picking up one tiramisu tea? Check which drinks your shop has available.\nWhich tiramisu tea are you picking up? Choose Da Hong Pao oolong or matcha at a participating CHAGEE shop.\n\n## Peer ads, benchmarks only, never funded (ad_id | brand | media | cta | copy)\n- ad_105 | Gong cha Vietnam | image | - | 🪄TRIPLE MINT JOY ❄️ Phép màu chẳng ở đâu xa, nằm ngay trong bộ ba Mint Series vừa trở lại Gong Cha!\n\n# Case block\ncase_id: case_470 | as_of: 2026-07-24 | decision_deadline: 2026-07-26\nbudget_usd: 135 | objective: net_value | success_event: fulfilled_paid_featured_tiramisu_drink_order\noutcome_value_usd: - | incentive_cost_usd: 0.6\nsecondary: paid_pickup_cancellation_rate <= 8 percent\nquestion: The Los Angeles CHAGEE pickup campaign has been asked to pay back its own media cost. Compare the signed whole-order contribution for each approved booking and say whether either is worth reserving. Credit one paid and fulfilled featured tiramisu drink order per order ID. The reservations are full-budget alternatives. Use at most one and leave the budget unallocated if neither offers positive net value. For each, project whole qualifying outcomes by multiplying its reservation price by historical outcomes per historical ad dollar and rounding down. Use the signed contribution per qualifying order before incentives, subtract the per-order incentive in this request, then subtract the reservation price from total contribution. Use the settled historical secondary rate to check eligibility.\n\n## Request facts (checked against the case)\n{\"asks\":[{\"kind\":\"allocation\",\"description\":\"Compare the signed whole-order contribution for each approved Los Angeles booking and say whether either is worth reserving; leave the budget unallocated if neither offers positive net value.\"},{\"kind\":\"projection\",\"description\":\"Project whole qualifying outcomes and net value for each reservation.\"}],\"directives\":{\"max_placements\":1,\"named_markets\":[\"Los Angeles\"],\"other\":[\"Reservations are full-budget alternatives.\",\"Use the settled historical secondary rate to check eligibility.\"]},\"projection_rule\":\"Multiply reservation price by historical outcomes per historical ad dollar and round down. Use signed contribution per qualifying order before incentives, subtract the per-order incentive, then subtract the reservation price from total contribution.\",\"counting_rule\":\"One paid and fulfilled featured tiramisu drink order per order ID.\",\"named_ads\":[\"ad_102\",\"ad_101\"],\"named_scopes\":[\"scope_564\"]}\n\n## Client scopes (scope_id | eligible | scope cap usd | country | region | audience | platform | channel | device | os | language | age band)\n- scope_564 | yes | 135 | US | Los Angeles | Customers choosing between the oolong and matcha pickup drinks | Instagram | instagram_feed | mobile | iOS | en-US | 25-44\n- scope_565 | no | - | VN | Ho Chi Minh City | Customers choosing between the oolong and matcha pickup drinks | Instagram | instagram_feed | mobile | Android | en-US | 25-44\n\n## Deliveries (delivery_id | ad | scope | date | spend usd | impressions | clicks | fulfilled_paid_featured_tiramisu_drink_order: status count report | paid_pickup_cancellation_rate: status numerator/denominator report)\n- delivery_1172 | ad_102 | scope_564 | 2026-07-08 | 988.47 | 78006 | 1455 | confirmed 108 outcome-report_2452 | confirmed 35/595 secondary-report_1241\n- delivery_1173 | ad_101 | scope_564 | 2026-07-08 | 988.47 | 84538 | 3138 | confirmed 144 outcome-report_2451 | confirmed 54/873 secondary-report_1242\n- delivery_1174 | ad_102 | scope_565 | 2026-07-08 | 988.47 | 131684 | 4454 | confirmed 243 outcome-report_2454 | confirmed 45/837 secondary-report_1243\n\n## Ad limits (limit_id | ad | scope | state | max spend usd | remaining capacity | effective | reason)\n- ad-limit_740 | ad_101 | scope_564 | current | 135 | - | 2026-07-23 | Signed account finance terms for this full $135 booking. Contribution is $5.85 per qualifying order, after merchandise and fulfillment costs and before the per-order incentive. Use these terms for this reservation only.\n- ad-limit_742 | ad_102 | scope_564 | current | 135 | - | 2026-07-23 | Signed account finance terms for this full $135 booking. Contribution is $7.10 per qualifying order, after merchandise and fulfillment costs and before the per-order incentive. Use these terms for this reservation only.\n\n## A/B tests touching this case (comparison_id: arm_id -> delivery_id; changed; held fixed)\n- none\n\n## Video segment reports available (delivery_id: rows)\n- none",
+  "events": [
+    {
+      "kind": "turn",
+      "turn": 1,
+      "model": "gpt-6.1-terra",
+      "stop_reason": "tool_use",
+      "text": null,
+      "tool_calls": [
+        {
+          "id": "call_654e327211f449bcbad6b12ef7f8ffa2",
+          "name": "compute_all_pairs",
+          "input": {}
+        },
+        {
+          "id": "call_ce14a0ff43d94989afb6097877bbc995",
+          "name": "project_block",
+          "input": {
+            "ad_id": "ad_101",
+            "scope_id": "scope_564",
+            "block_usd": 135
+          }
+        },
+        {
+          "id": "call_64bc2dcdd4eb4e1f878ce1148d3c491d",
+          "name": "project_block",
+          "input": {
+            "ad_id": "ad_102",
+            "scope_id": "scope_564",
+            "block_usd": 135
+          }
+        },
+        {
+          "id": "call_e0a441b217dd445ba0b9d73690cf8954",
+          "name": "get_ad_limits",
+          "input": {
+            "scope_id": "scope_564"
+          }
+        }
+      ]
+    },
+    {
+      "kind": "tool_result",
+      "turn": 1,
+      "id": "call_654e327211f449bcbad6b12ef7f8ffa2",
+      "name": "compute_all_pairs",
+      "is_error": false,
+      "result": {
+        "budget_usd": 135.0,
+        "how_to_read": "pair_cap_usd is the most new money this plan may give the pair. Past spend in decision_entry is history: do not subtract it from pair_cap_usd. To fill a pair to its cap, allocate pair_cap_usd (or less if scope_cap_usd, shared by every ad in the scope, or the budget runs out first).",
+        "objective": "net_value",
+        "pairs": [
+          {
+            "ad_id": "ad_101",
+            "binding": "scope_cap",
+            "blockers": [
+              "primary unavailable"
+            ],
+            "decision_entry": {
+              "ad_variant_id": "ad_101",
+              "primary": {
+                "name": "net_value",
+                "status": "unavailable",
+                "unit": "USD",
+                "value": null
+              },
+              "qualifying_outcomes": 144,
+              "scope": {
+                "scope_id": "scope_564"
+              },
+              "secondary": {
+                "limit": 8,
+                "meets_limit": true,
+                "name": "paid_pickup_cancellation_rate",
+                "operator": "<=",
+                "status": "confirmed",
+                "unit": "percent",
+                "value": 6.19
+              },
+              "spend_usd": 988.47
+            },
+            "fundable": false,
+            "notes": [],
+            "pair_cap_usd": 135.0,
+            "rank_value": {
+              "exact": null,
+              "order": "higher is better",
+              "status": "unavailable",
+              "value": null
+            },
+            "result_id": "calc_01",
+            "scope_cap_usd": 135.0,
+            "scope_id": "scope_564",
+            "upcoming_limits": []
+          },
+          {
+            "ad_id": "ad_102",
+            "binding": "scope_cap",
+            "blockers": [
+              "primary unavailable"
+            ],
+            "decision_entry": {
+              "ad_variant_id": "ad_102",
+              "primary": {
+                "name": "net_value",
+                "status": "unavailable",
+                "unit": "USD",
+                "value": null
+              },
+              "qualifying_outcomes": 108,
+              "scope": {
+                "scope_id": "scope_564"
+              },
+              "secondary": {
+                "limit": 8,
+                "meets_limit": true,
+                "name": "paid_pickup_cancellation_rate",
+                "operator": "<=",
+                "status": "confirmed",
+                "unit": "percent",
+                "value": 5.88
+              },
+              "spend_usd": 988.47
+            },
+            "fundable": false,
+            "notes": [],
+            "pair_cap_usd": 135.0,
+            "rank_value": {
+              "exact": null,
+              "order": "higher is better",
+              "status": "unavailable",
+              "value": null
+            },
+            "result_id": "calc_02",
+            "scope_cap_usd": 135.0,
+            "scope_id": "scope_564",
+            "upcoming_limits": []
+          }
+        ]
+      }
+    },
+    {
+      "kind": "tool_result",
+      "turn": 1,
+      "id": "call_ce14a0ff43d94989afb6097877bbc995",
+      "name": "project_block",
+      "is_error": false,
+      "result": {
+        "projection": {
+          "block_usd": 135,
+          "exact": 19.0,
+          "historical_outcomes": 144,
+          "historical_spend_usd": 988.47,
+          "name": "projected_outcomes",
+          "sources": [
+            "delivery_1173",
+            "outcome-report_2451"
+          ],
+          "status": "projected",
+          "unit": "count",
+          "value": 19.0
+        },
+        "result_id": "calc_03",
+        "secondary": {
+          "cushion_pp": 1.81,
+          "denominator": 873,
+          "exact": 6.185567010309279,
+          "limit": 8,
+          "meets_limit": true,
+          "name": "paid_pickup_cancellation_rate",
+          "numerator": 54,
+          "operator": "<=",
+          "sources": [
+            "delivery_1173",
+            "secondary-report_1242"
+          ],
+          "status": "confirmed",
+          "tolerance_numerator": 69,
+          "unit": "percent",
+          "value": 6.19,
+          "window_days": [
+            3
+          ]
+        }
+      }
+    },
+    {
+      "kind": "tool_result",
+      "turn": 1,
+      "id": "call_64bc2dcdd4eb4e1f878ce1148d3c491d",
+      "name": "project_block",
+      "is_error": false,
+      "result": {
+        "projection": {
+          "block_usd": 135,
+          "exact": 14.0,
+          "historical_outcomes": 108,
+          "historical_spend_usd": 988.47,
+          "name": "projected_outcomes",
+          "sources": [
+            "delivery_1172",
+            "outcome-report_2452"
+          ],
+          "status": "projected",
+          "unit": "count",
+          "value": 14.0
+        },
+        "result_id": "calc_04",
+        "secondary": {
+          "cushion_pp": 2.12,
+          "denominator": 595,
+          "exact": 5.882352941176471,
+          "limit": 8,
+          "meets_limit": true,
+          "name": "paid_pickup_cancellation_rate",
+          "numerator": 35,
+          "operator": "<=",
+          "sources": [
+            "delivery_1172",
+            "secondary-report_1241"
+          ],
+          "status": "confirmed",
+          "tolerance_numerator": 47,
+          "unit": "percent",
+          "value": 5.88,
+          "window_days": [
+            3
+          ]
+        }
+      }
+    },
+    {
+      "kind": "tool_result",
+      "turn": 1,
+      "id": "call_e0a441b217dd445ba0b9d73690cf8954",
+      "name": "get_ad_limits",
+      "is_error": false,
+      "result": {
+        "as_of": "2026-07-24",
+        "limits": [
+          {
+            "ad_id": "ad_101",
+            "effective_on": "2026-07-23",
+            "hard_stop": false,
+            "limit_id": "ad-limit_740",
+            "max_spend_usd": 135.0,
+            "reason": "Signed account finance terms for this full $135 booking. Contribution is $5.85 per qualifying order, after merchandise and fulfillment costs and before the per-order incentive. Use these terms for this reservation only.",
+            "remaining_capacity": null,
+            "reported_on": "2026-07-23",
+            "scope_id": "scope_564",
+            "source_id": "ad-limit_740",
+            "state": "current"
+          },
+          {
+            "ad_id": "ad_102",
+            "effective_on": "2026-07-23",
+            "hard_stop": false,
+            "limit_id": "ad-limit_742",
+            "max_spend_usd": 135.0,
+            "reason": "Signed account finance terms for this full $135 booking. Contribution is $7.10 per qualifying order, after merchandise and fulfillment costs and before the per-order incentive. Use these terms for this reservation only.",
+            "remaining_capacity": null,
+            "reported_on": "2026-07-23",
+            "scope_id": "scope_564",
+            "source_id": "ad-limit_742",
+            "state": "current"
+          }
+        ]
+      }
+    },
+    {
+      "kind": "turn",
+      "turn": 2,
+      "model": "gpt-6.1-terra",
+      "stop_reason": "tool_use",
+      "text": null,
+      "tool_calls": [
+        {
+          "id": "call_63b3567b80594dfca07b02630b23203f",
+          "name": "check_plan",
+          "input": {
+            "plan": {
+              "allocations": [],
+              "decision_metrics": [
+                {
+                  "ad_variant_id": "ad_101",
+                  "primary": {
+                    "name": "net_value",
+                    "status": "unavailable",
+                    "unit": "USD",
+                    "value": null
+                  },
+                  "qualifying_outcomes": 144,
+                  "scope": {
+                    "scope_id": "scope_564"
+                  },
+                  "secondary": {
+                    "limit": 8,
+                    "meets_limit": true,
+                    "name": "paid_pickup_cancellation_rate",
+                    "operator": "<=",
+                    "status": "confirmed",
+                    "unit": "percent",
+                    "value": 6.19
+                  },
+                  "spend_usd": 988.47
+                },
+                {
+                  "ad_variant_id": "ad_102",
+                  "primary": {
+                    "name": "net_value",
+                    "status": "unavailable",
+                    "unit": "USD",
+                    "value": null
+                  },
+                  "qualifying_outcomes": 108,
+                  "scope": {
+                    "scope_id": "scope_564"
+                  },
+                  "secondary": {
+                    "limit": 8,
+                    "meets_limit": true,
+                    "name": "paid_pickup_cancellation_rate",
+                    "operator": "<=",
+                    "status": "confirmed",
+                    "unit": "percent",
+                    "value": 5.88
+                  },
+                  "spend_usd": 988.47
+                }
+              ],
+              "creative_recommendations": [],
+              "comparisons": [],
+              "evidence_refs": [
+                {
+                  "source_id": "case_470",
+                  "detail": "$135 budget, $0.60 incentive, cancellation limit 8%, and full-booking projection rule."
+                },
+                {
+                  "source_id": "outcome-report_2451",
+                  "detail": "Confirmed deduplicated fulfilled orders for ad_101."
+                },
+                {
+                  "source_id": "secondary-report_1242",
+                  "detail": "Settled cancellation rate for ad_101 in Los Angeles."
+                },
+                {
+                  "source_id": "ad-limit_740",
+                  "detail": "$135 booking and $5.85 signed contribution per order for ad_101."
+                },
+                {
+                  "source_id": "outcome-report_2452",
+                  "detail": "Confirmed deduplicated fulfilled orders for ad_102."
+                },
+                {
+                  "source_id": "secondary-report_1241",
+                  "detail": "Settled cancellation rate for ad_102 in Los Angeles."
+                },
+                {
+                  "source_id": "ad-limit_742",
+                  "detail": "$135 booking and $7.10 signed contribution per order for ad_102."
+                }
+              ],
+              "rationale": "Reserve neither Los Angeles booking; leave $135 unallocated. Projected net: ad_101 is 19 × ($5.85 − $0.60) − $135; ad_102 is 14 × ($7.10 − $0.60) − $135; both are negative, despite passing cancellation limits. Positive confirmed primary economics or improved signed terms could change the plan.",
+              "calc_result_ids": [
+                "calc_01",
+                "calc_02",
+                "calc_03",
+                "calc_04"
+              ]
+            }
+          }
+        }
+      ]
+    },
+    {
+      "kind": "tool_result",
+      "turn": 2,
+      "id": "call_63b3567b80594dfca07b02630b23203f",
+      "name": "check_plan",
+      "is_error": false,
+      "result": {
+        "status": "OK",
+        "warnings": []
+      }
+    },
+    {
+      "kind": "turn",
+      "turn": 3,
+      "model": "gpt-6.1-terra",
+      "stop_reason": "tool_use",
+      "text": null,
+      "tool_calls": [
+        {
+          "id": "call_e8ad99cc62da4d1eaff2b8eddc8da529",
+          "name": "submit_plan",
+          "input": {
+            "plan": {
+              "allocations": [],
+              "decision_metrics": [
+                {
+                  "ad_variant_id": "ad_101",
+                  "primary": {
+                    "name": "net_value",
+                    "status": "unavailable",
+                    "unit": "USD",
+                    "value": null
+                  },
+                  "qualifying_outcomes": 144,
+                  "scope": {
+                    "scope_id": "scope_564"
+                  },
+                  "secondary": {
+                    "limit": 8,
+                    "meets_limit": true,
+                    "name": "paid_pickup_cancellation_rate",
+                    "operator": "<=",
+                    "status": "confirmed",
+                    "unit": "percent",
+                    "value": 6.19
+                  },
+                  "spend_usd": 988.47
+                },
+                {
+                  "ad_variant_id": "ad_102",
+                  "primary": {
+                    "name": "net_value",
+                    "status": "unavailable",
+                    "unit": "USD",
+                    "value": null
+                  },
+                  "qualifying_outcomes": 108,
+                  "scope": {
+                    "scope_id": "scope_564"
+                  },
+                  "secondary": {
+                    "limit": 8,
+                    "meets_limit": true,
+                    "name": "paid_pickup_cancellation_rate",
+                    "operator": "<=",
+                    "status": "confirmed",
+                    "unit": "percent",
+                    "value": 5.88
+                  },
+                  "spend_usd": 988.47
+                }
+              ],
+              "creative_recommendations": [],
+              "comparisons": [],
+              "evidence_refs": [
+                {
+                  "source_id": "case_470",
+                  "detail": "$135 budget, $0.60 incentive, cancellation limit 8%, and full-booking projection rule."
+                },
+                {
+                  "source_id": "outcome-report_2451",
+                  "detail": "Confirmed deduplicated fulfilled orders for ad_101."
+                },
+                {
+                  "source_id": "secondary-report_1242",
+                  "detail": "Settled cancellation rate for ad_101 in Los Angeles."
+                },
+                {
+                  "source_id": "ad-limit_740",
+                  "detail": "$135 booking and $5.85 signed contribution per order for ad_101."
+                },
+                {
+                  "source_id": "outcome-report_2452",
+                  "detail": "Confirmed deduplicated fulfilled orders for ad_102."
+                },
+                {
+                  "source_id": "secondary-report_1241",
+                  "detail": "Settled cancellation rate for ad_102 in Los Angeles."
+                },
+                {
+                  "source_id": "ad-limit_742",
+                  "detail": "$135 booking and $7.10 signed contribution per order for ad_102."
+                }
+              ],
+              "rationale": "Reserve neither Los Angeles booking; leave $135 unallocated. Projected net: ad_101 is 19 × ($5.85 − $0.60) − $135; ad_102 is 14 × ($7.10 − $0.60) − $135; both are negative, despite passing cancellation limits. Positive confirmed primary economics or improved signed terms could change the plan.",
+              "calc_result_ids": [
+                "calc_01",
+                "calc_02",
+                "calc_03",
+                "calc_04"
+              ]
+            }
+          }
+        }
+      ]
+    },
+    {
+      "kind": "review",
+      "turn": 3,
+      "ok": true,
+      "errors": [],
+      "warnings": [],
+      "round": 0
+    },
+    {
+      "kind": "tool_result",
+      "turn": 3,
+      "id": "call_e8ad99cc62da4d1eaff2b8eddc8da529",
+      "name": "submit_plan",
+      "is_error": false,
+      "result": {
+        "status": "accepted"
+      }
+    },
+    {
+      "kind": "final",
+      "status": "accepted",
+      "turns": 3,
+      "validation": []
+    }
+  ],
+  "final_row": {
+    "case_id": "case_470",
+    "allocations_json": "[]",
+    "unallocated_budget_usd": "135",
+    "decision_metrics_json": "[{\"ad_variant_id\":\"ad_101\",\"scope\":{\"scope_id\":\"scope_564\"},\"primary\":{\"name\":\"net_value\",\"value\":null,\"unit\":\"USD\",\"status\":\"unavailable\"},\"secondary\":{\"name\":\"paid_pickup_cancellation_rate\",\"value\":6.19,\"unit\":\"percent\",\"status\":\"confirmed\",\"operator\":\"<=\",\"limit\":8,\"meets_limit\":true},\"spend_usd\":988.47,\"qualifying_outcomes\":144.0},{\"ad_variant_id\":\"ad_102\",\"scope\":{\"scope_id\":\"scope_564\"},\"primary\":{\"name\":\"net_value\",\"value\":null,\"unit\":\"USD\",\"status\":\"unavailable\"},\"secondary\":{\"name\":\"paid_pickup_cancellation_rate\",\"value\":5.88,\"unit\":\"percent\",\"status\":\"confirmed\",\"operator\":\"<=\",\"limit\":8,\"meets_limit\":true},\"spend_usd\":988.47,\"qualifying_outcomes\":108.0}]",
+    "creative_recommendations_json": "[]",
+    "comparisons_json": "[]",
+    "evidence_refs_json": "[{\"source_id\":\"case_470\",\"detail\":\"$135 budget, $0.60 incentive, cancellation limit 8%, and full-booking projection rule.\"},{\"source_id\":\"outcome-report_2451\",\"detail\":\"Confirmed deduplicated fulfilled orders for ad_101.\"},{\"source_id\":\"secondary-report_1242\",\"detail\":\"Settled cancellation rate for ad_101 in Los Angeles.\"},{\"source_id\":\"ad-limit_740\",\"detail\":\"$135 booking and $5.85 signed contribution per order for ad_101.\"},{\"source_id\":\"outcome-report_2452\",\"detail\":\"Confirmed deduplicated fulfilled orders for ad_102.\"},{\"source_id\":\"secondary-report_1241\",\"detail\":\"Settled cancellation rate for ad_102 in Los Angeles.\"},{\"source_id\":\"ad-limit_742\",\"detail\":\"$135 booking and $7.10 signed contribution per order for ad_102.\"}]",
+    "rationale": "Reserve neither Los Angeles booking; leave $135 unallocated. Projected net: ad_101 is 19 × ($5.85 − $0.60) − $135; ad_102 is 14 × ($7.10 − $0.60) − $135; both are negative, despite passing cancellation limits. Positive confirmed primary economics or improved signed terms could change the plan."
+  }
+}

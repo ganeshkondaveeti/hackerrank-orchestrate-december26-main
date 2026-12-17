@@ -1,0 +1,831 @@
+{
+  "case_id": "case_481",
+  "run_id": "20261213T082651Z-d322f2",
+  "calls": [
+    {
+      "role": "understand",
+      "model": "gpt-6.1-terra",
+      "case_id": "case_481",
+      "input_tokens": 321,
+      "output_tokens": 152,
+      "cache_creation_input_tokens": 0,
+      "cache_read_input_tokens": 2027,
+      "batch": false,
+      "cache_hit": false,
+      "latency_ms": 3054,
+      "stop_reason": "end_turn",
+      "prompt_hash": "e6496faeae3a076405293038e2c3f51c20517a31f6fe077e47f06f38caa4518d",
+      "run_id": "20261213T082651Z-d322f2"
+    },
+    {
+      "role": "agent",
+      "model": "gpt-6.1-terra",
+      "case_id": "case_481",
+      "input_tokens": 1152,
+      "output_tokens": 94,
+      "cache_creation_input_tokens": 0,
+      "cache_read_input_tokens": 4642,
+      "batch": false,
+      "cache_hit": false,
+      "latency_ms": 2604,
+      "stop_reason": "tool_use",
+      "prompt_hash": "91da71e438b4a94fa9d790c4615b5cf483c561a63c74af64d9b904762a344f99",
+      "run_id": "20261213T082651Z-d322f2"
+    },
+    {
+      "role": "agent",
+      "model": "gpt-6.1-terra",
+      "case_id": "case_481",
+      "input_tokens": 497,
+      "output_tokens": 184,
+      "cache_creation_input_tokens": 0,
+      "cache_read_input_tokens": 5791,
+      "batch": false,
+      "cache_hit": false,
+      "latency_ms": 3267,
+      "stop_reason": "tool_use",
+      "prompt_hash": "f71f895ab27ce7436808cbd2d3887a07c5e9cf76d51a53caea446c6034c38fad",
+      "run_id": "20261213T082651Z-d322f2"
+    },
+    {
+      "role": "agent",
+      "model": "gpt-6.1-terra",
+      "case_id": "case_481",
+      "input_tokens": 1770,
+      "output_tokens": 629,
+      "cache_creation_input_tokens": 0,
+      "cache_read_input_tokens": 6285,
+      "batch": false,
+      "cache_hit": false,
+      "latency_ms": 8161,
+      "stop_reason": "tool_use",
+      "prompt_hash": "070154a9634c4d7d1fafc64e28b07a389dac121f4d88cb4a700e451e749ba65f",
+      "run_id": "20261213T082651Z-d322f2"
+    },
+    {
+      "role": "agent",
+      "model": "gpt-6.1-terra",
+      "case_id": "case_481",
+      "input_tokens": 579,
+      "output_tokens": 557,
+      "cache_creation_input_tokens": 0,
+      "cache_read_input_tokens": 8052,
+      "batch": false,
+      "cache_hit": false,
+      "latency_ms": 7448,
+      "stop_reason": "tool_use",
+      "prompt_hash": "f0e3515a90dfed8a751f2562a68916e698addd7f28e3d6a94e697f3b0348cf1b",
+      "run_id": "20261213T082651Z-d322f2"
+    }
+  ],
+  "notes": [],
+  "request": {
+    "case_id": "case_481",
+    "campaign_id": "campaign_23",
+    "question": "Which creative earns the next $140 when the client is optimizing for first completed assigned test-mode checkouts and caps the live-mode misrouting rate at 2%? Credit the merchant’s first completed checkout on the assigned Payment Link in test mode.",
+    "as_of": "2026-10-25",
+    "decision_deadline": "2026-10-28",
+    "budget_usd": 140.0,
+    "objective": "cost_per_outcome",
+    "success_event": "first_completed_assigned_test_mode_checkout",
+    "outcome_value_usd": null,
+    "incentive_cost_usd": null,
+    "secondary_metric": "live_mode_misrouting_rate",
+    "secondary_operator": "<=",
+    "secondary_limit_pct": 2.0,
+    "request_set": "scored",
+    "source_id": "case_481"
+  },
+  "facts": {
+    "asks": [
+      {
+        "kind": "allocation",
+        "description": "Choose which creative earns the next $140, optimizing for first completed assigned test-mode checkouts with live-mode misrouting capped at 2%."
+      }
+    ],
+    "value_terms": [],
+    "test_pricing": null,
+    "result_needed_by": null,
+    "directives": {
+      "single_lead": true,
+      "max_placements": null,
+      "named_markets": [],
+      "fill_to_cap": false,
+      "reserve_usd": null,
+      "single_block": false,
+      "other": []
+    },
+    "block_quotes": [],
+    "projection_rule": null,
+    "counting_rule": "Credit the merchant’s first completed checkout on the assigned Payment Link in test mode.",
+    "named_ads": [],
+    "named_scopes": [],
+    "stated_secondary_window_days": null
+  },
+  "overview": "# Campaign block\ncampaign_id: campaign_23\nbrand: Stripe\nheadline: Get merchants to complete their first Payment Link checkout\nabout: Get small merchants in the US Eastern and Pacific time zones to complete their first Stripe Payment Link checkout in test mode. Each merchant uses the assigned test exercise.\nprimary metric: Cost per completed test checkout.\nqualifying outcome: The first completed Stripe test checkout on the Payment Link for the assigned exercise.\ntotal budget usd: 620 | testing allowance usd: 310\ndecision deadline: Within three days of the reporting cutoff, using settled test-mode events.\n\n## Campaign ads (ad_id | media | cta | copy)\n- ad_107 | video | Sign Up | Try the Payment Link workflow in test mode. Share your link, open it as a customer, and complete your first test checkout.\n- ad_108 | video | Sign Up | Start with a Payment Link instead of building a checkout page. Create a link and try a payment in Stripe test mode.\n- ad_111 | video | Sign Up | Create a payment link and share with your customers across multiple channels. Get started with Stripe\n- ad_112 | video | Sign Up | Get paid today with no code, no website. Launch today\n- ad_177 | video | Sign Up | Open the assigned Payment Link in test mode before starting checkout.\nTry the Payment Link workflow in test mode. Share your link, open it as a customer, and complete your first test checkout.\n- ad_178 | video | Learn More | Open the assigned Payment Link in test mode before starting checkout.\nTry the Payment Link workflow in test mode. Share your link, open it as a customer, and complete your first test checkout.\n- ad_191 | video | Sign Up | Prueba el proceso de Payment Link en modo de prueba. Comparte tu enlace, ábrelo como si fueras un cliente y completa tu primer pago de prueba.\n- ad_204 | video | Learn More | Use the assigned Stripe Payment Link to complete a test-mode checkout.\n- ad_205 | video | Sign Up | Use the assigned Stripe Payment Link to complete a test-mode checkout.\n\n## Peer ads, benchmarks only, never funded (ad_id | brand | media | cta | copy)\n- ad_109 | Square | image | Learn More | Automate billing by storing customer cards on file — which means you get paid faster. Get Square Invoices now.\n- ad_110 | Square | image | See details | Square makes it easy to get your business set up and ready to take payments. Sign up and start selling today.\n\n# Case block\ncase_id: case_481 | as_of: 2026-10-25 | decision_deadline: 2026-10-28\nbudget_usd: 140 | objective: cost_per_outcome | success_event: first_completed_assigned_test_mode_checkout\noutcome_value_usd: - | incentive_cost_usd: -\nsecondary: live_mode_misrouting_rate <= 2 percent\nquestion: Which creative earns the next $140 when the client is optimizing for first completed assigned test-mode checkouts and caps the live-mode misrouting rate at 2%? Credit the merchant’s first completed checkout on the assigned Payment Link in test mode.\n\n## Request facts (checked against the case)\n{\"asks\":[{\"kind\":\"allocation\",\"description\":\"Choose which creative earns the next $140, optimizing for first completed assigned test-mode checkouts with live-mode misrouting capped at 2%.\"}],\"directives\":{\"single_lead\":true},\"counting_rule\":\"Credit the merchant’s first completed checkout on the assigned Payment Link in test mode.\"}\n\n## Client scopes (scope_id | eligible | scope cap usd | country | region | audience | platform | channel | device | os | language | age band)\n- scope_572 | yes | - | US | US Eastern | Merchant teams preparing a first checkout in test mode | LinkedIn | linkedin_feed | desktop | ChromeOS | en-US | 35-44\n- scope_573 | no | - | US | US Pacific | Merchant teams preparing a first checkout in test mode | LinkedIn | linkedin_feed | desktop | ChromeOS | en-US | 35-44\n\n## Deliveries (delivery_id | ad | scope | date | spend usd | impressions | clicks | first_completed_assigned_test_mode_checkout: status count report | live_mode_misrouting_rate: status numerator/denominator report)\n- delivery_1184 | ad_107 | scope_572 | 2026-04-30 | 283.2 | 23345 | 729 | confirmed 76 outcome-report_2475 | confirmed 7/350 secondary-report_1253\n- delivery_1185 | ad_108 | scope_572 | 2026-04-30 | 283.2 | 29370 | 1677 | confirmed 56 outcome-report_2477 | confirmed 0/400 secondary-report_1254\n- delivery_1186 | ad_107 | scope_573 | 2026-04-18 | 353.96 | 24532 | 603 | confirmed 100 outcome-report_2479 | confirmed 3/300 secondary-report_1255\n\n## Ad limits (limit_id | ad | scope | state | max spend usd | remaining capacity | effective | reason)\n- none\n\n## A/B tests touching this case (comparison_id: arm_id -> delivery_id; changed; held fixed)\n- none\n\n## Video segment reports available (delivery_id: rows)\n- none",
+  "events": [
+    {
+      "kind": "turn",
+      "turn": 1,
+      "model": "gpt-6.1-terra",
+      "stop_reason": "tool_use",
+      "text": null,
+      "tool_calls": [
+        {
+          "id": "call_73e171b1da054885a78e6ae40ac32616",
+          "name": "compute_all_pairs",
+          "input": {}
+        }
+      ]
+    },
+    {
+      "kind": "tool_result",
+      "turn": 1,
+      "id": "call_73e171b1da054885a78e6ae40ac32616",
+      "name": "compute_all_pairs",
+      "is_error": false,
+      "result": {
+        "budget_usd": 140.0,
+        "how_to_read": "pair_cap_usd is the most new money this plan may give the pair. Past spend in decision_entry is history: do not subtract it from pair_cap_usd. To fill a pair to its cap, allocate pair_cap_usd (or less if scope_cap_usd, shared by every ad in the scope, or the budget runs out first).",
+        "objective": "cost_per_outcome",
+        "pairs": [
+          {
+            "ad_id": "ad_107",
+            "binding": null,
+            "blockers": [],
+            "decision_entry": {
+              "ad_variant_id": "ad_107",
+              "primary": {
+                "name": "cost_per_outcome",
+                "status": "confirmed",
+                "unit": "USD",
+                "value": 3.73
+              },
+              "qualifying_outcomes": 76,
+              "scope": {
+                "scope_id": "scope_572"
+              },
+              "secondary": {
+                "limit": 2,
+                "meets_limit": true,
+                "name": "live_mode_misrouting_rate",
+                "operator": "<=",
+                "status": "confirmed",
+                "unit": "percent",
+                "value": 2.0
+              },
+              "spend_usd": 283.2
+            },
+            "fundable": true,
+            "notes": [],
+            "pair_cap_usd": null,
+            "rank_value": {
+              "exact": 3.7263157894736842,
+              "order": "lower is better",
+              "status": "confirmed",
+              "value": 3.73
+            },
+            "result_id": "calc_01",
+            "scope_cap_usd": null,
+            "scope_id": "scope_572",
+            "upcoming_limits": []
+          },
+          {
+            "ad_id": "ad_108",
+            "binding": null,
+            "blockers": [],
+            "decision_entry": {
+              "ad_variant_id": "ad_108",
+              "primary": {
+                "name": "cost_per_outcome",
+                "status": "confirmed",
+                "unit": "USD",
+                "value": 5.06
+              },
+              "qualifying_outcomes": 56,
+              "scope": {
+                "scope_id": "scope_572"
+              },
+              "secondary": {
+                "limit": 2,
+                "meets_limit": true,
+                "name": "live_mode_misrouting_rate",
+                "operator": "<=",
+                "status": "confirmed",
+                "unit": "percent",
+                "value": 0.0
+              },
+              "spend_usd": 283.2
+            },
+            "fundable": true,
+            "notes": [],
+            "pair_cap_usd": null,
+            "rank_value": {
+              "exact": 5.057142857142857,
+              "order": "lower is better",
+              "status": "confirmed",
+              "value": 5.06
+            },
+            "result_id": "calc_02",
+            "scope_cap_usd": null,
+            "scope_id": "scope_572",
+            "upcoming_limits": []
+          }
+        ]
+      }
+    },
+    {
+      "kind": "turn",
+      "turn": 2,
+      "model": "gpt-6.1-terra",
+      "stop_reason": "tool_use",
+      "text": null,
+      "tool_calls": [
+        {
+          "id": "call_7b59988349b34c18839b61b5d59ab84e",
+          "name": "get_ad_limits",
+          "input": {
+            "ad_id": "ad_107",
+            "scope_id": "scope_572"
+          }
+        },
+        {
+          "id": "call_9aa063d2968a421d88952ccd55e04f6e",
+          "name": "get_creative",
+          "input": {
+            "ad_id": "ad_107"
+          }
+        },
+        {
+          "id": "call_2e9e580dc83344718845f98825ae0b0c",
+          "name": "inspect_media",
+          "input": {
+            "ad_id": "ad_107",
+            "focus": "Describe the video scenes and visible text to inform whether to keep the winning creative."
+          }
+        },
+        {
+          "id": "call_6e11513051cc4d2e9bd159e127c13c05",
+          "name": "sensitivity",
+          "input": {
+            "ad_id": "ad_107",
+            "scope_id": "scope_572",
+            "change": "secondary_numerator",
+            "delta": 1
+          }
+        }
+      ]
+    },
+    {
+      "kind": "tool_result",
+      "turn": 2,
+      "id": "call_7b59988349b34c18839b61b5d59ab84e",
+      "name": "get_ad_limits",
+      "is_error": false,
+      "result": {
+        "as_of": "2026-10-25",
+        "limits": []
+      }
+    },
+    {
+      "kind": "tool_result",
+      "turn": 2,
+      "id": "call_9aa063d2968a421d88952ccd55e04f6e",
+      "name": "get_creative",
+      "is_error": false,
+      "result": {
+        "ad_copy": "Try the Payment Link workflow in test mode. Share your link, open it as a customer, and complete your first test checkout.",
+        "ad_id": "ad_107",
+        "ad_source": "campaign",
+        "brand": "Stripe",
+        "campaign_id": "campaign_23",
+        "cta": "Sign Up",
+        "duration": "00:46.29",
+        "file": "share-a-payment-link-1683921193299585.mp4",
+        "media_type": "video",
+        "notes": []
+      }
+    },
+    {
+      "kind": "tool_result",
+      "turn": 2,
+      "id": "call_2e9e580dc83344718845f98825ae0b0c",
+      "name": "inspect_media",
+      "is_error": false,
+      "result": {
+        "ad_copy": "Try the Payment Link workflow in test mode. Share your link, open it as a customer, and complete your first test checkout.",
+        "ad_id": "ad_107",
+        "cta": "Sign Up",
+        "duration": "00:46.29",
+        "focus": "Describe the video scenes and visible text to inform whether to keep the winning creative.",
+        "frames": [
+          "t=00:00.000",
+          "t=00:01.500",
+          "t=00:02.000",
+          "t=00:03.000",
+          "t=00:04.000",
+          "t=00:06.173",
+          "t=00:07.153",
+          "t=00:08.133",
+          "t=00:10.000",
+          "t=00:12.000",
+          "t=00:14.000",
+          "t=00:16.000",
+          "t=00:18.000",
+          "t=00:20.000",
+          "t=00:21.000",
+          "t=00:21.773",
+          "t=00:22.547",
+          "t=00:23.490",
+          "t=00:24.000",
+          "t=00:24.433",
+          "t=00:25.116",
+          "t=00:25.800",
+          "t=00:28.000",
+          "t=00:30.000",
+          "t=00:32.000",
+          "t=00:34.000",
+          "t=00:36.000",
+          "t=00:38.000",
+          "t=00:40.000",
+          "t=00:42.000",
+          "t=00:44.000",
+          "t=00:45.790"
+        ],
+        "media_type": "video",
+        "notes": [
+          "Audio is not analyzed: frames cannot show voice-over, music or sound."
+        ],
+        "reading": {
+          "elements": [
+            "Man in a black shirt, cap and clear glasses speaking to camera",
+            "Stripe payment-link creation and checkout interface",
+            "Example consultation priced at A$299.00",
+            "Email signature and social bio link examples",
+            "Card, direct debit, WeChat and Alipay payment options",
+            "Dashboard charts above the speaker",
+            "White uppercase captions in black rounded boxes",
+            "Purple Stripe logo end card"
+          ],
+          "notable_details": [
+            "The consultation price is an example shown in the product setup and checkout, not a stated Stripe service price.",
+            "The checkout includes a Generate QR code button, but no QR code is shown.",
+            "Some interface text is too small to read reliably.",
+            "No explicit final call-to-action button or URL appears on the Stripe end card."
+          ],
+          "on_image_text": [
+            "I WAS",
+            "SYSTEMS",
+            "CONSULTING",
+            "BUSINESS,",
+            "FOUND",
+            "I USE",
+            "LINKS",
+            "LITERALLY",
+            "SIMPLY",
+            "AND",
+            "FEATURE",
+            "PAYMENT",
+            "Adam Stewart\nDigital Marketing Consultant\nPay via Stripe",
+            "Reply",
+            "Forward",
+            "EMAIL",
+            "Links",
+            "Add external link",
+            "Add WhatsApp link",
+            "Book Consultation",
+            "BIOS.",
+            "Pay with link",
+            "Email",
+            "Payment method",
+            "Card",
+            "AU BECS Direct Debit",
+            "WeChat",
+            "Alipay",
+            "CAN PAY",
+            "WHATEVER",
+            "PREFER",
+            "WALLETS,",
+            "OR",
+            "EVEN",
+            "METHODS.",
+            "Generate QR code",
+            "Continue with Alipay",
+            "Powered by stripe",
+            "TIME.",
+            "WHERE?",
+            "ALREADY",
+            "PAYMENTS",
+            "QUARTER",
+            "DIFFERENT",
+            "WORKFLOW",
+            "MULTIPLE",
+            "THAN",
+            "stripe"
+          ],
+          "people": "One adult man wearing a dark cap and clear glasses.",
+          "product_visible": true,
+          "scene_timeline": [
+            {
+              "description": "Man speaks directly to camera in an office-like room; a microphone is visible at the right edge. Captions change over his chest.",
+              "end_ms": 6173,
+              "on_screen_text": "I WAS\nSYSTEMS\nCONSULTING\nBUSINESS,\nFOUND",
+              "range": "00:00–00:06.173",
+              "start_ms": 0
+            },
+            {
+              "description": "A payment-link creation demo appears above the man, showing product setup, an A$299.00 consultation checkout preview, link settings and a customizable buy button.",
+              "end_ms": 18133,
+              "on_screen_text": "I USE\nLINKS\nLITERALLY\nSIMPLY\nAND\nFEATURE\nPAYMENT",
+              "range": "00:06.173–00:18.133",
+              "start_ms": 6173
+            },
+            {
+              "description": "Full-screen example email signature with a blue Stripe payment link and a cursor.",
+              "end_ms": 20000,
+              "on_screen_text": "Adam Stewart\nDigital Marketing Consultant\nPay via Stripe\nReply\nForward\nEMAIL",
+              "range": "00:18.133–00:20",
+              "start_ms": 18133
+            },
+            {
+              "description": "Phone screen shows a social profile links menu with a consultation link.",
+              "end_ms": 21000,
+              "on_screen_text": "Links\nAdd external link\nAdd WhatsApp link\nBook Consultation\nBIOS.",
+              "range": "00:20–00:21",
+              "start_ms": 20000
+            },
+            {
+              "description": "Checkout form shows card, Australian direct debit, WeChat and Alipay options. Different methods are selected, revealing their respective fields or buttons.",
+              "end_ms": 25500,
+              "on_screen_text": "Pay with link\nEmail\nPayment method\nCard\nAU BECS Direct Debit\nWeChat\nAlipay\nCAN PAY\nWHATEVER\nPREFER\nWALLETS,\nOR\nEVEN\nMETHODS.",
+              "range": "00:21–00:25.5",
+              "start_ms": 21000
+            },
+            {
+              "description": "The man reappears beneath a dashboard with charts and account information.",
+              "end_ms": 34000,
+              "on_screen_text": "TIME.\nWHERE?\nALREADY",
+              "range": "00:25.5–00:34",
+              "start_ms": 25500
+            },
+            {
+              "description": "Full-screen talking-head shot returns, with changing captions.",
+              "end_ms": 45790,
+              "on_screen_text": "PAYMENTS\nQUARTER\nDIFFERENT\nWORKFLOW\nMULTIPLE\nTHAN",
+              "range": "00:34–00:45.79",
+              "start_ms": 34000
+            },
+            {
+              "description": "White end card with a large purple Stripe logo.",
+              "end_ms": 45790,
+              "on_screen_text": "stripe",
+              "range": "00:45.79–00:45.79",
+              "start_ms": 45790
+            }
+          ],
+          "store_or_market_named": "Australia",
+          "summary": "A man speaks to camera while Stripe payment-link creation, checkout and dashboard screens are demonstrated. The video shows examples of sharing a consultation payment link and accepting different payment methods, then ends on the Stripe logo.",
+          "text_language": "English"
+        }
+      }
+    },
+    {
+      "kind": "tool_result",
+      "turn": 2,
+      "id": "call_6e11513051cc4d2e9bd159e127c13c05",
+      "name": "sensitivity",
+      "is_error": false,
+      "result": {
+        "after": {
+          "cushion_pp": -0.29,
+          "denominator": 350,
+          "exact": 2.2857142857142856,
+          "limit": 2,
+          "meets_limit": false,
+          "name": "live_mode_misrouting_rate",
+          "note": "sensitivity",
+          "numerator": 8,
+          "operator": "<=",
+          "sources": [
+            "delivery_1184",
+            "secondary-report_1253"
+          ],
+          "status": "confirmed",
+          "tolerance_numerator": 7,
+          "unit": "percent",
+          "value": 2.29,
+          "window_days": [
+            3
+          ]
+        },
+        "before": {
+          "cushion_pp": 0.0,
+          "denominator": 350,
+          "exact": 2.0,
+          "limit": 2,
+          "meets_limit": true,
+          "name": "live_mode_misrouting_rate",
+          "numerator": 7,
+          "operator": "<=",
+          "sources": [
+            "delivery_1184",
+            "secondary-report_1253"
+          ],
+          "status": "confirmed",
+          "tolerance_numerator": 7,
+          "unit": "percent",
+          "value": 2.0,
+          "window_days": [
+            3
+          ]
+        },
+        "change": "secondary_numerator",
+        "delta": 1,
+        "result_id": "calc_03"
+      }
+    },
+    {
+      "kind": "turn",
+      "turn": 3,
+      "model": "gpt-6.1-terra",
+      "stop_reason": "tool_use",
+      "text": null,
+      "tool_calls": [
+        {
+          "id": "call_d057c5b44fe34296bb08166cf29ff34d",
+          "name": "check_plan",
+          "input": {
+            "plan": {
+              "allocations": [
+                {
+                  "ad_variant_id": "ad_107",
+                  "scope": {
+                    "scope_id": "scope_572"
+                  },
+                  "allocation_usd": 140
+                }
+              ],
+              "decision_metrics": [
+                {
+                  "ad_variant_id": "ad_107",
+                  "primary": {
+                    "name": "cost_per_outcome",
+                    "status": "confirmed",
+                    "unit": "USD",
+                    "value": 3.73
+                  },
+                  "qualifying_outcomes": 76,
+                  "scope": {
+                    "scope_id": "scope_572"
+                  },
+                  "secondary": {
+                    "limit": 2,
+                    "meets_limit": true,
+                    "name": "live_mode_misrouting_rate",
+                    "operator": "<=",
+                    "status": "confirmed",
+                    "unit": "percent",
+                    "value": 2
+                  },
+                  "spend_usd": 283.2
+                },
+                {
+                  "ad_variant_id": "ad_108",
+                  "primary": {
+                    "name": "cost_per_outcome",
+                    "status": "confirmed",
+                    "unit": "USD",
+                    "value": 5.06
+                  },
+                  "qualifying_outcomes": 56,
+                  "scope": {
+                    "scope_id": "scope_572"
+                  },
+                  "secondary": {
+                    "limit": 2,
+                    "meets_limit": true,
+                    "name": "live_mode_misrouting_rate",
+                    "operator": "<=",
+                    "status": "confirmed",
+                    "unit": "percent",
+                    "value": 0
+                  },
+                  "spend_usd": 283.2
+                }
+              ],
+              "creative_recommendations": [
+                {
+                  "ad_variant_id": "ad_107",
+                  "element": "creative",
+                  "proposed_change": "Keep the current video and Sign Up CTA for the lead placement.",
+                  "reason": "It has the lowest confirmed cost per qualifying checkout among eligible passing pairs; its misrouting rate is exactly at the limit.",
+                  "source_id": "ad_107"
+                }
+              ],
+              "comparisons": [],
+              "evidence_refs": [
+                {
+                  "source_id": "case_481",
+                  "detail": "$140 budget, single-lead directive, eligible scope and 2% misrouting cap."
+                },
+                {
+                  "source_id": "outcome-report_2475",
+                  "detail": "ad_107 confirmed assigned test-mode checkouts."
+                },
+                {
+                  "source_id": "secondary-report_1253",
+                  "detail": "ad_107 confirmed misrouting at the cap."
+                },
+                {
+                  "source_id": "outcome-report_2477",
+                  "detail": "ad_108 confirmed assigned test-mode checkouts."
+                },
+                {
+                  "source_id": "secondary-report_1254",
+                  "detail": "ad_108 confirmed misrouting."
+                },
+                {
+                  "source_id": "ad_107",
+                  "detail": "Winning video, exact copy and CTA reviewed."
+                }
+              ],
+              "rationale": "Fund ad_107 in eligible scope_572 with the full $140: its confirmed cost per checkout is $3.73 versus $5.06 for ad_108, and its 2% misrouting meets the cap exactly. No budget remains; if one additional misrouting were recorded with the same denominator, the rate would rise to 2.29% and ad_108 would become the eligible alternative.",
+              "calc_result_ids": [
+                "calc_01",
+                "calc_02",
+                "calc_03"
+              ]
+            }
+          }
+        }
+      ]
+    },
+    {
+      "kind": "tool_result",
+      "turn": 3,
+      "id": "call_d057c5b44fe34296bb08166cf29ff34d",
+      "name": "check_plan",
+      "is_error": false,
+      "result": {
+        "status": "OK",
+        "warnings": []
+      }
+    },
+    {
+      "kind": "turn",
+      "turn": 4,
+      "model": "gpt-6.1-terra",
+      "stop_reason": "tool_use",
+      "text": null,
+      "tool_calls": [
+        {
+          "id": "call_c77dc994305743a89e0547a9effafe1e",
+          "name": "submit_plan",
+          "input": {
+            "plan": {
+              "allocations": [
+                {
+                  "ad_variant_id": "ad_107",
+                  "scope": {
+                    "scope_id": "scope_572"
+                  },
+                  "allocation_usd": 140
+                }
+              ],
+              "decision_metrics": [
+                {
+                  "ad_variant_id": "ad_107",
+                  "primary": {
+                    "name": "cost_per_outcome",
+                    "status": "confirmed",
+                    "unit": "USD",
+                    "value": 3.73
+                  },
+                  "qualifying_outcomes": 76,
+                  "scope": {
+                    "scope_id": "scope_572"
+                  },
+                  "secondary": {
+                    "limit": 2,
+                    "meets_limit": true,
+                    "name": "live_mode_misrouting_rate",
+                    "operator": "<=",
+                    "status": "confirmed",
+                    "unit": "percent",
+                    "value": 2
+                  },
+                  "spend_usd": 283.2
+                },
+                {
+                  "ad_variant_id": "ad_108",
+                  "primary": {
+                    "name": "cost_per_outcome",
+                    "status": "confirmed",
+                    "unit": "USD",
+                    "value": 5.06
+                  },
+                  "qualifying_outcomes": 56,
+                  "scope": {
+                    "scope_id": "scope_572"
+                  },
+                  "secondary": {
+                    "limit": 2,
+                    "meets_limit": true,
+                    "name": "live_mode_misrouting_rate",
+                    "operator": "<=",
+                    "status": "confirmed",
+                    "unit": "percent",
+                    "value": 0
+                  },
+                  "spend_usd": 283.2
+                }
+              ],
+              "creative_recommendations": [
+                {
+                  "ad_variant_id": "ad_107",
+                  "element": "creative",
+                  "proposed_change": "Keep the current video and Sign Up CTA for the lead placement.",
+                  "reason": "It has the lowest confirmed cost per qualifying checkout among eligible passing pairs; its misrouting rate is exactly at the limit.",
+                  "source_id": "ad_107"
+                }
+              ],
+              "comparisons": [],
+              "evidence_refs": [
+                {
+                  "source_id": "case_481",
+                  "detail": "$140 budget, single-lead directive, eligible scope and 2% misrouting cap."
+                },
+                {
+                  "source_id": "outcome-report_2475",
+                  "detail": "ad_107 confirmed assigned test-mode checkouts."
+                },
+                {
+                  "source_id": "secondary-report_1253",
+                  "detail": "ad_107 confirmed misrouting at the cap."
+                },
+                {
+                  "source_id": "outcome-report_2477",
+                  "detail": "ad_108 confirmed assigned test-mode checkouts."
+                },
+                {
+                  "source_id": "secondary-report_1254",
+                  "detail": "ad_108 confirmed misrouting."
+                },
+                {
+                  "source_id": "ad_107",
+                  "detail": "Winning video, exact copy and CTA reviewed."
+                }
+              ],
+              "rationale": "Fund ad_107 in eligible scope_572 with the full $140: its confirmed cost per checkout is $3.73 versus $5.06 for ad_108, and its 2% misrouting meets the cap exactly. No budget remains; if one additional misrouting were recorded with the same denominator, the rate would rise to 2.29% and ad_108 would become the eligible alternative.",
+              "calc_result_ids": [
+                "calc_01",
+                "calc_02",
+                "calc_03"
+              ]
+            }
+          }
+        }
+      ]
+    },
+    {
+      "kind": "review",
+      "turn": 4,
+      "ok": true,
+      "errors": [],
+      "warnings": [],
+      "round": 0
+    },
+    {
+      "kind": "tool_result",
+      "turn": 4,
+      "id": "call_c77dc994305743a89e0547a9effafe1e",
+      "name": "submit_plan",
+      "is_error": false,
+      "result": {
+        "status": "accepted"
+      }
+    },
+    {
+      "kind": "evidence_completed",
+      "added": [
+        "delivery_1184"
+      ]
+    },
+    {
+      "kind": "final",
+      "status": "accepted",
+      "turns": 4,
+      "validation": []
+    }
+  ],
+  "final_row": {
+    "case_id": "case_481",
+    "allocations_json": "[{\"ad_variant_id\":\"ad_107\",\"scope\":{\"scope_id\":\"scope_572\"},\"allocation_usd\":140}]",
+    "unallocated_budget_usd": "0",
+    "decision_metrics_json": "[{\"ad_variant_id\":\"ad_107\",\"scope\":{\"scope_id\":\"scope_572\"},\"primary\":{\"name\":\"cost_per_outcome\",\"value\":3.73,\"unit\":\"USD\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"live_mode_misrouting_rate\",\"value\":2.0,\"unit\":\"percent\",\"status\":\"confirmed\",\"operator\":\"<=\",\"limit\":2,\"meets_limit\":true},\"spend_usd\":283.2,\"qualifying_outcomes\":76.0},{\"ad_variant_id\":\"ad_108\",\"scope\":{\"scope_id\":\"scope_572\"},\"primary\":{\"name\":\"cost_per_outcome\",\"value\":5.06,\"unit\":\"USD\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"live_mode_misrouting_rate\",\"value\":0.0,\"unit\":\"percent\",\"status\":\"confirmed\",\"operator\":\"<=\",\"limit\":2,\"meets_limit\":true},\"spend_usd\":283.2,\"qualifying_outcomes\":56.0}]",
+    "creative_recommendations_json": "[{\"ad_variant_id\":\"ad_107\",\"element\":\"creative\",\"proposed_change\":\"Keep the current video and Sign Up CTA for the lead placement.\",\"reason\":\"It has the lowest confirmed cost per qualifying checkout among eligible passing pairs; its misrouting rate is exactly at the limit.\",\"source_id\":\"ad_107\"}]",
+    "comparisons_json": "[]",
+    "evidence_refs_json": "[{\"source_id\":\"case_481\",\"detail\":\"$140 budget, single-lead directive, eligible scope and 2% misrouting cap.\"},{\"source_id\":\"outcome-report_2475\",\"detail\":\"ad_107 confirmed assigned test-mode checkouts.\"},{\"source_id\":\"secondary-report_1253\",\"detail\":\"ad_107 confirmed misrouting at the cap.\"},{\"source_id\":\"outcome-report_2477\",\"detail\":\"ad_108 confirmed assigned test-mode checkouts.\"},{\"source_id\":\"secondary-report_1254\",\"detail\":\"ad_108 confirmed misrouting.\"},{\"source_id\":\"ad_107\",\"detail\":\"Winning video, exact copy and CTA reviewed.\"},{\"source_id\":\"delivery_1184\",\"detail\":\"delivery behind the spend and outcomes of ad_107 in scope_572\"}]",
+    "rationale": "Fund ad_107 in eligible scope_572 with the full $140: its confirmed cost per checkout is $3.73 versus $5.06 for ad_108, and its 2% misrouting meets the cap exactly. No budget remains; if one additional misrouting were recorded with the same denominator, the rate would rise to 2.29% and ad_108 would become the eligible alternative."
+  }
+}

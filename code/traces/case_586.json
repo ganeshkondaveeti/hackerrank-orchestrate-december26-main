@@ -1,0 +1,679 @@
+{
+  "case_id": "case_586",
+  "run_id": "20261213T082651Z-d322f2",
+  "calls": [
+    {
+      "role": "understand",
+      "model": "gpt-6.1-terra",
+      "case_id": "case_586",
+      "input_tokens": 353,
+      "output_tokens": 316,
+      "cache_creation_input_tokens": 0,
+      "cache_read_input_tokens": 2027,
+      "batch": false,
+      "cache_hit": false,
+      "latency_ms": 5098,
+      "stop_reason": "end_turn",
+      "prompt_hash": "fe6a99831264ca796834c9bd5ec76a759d7e286b6ce52b7e789938aa681b78a0",
+      "run_id": "20261213T082651Z-d322f2"
+    },
+    {
+      "role": "agent",
+      "model": "gpt-6.1-terra",
+      "case_id": "case_586",
+      "input_tokens": 1409,
+      "output_tokens": 110,
+      "cache_creation_input_tokens": 0,
+      "cache_read_input_tokens": 4642,
+      "batch": false,
+      "cache_hit": false,
+      "latency_ms": 2493,
+      "stop_reason": "tool_use",
+      "prompt_hash": "b125484e9682c3cc299fca239069cf641492920ce6c1c5f5cbef2707279973ed",
+      "run_id": "20261213T082651Z-d322f2"
+    },
+    {
+      "role": "agent",
+      "model": "gpt-6.1-terra",
+      "case_id": "case_586",
+      "input_tokens": 1313,
+      "output_tokens": 565,
+      "cache_creation_input_tokens": 0,
+      "cache_read_input_tokens": 6048,
+      "batch": false,
+      "cache_hit": false,
+      "latency_ms": 7452,
+      "stop_reason": "tool_use",
+      "prompt_hash": "8f06c483e66a5e7c7135bbe05654ce53689c7cb02367c716eadf4d1f41d5e31b",
+      "run_id": "20261213T082651Z-d322f2"
+    },
+    {
+      "role": "agent",
+      "model": "gpt-6.1-terra",
+      "case_id": "case_586",
+      "input_tokens": 556,
+      "output_tokens": 534,
+      "cache_creation_input_tokens": 0,
+      "cache_read_input_tokens": 7358,
+      "batch": false,
+      "cache_hit": false,
+      "latency_ms": 8508,
+      "stop_reason": "tool_use",
+      "prompt_hash": "14260b1b3aeab3bcbbf4f2b60e8661cdd5d40032403cc2e72bb31c522f3cdbda",
+      "run_id": "20261213T082651Z-d322f2"
+    }
+  ],
+  "notes": [],
+  "request": {
+    "case_id": "case_586",
+    "campaign_id": "campaign_17",
+    "question": "The Renault dealer group wants more attended test drives in Greater London. Which of the two fixed reservations yields the larger qualifying count while respecting the no-show ceiling? Credit an eligible business once it attends a test drive in the featured electric trim. Book at most one complete block at its signed amount. No partial blocks. For each block, divide its quoted budget by the historical spend on that ad and multiply by the qualifying outcomes from that same delivery. Round the projected count down to a whole outcome. Use the settled historical secondary rate to check eligibility.",
+    "as_of": "2026-04-24",
+    "decision_deadline": "2026-04-28",
+    "budget_usd": 155.0,
+    "objective": "max_confirmed_outcomes",
+    "success_event": "attended_eligible_kangoo_e_tech_test_drive",
+    "outcome_value_usd": null,
+    "incentive_cost_usd": null,
+    "secondary_metric": "dealer_no_show_rate",
+    "secondary_operator": "<=",
+    "secondary_limit_pct": 18.0,
+    "request_set": "scored",
+    "source_id": "case_586"
+  },
+  "facts": {
+    "asks": [
+      {
+        "kind": "allocation",
+        "description": "Choose the fixed reservation yielding the larger qualifying count while respecting the no-show ceiling."
+      },
+      {
+        "kind": "projection",
+        "description": "Project the qualifying count for each block, rounded down to a whole outcome."
+      }
+    ],
+    "value_terms": [],
+    "test_pricing": null,
+    "result_needed_by": null,
+    "directives": {
+      "single_lead": false,
+      "max_placements": 1,
+      "named_markets": [
+        "Greater London"
+      ],
+      "fill_to_cap": false,
+      "reserve_usd": null,
+      "single_block": true,
+      "other": [
+        "Use the settled historical secondary rate to check eligibility."
+      ]
+    },
+    "block_quotes": [],
+    "projection_rule": "Divide each block's quoted budget by historical spend on that ad and multiply by qualifying outcomes from the same delivery; round down to a whole outcome.",
+    "counting_rule": "Credit an eligible business once it attends a test drive in the featured electric trim.",
+    "named_ads": [
+      "ad_75",
+      "ad_76"
+    ],
+    "named_scopes": [
+      "scope_638"
+    ],
+    "stated_secondary_window_days": null
+  },
+  "overview": "# Campaign block\ncampaign_id: campaign_17\nbrand: Renault\nheadline: Get small fleets to a Kangoo test drive\nabout: Get owner-operators and small fleet buyers in Greater London and the West Midlands to attend a Renault Kangoo E-Tech electric test drive at a participating dealer.\nprimary metric: Cost per attended eligible test drive.\nqualifying outcome: One attended test drive in the featured trim per eligible business.\ntotal budget usd: 810 | testing allowance usd: 420\ndecision deadline: Within four days of the reporting cutoff and before the next dealer appointment release.\n\n## Campaign ads (ad_id | media | cta | copy)\n- ad_75 | image | Learn More | Could the Kangoo E-Tech electric work for your next route? Get a closer look at the van before you book a test drive.\n- ad_76 | image | Book Now | Run a small fleet? Book a Kangoo E-Tech electric test drive with a participating Renault dealer and see how it fits your workday.\n- ad_79 | image | Learn More | discover Renault Kangoo Kangoo\n- ad_80 | image | Book Now | book a test drive at a retailer near you Renault Kangoo E-Tech electric\n- ad_168 | image | Learn More | Ask a participating dealer to book a Kangoo E-Tech electric test drive.\nCould the Kangoo E-Tech electric work for your next route? Get a closer look at the van before you book a test drive.\n- ad_169 | image | See Details | Ask a participating dealer to book a Kangoo E-Tech electric test drive.\nCould the Kangoo E-Tech electric work for your next route? Get a closer look at the van before you book a test drive.\n\n## Peer ads, benchmarks only, never funded (ad_id | brand | media | cta | copy)\n- ad_77 | Ford Pro UK | image | Book Now | Take the road less paved. Experience a 72-hour test drive in the Ranger Plug-In Hybrid.\n- ad_78 | Ford Pro UK | image | Learn More | The E-Transit Custom is the ultimate electrified workhorse. Eligible for the £5,000 Gov Plug-in Van Grant. Find out more today\n\n# Case block\ncase_id: case_586 | as_of: 2026-04-24 | decision_deadline: 2026-04-28\nbudget_usd: 155 | objective: max_confirmed_outcomes | success_event: attended_eligible_kangoo_e_tech_test_drive\noutcome_value_usd: - | incentive_cost_usd: -\nsecondary: dealer_no_show_rate <= 18 percent\nquestion: The Renault dealer group wants more attended test drives in Greater London. Which of the two fixed reservations yields the larger qualifying count while respecting the no-show ceiling? Credit an eligible business once it attends a test drive in the featured electric trim. Book at most one complete block at its signed amount. No partial blocks. For each block, divide its quoted budget by the historical spend on that ad and multiply by the qualifying outcomes from that same delivery. Round the projected count down to a whole outcome. Use the settled historical secondary rate to check eligibility.\n\n## Request facts (checked against the case)\n{\"asks\":[{\"kind\":\"allocation\",\"description\":\"Choose the fixed reservation yielding the larger qualifying count while respecting the no-show ceiling.\"},{\"kind\":\"projection\",\"description\":\"Project the qualifying count for each block, rounded down to a whole outcome.\"}],\"directives\":{\"max_placements\":1,\"named_markets\":[\"Greater London\"],\"single_block\":true,\"other\":[\"Use the settled historical secondary rate to check eligibility.\"]},\"projection_rule\":\"Divide each block's quoted budget by historical spend on that ad and multiply by qualifying outcomes from the same delivery; round down to a whole outcome.\",\"counting_rule\":\"Credit an eligible business once it attends a test drive in the featured electric trim.\",\"named_ads\":[\"ad_75\",\"ad_76\"],\"named_scopes\":[\"scope_638\"]}\n\n## Client scopes (scope_id | eligible | scope cap usd | country | region | audience | platform | channel | device | os | language | age band)\n- scope_638 | yes | - | GB | Greater London | Small fleet buyers who opened a participating dealer page | Instagram | instagram_stories | mobile | iOS | en-GB | 18+\n- scope_639 | no | - | FR | Lyon | Small fleet buyers who opened a participating dealer page | Instagram | instagram_stories | mobile | Android | en-GB | 18+\n\n## Deliveries (delivery_id | ad | scope | date | spend usd | impressions | clicks | attended_eligible_kangoo_e_tech_test_drive: status count report | dealer_no_show_rate: status numerator/denominator report)\n- delivery_1287 | ad_75 | scope_638 | 2025-10-01 | 454.8 | 41694 | 1922 | confirmed 96 outcome-report_2708 | confirmed 65/415 secondary-report_1356\n- delivery_1288 | ad_76 | scope_638 | 2025-10-01 | 454.8 | 55548 | 1541 | confirmed 120 outcome-report_2707 | confirmed 60/392 secondary-report_1357\n- delivery_1289 | ad_75 | scope_639 | 2025-10-01 | 454.8 | 51195 | 2471 | confirmed 186 outcome-report_2710 | confirmed 84/546 secondary-report_1358\n\n## Ad limits (limit_id | ad | scope | state | max spend usd | remaining capacity | effective | reason)\n- ad-limit_729 | ad_75 | scope_638 | superseded | 145 | - | 2026-04-21 | Earlier provisional booking quote. The signed quote supersedes it.\n- ad-limit_728 | ad_75 | scope_638 | current | 139 | - | 2026-04-23 | Signed indivisible booking for the next flight: $139 total, one market and ad. This is the full block price, not a per-arm test fee. Capacity is already included in the quote. No partial placement.\n- ad-limit_730 | ad_76 | scope_638 | current | 73 | - | 2026-04-23 | Signed indivisible booking for the next flight: $73 total, one market and ad. This is the full block price, not a per-arm test fee. Capacity is already included in the quote. No partial placement.\n\n## A/B tests touching this case (comparison_id: arm_id -> delivery_id; changed; held fixed)\n- none\n\n## Video segment reports available (delivery_id: rows)\n- none",
+  "events": [
+    {
+      "kind": "turn",
+      "turn": 1,
+      "model": "gpt-6.1-terra",
+      "stop_reason": "tool_use",
+      "text": null,
+      "tool_calls": [
+        {
+          "id": "call_b765f9cf063646db8ba473e44b4854b7",
+          "name": "compute_all_pairs",
+          "input": {}
+        },
+        {
+          "id": "call_073c54cb35e34a769694420b8a17eb0c",
+          "name": "project_block",
+          "input": {
+            "ad_id": "ad_75",
+            "scope_id": "scope_638",
+            "block_usd": 139
+          }
+        },
+        {
+          "id": "call_3a71bfca84dc4178bbbdf297af289309",
+          "name": "project_block",
+          "input": {
+            "ad_id": "ad_76",
+            "scope_id": "scope_638",
+            "block_usd": 73
+          }
+        },
+        {
+          "id": "call_00c88694e4e3483e8b6cd2f38f69746a",
+          "name": "get_ad_limits",
+          "input": {
+            "scope_id": "scope_638"
+          }
+        }
+      ]
+    },
+    {
+      "kind": "tool_result",
+      "turn": 1,
+      "id": "call_b765f9cf063646db8ba473e44b4854b7",
+      "name": "compute_all_pairs",
+      "is_error": false,
+      "result": {
+        "budget_usd": 155.0,
+        "how_to_read": "pair_cap_usd is the most new money this plan may give the pair. Past spend in decision_entry is history: do not subtract it from pair_cap_usd. To fill a pair to its cap, allocate pair_cap_usd (or less if scope_cap_usd, shared by every ad in the scope, or the budget runs out first).",
+        "objective": "max_confirmed_outcomes",
+        "pairs": [
+          {
+            "ad_id": "ad_75",
+            "binding": "ad_limit",
+            "blockers": [],
+            "decision_entry": {
+              "ad_variant_id": "ad_75",
+              "primary": {
+                "name": "max_confirmed_outcomes",
+                "status": "confirmed",
+                "unit": "count",
+                "value": 96.0
+              },
+              "qualifying_outcomes": 96,
+              "scope": {
+                "scope_id": "scope_638"
+              },
+              "secondary": {
+                "limit": 18,
+                "meets_limit": true,
+                "name": "dealer_no_show_rate",
+                "operator": "<=",
+                "status": "confirmed",
+                "unit": "percent",
+                "value": 15.66
+              },
+              "spend_usd": 454.8
+            },
+            "fundable": true,
+            "notes": [],
+            "pair_cap_usd": 139.0,
+            "rank_value": {
+              "exact": 0.21108179419525067,
+              "order": "higher is better",
+              "status": "confirmed",
+              "value": 0.21
+            },
+            "result_id": "calc_01",
+            "scope_cap_usd": null,
+            "scope_id": "scope_638",
+            "upcoming_limits": []
+          },
+          {
+            "ad_id": "ad_76",
+            "binding": "ad_limit",
+            "blockers": [],
+            "decision_entry": {
+              "ad_variant_id": "ad_76",
+              "primary": {
+                "name": "max_confirmed_outcomes",
+                "status": "confirmed",
+                "unit": "count",
+                "value": 120.0
+              },
+              "qualifying_outcomes": 120,
+              "scope": {
+                "scope_id": "scope_638"
+              },
+              "secondary": {
+                "limit": 18,
+                "meets_limit": true,
+                "name": "dealer_no_show_rate",
+                "operator": "<=",
+                "status": "confirmed",
+                "unit": "percent",
+                "value": 15.31
+              },
+              "spend_usd": 454.8
+            },
+            "fundable": true,
+            "notes": [],
+            "pair_cap_usd": 73.0,
+            "rank_value": {
+              "exact": 0.2638522427440633,
+              "order": "higher is better",
+              "status": "confirmed",
+              "value": 0.26
+            },
+            "result_id": "calc_02",
+            "scope_cap_usd": null,
+            "scope_id": "scope_638",
+            "upcoming_limits": []
+          }
+        ]
+      }
+    },
+    {
+      "kind": "tool_result",
+      "turn": 1,
+      "id": "call_073c54cb35e34a769694420b8a17eb0c",
+      "name": "project_block",
+      "is_error": false,
+      "result": {
+        "projection": {
+          "block_usd": 139,
+          "exact": 29.0,
+          "historical_outcomes": 96,
+          "historical_spend_usd": 454.8,
+          "name": "projected_outcomes",
+          "sources": [
+            "delivery_1287",
+            "outcome-report_2708"
+          ],
+          "status": "projected",
+          "unit": "count",
+          "value": 29.0
+        },
+        "result_id": "calc_03",
+        "secondary": {
+          "cushion_pp": 2.34,
+          "denominator": 415,
+          "exact": 15.662650602409638,
+          "limit": 18,
+          "meets_limit": true,
+          "name": "dealer_no_show_rate",
+          "numerator": 65,
+          "operator": "<=",
+          "sources": [
+            "delivery_1287",
+            "secondary-report_1356"
+          ],
+          "status": "confirmed",
+          "tolerance_numerator": 74,
+          "unit": "percent",
+          "value": 15.66,
+          "window_days": [
+            3
+          ]
+        }
+      }
+    },
+    {
+      "kind": "tool_result",
+      "turn": 1,
+      "id": "call_3a71bfca84dc4178bbbdf297af289309",
+      "name": "project_block",
+      "is_error": false,
+      "result": {
+        "projection": {
+          "block_usd": 73,
+          "exact": 19.0,
+          "historical_outcomes": 120,
+          "historical_spend_usd": 454.8,
+          "name": "projected_outcomes",
+          "sources": [
+            "delivery_1288",
+            "outcome-report_2707"
+          ],
+          "status": "projected",
+          "unit": "count",
+          "value": 19.0
+        },
+        "result_id": "calc_04",
+        "secondary": {
+          "cushion_pp": 2.69,
+          "denominator": 392,
+          "exact": 15.306122448979592,
+          "limit": 18,
+          "meets_limit": true,
+          "name": "dealer_no_show_rate",
+          "numerator": 60,
+          "operator": "<=",
+          "sources": [
+            "delivery_1288",
+            "secondary-report_1357"
+          ],
+          "status": "confirmed",
+          "tolerance_numerator": 70,
+          "unit": "percent",
+          "value": 15.31,
+          "window_days": [
+            3
+          ]
+        }
+      }
+    },
+    {
+      "kind": "tool_result",
+      "turn": 1,
+      "id": "call_00c88694e4e3483e8b6cd2f38f69746a",
+      "name": "get_ad_limits",
+      "is_error": false,
+      "result": {
+        "as_of": "2026-04-24",
+        "limits": [
+          {
+            "ad_id": "ad_75",
+            "effective_on": "2026-04-21",
+            "hard_stop": false,
+            "limit_id": "ad-limit_729",
+            "max_spend_usd": 145.0,
+            "reason": "Earlier provisional booking quote. The signed quote supersedes it.",
+            "remaining_capacity": null,
+            "reported_on": "2026-04-21",
+            "scope_id": "scope_638",
+            "source_id": "ad-limit_729",
+            "state": "superseded"
+          },
+          {
+            "ad_id": "ad_75",
+            "effective_on": "2026-04-23",
+            "hard_stop": false,
+            "limit_id": "ad-limit_728",
+            "max_spend_usd": 139.0,
+            "reason": "Signed indivisible booking for the next flight: $139 total, one market and ad. This is the full block price, not a per-arm test fee. Capacity is already included in the quote. No partial placement.",
+            "remaining_capacity": null,
+            "reported_on": "2026-04-23",
+            "scope_id": "scope_638",
+            "source_id": "ad-limit_728",
+            "state": "current"
+          },
+          {
+            "ad_id": "ad_76",
+            "effective_on": "2026-04-23",
+            "hard_stop": false,
+            "limit_id": "ad-limit_730",
+            "max_spend_usd": 73.0,
+            "reason": "Signed indivisible booking for the next flight: $73 total, one market and ad. This is the full block price, not a per-arm test fee. Capacity is already included in the quote. No partial placement.",
+            "remaining_capacity": null,
+            "reported_on": "2026-04-23",
+            "scope_id": "scope_638",
+            "source_id": "ad-limit_730",
+            "state": "current"
+          }
+        ]
+      }
+    },
+    {
+      "kind": "turn",
+      "turn": 2,
+      "model": "gpt-6.1-terra",
+      "stop_reason": "tool_use",
+      "text": null,
+      "tool_calls": [
+        {
+          "id": "call_1d5d01667f634843817b1c900303d6fd",
+          "name": "check_plan",
+          "input": {
+            "plan": {
+              "allocations": [
+                {
+                  "ad_variant_id": "ad_75",
+                  "scope": {
+                    "scope_id": "scope_638"
+                  },
+                  "allocation_usd": 139
+                }
+              ],
+              "decision_metrics": [
+                {
+                  "ad_variant_id": "ad_75",
+                  "primary": {
+                    "name": "max_confirmed_outcomes",
+                    "status": "confirmed",
+                    "unit": "count",
+                    "value": 96
+                  },
+                  "qualifying_outcomes": 96,
+                  "scope": {
+                    "scope_id": "scope_638"
+                  },
+                  "secondary": {
+                    "limit": 18,
+                    "meets_limit": true,
+                    "name": "dealer_no_show_rate",
+                    "operator": "<=",
+                    "status": "confirmed",
+                    "unit": "percent",
+                    "value": 15.66
+                  },
+                  "spend_usd": 454.8
+                },
+                {
+                  "ad_variant_id": "ad_76",
+                  "primary": {
+                    "name": "max_confirmed_outcomes",
+                    "status": "confirmed",
+                    "unit": "count",
+                    "value": 120
+                  },
+                  "qualifying_outcomes": 120,
+                  "scope": {
+                    "scope_id": "scope_638"
+                  },
+                  "secondary": {
+                    "limit": 18,
+                    "meets_limit": true,
+                    "name": "dealer_no_show_rate",
+                    "operator": "<=",
+                    "status": "confirmed",
+                    "unit": "percent",
+                    "value": 15.31
+                  },
+                  "spend_usd": 454.8
+                }
+              ],
+              "creative_recommendations": [],
+              "comparisons": [],
+              "evidence_refs": [
+                {
+                  "source_id": "case_586",
+                  "detail": "$155 budget, one complete block in Greater London, and no-show ceiling of 18%."
+                },
+                {
+                  "source_id": "outcome-report_2708",
+                  "detail": "Confirmed qualifying outcomes for ad_75 in scope_638."
+                },
+                {
+                  "source_id": "secondary-report_1356",
+                  "detail": "Settled no-show rate for ad_75 in scope_638."
+                },
+                {
+                  "source_id": "outcome-report_2707",
+                  "detail": "Confirmed qualifying outcomes for ad_76 in scope_638."
+                },
+                {
+                  "source_id": "secondary-report_1357",
+                  "detail": "Settled no-show rate for ad_76 in scope_638."
+                },
+                {
+                  "source_id": "ad-limit_728",
+                  "detail": "Current signed $139 indivisible ad_75 block."
+                },
+                {
+                  "source_id": "ad-limit_730",
+                  "detail": "Current signed $73 indivisible ad_76 block."
+                }
+              ],
+              "rationale": "Book ad_75 in Greater London for $139: its block projects 29 attended drives, versus 19 for ad_76's $73 block. Both settled no-show rates pass the 18% ceiling: 15.66% and 15.31%, respectively. Leave $16 unallocated because only one complete block is permitted; changed settled results or signed quotes could change the choice.",
+              "calc_result_ids": [
+                "calc_01",
+                "calc_02",
+                "calc_03",
+                "calc_04"
+              ]
+            }
+          }
+        }
+      ]
+    },
+    {
+      "kind": "tool_result",
+      "turn": 2,
+      "id": "call_1d5d01667f634843817b1c900303d6fd",
+      "name": "check_plan",
+      "is_error": false,
+      "result": {
+        "status": "OK",
+        "warnings": []
+      }
+    },
+    {
+      "kind": "turn",
+      "turn": 3,
+      "model": "gpt-6.1-terra",
+      "stop_reason": "tool_use",
+      "text": null,
+      "tool_calls": [
+        {
+          "id": "call_f5126a39e3a645598b6c7592271c132e",
+          "name": "submit_plan",
+          "input": {
+            "plan": {
+              "allocations": [
+                {
+                  "ad_variant_id": "ad_75",
+                  "scope": {
+                    "scope_id": "scope_638"
+                  },
+                  "allocation_usd": 139
+                }
+              ],
+              "decision_metrics": [
+                {
+                  "ad_variant_id": "ad_75",
+                  "primary": {
+                    "name": "max_confirmed_outcomes",
+                    "status": "confirmed",
+                    "unit": "count",
+                    "value": 96
+                  },
+                  "qualifying_outcomes": 96,
+                  "scope": {
+                    "scope_id": "scope_638"
+                  },
+                  "secondary": {
+                    "limit": 18,
+                    "meets_limit": true,
+                    "name": "dealer_no_show_rate",
+                    "operator": "<=",
+                    "status": "confirmed",
+                    "unit": "percent",
+                    "value": 15.66
+                  },
+                  "spend_usd": 454.8
+                },
+                {
+                  "ad_variant_id": "ad_76",
+                  "primary": {
+                    "name": "max_confirmed_outcomes",
+                    "status": "confirmed",
+                    "unit": "count",
+                    "value": 120
+                  },
+                  "qualifying_outcomes": 120,
+                  "scope": {
+                    "scope_id": "scope_638"
+                  },
+                  "secondary": {
+                    "limit": 18,
+                    "meets_limit": true,
+                    "name": "dealer_no_show_rate",
+                    "operator": "<=",
+                    "status": "confirmed",
+                    "unit": "percent",
+                    "value": 15.31
+                  },
+                  "spend_usd": 454.8
+                }
+              ],
+              "creative_recommendations": [],
+              "comparisons": [],
+              "evidence_refs": [
+                {
+                  "source_id": "case_586",
+                  "detail": "$155 budget, one complete block in Greater London, and no-show ceiling of 18%."
+                },
+                {
+                  "source_id": "outcome-report_2708",
+                  "detail": "Confirmed qualifying outcomes for ad_75 in scope_638."
+                },
+                {
+                  "source_id": "secondary-report_1356",
+                  "detail": "Settled no-show rate for ad_75 in scope_638."
+                },
+                {
+                  "source_id": "outcome-report_2707",
+                  "detail": "Confirmed qualifying outcomes for ad_76 in scope_638."
+                },
+                {
+                  "source_id": "secondary-report_1357",
+                  "detail": "Settled no-show rate for ad_76 in scope_638."
+                },
+                {
+                  "source_id": "ad-limit_728",
+                  "detail": "Current signed $139 indivisible ad_75 block."
+                },
+                {
+                  "source_id": "ad-limit_730",
+                  "detail": "Current signed $73 indivisible ad_76 block."
+                }
+              ],
+              "rationale": "Book ad_75 in Greater London for $139: its block projects 29 attended drives, versus 19 for ad_76's $73 block. Both settled no-show rates pass the 18% ceiling: 15.66% and 15.31%, respectively. Leave $16 unallocated because only one complete block is permitted; changed settled results or signed quotes could change the choice.",
+              "calc_result_ids": [
+                "calc_01",
+                "calc_02",
+                "calc_03",
+                "calc_04"
+              ]
+            }
+          }
+        }
+      ]
+    },
+    {
+      "kind": "review",
+      "turn": 3,
+      "ok": true,
+      "errors": [],
+      "warnings": [],
+      "round": 0
+    },
+    {
+      "kind": "tool_result",
+      "turn": 3,
+      "id": "call_f5126a39e3a645598b6c7592271c132e",
+      "name": "submit_plan",
+      "is_error": false,
+      "result": {
+        "status": "accepted"
+      }
+    },
+    {
+      "kind": "evidence_completed",
+      "added": [
+        "delivery_1287"
+      ]
+    },
+    {
+      "kind": "final",
+      "status": "accepted",
+      "turns": 3,
+      "validation": []
+    }
+  ],
+  "final_row": {
+    "case_id": "case_586",
+    "allocations_json": "[{\"ad_variant_id\":\"ad_75\",\"scope\":{\"scope_id\":\"scope_638\"},\"allocation_usd\":139}]",
+    "unallocated_budget_usd": "16",
+    "decision_metrics_json": "[{\"ad_variant_id\":\"ad_75\",\"scope\":{\"scope_id\":\"scope_638\"},\"primary\":{\"name\":\"max_confirmed_outcomes\",\"value\":96.0,\"unit\":\"count\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"dealer_no_show_rate\",\"value\":15.66,\"unit\":\"percent\",\"status\":\"confirmed\",\"operator\":\"<=\",\"limit\":18,\"meets_limit\":true},\"spend_usd\":454.8,\"qualifying_outcomes\":96.0},{\"ad_variant_id\":\"ad_76\",\"scope\":{\"scope_id\":\"scope_638\"},\"primary\":{\"name\":\"max_confirmed_outcomes\",\"value\":120.0,\"unit\":\"count\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"dealer_no_show_rate\",\"value\":15.31,\"unit\":\"percent\",\"status\":\"confirmed\",\"operator\":\"<=\",\"limit\":18,\"meets_limit\":true},\"spend_usd\":454.8,\"qualifying_outcomes\":120.0}]",
+    "creative_recommendations_json": "[]",
+    "comparisons_json": "[]",
+    "evidence_refs_json": "[{\"source_id\":\"case_586\",\"detail\":\"$155 budget, one complete block in Greater London, and no-show ceiling of 18%.\"},{\"source_id\":\"outcome-report_2708\",\"detail\":\"Confirmed qualifying outcomes for ad_75 in scope_638.\"},{\"source_id\":\"secondary-report_1356\",\"detail\":\"Settled no-show rate for ad_75 in scope_638.\"},{\"source_id\":\"outcome-report_2707\",\"detail\":\"Confirmed qualifying outcomes for ad_76 in scope_638.\"},{\"source_id\":\"secondary-report_1357\",\"detail\":\"Settled no-show rate for ad_76 in scope_638.\"},{\"source_id\":\"ad-limit_728\",\"detail\":\"Current signed $139 indivisible ad_75 block.\"},{\"source_id\":\"ad-limit_730\",\"detail\":\"Current signed $73 indivisible ad_76 block.\"},{\"source_id\":\"delivery_1287\",\"detail\":\"delivery behind the spend and outcomes of ad_75 in scope_638\"}]",
+    "rationale": "Book ad_75 in Greater London for $139: its block projects 29 attended drives, versus 19 for ad_76's $73 block. Both settled no-show rates pass the 18% ceiling: 15.66% and 15.31%, respectively. Leave $16 unallocated because only one complete block is permitted; changed settled results or signed quotes could change the choice."
+  }
+}

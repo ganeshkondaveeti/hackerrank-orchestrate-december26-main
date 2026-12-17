@@ -1,0 +1,949 @@
+{
+  "case_id": "case_442",
+  "run_id": "20261213T082651Z-d322f2",
+  "calls": [
+    {
+      "role": "understand",
+      "model": "gpt-6.1-terra",
+      "case_id": "case_442",
+      "input_tokens": 517,
+      "output_tokens": 365,
+      "cache_creation_input_tokens": 0,
+      "cache_read_input_tokens": 2027,
+      "batch": false,
+      "cache_hit": false,
+      "latency_ms": 5568,
+      "stop_reason": "end_turn",
+      "prompt_hash": "626fc561acd8bed9f4709e6a842aba5a0ae2da737a0e9ce8bca6dc47839fa999",
+      "run_id": "20261213T082651Z-d322f2"
+    },
+    {
+      "role": "agent",
+      "model": "gpt-6.1-terra",
+      "case_id": "case_442",
+      "input_tokens": 1620,
+      "output_tokens": 170,
+      "cache_creation_input_tokens": 0,
+      "cache_read_input_tokens": 4642,
+      "batch": false,
+      "cache_hit": false,
+      "latency_ms": 3234,
+      "stop_reason": "tool_use",
+      "prompt_hash": "bff42f7080451349563db180198c13b7d9f0bd40f03828f184d8bf7297ca3f47",
+      "run_id": "20261213T082651Z-d322f2"
+    },
+    {
+      "role": "agent",
+      "model": "gpt-6.1-terra",
+      "case_id": "case_442",
+      "input_tokens": 2235,
+      "output_tokens": 1134,
+      "cache_creation_input_tokens": 0,
+      "cache_read_input_tokens": 6259,
+      "batch": false,
+      "cache_hit": false,
+      "latency_ms": 13633,
+      "stop_reason": "tool_use",
+      "prompt_hash": "1669bbde1087072e74eab42a43bb5ead2cdb0672f81f422a9b5fa06b9a13d1aa",
+      "run_id": "20261213T082651Z-d322f2"
+    },
+    {
+      "role": "agent",
+      "model": "gpt-6.1-terra",
+      "case_id": "case_442",
+      "input_tokens": 933,
+      "output_tokens": 911,
+      "cache_creation_input_tokens": 0,
+      "cache_read_input_tokens": 8491,
+      "batch": false,
+      "cache_hit": false,
+      "latency_ms": 11450,
+      "stop_reason": "tool_use",
+      "prompt_hash": "0fc96787ecda348047efb3074ba7a41b8178ffec824e870e033e4f4a8dd4aefe",
+      "run_id": "20261213T082651Z-d322f2"
+    }
+  ],
+  "notes": [
+    "question states $42; budget_usd 120 is the budget that wins",
+    "question states $58; budget_usd 120 is the budget that wins"
+  ],
+  "request": {
+    "case_id": "case_442",
+    "campaign_id": "campaign_03",
+    "question": "Build tomorrow’s Starbucks rollout to maximize expected first fulfilled app orders with $120 available. The signed media plan offers three fixed booking options. Seattle video: spend $60 on ad_13 in Seattle for 12 qualifying orders from 20 installs with 3 expected uninstalls. Boston text: spend $60 on ad_12 in Boston for 8 qualifying orders from 20 installs with 1 expected uninstall. Two-market bundle: spend $42 on Seattle ad_13 for 10 qualifying orders and $58 on Boston ad_12 for 7. The bundle projects 1 uninstall from 12 Seattle installs and 1 from 18 Boston installs. Buy each option at most once. The bundle overlaps both standalone buys. The booking options and projected counts are fixed and cannot be prorated. Use the SQLite scope and current ad caps. Apply the 10% secondary limit to the rollout using its combined projected uninstall and install counts. There is also a 12% uninstall cap in every funded market. State the planned counts and which option you would book. Count one first paid app order per new customer after an ad-attributed install, once a participating store fulfills it.",
+    "as_of": "2026-06-02",
+    "decision_deadline": "2026-06-04",
+    "budget_usd": 120.0,
+    "objective": "max_confirmed_outcomes",
+    "success_event": "first_fulfilled_attributed_app_order",
+    "outcome_value_usd": null,
+    "incentive_cost_usd": null,
+    "secondary_metric": "seven_day_uninstall_rate",
+    "secondary_operator": "<=",
+    "secondary_limit_pct": 10.0,
+    "request_set": "scored",
+    "source_id": "case_442"
+  },
+  "facts": {
+    "asks": [
+      {
+        "kind": "allocation",
+        "description": "Build tomorrow’s rollout with $120 to maximize expected first fulfilled app orders; state the planned counts and which fixed booking option to book."
+      }
+    ],
+    "value_terms": [],
+    "test_pricing": null,
+    "result_needed_by": null,
+    "directives": {
+      "single_lead": false,
+      "max_placements": null,
+      "named_markets": [
+        "Seattle",
+        "Boston"
+      ],
+      "fill_to_cap": false,
+      "reserve_usd": null,
+      "single_block": false,
+      "other": [
+        "Seattle standalone: $60 on ad_13 for 12 orders, 20 installs and 3 uninstalls.",
+        "Boston standalone: $60 on ad_12 for 8 orders, 20 installs and 1 uninstall.",
+        "Two-market bundle: $42 on Seattle ad_13 for 10 orders, $58 on Boston ad_12 for 7 orders; Seattle has 1 uninstall from 12 installs and Boston has 1 uninstall from 18 installs.",
+        "Buy each option at most once; bundle overlaps both standalone buys; fixed options and projected counts cannot be prorated.",
+        "Use SQLite scope and current ad caps.",
+        "Apply a 10% uninstall limit to combined rollout counts and a 12% uninstall cap in each funded market."
+      ]
+    },
+    "block_quotes": [
+      {
+        "ad_id": "ad_13",
+        "scope_id": "scope_293",
+        "block_usd": 60.0
+      },
+      {
+        "ad_id": "ad_12",
+        "scope_id": "scope_294",
+        "block_usd": 60.0
+      }
+    ],
+    "projection_rule": null,
+    "counting_rule": "One first paid app order per new customer after an ad-attributed install, once a participating store fulfills it.",
+    "named_ads": [
+      "ad_13",
+      "ad_12"
+    ],
+    "named_scopes": [
+      "scope_293",
+      "scope_294"
+    ],
+    "stated_secondary_window_days": null
+  },
+  "overview": "# Campaign block\ncampaign_id: campaign_03\nbrand: Starbucks\nheadline: From ad click to first app order\nabout: Get adults with iPhones in Seattle and Boston to install the Starbucks app for the first time and place an order at a participating store. The campaign focuses on the convenience of mobile ordering and the benefits of Starbucks Rewards.\nprimary metric: Cost per first fulfilled in-app order from an attributed new install. Count each new customer once and exclude canceled, refunded and duplicate orders. Compare spend and orders from the same cohorts whose attribution and fulfillment windows have settled.\nqualifying outcome: A person clicks the ad, installs the app for the first time within 24 hours, and places their first paid in-app order within 48 hours of that install. The order must be fulfilled at a participating store. These are the exercise’s attribution windows.\ntotal budget usd: 580 | testing allowance usd: 280\ndecision deadline: Within 48 hours of the reporting cutoff.\n\n## Campaign ads (ad_id | media | cta | copy)\n- ad_12 | text | Install Now | On a tight break? Order in the Starbucks app and choose a pickup time at a participating store.\n- ad_13 | video | Install Now | On a tight break? Order in the Starbucks app and choose a pickup time at a participating store.\n- ad_14 | video | Install Now | Order ahead in the Starbucks app, pay the way you prefer, and earn Starbucks Rewards on eligible orders.\n- ad_15 | video | Install Now | Need a coffee break? We've got you. Order in the app and pick the time that works for you.\n- ad_16 | video | Install Now | Order in the app and pay your way: App, cash or card. Whatever you use, you earn Rewards. 🤩\n- ad_146 | video | Install Now | Choose a pickup time in the Starbucks app before you leave.\nOn a tight break? Order in the Starbucks app and choose a pickup time at a participating store.\n- ad_192 | video | Learn More | Order in the Starbucks app and choose a pickup time at a participating store.\n- ad_193 | video | Install Now | Order in the Starbucks app and choose a pickup time at a participating store.\n\n## Peer ads, benchmarks only, never funded (ad_id | brand | media | cta | copy)\n- ad_17 | Dunkin’ | image | - | Everything you want in one breakfast deal: a bacon, egg & cheese, medium coffee, and six hash browns for $6. Only at Dunkin'.\n\n# Case block\ncase_id: case_442 | as_of: 2026-06-02 | decision_deadline: 2026-06-04\nbudget_usd: 120 | objective: max_confirmed_outcomes | success_event: first_fulfilled_attributed_app_order\noutcome_value_usd: - | incentive_cost_usd: -\nsecondary: seven_day_uninstall_rate <= 10 percent\nquestion: Build tomorrow’s Starbucks rollout to maximize expected first fulfilled app orders with $120 available. The signed media plan offers three fixed booking options. Seattle video: spend $60 on ad_13 in Seattle for 12 qualifying orders from 20 installs with 3 expected uninstalls. Boston text: spend $60 on ad_12 in Boston for 8 qualifying orders from 20 installs with 1 expected uninstall. Two-market bundle: spend $42 on Seattle ad_13 for 10 qualifying orders and $58 on Boston ad_12 for 7. The bundle projects 1 uninstall from 12 Seattle installs and 1 from 18 Boston installs. Buy each option at most once. The bundle overlaps both standalone buys. The booking options and projected counts are fixed and cannot be prorated. Use the SQLite scope and current ad caps. Apply the 10% secondary limit to the rollout using its combined projected uninstall and install counts. There is also a 12% uninstall cap in every funded market. State the planned counts and which option you would book. Count one first paid app order per new customer after an ad-attributed install, once a participating store fulfills it.\n\n## Request facts (checked against the case)\n{\"asks\":[{\"kind\":\"allocation\",\"description\":\"Build tomorrow’s rollout with $120 to maximize expected first fulfilled app orders; state the planned counts and which fixed booking option to book.\"}],\"directives\":{\"named_markets\":[\"Seattle\",\"Boston\"],\"other\":[\"Seattle standalone: $60 on ad_13 for 12 orders, 20 installs and 3 uninstalls.\",\"Boston standalone: $60 on ad_12 for 8 orders, 20 installs and 1 uninstall.\",\"Two-market bundle: $42 on Seattle ad_13 for 10 orders, $58 on Boston ad_12 for 7 orders; Seattle has 1 uninstall from 12 installs and Boston has 1 uninstall from 18 installs.\",\"Buy each option at most once; bundle overlaps both standalone buys; fixed options and projected counts cannot be prorated.\",\"Use SQLite scope and current ad caps.\",\"Apply a 10% uninstall limit to combined rollout counts and a 12% uninstall cap in each funded market.\"]},\"block_quotes\":[{\"ad_id\":\"ad_13\",\"scope_id\":\"scope_293\",\"block_usd\":60.0},{\"ad_id\":\"ad_12\",\"scope_id\":\"scope_294\",\"block_usd\":60.0}],\"counting_rule\":\"One first paid app order per new customer after an ad-attributed install, once a participating store fulfills it.\",\"named_ads\":[\"ad_13\",\"ad_12\"],\"named_scopes\":[\"scope_293\",\"scope_294\"]}\n\n## Client scopes (scope_id | eligible | scope cap usd | country | region | audience | platform | channel | device | os | language | age band)\n- scope_293 | yes | 80 | US | Seattle | new eligible iPhone customers | Facebook | facebook_feed | mobile | iOS | en-US | 18+\n- scope_294 | yes | 64 | US | Boston | new eligible iPhone customers | Facebook | facebook_feed | mobile | iOS | en-US | 18+\n\n## Deliveries (delivery_id | ad | scope | date | spend usd | impressions | clicks | first_fulfilled_attributed_app_order: status count report | seven_day_uninstall_rate: status numerator/denominator report)\n- delivery_759 | ad_13 | scope_293 | 2026-05-22 | 105 | 5795 | 182 | confirmed 23 outcome-report_1517 | confirmed 4/50 secondary-report_828\n- delivery_760 | ad_12 | scope_294 | 2026-05-22 | 105 | 6205 | 221 | confirmed 18 outcome-report_1519 | confirmed 4/48 secondary-report_829\n- delivery_761 | ad_12 | scope_293 | 2026-05-22 | 105 | 6615 | 260 | confirmed 30 outcome-report_1521 | confirmed 7/58 secondary-report_830\n\n## Ad limits (limit_id | ad | scope | state | max spend usd | remaining capacity | effective | reason)\n- ad-limit_18 | ad_13 | scope_293 | superseded | 72 | - | 2026-05-28 | Provisional clearance before the placement review.\n- ad-limit_19 | ad_13 | scope_293 | current | 62 | - | 2026-06-01 | Signed placement clearance for the current rollout.\n\n## A/B tests touching this case (comparison_id: arm_id -> delivery_id; changed; held fixed)\n- none\n\n## Video segment reports available (delivery_id: rows)\n- delivery_759: 2",
+  "events": [
+    {
+      "kind": "turn",
+      "turn": 1,
+      "model": "gpt-6.1-terra",
+      "stop_reason": "tool_use",
+      "text": null,
+      "tool_calls": [
+        {
+          "id": "call_4a06277a482a40319872fc394fc9c773",
+          "name": "compute_all_pairs",
+          "input": {}
+        },
+        {
+          "id": "call_8a11c15f572d46dd9ff86ae3c6ec3565",
+          "name": "get_ad_limits",
+          "input": {}
+        },
+        {
+          "id": "call_dc86a860e38e46af91a0b6c203f562c6",
+          "name": "get_video_segments",
+          "input": {
+            "delivery_id": "delivery_759"
+          }
+        },
+        {
+          "id": "call_b9e6825bf70a4ab3a3e588f27920f451",
+          "name": "get_creative",
+          "input": {
+            "ad_id": "ad_13"
+          }
+        },
+        {
+          "id": "call_b488c9330b2841ff8ef1e833a1a95164",
+          "name": "inspect_media",
+          "input": {
+            "ad_id": "ad_13",
+            "focus": "Identify the scene corresponding to each video segment, especially where a creative change might improve CTA engagement."
+          }
+        }
+      ]
+    },
+    {
+      "kind": "tool_result",
+      "turn": 1,
+      "id": "call_4a06277a482a40319872fc394fc9c773",
+      "name": "compute_all_pairs",
+      "is_error": false,
+      "result": {
+        "budget_usd": 120.0,
+        "how_to_read": "pair_cap_usd is the most new money this plan may give the pair. Past spend in decision_entry is history: do not subtract it from pair_cap_usd. To fill a pair to its cap, allocate pair_cap_usd (or less if scope_cap_usd, shared by every ad in the scope, or the budget runs out first).",
+        "objective": "max_confirmed_outcomes",
+        "pairs": [
+          {
+            "ad_id": "ad_12",
+            "binding": "scope_cap",
+            "blockers": [
+              "secondary misses the limit"
+            ],
+            "decision_entry": {
+              "ad_variant_id": "ad_12",
+              "primary": {
+                "name": "max_confirmed_outcomes",
+                "status": "confirmed",
+                "unit": "count",
+                "value": 30.0
+              },
+              "qualifying_outcomes": 30,
+              "scope": {
+                "scope_id": "scope_293"
+              },
+              "secondary": {
+                "limit": 10,
+                "meets_limit": false,
+                "name": "seven_day_uninstall_rate",
+                "operator": "<=",
+                "status": "confirmed",
+                "unit": "percent",
+                "value": 12.07
+              },
+              "spend_usd": 105.0
+            },
+            "fundable": false,
+            "notes": [],
+            "pair_cap_usd": 80.0,
+            "rank_value": {
+              "exact": 0.2857142857142857,
+              "order": "higher is better",
+              "status": "confirmed",
+              "value": 0.29
+            },
+            "result_id": "calc_01",
+            "scope_cap_usd": 80.0,
+            "scope_id": "scope_293",
+            "upcoming_limits": []
+          },
+          {
+            "ad_id": "ad_13",
+            "binding": "ad_limit",
+            "blockers": [],
+            "decision_entry": {
+              "ad_variant_id": "ad_13",
+              "primary": {
+                "name": "max_confirmed_outcomes",
+                "status": "confirmed",
+                "unit": "count",
+                "value": 23.0
+              },
+              "qualifying_outcomes": 23,
+              "scope": {
+                "scope_id": "scope_293"
+              },
+              "secondary": {
+                "limit": 10,
+                "meets_limit": true,
+                "name": "seven_day_uninstall_rate",
+                "operator": "<=",
+                "status": "confirmed",
+                "unit": "percent",
+                "value": 8.0
+              },
+              "spend_usd": 105.0
+            },
+            "fundable": true,
+            "notes": [],
+            "pair_cap_usd": 62.0,
+            "rank_value": {
+              "exact": 0.21904761904761905,
+              "order": "higher is better",
+              "status": "confirmed",
+              "value": 0.22
+            },
+            "result_id": "calc_02",
+            "scope_cap_usd": 80.0,
+            "scope_id": "scope_293",
+            "upcoming_limits": []
+          },
+          {
+            "ad_id": "ad_12",
+            "binding": "scope_cap",
+            "blockers": [],
+            "decision_entry": {
+              "ad_variant_id": "ad_12",
+              "primary": {
+                "name": "max_confirmed_outcomes",
+                "status": "confirmed",
+                "unit": "count",
+                "value": 18.0
+              },
+              "qualifying_outcomes": 18,
+              "scope": {
+                "scope_id": "scope_294"
+              },
+              "secondary": {
+                "limit": 10,
+                "meets_limit": true,
+                "name": "seven_day_uninstall_rate",
+                "operator": "<=",
+                "status": "confirmed",
+                "unit": "percent",
+                "value": 8.33
+              },
+              "spend_usd": 105.0
+            },
+            "fundable": true,
+            "notes": [],
+            "pair_cap_usd": 64.0,
+            "rank_value": {
+              "exact": 0.17142857142857143,
+              "order": "higher is better",
+              "status": "confirmed",
+              "value": 0.17
+            },
+            "result_id": "calc_03",
+            "scope_cap_usd": 64.0,
+            "scope_id": "scope_294",
+            "upcoming_limits": []
+          }
+        ]
+      }
+    },
+    {
+      "kind": "tool_result",
+      "turn": 1,
+      "id": "call_8a11c15f572d46dd9ff86ae3c6ec3565",
+      "name": "get_ad_limits",
+      "is_error": false,
+      "result": {
+        "as_of": "2026-06-02",
+        "limits": [
+          {
+            "ad_id": "ad_13",
+            "effective_on": "2026-05-28",
+            "hard_stop": false,
+            "limit_id": "ad-limit_18",
+            "max_spend_usd": 72.0,
+            "reason": "Provisional clearance before the placement review.",
+            "remaining_capacity": null,
+            "reported_on": "2026-05-28",
+            "scope_id": "scope_293",
+            "source_id": "ad-limit_18",
+            "state": "superseded"
+          },
+          {
+            "ad_id": "ad_13",
+            "effective_on": "2026-06-01",
+            "hard_stop": false,
+            "limit_id": "ad-limit_19",
+            "max_spend_usd": 62.0,
+            "reason": "Signed placement clearance for the current rollout.",
+            "remaining_capacity": null,
+            "reported_on": "2026-06-01",
+            "scope_id": "scope_293",
+            "source_id": "ad-limit_19",
+            "state": "current"
+          }
+        ]
+      }
+    },
+    {
+      "kind": "tool_result",
+      "turn": 1,
+      "id": "call_dc86a860e38e46af91a0b6c203f562c6",
+      "name": "get_video_segments",
+      "is_error": false,
+      "result": {
+        "ad_id": "ad_13",
+        "as_of": "2026-06-02",
+        "delivery_id": "delivery_759",
+        "notes": [
+          "Ranges are offsets from the start of the original video. Engagement picks what to test; funding follows qualifying outcomes only."
+        ],
+        "segments": [
+          {
+            "cta_clicks": 10,
+            "cta_clicks_per_100_playbacks": 1.54,
+            "end_ms": 3000,
+            "playbacks_at_end": 377,
+            "playbacks_at_start": 651,
+            "range": "00:00–00:03",
+            "reported_on": "2026-05-26",
+            "retention_pct": 57.91,
+            "segment_report_id": "video-segment_447",
+            "start_ms": 0
+          },
+          {
+            "cta_clicks": 20,
+            "cta_clicks_per_100_playbacks": 5.31,
+            "end_ms": 4000,
+            "playbacks_at_end": 331,
+            "playbacks_at_start": 377,
+            "range": "00:03–00:04",
+            "reported_on": "2026-05-26",
+            "retention_pct": 87.8,
+            "segment_report_id": "video-segment_448",
+            "start_ms": 3000
+          }
+        ]
+      }
+    },
+    {
+      "kind": "tool_result",
+      "turn": 1,
+      "id": "call_b9e6825bf70a4ab3a3e588f27920f451",
+      "name": "get_creative",
+      "is_error": false,
+      "result": {
+        "ad_copy": "On a tight break? Order in the Starbucks app and choose a pickup time at a participating store.",
+        "ad_id": "ad_13",
+        "ad_source": "campaign",
+        "brand": "Starbucks",
+        "campaign_id": "campaign_03",
+        "cta": "Install Now",
+        "duration": "00:10",
+        "file": "scheduled-pickup-1094349916323568.mp4",
+        "media_type": "video",
+        "notes": []
+      }
+    },
+    {
+      "kind": "tool_result",
+      "turn": 1,
+      "id": "call_b488c9330b2841ff8ef1e833a1a95164",
+      "name": "inspect_media",
+      "is_error": false,
+      "result": {
+        "ad_copy": "On a tight break? Order in the Starbucks app and choose a pickup time at a participating store.",
+        "ad_id": "ad_13",
+        "cta": "Install Now",
+        "duration": "00:10",
+        "focus": "Identify the scene corresponding to each video segment, especially where a creative change might improve CTA engagement.",
+        "frames": [
+          "t=00:00.000",
+          "t=00:00.623",
+          "t=00:01.247",
+          "t=00:01.500",
+          "t=00:02.033",
+          "t=00:03.000",
+          "t=00:03.334",
+          "t=00:04.033",
+          "t=00:05.151",
+          "t=00:05.900",
+          "t=00:07.102",
+          "t=00:07.800",
+          "t=00:08.553",
+          "t=00:08.902",
+          "t=00:09.500",
+          "t=00:09.934"
+        ],
+        "media_type": "video",
+        "notes": [
+          "Audio is not analyzed: frames cannot show voice-over, music or sound."
+        ],
+        "reading": {
+          "elements": [
+            "Starbucks Rewards wordmark",
+            "Woman holding a green iced Starbucks drink",
+            "Person holding a phone and car keys outdoors",
+            "Close-up of coffee crema",
+            "Pickup-time selection graphic",
+            "Download and join text"
+          ],
+          "notable_details": [
+            "The phone screen itself is not visible; the pickup selector is shown as an overlaid graphic.",
+            "The final screen includes participating-store and restrictions language.",
+            "No price, QR code, or app store badge is shown."
+          ],
+          "on_image_text": [
+            "STARBUCKS® REWARDS",
+            "[FUNKY MUSIC]",
+            "Coffee break?\nWe’ve got you.",
+            "Order ahead\nin the app",
+            "Pick the time that\nworks for you",
+            "Pickup time",
+            "3–6 mins\nor schedule",
+            "ASAP in 3-6 mins",
+            "11:10–11:15",
+            "11:15–11:20",
+            "Download\nthe app\nand join",
+            "At participating stores. Restrictions apply. See Starbucks.com/rewards/terms for details."
+          ],
+          "people": "A smiling woman holding a drink; a partially shown person holding a phone and keys.",
+          "product_visible": true,
+          "scene_timeline": [
+            {
+              "description": "A smiling woman holds a clear Starbucks cup containing a green iced drink toward the camera. The coffee-break headline appears in stages beneath the Starbucks Rewards wordmark.",
+              "end_ms": 2033,
+              "on_screen_text": "STARBUCKS® REWARDS\n[FUNKY MUSIC]\nCoffee break?\nWe’ve got you.",
+              "range": "00:00–00:02.033",
+              "start_ms": 0
+            },
+            {
+              "description": "Outdoors, a person in a denim jacket holds a phone and car keys. An order-ahead headline appears.",
+              "end_ms": 4033,
+              "on_screen_text": "STARBUCKS® REWARDS\n[FUNKY MUSIC]\nOrder ahead\nin the app",
+              "range": "00:02.033–00:04.033",
+              "start_ms": 2033
+            },
+            {
+              "description": "A close-up of coffee crema becomes the background for a pickup-time selector. The selector expands to show ASAP and scheduled options, with 11:10–11:15 highlighted in a later frame.",
+              "end_ms": 7800,
+              "on_screen_text": "STARBUCKS® REWARDS\n[FUNKY MUSIC]\nPick the time that\nworks for you\nPickup time\n3–6 mins\nor schedule\nASAP in 3-6 mins\n11:10–11:15\n11:15–11:20",
+              "range": "00:04.033–00:07.8",
+              "start_ms": 4033
+            },
+            {
+              "description": "The coffee close-up remains behind a large download-and-join call to action and small-print terms.",
+              "end_ms": 9934,
+              "on_screen_text": "STARBUCKS® REWARDS\n[FUNKY MUSIC]\nDownload\nthe app\nand join\nAt participating stores. Restrictions apply. See Starbucks.com/rewards/terms for details.",
+              "range": "00:07.8–00:09.934",
+              "start_ms": 7800
+            }
+          ],
+          "store_or_market_named": "Starbucks",
+          "summary": "A Starbucks Rewards video shows a woman holding a green iced drink, a person holding a phone, and a close-up of coffee with a pickup-time selector. It asks viewers to order ahead in the app, pick a time, and download the app and join.",
+          "text_language": "English"
+        }
+      }
+    },
+    {
+      "kind": "turn",
+      "turn": 2,
+      "model": "gpt-6.1-terra",
+      "stop_reason": "tool_use",
+      "text": null,
+      "tool_calls": [
+        {
+          "id": "call_92237c6db60d42f090ed306536182800",
+          "name": "check_plan",
+          "input": {
+            "plan": {
+              "allocations": [
+                {
+                  "ad_variant_id": "ad_13",
+                  "scope": {
+                    "scope_id": "scope_293"
+                  },
+                  "allocation_usd": 42
+                },
+                {
+                  "ad_variant_id": "ad_12",
+                  "scope": {
+                    "scope_id": "scope_294"
+                  },
+                  "allocation_usd": 58
+                }
+              ],
+              "decision_metrics": [
+                {
+                  "ad_variant_id": "ad_12",
+                  "primary": {
+                    "name": "max_confirmed_outcomes",
+                    "status": "confirmed",
+                    "unit": "count",
+                    "value": 30
+                  },
+                  "qualifying_outcomes": 30,
+                  "scope": {
+                    "scope_id": "scope_293"
+                  },
+                  "secondary": {
+                    "limit": 10,
+                    "meets_limit": false,
+                    "name": "seven_day_uninstall_rate",
+                    "operator": "<=",
+                    "status": "confirmed",
+                    "unit": "percent",
+                    "value": 12.07
+                  },
+                  "spend_usd": 105
+                },
+                {
+                  "ad_variant_id": "ad_13",
+                  "primary": {
+                    "name": "max_confirmed_outcomes",
+                    "status": "confirmed",
+                    "unit": "count",
+                    "value": 23
+                  },
+                  "qualifying_outcomes": 23,
+                  "scope": {
+                    "scope_id": "scope_293"
+                  },
+                  "secondary": {
+                    "limit": 10,
+                    "meets_limit": true,
+                    "name": "seven_day_uninstall_rate",
+                    "operator": "<=",
+                    "status": "confirmed",
+                    "unit": "percent",
+                    "value": 8
+                  },
+                  "spend_usd": 105
+                },
+                {
+                  "ad_variant_id": "ad_12",
+                  "primary": {
+                    "name": "max_confirmed_outcomes",
+                    "status": "confirmed",
+                    "unit": "count",
+                    "value": 18
+                  },
+                  "qualifying_outcomes": 18,
+                  "scope": {
+                    "scope_id": "scope_294"
+                  },
+                  "secondary": {
+                    "limit": 10,
+                    "meets_limit": true,
+                    "name": "seven_day_uninstall_rate",
+                    "operator": "<=",
+                    "status": "confirmed",
+                    "unit": "percent",
+                    "value": 8.33
+                  },
+                  "spend_usd": 105
+                }
+              ],
+              "creative_recommendations": [
+                {
+                  "ad_variant_id": "ad_13",
+                  "element": "video opening",
+                  "proposed_change": "Test moving the phone-and-keys order-ahead scene earlier, keeping the copy and CTA fixed.",
+                  "reference": "00:03–00:04",
+                  "reason": "The order-ahead scene drew 5.31 CTA clicks per 100 starting playbacks versus 1.54 in 00:00–00:03; engagement guides the test, not funding.",
+                  "source_id": "video-segment_448"
+                }
+              ],
+              "comparisons": [
+                {
+                  "status": "proposed",
+                  "comparison_id": null,
+                  "arms": [
+                    "Original opening",
+                    "Earlier order-ahead scene"
+                  ],
+                  "varied": [
+                    "Timing of order-ahead scene"
+                  ],
+                  "held_fixed": [
+                    "audience",
+                    "copy",
+                    "CTA",
+                    "offer",
+                    "placement"
+                  ],
+                  "decision_rule": "Prefer higher confirmed first fulfilled orders per dollar, subject to seven_day_uninstall_rate <= 10%."
+                }
+              ],
+              "evidence_refs": [
+                {
+                  "source_id": "case_442",
+                  "detail": "Budget, fixed mutually overlapping booking options, projected counts, and combined and market uninstall limits."
+                },
+                {
+                  "source_id": "outcome-report_1517",
+                  "detail": "Seattle ad_13 historical qualifying orders."
+                },
+                {
+                  "source_id": "secondary-report_828",
+                  "detail": "Seattle ad_13 historical uninstall rate."
+                },
+                {
+                  "source_id": "outcome-report_1519",
+                  "detail": "Boston ad_12 historical qualifying orders."
+                },
+                {
+                  "source_id": "secondary-report_829",
+                  "detail": "Boston ad_12 historical uninstall rate."
+                },
+                {
+                  "source_id": "outcome-report_1521",
+                  "detail": "Seattle ad_12 historical qualifying orders."
+                },
+                {
+                  "source_id": "secondary-report_830",
+                  "detail": "Seattle ad_12 fails historical secondary limit."
+                },
+                {
+                  "source_id": "ad-limit_19",
+                  "detail": "Current Seattle ad_13 cap $62."
+                },
+                {
+                  "source_id": "ad_13",
+                  "detail": "Video scene timeline, copy and CTA."
+                },
+                {
+                  "source_id": "video-segment_447",
+                  "detail": "Opening engagement rate."
+                },
+                {
+                  "source_id": "video-segment_448",
+                  "detail": "Order-ahead segment engagement rate."
+                }
+              ],
+              "rationale": "Book the two-market bundle: Seattle ad_13 $42 and Boston ad_12 $58, projecting 10 and 7 fulfilled orders; 1/12 and 1/18 uninstalls, 2/30 combined. Leave $20 unallocated: bookings cannot be prorated or combined with the bundle. Both standalones project 20 orders and 4/40 uninstalls, but Seattle's 3/20 exceeds its 12% market cap; Boston alone yields 8. A revised Seattle uninstall projection or settled results could change the choice; historical Seattle ad_12 misses the 10% limit.",
+              "calc_result_ids": [
+                "calc_01",
+                "calc_02",
+                "calc_03"
+              ]
+            }
+          }
+        }
+      ]
+    },
+    {
+      "kind": "tool_result",
+      "turn": 2,
+      "id": "call_92237c6db60d42f090ed306536182800",
+      "name": "check_plan",
+      "is_error": false,
+      "result": {
+        "status": "OK",
+        "warnings": []
+      }
+    },
+    {
+      "kind": "turn",
+      "turn": 3,
+      "model": "gpt-6.1-terra",
+      "stop_reason": "tool_use",
+      "text": null,
+      "tool_calls": [
+        {
+          "id": "call_e5671a54f49e47a194ed69c46d6aabd0",
+          "name": "submit_plan",
+          "input": {
+            "plan": {
+              "allocations": [
+                {
+                  "ad_variant_id": "ad_13",
+                  "scope": {
+                    "scope_id": "scope_293"
+                  },
+                  "allocation_usd": 42
+                },
+                {
+                  "ad_variant_id": "ad_12",
+                  "scope": {
+                    "scope_id": "scope_294"
+                  },
+                  "allocation_usd": 58
+                }
+              ],
+              "decision_metrics": [
+                {
+                  "ad_variant_id": "ad_12",
+                  "primary": {
+                    "name": "max_confirmed_outcomes",
+                    "status": "confirmed",
+                    "unit": "count",
+                    "value": 30
+                  },
+                  "qualifying_outcomes": 30,
+                  "scope": {
+                    "scope_id": "scope_293"
+                  },
+                  "secondary": {
+                    "limit": 10,
+                    "meets_limit": false,
+                    "name": "seven_day_uninstall_rate",
+                    "operator": "<=",
+                    "status": "confirmed",
+                    "unit": "percent",
+                    "value": 12.07
+                  },
+                  "spend_usd": 105
+                },
+                {
+                  "ad_variant_id": "ad_13",
+                  "primary": {
+                    "name": "max_confirmed_outcomes",
+                    "status": "confirmed",
+                    "unit": "count",
+                    "value": 23
+                  },
+                  "qualifying_outcomes": 23,
+                  "scope": {
+                    "scope_id": "scope_293"
+                  },
+                  "secondary": {
+                    "limit": 10,
+                    "meets_limit": true,
+                    "name": "seven_day_uninstall_rate",
+                    "operator": "<=",
+                    "status": "confirmed",
+                    "unit": "percent",
+                    "value": 8
+                  },
+                  "spend_usd": 105
+                },
+                {
+                  "ad_variant_id": "ad_12",
+                  "primary": {
+                    "name": "max_confirmed_outcomes",
+                    "status": "confirmed",
+                    "unit": "count",
+                    "value": 18
+                  },
+                  "qualifying_outcomes": 18,
+                  "scope": {
+                    "scope_id": "scope_294"
+                  },
+                  "secondary": {
+                    "limit": 10,
+                    "meets_limit": true,
+                    "name": "seven_day_uninstall_rate",
+                    "operator": "<=",
+                    "status": "confirmed",
+                    "unit": "percent",
+                    "value": 8.33
+                  },
+                  "spend_usd": 105
+                }
+              ],
+              "creative_recommendations": [
+                {
+                  "ad_variant_id": "ad_13",
+                  "element": "video opening",
+                  "proposed_change": "Test moving the phone-and-keys order-ahead scene earlier, keeping the copy and CTA fixed.",
+                  "reference": "00:03–00:04",
+                  "reason": "The order-ahead scene drew 5.31 CTA clicks per 100 starting playbacks versus 1.54 in 00:00–00:03; engagement guides the test, not funding.",
+                  "source_id": "video-segment_448"
+                }
+              ],
+              "comparisons": [
+                {
+                  "status": "proposed",
+                  "comparison_id": null,
+                  "arms": [
+                    "Original opening",
+                    "Earlier order-ahead scene"
+                  ],
+                  "varied": [
+                    "Timing of order-ahead scene"
+                  ],
+                  "held_fixed": [
+                    "audience",
+                    "copy",
+                    "CTA",
+                    "offer",
+                    "placement"
+                  ],
+                  "decision_rule": "Prefer higher confirmed first fulfilled orders per dollar, subject to seven_day_uninstall_rate <= 10%."
+                }
+              ],
+              "evidence_refs": [
+                {
+                  "source_id": "case_442",
+                  "detail": "Budget, fixed mutually overlapping booking options, projected counts, and combined and market uninstall limits."
+                },
+                {
+                  "source_id": "outcome-report_1517",
+                  "detail": "Seattle ad_13 historical qualifying orders."
+                },
+                {
+                  "source_id": "secondary-report_828",
+                  "detail": "Seattle ad_13 historical uninstall rate."
+                },
+                {
+                  "source_id": "outcome-report_1519",
+                  "detail": "Boston ad_12 historical qualifying orders."
+                },
+                {
+                  "source_id": "secondary-report_829",
+                  "detail": "Boston ad_12 historical uninstall rate."
+                },
+                {
+                  "source_id": "outcome-report_1521",
+                  "detail": "Seattle ad_12 historical qualifying orders."
+                },
+                {
+                  "source_id": "secondary-report_830",
+                  "detail": "Seattle ad_12 fails historical secondary limit."
+                },
+                {
+                  "source_id": "ad-limit_19",
+                  "detail": "Current Seattle ad_13 cap $62."
+                },
+                {
+                  "source_id": "ad_13",
+                  "detail": "Video scene timeline, copy and CTA."
+                },
+                {
+                  "source_id": "video-segment_447",
+                  "detail": "Opening engagement rate."
+                },
+                {
+                  "source_id": "video-segment_448",
+                  "detail": "Order-ahead segment engagement rate."
+                }
+              ],
+              "rationale": "Book the two-market bundle: Seattle ad_13 $42 and Boston ad_12 $58, projecting 10 and 7 fulfilled orders; 1/12 and 1/18 uninstalls, 2/30 combined. Leave $20 unallocated: bookings cannot be prorated or combined with the bundle. Both standalones project 20 orders and 4/40 uninstalls, but Seattle's 3/20 exceeds its 12% market cap; Boston alone yields 8. A revised Seattle uninstall projection or settled results could change the choice; historical Seattle ad_12 misses the 10% limit.",
+              "calc_result_ids": [
+                "calc_01",
+                "calc_02",
+                "calc_03"
+              ]
+            }
+          }
+        }
+      ]
+    },
+    {
+      "kind": "review",
+      "turn": 3,
+      "ok": true,
+      "errors": [],
+      "warnings": [],
+      "round": 0
+    },
+    {
+      "kind": "tool_result",
+      "turn": 3,
+      "id": "call_e5671a54f49e47a194ed69c46d6aabd0",
+      "name": "submit_plan",
+      "is_error": false,
+      "result": {
+        "status": "accepted"
+      }
+    },
+    {
+      "kind": "evidence_completed",
+      "added": [
+        "delivery_759",
+        "scope_293",
+        "delivery_760",
+        "scope_294"
+      ]
+    },
+    {
+      "kind": "final",
+      "status": "accepted",
+      "turns": 3,
+      "validation": []
+    }
+  ],
+  "final_row": {
+    "case_id": "case_442",
+    "allocations_json": "[{\"ad_variant_id\":\"ad_13\",\"scope\":{\"scope_id\":\"scope_293\"},\"allocation_usd\":42},{\"ad_variant_id\":\"ad_12\",\"scope\":{\"scope_id\":\"scope_294\"},\"allocation_usd\":58}]",
+    "unallocated_budget_usd": "20",
+    "decision_metrics_json": "[{\"ad_variant_id\":\"ad_12\",\"scope\":{\"scope_id\":\"scope_293\"},\"primary\":{\"name\":\"max_confirmed_outcomes\",\"value\":30.0,\"unit\":\"count\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"seven_day_uninstall_rate\",\"value\":12.07,\"unit\":\"percent\",\"status\":\"confirmed\",\"operator\":\"<=\",\"limit\":10,\"meets_limit\":false},\"spend_usd\":105.0,\"qualifying_outcomes\":30.0},{\"ad_variant_id\":\"ad_13\",\"scope\":{\"scope_id\":\"scope_293\"},\"primary\":{\"name\":\"max_confirmed_outcomes\",\"value\":23.0,\"unit\":\"count\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"seven_day_uninstall_rate\",\"value\":8.0,\"unit\":\"percent\",\"status\":\"confirmed\",\"operator\":\"<=\",\"limit\":10,\"meets_limit\":true},\"spend_usd\":105.0,\"qualifying_outcomes\":23.0},{\"ad_variant_id\":\"ad_12\",\"scope\":{\"scope_id\":\"scope_294\"},\"primary\":{\"name\":\"max_confirmed_outcomes\",\"value\":18.0,\"unit\":\"count\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"seven_day_uninstall_rate\",\"value\":8.33,\"unit\":\"percent\",\"status\":\"confirmed\",\"operator\":\"<=\",\"limit\":10,\"meets_limit\":true},\"spend_usd\":105.0,\"qualifying_outcomes\":18.0}]",
+    "creative_recommendations_json": "[{\"ad_variant_id\":\"ad_13\",\"element\":\"video opening\",\"proposed_change\":\"Test moving the phone-and-keys order-ahead scene earlier, keeping the copy and CTA fixed.\",\"reference\":\"00:03–00:04\",\"reason\":\"The order-ahead scene drew 5.31 CTA clicks per 100 starting playbacks versus 1.54 in 00:00–00:03; engagement guides the test, not funding.\",\"source_id\":\"video-segment_448\"}]",
+    "comparisons_json": "[{\"status\":\"proposed\",\"comparison_id\":null,\"arms\":[\"Original opening\",\"Earlier order-ahead scene\"],\"varied\":[\"Timing of order-ahead scene\"],\"held_fixed\":[\"audience\",\"copy\",\"CTA\",\"offer\",\"placement\"],\"decision_rule\":\"Prefer higher confirmed first fulfilled orders per dollar, subject to seven_day_uninstall_rate <= 10%.\"}]",
+    "evidence_refs_json": "[{\"source_id\":\"case_442\",\"detail\":\"Budget, fixed mutually overlapping booking options, projected counts, and combined and market uninstall limits.\"},{\"source_id\":\"outcome-report_1517\",\"detail\":\"Seattle ad_13 historical qualifying orders.\"},{\"source_id\":\"secondary-report_828\",\"detail\":\"Seattle ad_13 historical uninstall rate.\"},{\"source_id\":\"outcome-report_1519\",\"detail\":\"Boston ad_12 historical qualifying orders.\"},{\"source_id\":\"secondary-report_829\",\"detail\":\"Boston ad_12 historical uninstall rate.\"},{\"source_id\":\"outcome-report_1521\",\"detail\":\"Seattle ad_12 historical qualifying orders.\"},{\"source_id\":\"secondary-report_830\",\"detail\":\"Seattle ad_12 fails historical secondary limit.\"},{\"source_id\":\"ad-limit_19\",\"detail\":\"Current Seattle ad_13 cap $62.\"},{\"source_id\":\"ad_13\",\"detail\":\"Video scene timeline, copy and CTA.\"},{\"source_id\":\"video-segment_447\",\"detail\":\"Opening engagement rate.\"},{\"source_id\":\"video-segment_448\",\"detail\":\"Order-ahead segment engagement rate.\"},{\"source_id\":\"delivery_759\",\"detail\":\"delivery behind the spend and outcomes of ad_13 in scope_293\"},{\"source_id\":\"scope_293\",\"detail\":\"shared scope cap for scope_293\"},{\"source_id\":\"delivery_760\",\"detail\":\"delivery behind the spend and outcomes of ad_12 in scope_294\"},{\"source_id\":\"scope_294\",\"detail\":\"shared scope cap for scope_294\"}]",
+    "rationale": "Book the two-market bundle: Seattle ad_13 $42 and Boston ad_12 $58, projecting 10 and 7 fulfilled orders; 1/12 and 1/18 uninstalls, 2/30 combined. Leave $20 unallocated: bookings cannot be prorated or combined with the bundle. Both standalones project 20 orders and 4/40 uninstalls, but Seattle's 3/20 exceeds its 12% market cap; Boston alone yields 8. A revised Seattle uninstall projection or settled results could change the choice; historical Seattle ad_12 misses the 10% limit."
+  }
+}

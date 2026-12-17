@@ -1,0 +1,501 @@
+{
+  "case_id": "case_158",
+  "run_id": "20261213T082651Z-d322f2",
+  "calls": [
+    {
+      "role": "understand",
+      "model": "gpt-6.1-terra",
+      "case_id": "case_158",
+      "input_tokens": 291,
+      "output_tokens": 269,
+      "cache_creation_input_tokens": 0,
+      "cache_read_input_tokens": 2027,
+      "batch": false,
+      "cache_hit": false,
+      "latency_ms": 4214,
+      "stop_reason": "end_turn",
+      "prompt_hash": "110d41b8aae3230580df62554d51314f09032d742ec1cedc74dfb92918ef10ff",
+      "run_id": "20261213T082651Z-d322f2"
+    },
+    {
+      "role": "agent",
+      "model": "gpt-6.1-terra",
+      "case_id": "case_158",
+      "input_tokens": 1001,
+      "output_tokens": 26,
+      "cache_creation_input_tokens": 0,
+      "cache_read_input_tokens": 4642,
+      "batch": false,
+      "cache_hit": false,
+      "latency_ms": 1416,
+      "stop_reason": "tool_use",
+      "prompt_hash": "f8e3e1b1af834a0845b2510dbee381ef7dd5c8b9821ae913ddfb16103f874386",
+      "run_id": "20261213T082651Z-d322f2"
+    },
+    {
+      "role": "agent",
+      "model": "gpt-6.1-terra",
+      "case_id": "case_158",
+      "input_tokens": 505,
+      "output_tokens": 527,
+      "cache_creation_input_tokens": 0,
+      "cache_read_input_tokens": 5640,
+      "batch": false,
+      "cache_hit": false,
+      "latency_ms": 6890,
+      "stop_reason": "tool_use",
+      "prompt_hash": "b13a373f3b7e5cd140c47489884e69f68e7ea699c757569cf4361132dce1f1f0",
+      "run_id": "20261213T082651Z-d322f2"
+    },
+    {
+      "role": "agent",
+      "model": "gpt-6.1-terra",
+      "case_id": "case_158",
+      "input_tokens": 492,
+      "output_tokens": 470,
+      "cache_creation_input_tokens": 0,
+      "cache_read_input_tokens": 6142,
+      "batch": false,
+      "cache_hit": false,
+      "latency_ms": 7575,
+      "stop_reason": "tool_use",
+      "prompt_hash": "cdfdb450a8abcd361d03fa549a61c5822b3e5ed016638781367c80b5847bb92f",
+      "run_id": "20261213T082651Z-d322f2"
+    }
+  ],
+  "notes": [],
+  "request": {
+    "case_id": "case_158",
+    "campaign_id": "campaign_26",
+    "question": "We can run one more $155 block for Bose. This request is to maximize the contribution from retained eligible units while preserving our service limit. Which product should lead? Calculate value using the signed contribution per qualifying unit for each product. The signed contribution terms published and effective on 2026-06-16 are $22 per qualifying unit for ad_123 and $25 for ad_124. These amounts already reflect returns and offer credits. Use paid, fulfilled orders for a featured Coastal Collection product after accounting for returns.",
+    "as_of": "2026-06-17",
+    "decision_deadline": "2026-06-20",
+    "budget_usd": 155.0,
+    "objective": "net_value",
+    "success_event": "retained_eligible_coastal_collection_order",
+    "outcome_value_usd": null,
+    "incentive_cost_usd": null,
+    "secondary_metric": "coastal_collection_return_rate",
+    "secondary_operator": "<=",
+    "secondary_limit_pct": 8.0,
+    "request_set": "scored",
+    "source_id": "case_158"
+  },
+  "facts": {
+    "asks": [
+      {
+        "kind": "allocation",
+        "description": "Choose the product to lead the $155 Bose block, maximizing contribution from retained eligible units while preserving the service limit."
+      }
+    ],
+    "value_terms": [
+      {
+        "ad_id": "ad_123",
+        "value_usd": 22.0,
+        "published_on": "2026-06-16",
+        "effective_on": "2026-06-16",
+        "net_of": "returns and offer credits"
+      },
+      {
+        "ad_id": "ad_124",
+        "value_usd": 25.0,
+        "published_on": "2026-06-16",
+        "effective_on": "2026-06-16",
+        "net_of": "returns and offer credits"
+      }
+    ],
+    "test_pricing": null,
+    "result_needed_by": null,
+    "directives": {
+      "single_lead": true,
+      "max_placements": null,
+      "named_markets": [],
+      "fill_to_cap": false,
+      "reserve_usd": null,
+      "single_block": false,
+      "other": [
+        "Preserve the service limit"
+      ]
+    },
+    "block_quotes": [],
+    "projection_rule": null,
+    "counting_rule": "Paid, fulfilled orders for a featured Coastal Collection product after accounting for returns.",
+    "named_ads": [
+      "ad_123",
+      "ad_124"
+    ],
+    "named_scopes": [],
+    "stated_secondary_window_days": null
+  },
+  "overview": "# Campaign block\ncampaign_id: campaign_26\nbrand: Bose\nheadline: Sell the Bose Coastal Collection before it sells out\nabout: Sell limited-edition Bose Coastal Collection headphones and earbuds in New York and Massachusetts, while accounting for available stock and returns.\nprimary metric: Net contribution from eligible orders after returns and ad spend.\nqualifying outcome: A paid, fulfilled order for one of the featured Coastal Collection SKUs, with returns accounted for.\ntotal budget usd: 690 | testing allowance usd: 340\ndecision deadline: Within three days of the reporting cutoff and before the next stock allocation.\n\n## Campaign ads (ad_id | media | cta | copy)\n- ad_123 | image | Shop Now | Looking for the open-ear option? Check availability for Bose Sport Open Earbuds in the Coastal Collection.\n- ad_124 | video | Check availability | QuietComfort Headphones (2nd Gen). Limited-edition Coastal Collection. Limited-edition Coastal Collection\n- ad_125 | image | Shop Now | Shop Sport Open Earbuds in the limited-edition Coastal Collection. Limited-edition Coastal Collection\n- ad_126 | video | Shop Now | QuietComfort Headphones (2nd Gen). Limited-edition Coastal Collection. Limited-edition Coastal Collection\n- ad_182 | image | Shop Now | Check availability for the Coastal Collection open earbuds first.\nLooking for the open-ear option? Check availability for Bose Sport Open Earbuds in the Coastal Collection.\n\n## Peer ads, benchmarks only, never funded (ad_id | brand | media | cta | copy)\n- none\n\n# Case block\ncase_id: case_158 | as_of: 2026-06-17 | decision_deadline: 2026-06-20\nbudget_usd: 155 | objective: net_value | success_event: retained_eligible_coastal_collection_order\noutcome_value_usd: - | incentive_cost_usd: -\nsecondary: coastal_collection_return_rate <= 8 percent\nquestion: We can run one more $155 block for Bose. This request is to maximize the contribution from retained eligible units while preserving our service limit. Which product should lead? Calculate value using the signed contribution per qualifying unit for each product. The signed contribution terms published and effective on 2026-06-16 are $22 per qualifying unit for ad_123 and $25 for ad_124. These amounts already reflect returns and offer credits. Use paid, fulfilled orders for a featured Coastal Collection product after accounting for returns.\n\n## Request facts (checked against the case)\n{\"asks\":[{\"kind\":\"allocation\",\"description\":\"Choose the product to lead the $155 Bose block, maximizing contribution from retained eligible units while preserving the service limit.\"}],\"value_terms\":[{\"ad_id\":\"ad_123\",\"value_usd\":22.0,\"published_on\":\"2026-06-16\",\"effective_on\":\"2026-06-16\",\"net_of\":\"returns and offer credits\"},{\"ad_id\":\"ad_124\",\"value_usd\":25.0,\"published_on\":\"2026-06-16\",\"effective_on\":\"2026-06-16\",\"net_of\":\"returns and offer credits\"}],\"directives\":{\"single_lead\":true,\"other\":[\"Preserve the service limit\"]},\"counting_rule\":\"Paid, fulfilled orders for a featured Coastal Collection product after accounting for returns.\",\"named_ads\":[\"ad_123\",\"ad_124\"]}\n\n## Client scopes (scope_id | eligible | scope cap usd | country | region | audience | platform | channel | device | os | language | age band)\n- scope_1387 | yes | 155 | US | New York | Audio shoppers checking whether the Coastal finish can ship locally | Instagram | instagram_stories | mobile | iOS | en-US | 18+\n\n## Deliveries (delivery_id | ad | scope | date | spend usd | impressions | clicks | retained_eligible_coastal_collection_order: status count report | coastal_collection_return_rate: status numerator/denominator report)\n- delivery_2383 | ad_123 | scope_1387 | 2026-05-31 | 996.93 | 69096 | 3457 | confirmed 220 outcome-report_5002 | confirmed 44/858 secondary-report_2394\n- delivery_2384 | ad_124 | scope_1387 | 2026-05-31 | 996.93 | 88510 | 2304 | confirmed 176 outcome-report_5004 | confirmed 30/720 secondary-report_2395\n\n## Ad limits (limit_id | ad | scope | state | max spend usd | remaining capacity | effective | reason)\n- none\n\n## A/B tests touching this case (comparison_id: arm_id -> delivery_id; changed; held fixed)\n- none\n\n## Video segment reports available (delivery_id: rows)\n- none",
+  "events": [
+    {
+      "kind": "turn",
+      "turn": 1,
+      "model": "gpt-6.1-terra",
+      "stop_reason": "tool_use",
+      "text": null,
+      "tool_calls": [
+        {
+          "id": "call_fb53fa17c09549189baef8ba72370774",
+          "name": "compute_all_pairs",
+          "input": {}
+        }
+      ]
+    },
+    {
+      "kind": "tool_result",
+      "turn": 1,
+      "id": "call_fb53fa17c09549189baef8ba72370774",
+      "name": "compute_all_pairs",
+      "is_error": false,
+      "result": {
+        "budget_usd": 155.0,
+        "how_to_read": "pair_cap_usd is the most new money this plan may give the pair. Past spend in decision_entry is history: do not subtract it from pair_cap_usd. To fill a pair to its cap, allocate pair_cap_usd (or less if scope_cap_usd, shared by every ad in the scope, or the budget runs out first).",
+        "objective": "net_value",
+        "pairs": [
+          {
+            "ad_id": "ad_123",
+            "binding": "scope_cap",
+            "blockers": [],
+            "decision_entry": {
+              "ad_variant_id": "ad_123",
+              "primary": {
+                "name": "net_value",
+                "status": "confirmed",
+                "unit": "USD",
+                "value": 3843.07
+              },
+              "qualifying_outcomes": 220,
+              "scope": {
+                "scope_id": "scope_1387"
+              },
+              "secondary": {
+                "limit": 8,
+                "meets_limit": true,
+                "name": "coastal_collection_return_rate",
+                "operator": "<=",
+                "status": "confirmed",
+                "unit": "percent",
+                "value": 5.13
+              },
+              "spend_usd": 996.93
+            },
+            "fundable": true,
+            "notes": [],
+            "pair_cap_usd": 155.0,
+            "rank_value": {
+              "exact": 3.8549045569899594,
+              "order": "higher is better",
+              "status": "confirmed",
+              "value": 3.85
+            },
+            "result_id": "calc_01",
+            "scope_cap_usd": 155.0,
+            "scope_id": "scope_1387",
+            "upcoming_limits": []
+          },
+          {
+            "ad_id": "ad_124",
+            "binding": "scope_cap",
+            "blockers": [],
+            "decision_entry": {
+              "ad_variant_id": "ad_124",
+              "primary": {
+                "name": "net_value",
+                "status": "confirmed",
+                "unit": "USD",
+                "value": 3403.07
+              },
+              "qualifying_outcomes": 176,
+              "scope": {
+                "scope_id": "scope_1387"
+              },
+              "secondary": {
+                "limit": 8,
+                "meets_limit": true,
+                "name": "coastal_collection_return_rate",
+                "operator": "<=",
+                "status": "confirmed",
+                "unit": "percent",
+                "value": 4.17
+              },
+              "spend_usd": 996.93
+            },
+            "fundable": true,
+            "notes": [],
+            "pair_cap_usd": 155.0,
+            "rank_value": {
+              "exact": 3.413549597263599,
+              "order": "higher is better",
+              "status": "confirmed",
+              "value": 3.41
+            },
+            "result_id": "calc_02",
+            "scope_cap_usd": 155.0,
+            "scope_id": "scope_1387",
+            "upcoming_limits": []
+          }
+        ]
+      }
+    },
+    {
+      "kind": "turn",
+      "turn": 2,
+      "model": "gpt-6.1-terra",
+      "stop_reason": "tool_use",
+      "text": null,
+      "tool_calls": [
+        {
+          "id": "call_d44c25a0fe4a49e189ab8d9fd7c01cdf",
+          "name": "check_plan",
+          "input": {
+            "plan": {
+              "allocations": [
+                {
+                  "ad_variant_id": "ad_123",
+                  "scope": {
+                    "scope_id": "scope_1387"
+                  },
+                  "allocation_usd": 155
+                }
+              ],
+              "decision_metrics": [
+                {
+                  "ad_variant_id": "ad_123",
+                  "primary": {
+                    "name": "net_value",
+                    "status": "confirmed",
+                    "unit": "USD",
+                    "value": 3843.07
+                  },
+                  "qualifying_outcomes": 220,
+                  "scope": {
+                    "scope_id": "scope_1387"
+                  },
+                  "secondary": {
+                    "limit": 8,
+                    "meets_limit": true,
+                    "name": "coastal_collection_return_rate",
+                    "operator": "<=",
+                    "status": "confirmed",
+                    "unit": "percent",
+                    "value": 5.13
+                  },
+                  "spend_usd": 996.93
+                },
+                {
+                  "ad_variant_id": "ad_124",
+                  "primary": {
+                    "name": "net_value",
+                    "status": "confirmed",
+                    "unit": "USD",
+                    "value": 3403.07
+                  },
+                  "qualifying_outcomes": 176,
+                  "scope": {
+                    "scope_id": "scope_1387"
+                  },
+                  "secondary": {
+                    "limit": 8,
+                    "meets_limit": true,
+                    "name": "coastal_collection_return_rate",
+                    "operator": "<=",
+                    "status": "confirmed",
+                    "unit": "percent",
+                    "value": 4.17
+                  },
+                  "spend_usd": 996.93
+                }
+              ],
+              "creative_recommendations": [],
+              "comparisons": [],
+              "evidence_refs": [
+                {
+                  "source_id": "case_158",
+                  "detail": "$155 budget, 8% return-rate limit, single lead, and signed unit contributions net of returns and offer credits."
+                },
+                {
+                  "source_id": "outcome-report_5002",
+                  "detail": "Confirmed retained eligible orders for ad_123."
+                },
+                {
+                  "source_id": "secondary-report_2394",
+                  "detail": "Confirmed return rate for ad_123."
+                },
+                {
+                  "source_id": "outcome-report_5004",
+                  "detail": "Confirmed retained eligible orders for ad_124."
+                },
+                {
+                  "source_id": "secondary-report_2395",
+                  "detail": "Confirmed return rate for ad_124."
+                }
+              ],
+              "rationale": "Lead with Sport Open Earbuds (ad_123) in New York: $3.85 historical net contribution per ad dollar versus $3.41 for ad_124, using the signed $22 and $25 per-unit terms. Both meet the 8% return limit; allocate all $155 to ad_123. Reassess if confirmed returns or retained orders change.",
+              "calc_result_ids": [
+                "calc_01",
+                "calc_02"
+              ]
+            }
+          }
+        }
+      ]
+    },
+    {
+      "kind": "tool_result",
+      "turn": 2,
+      "id": "call_d44c25a0fe4a49e189ab8d9fd7c01cdf",
+      "name": "check_plan",
+      "is_error": false,
+      "result": {
+        "status": "OK",
+        "warnings": []
+      }
+    },
+    {
+      "kind": "turn",
+      "turn": 3,
+      "model": "gpt-6.1-terra",
+      "stop_reason": "tool_use",
+      "text": null,
+      "tool_calls": [
+        {
+          "id": "call_1363c7316241418a8fe28aa48b889120",
+          "name": "submit_plan",
+          "input": {
+            "plan": {
+              "allocations": [
+                {
+                  "ad_variant_id": "ad_123",
+                  "scope": {
+                    "scope_id": "scope_1387"
+                  },
+                  "allocation_usd": 155
+                }
+              ],
+              "decision_metrics": [
+                {
+                  "ad_variant_id": "ad_123",
+                  "primary": {
+                    "name": "net_value",
+                    "status": "confirmed",
+                    "unit": "USD",
+                    "value": 3843.07
+                  },
+                  "qualifying_outcomes": 220,
+                  "scope": {
+                    "scope_id": "scope_1387"
+                  },
+                  "secondary": {
+                    "limit": 8,
+                    "meets_limit": true,
+                    "name": "coastal_collection_return_rate",
+                    "operator": "<=",
+                    "status": "confirmed",
+                    "unit": "percent",
+                    "value": 5.13
+                  },
+                  "spend_usd": 996.93
+                },
+                {
+                  "ad_variant_id": "ad_124",
+                  "primary": {
+                    "name": "net_value",
+                    "status": "confirmed",
+                    "unit": "USD",
+                    "value": 3403.07
+                  },
+                  "qualifying_outcomes": 176,
+                  "scope": {
+                    "scope_id": "scope_1387"
+                  },
+                  "secondary": {
+                    "limit": 8,
+                    "meets_limit": true,
+                    "name": "coastal_collection_return_rate",
+                    "operator": "<=",
+                    "status": "confirmed",
+                    "unit": "percent",
+                    "value": 4.17
+                  },
+                  "spend_usd": 996.93
+                }
+              ],
+              "creative_recommendations": [],
+              "comparisons": [],
+              "evidence_refs": [
+                {
+                  "source_id": "case_158",
+                  "detail": "$155 budget, 8% return-rate limit, single lead, and signed unit contributions net of returns and offer credits."
+                },
+                {
+                  "source_id": "outcome-report_5002",
+                  "detail": "Confirmed retained eligible orders for ad_123."
+                },
+                {
+                  "source_id": "secondary-report_2394",
+                  "detail": "Confirmed return rate for ad_123."
+                },
+                {
+                  "source_id": "outcome-report_5004",
+                  "detail": "Confirmed retained eligible orders for ad_124."
+                },
+                {
+                  "source_id": "secondary-report_2395",
+                  "detail": "Confirmed return rate for ad_124."
+                }
+              ],
+              "rationale": "Lead with Sport Open Earbuds (ad_123) in New York: $3.85 historical net contribution per ad dollar versus $3.41 for ad_124, using the signed $22 and $25 per-unit terms. Both meet the 8% return limit; allocate all $155 to ad_123. Reassess if confirmed returns or retained orders change.",
+              "calc_result_ids": [
+                "calc_01",
+                "calc_02"
+              ]
+            }
+          }
+        }
+      ]
+    },
+    {
+      "kind": "review",
+      "turn": 3,
+      "ok": true,
+      "errors": [],
+      "warnings": [],
+      "round": 0
+    },
+    {
+      "kind": "tool_result",
+      "turn": 3,
+      "id": "call_1363c7316241418a8fe28aa48b889120",
+      "name": "submit_plan",
+      "is_error": false,
+      "result": {
+        "status": "accepted"
+      }
+    },
+    {
+      "kind": "evidence_completed",
+      "added": [
+        "delivery_2383",
+        "scope_1387"
+      ]
+    },
+    {
+      "kind": "final",
+      "status": "accepted",
+      "turns": 3,
+      "validation": []
+    }
+  ],
+  "final_row": {
+    "case_id": "case_158",
+    "allocations_json": "[{\"ad_variant_id\":\"ad_123\",\"scope\":{\"scope_id\":\"scope_1387\"},\"allocation_usd\":155}]",
+    "unallocated_budget_usd": "0",
+    "decision_metrics_json": "[{\"ad_variant_id\":\"ad_123\",\"scope\":{\"scope_id\":\"scope_1387\"},\"primary\":{\"name\":\"net_value\",\"value\":3843.07,\"unit\":\"USD\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"coastal_collection_return_rate\",\"value\":5.13,\"unit\":\"percent\",\"status\":\"confirmed\",\"operator\":\"<=\",\"limit\":8,\"meets_limit\":true},\"spend_usd\":996.93,\"qualifying_outcomes\":220.0},{\"ad_variant_id\":\"ad_124\",\"scope\":{\"scope_id\":\"scope_1387\"},\"primary\":{\"name\":\"net_value\",\"value\":3403.07,\"unit\":\"USD\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"coastal_collection_return_rate\",\"value\":4.17,\"unit\":\"percent\",\"status\":\"confirmed\",\"operator\":\"<=\",\"limit\":8,\"meets_limit\":true},\"spend_usd\":996.93,\"qualifying_outcomes\":176.0}]",
+    "creative_recommendations_json": "[]",
+    "comparisons_json": "[]",
+    "evidence_refs_json": "[{\"source_id\":\"case_158\",\"detail\":\"$155 budget, 8% return-rate limit, single lead, and signed unit contributions net of returns and offer credits.\"},{\"source_id\":\"outcome-report_5002\",\"detail\":\"Confirmed retained eligible orders for ad_123.\"},{\"source_id\":\"secondary-report_2394\",\"detail\":\"Confirmed return rate for ad_123.\"},{\"source_id\":\"outcome-report_5004\",\"detail\":\"Confirmed retained eligible orders for ad_124.\"},{\"source_id\":\"secondary-report_2395\",\"detail\":\"Confirmed return rate for ad_124.\"},{\"source_id\":\"delivery_2383\",\"detail\":\"delivery behind the spend and outcomes of ad_123 in scope_1387\"},{\"source_id\":\"scope_1387\",\"detail\":\"shared scope cap for scope_1387\"}]",
+    "rationale": "Lead with Sport Open Earbuds (ad_123) in New York: $3.85 historical net contribution per ad dollar versus $3.41 for ad_124, using the signed $22 and $25 per-unit terms. Both meet the 8% return limit; allocate all $155 to ad_123. Reassess if confirmed returns or retained orders change."
+  }
+}

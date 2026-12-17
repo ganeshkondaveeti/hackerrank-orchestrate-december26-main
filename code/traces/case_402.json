@@ -1,0 +1,1057 @@
+{
+  "case_id": "case_402",
+  "run_id": "20261213T082651Z-d322f2",
+  "calls": [
+    {
+      "role": "understand",
+      "model": "gpt-6.1-terra",
+      "case_id": "case_402",
+      "input_tokens": 311,
+      "output_tokens": 284,
+      "cache_creation_input_tokens": 0,
+      "cache_read_input_tokens": 2027,
+      "batch": false,
+      "cache_hit": false,
+      "latency_ms": 4469,
+      "stop_reason": "end_turn",
+      "prompt_hash": "df24826a6b203e7c5b54f6f6206524c995440be73d62efb8abf6ff29cda12464",
+      "run_id": "20261213T082651Z-d322f2"
+    },
+    {
+      "role": "agent",
+      "model": "gpt-6.1-terra",
+      "case_id": "case_402",
+      "input_tokens": 1217,
+      "output_tokens": 203,
+      "cache_creation_input_tokens": 0,
+      "cache_read_input_tokens": 4642,
+      "batch": false,
+      "cache_hit": false,
+      "latency_ms": 3486,
+      "stop_reason": "tool_use",
+      "prompt_hash": "1522edbc09fba5b141bb9984c8d605c5a05fb16e7f6147893f78a6ded533325b",
+      "run_id": "20261213T082651Z-d322f2"
+    },
+    {
+      "role": "agent",
+      "model": "gpt-6.1-terra",
+      "case_id": "case_402",
+      "input_tokens": 2967,
+      "output_tokens": 970,
+      "cache_creation_input_tokens": 0,
+      "cache_read_input_tokens": 5856,
+      "batch": false,
+      "cache_hit": false,
+      "latency_ms": 11918,
+      "stop_reason": "tool_use",
+      "prompt_hash": "8051308ac050c471b917fe4bfbe643b7ccc2c59eddc026716a598ff8a71855d5",
+      "run_id": "20261213T082651Z-d322f2"
+    },
+    {
+      "role": "agent",
+      "model": "gpt-6.1-terra",
+      "case_id": "case_402",
+      "input_tokens": 916,
+      "output_tokens": 894,
+      "cache_creation_input_tokens": 0,
+      "cache_read_input_tokens": 8820,
+      "batch": false,
+      "cache_hit": false,
+      "latency_ms": 11596,
+      "stop_reason": "tool_use",
+      "prompt_hash": "affca8927ab82f0c6104e1f5012a59bcaa7338437ebb161d26854278481d7e5d",
+      "run_id": "20261213T082651Z-d322f2"
+    }
+  ],
+  "notes": [],
+  "request": {
+    "case_id": "case_402",
+    "campaign_id": "campaign_15",
+    "question": "How should we split $145 across the two approved markets for fulfilled featured multipack orders? Say whether the proposed creative comparison should affect today’s spend. The draft creative question is ‘should retailer availability appear before the festive montage?’ The test is awaiting approval. Give the current rollout allocation and recommend a comparison if it addresses the question. Count each paid order for the featured multipack once it is fulfilled.",
+    "as_of": "2026-12-16",
+    "decision_deadline": "2026-12-19",
+    "budget_usd": 145.0,
+    "objective": "cost_per_outcome",
+    "success_event": "fulfilled_featured_multipack_order",
+    "outcome_value_usd": null,
+    "incentive_cost_usd": null,
+    "secondary_metric": "stock_related_cancellation_rate",
+    "secondary_operator": "<=",
+    "secondary_limit_pct": 8.0,
+    "request_set": "scored",
+    "source_id": "case_402"
+  },
+  "facts": {
+    "asks": [
+      {
+        "kind": "allocation",
+        "description": "Give the current rollout allocation, splitting $145 across the two approved markets for fulfilled featured multipack orders."
+      },
+      {
+        "kind": "pending_candidate",
+        "description": "Say whether the proposed creative comparison, which is awaiting approval, should affect today's spend."
+      },
+      {
+        "kind": "opening_test",
+        "description": "Recommend a creative comparison if it addresses whether retailer availability should appear before the festive montage."
+      }
+    ],
+    "value_terms": [],
+    "test_pricing": null,
+    "result_needed_by": null,
+    "directives": {
+      "single_lead": false,
+      "max_placements": null,
+      "named_markets": [
+        "Greater London",
+        "West Midlands"
+      ],
+      "fill_to_cap": false,
+      "reserve_usd": null,
+      "single_block": false,
+      "other": []
+    },
+    "block_quotes": [],
+    "projection_rule": null,
+    "counting_rule": "Count each paid order for the featured multipack once it is fulfilled.",
+    "named_ads": [
+      "ad_67",
+      "ad_70",
+      "ad_68"
+    ],
+    "named_scopes": [
+      "scope_1425",
+      "scope_1426"
+    ],
+    "stated_secondary_window_days": null
+  },
+  "overview": "# Campaign block\ncampaign_id: campaign_15\nbrand: Red Bull\nheadline: Get Red Bull into the festive shop\nabout: Sell the featured Red Bull multipack to adults shopping for festive gatherings in eligible retailer delivery areas in Greater London and the West Midlands.\nprimary metric: Cost per verified multipack order.\nqualifying outcome: Count a paid, fulfilled order for the featured pack once.\ntotal budget usd: 720 | testing allowance usd: 360\ndecision deadline: Within three days of the reporting cutoff and before the holiday fulfillment window closes.\n\n## Campaign ads (ad_id | media | cta | copy)\n- ad_67 | video | Learn more | Getting together over the holidays? Look for the featured Red Bull multipack at a participating retailer.\n- ad_68 | video | Learn more | Picking up drinks for the weekend? Check whether the featured Red Bull multipack is available from your retailer.\n- ad_69 | video | Learn more | A season full of plans? Red Bull gives you wiiings to do it all and make the most of every festive moment. Red Bull\n- ad_70 | video | Learn more | A season full of plans? Red Bull gives you wiiings to do it all and make the most of every festive moment. Red Bull\n- ad_166 | video | Learn more | Check participating retailers for the featured multipack before the holidays.\nGetting together over the holidays? Look for the featured Red Bull multipack at a participating retailer.\n\n## Peer ads, benchmarks only, never funded (ad_id | brand | media | cta | copy)\n- none\n\n# Case block\ncase_id: case_402 | as_of: 2026-12-16 | decision_deadline: 2026-12-19\nbudget_usd: 145 | objective: cost_per_outcome | success_event: fulfilled_featured_multipack_order\noutcome_value_usd: - | incentive_cost_usd: -\nsecondary: stock_related_cancellation_rate <= 8 percent\nquestion: How should we split $145 across the two approved markets for fulfilled featured multipack orders? Say whether the proposed creative comparison should affect today’s spend. The draft creative question is ‘should retailer availability appear before the festive montage?’ The test is awaiting approval. Give the current rollout allocation and recommend a comparison if it addresses the question. Count each paid order for the featured multipack once it is fulfilled.\n\n## Request facts (checked against the case)\n{\"asks\":[{\"kind\":\"allocation\",\"description\":\"Give the current rollout allocation, splitting $145 across the two approved markets for fulfilled featured multipack orders.\"},{\"kind\":\"pending_candidate\",\"description\":\"Say whether the proposed creative comparison, which is awaiting approval, should affect today's spend.\"},{\"kind\":\"opening_test\",\"description\":\"Recommend a creative comparison if it addresses whether retailer availability should appear before the festive montage.\"}],\"directives\":{\"named_markets\":[\"Greater London\",\"West Midlands\"]},\"counting_rule\":\"Count each paid order for the featured multipack once it is fulfilled.\",\"named_ads\":[\"ad_67\",\"ad_70\",\"ad_68\"],\"named_scopes\":[\"scope_1425\",\"scope_1426\"]}\n\n## Client scopes (scope_id | eligible | scope cap usd | country | region | audience | platform | channel | device | os | language | age band)\n- scope_1425 | yes | 145 | GB | Greater London | Grocery shoppers who opened the retailer finder for a festive pack | Instagram | instagram_feed | mobile | iOS | en-GB | 25-44\n- scope_1426 | yes | 145 | GB | West Midlands | Grocery shoppers who opened the retailer finder for a festive pack | Instagram | instagram_feed | mobile | Android | en-GB | 25-44\n\n## Deliveries (delivery_id | ad | scope | date | spend usd | impressions | clicks | fulfilled_featured_multipack_order: status count report | stock_related_cancellation_rate: status numerator/denominator report)\n- delivery_2430 | ad_67 | scope_1425 | 2026-12-05 | 1622.61 | 165279 | 4028 | confirmed 231 outcome-report_5096 | confirmed 44/825 secondary-report_2441\n- delivery_2431 | ad_68 | scope_1426 | 2026-12-05 | 1622.61 | 161888 | 3220 | confirmed 154 outcome-report_5098 | confirmed 44/902 secondary-report_2442\n- delivery_2432 | ad_70 | scope_1425 | 2026-12-05 | 1622.61 | 107103 | 6556 | confirmed 319 outcome-report_5100 | confirmed 165/1265 secondary-report_2443\n\n## Ad limits (limit_id | ad | scope | state | max spend usd | remaining capacity | effective | reason)\n- ad-limit_573 | ad_67 | scope_1425 | superseded | 67 | - | 2026-12-09 | Earlier provisional allocation limit.\n- ad-limit_574 | ad_67 | scope_1425 | current | 52 | - | 2026-12-15 | Current signed spend clearance for this placement.\n- ad-limit_576 | ad_67 | scope_1425 | upcoming | 145 | - | 2026-12-20 | Next allocation window after the current booking closes.\n- ad-limit_575 | ad_68 | scope_1426 | current | 83 | - | 2026-12-15 | Current signed spend clearance for this placement.\n\n## A/B tests touching this case (comparison_id: arm_id -> delivery_id; changed; held fixed)\n- none\n\n## Video segment reports available (delivery_id: rows)\n- none",
+  "events": [
+    {
+      "kind": "turn",
+      "turn": 1,
+      "model": "gpt-6.1-terra",
+      "stop_reason": "tool_use",
+      "text": null,
+      "tool_calls": [
+        {
+          "id": "call_22d6cefbf877489e8d5d578883db9eb4",
+          "name": "compute_all_pairs",
+          "input": {}
+        },
+        {
+          "id": "call_5c5cef7d1e9d495dbb25763fe7aa0a29",
+          "name": "get_ad_limits",
+          "input": {}
+        },
+        {
+          "id": "call_c778ef7c655a4a628d2dc36a63a1dca0",
+          "name": "get_creative",
+          "input": {
+            "ad_id": "ad_67"
+          }
+        },
+        {
+          "id": "call_aca7deb6e5724d6ebe7b90fef0b3b1e7",
+          "name": "get_creative",
+          "input": {
+            "ad_id": "ad_166"
+          }
+        },
+        {
+          "id": "call_e8ef8d04adcb434a8a3f3c4ac22f9d41",
+          "name": "inspect_media",
+          "input": {
+            "ad_id": "ad_67",
+            "focus": "Describe the opening and festive montage and when retailer availability appears; can an opening-order test keep other elements fixed?"
+          }
+        },
+        {
+          "id": "call_08b0714975454e168f6f25ac6566beca",
+          "name": "inspect_media",
+          "input": {
+            "ad_id": "ad_166",
+            "focus": "Describe the opening and festive montage and when retailer availability appears; how does this differ from ad_67?"
+          }
+        }
+      ]
+    },
+    {
+      "kind": "tool_result",
+      "turn": 1,
+      "id": "call_22d6cefbf877489e8d5d578883db9eb4",
+      "name": "compute_all_pairs",
+      "is_error": false,
+      "result": {
+        "budget_usd": 145.0,
+        "how_to_read": "pair_cap_usd is the most new money this plan may give the pair. Past spend in decision_entry is history: do not subtract it from pair_cap_usd. To fill a pair to its cap, allocate pair_cap_usd (or less if scope_cap_usd, shared by every ad in the scope, or the budget runs out first).",
+        "objective": "cost_per_outcome",
+        "pairs": [
+          {
+            "ad_id": "ad_67",
+            "binding": "ad_limit",
+            "blockers": [],
+            "decision_entry": {
+              "ad_variant_id": "ad_67",
+              "primary": {
+                "name": "cost_per_outcome",
+                "status": "confirmed",
+                "unit": "USD",
+                "value": 7.02
+              },
+              "qualifying_outcomes": 231,
+              "scope": {
+                "scope_id": "scope_1425"
+              },
+              "secondary": {
+                "limit": 8,
+                "meets_limit": true,
+                "name": "stock_related_cancellation_rate",
+                "operator": "<=",
+                "status": "confirmed",
+                "unit": "percent",
+                "value": 5.33
+              },
+              "spend_usd": 1622.61
+            },
+            "fundable": true,
+            "notes": [],
+            "pair_cap_usd": 52.0,
+            "rank_value": {
+              "exact": 7.024285714285714,
+              "order": "lower is better",
+              "status": "confirmed",
+              "value": 7.02
+            },
+            "result_id": "calc_01",
+            "scope_cap_usd": 145.0,
+            "scope_id": "scope_1425",
+            "upcoming_limits": [
+              {
+                "effective_on": "2026-12-20",
+                "limit_id": "ad-limit_576",
+                "max_spend_usd": 145.0,
+                "reason": "Next allocation window after the current booking closes.",
+                "remaining_capacity": null
+              }
+            ]
+          },
+          {
+            "ad_id": "ad_70",
+            "binding": "scope_cap",
+            "blockers": [
+              "secondary misses the limit"
+            ],
+            "decision_entry": {
+              "ad_variant_id": "ad_70",
+              "primary": {
+                "name": "cost_per_outcome",
+                "status": "confirmed",
+                "unit": "USD",
+                "value": 5.09
+              },
+              "qualifying_outcomes": 319,
+              "scope": {
+                "scope_id": "scope_1425"
+              },
+              "secondary": {
+                "limit": 8,
+                "meets_limit": false,
+                "name": "stock_related_cancellation_rate",
+                "operator": "<=",
+                "status": "confirmed",
+                "unit": "percent",
+                "value": 13.04
+              },
+              "spend_usd": 1622.61
+            },
+            "fundable": false,
+            "notes": [],
+            "pair_cap_usd": 145.0,
+            "rank_value": {
+              "exact": 5.086551724137931,
+              "order": "lower is better",
+              "status": "confirmed",
+              "value": 5.09
+            },
+            "result_id": "calc_02",
+            "scope_cap_usd": 145.0,
+            "scope_id": "scope_1425",
+            "upcoming_limits": []
+          },
+          {
+            "ad_id": "ad_68",
+            "binding": "ad_limit",
+            "blockers": [],
+            "decision_entry": {
+              "ad_variant_id": "ad_68",
+              "primary": {
+                "name": "cost_per_outcome",
+                "status": "confirmed",
+                "unit": "USD",
+                "value": 10.54
+              },
+              "qualifying_outcomes": 154,
+              "scope": {
+                "scope_id": "scope_1426"
+              },
+              "secondary": {
+                "limit": 8,
+                "meets_limit": true,
+                "name": "stock_related_cancellation_rate",
+                "operator": "<=",
+                "status": "confirmed",
+                "unit": "percent",
+                "value": 4.88
+              },
+              "spend_usd": 1622.61
+            },
+            "fundable": true,
+            "notes": [],
+            "pair_cap_usd": 83.0,
+            "rank_value": {
+              "exact": 10.536428571428571,
+              "order": "lower is better",
+              "status": "confirmed",
+              "value": 10.54
+            },
+            "result_id": "calc_03",
+            "scope_cap_usd": 145.0,
+            "scope_id": "scope_1426",
+            "upcoming_limits": []
+          }
+        ]
+      }
+    },
+    {
+      "kind": "tool_result",
+      "turn": 1,
+      "id": "call_5c5cef7d1e9d495dbb25763fe7aa0a29",
+      "name": "get_ad_limits",
+      "is_error": false,
+      "result": {
+        "as_of": "2026-12-16",
+        "limits": [
+          {
+            "ad_id": "ad_67",
+            "effective_on": "2026-12-09",
+            "hard_stop": false,
+            "limit_id": "ad-limit_573",
+            "max_spend_usd": 67.0,
+            "reason": "Earlier provisional allocation limit.",
+            "remaining_capacity": null,
+            "reported_on": "2026-12-09",
+            "scope_id": "scope_1425",
+            "source_id": "ad-limit_573",
+            "state": "superseded"
+          },
+          {
+            "ad_id": "ad_67",
+            "effective_on": "2026-12-15",
+            "hard_stop": false,
+            "limit_id": "ad-limit_574",
+            "max_spend_usd": 52.0,
+            "reason": "Current signed spend clearance for this placement.",
+            "remaining_capacity": null,
+            "reported_on": "2026-12-15",
+            "scope_id": "scope_1425",
+            "source_id": "ad-limit_574",
+            "state": "current"
+          },
+          {
+            "ad_id": "ad_67",
+            "effective_on": "2026-12-20",
+            "hard_stop": false,
+            "limit_id": "ad-limit_576",
+            "max_spend_usd": 145.0,
+            "reason": "Next allocation window after the current booking closes.",
+            "remaining_capacity": null,
+            "reported_on": "2026-12-16",
+            "scope_id": "scope_1425",
+            "source_id": "ad-limit_576",
+            "state": "upcoming"
+          },
+          {
+            "ad_id": "ad_68",
+            "effective_on": "2026-12-15",
+            "hard_stop": false,
+            "limit_id": "ad-limit_575",
+            "max_spend_usd": 83.0,
+            "reason": "Current signed spend clearance for this placement.",
+            "remaining_capacity": null,
+            "reported_on": "2026-12-15",
+            "scope_id": "scope_1426",
+            "source_id": "ad-limit_575",
+            "state": "current"
+          }
+        ]
+      }
+    },
+    {
+      "kind": "tool_result",
+      "turn": 1,
+      "id": "call_c778ef7c655a4a628d2dc36a63a1dca0",
+      "name": "get_creative",
+      "is_error": false,
+      "result": {
+        "ad_copy": "Getting together over the holidays? Look for the featured Red Bull multipack at a participating retailer.",
+        "ad_id": "ad_67",
+        "ad_source": "campaign",
+        "brand": "Red Bull",
+        "campaign_id": "campaign_15",
+        "cta": "Learn more",
+        "duration": "00:06",
+        "file": "festive-plans-1-1141689365129194.mp4",
+        "media_type": "video",
+        "notes": []
+      }
+    },
+    {
+      "kind": "tool_result",
+      "turn": 1,
+      "id": "call_aca7deb6e5724d6ebe7b90fef0b3b1e7",
+      "name": "get_creative",
+      "is_error": false,
+      "result": {
+        "ad_copy": "Check participating retailers for the featured multipack before the holidays.\nGetting together over the holidays? Look for the featured Red Bull multipack at a participating retailer.",
+        "ad_id": "ad_166",
+        "ad_source": "campaign",
+        "brand": "Red Bull",
+        "campaign_id": "campaign_15",
+        "cta": "Learn more",
+        "duration": "00:06",
+        "file": "festive-plans-1-1141689365129194.mp4",
+        "media_type": "video",
+        "notes": []
+      }
+    },
+    {
+      "kind": "tool_result",
+      "turn": 1,
+      "id": "call_e8ef8d04adcb434a8a3f3c4ac22f9d41",
+      "name": "inspect_media",
+      "is_error": false,
+      "result": {
+        "ad_copy": "Getting together over the holidays? Look for the featured Red Bull multipack at a participating retailer.",
+        "ad_id": "ad_67",
+        "cta": "Learn more",
+        "duration": "00:06",
+        "focus": "Describe the opening and festive montage and when retailer availability appears; can an opening-order test keep other elements fixed?",
+        "frames": [
+          "t=00:00.000",
+          "t=00:01.500",
+          "t=00:02.000",
+          "t=00:02.680",
+          "t=00:03.000",
+          "t=00:03.470",
+          "t=00:04.000",
+          "t=00:04.260",
+          "t=00:05.500"
+        ],
+        "media_type": "video",
+        "notes": [
+          "Audio is not analyzed: frames cannot show voice-over, music or sound."
+        ],
+        "reading": {
+          "elements": [
+            "Hand-drawn festive dancing scene with string lights and musical notes",
+            "Two illustrated people with wings holding cans",
+            "Dancing reindeer in festive accessories",
+            "Close-up reindeer holding a Red Bull can",
+            "Red Bull Zero and Pink Edition Sugarfree cans in a sleigh",
+            "Brand slogan on white background"
+          ],
+          "notable_details": [
+            "Vertical illustrated video on a predominantly white background.",
+            "The final frame is the last supplied frame, at 5.5 seconds.",
+            "No price, QR code, store or explicit call-to-action button is visible."
+          ],
+          "on_image_text": [
+            "Red Bull",
+            "ZERO CALORIES",
+            "ZERO",
+            "THE PINK EDITION SUGARFREE",
+            "Forest Fruits",
+            "ENERGY DRINK",
+            "Red Bull gives you wiiings."
+          ],
+          "people": "Two illustrated people, one wearing a red jacket and antlers, the other a yellow top; both have wings.",
+          "product_visible": true,
+          "scene_timeline": [
+            {
+              "description": "Two winged people and two reindeer dance beneath festive string lights, surrounded by illustrated musical notes. The people hold cans.",
+              "end_ms": 2000,
+              "on_screen_text": null,
+              "range": "00:00–00:02",
+              "start_ms": 0
+            },
+            {
+              "description": "A large reindeer enters the foreground holding a blue and silver Red Bull can as the dancing continues behind it.",
+              "end_ms": 3000,
+              "on_screen_text": "Red Bull",
+              "range": "00:02–00:03",
+              "start_ms": 2000
+            },
+            {
+              "description": "Close-up from behind of a reindeer in a red-and-white scarf dancing and holding a Red Bull can against a white background.",
+              "end_ms": 4000,
+              "on_screen_text": "Red Bull",
+              "range": "00:03–00:04",
+              "start_ms": 3000
+            },
+            {
+              "description": "The reindeer moves across the white background as a product sleigh and slogan begin to appear, partly obscured.",
+              "end_ms": 5500,
+              "on_screen_text": null,
+              "range": "00:04–00:05.5",
+              "start_ms": 4000
+            },
+            {
+              "description": "Final product image: a silver-blue Red Bull Zero can and a pink Red Bull Pink Edition Sugarfree can sit in a pink and gold sleigh above the slogan.",
+              "end_ms": 5500,
+              "on_screen_text": "ZERO CALORIES\nRed Bull\nZERO\nTHE PINK EDITION SUGARFREE\nForest Fruits\nENERGY DRINK\nRed Bull gives you wiiings.",
+              "range": "00:05.5–00:05.5",
+              "start_ms": 5500
+            }
+          ],
+          "store_or_market_named": null,
+          "summary": "A festive illustrated animation shows two people and reindeer dancing with Red Bull cans, followed by a close-up of a scarf-wearing reindeer. The final image presents two Red Bull cans in a sleigh with the brand slogan; no direct call to action is shown.",
+          "text_language": "English"
+        }
+      }
+    },
+    {
+      "kind": "tool_result",
+      "turn": 1,
+      "id": "call_08b0714975454e168f6f25ac6566beca",
+      "name": "inspect_media",
+      "is_error": false,
+      "result": {
+        "ad_copy": "Check participating retailers for the featured multipack before the holidays.\nGetting together over the holidays? Look for the featured Red Bull multipack at a participating retailer.",
+        "ad_id": "ad_166",
+        "cta": "Learn more",
+        "duration": "00:06",
+        "focus": "Describe the opening and festive montage and when retailer availability appears; how does this differ from ad_67?",
+        "frames": [
+          "t=00:00.000",
+          "t=00:01.500",
+          "t=00:02.000",
+          "t=00:02.680",
+          "t=00:03.000",
+          "t=00:03.470",
+          "t=00:04.000",
+          "t=00:04.260",
+          "t=00:05.500"
+        ],
+        "media_type": "video",
+        "notes": [
+          "Audio is not analyzed: frames cannot show voice-over, music or sound."
+        ],
+        "reading": {
+          "elements": [
+            "Hand-drawn festive dancing scene with string lights and musical notes",
+            "Two illustrated people with wings holding cans",
+            "Dancing reindeer in festive accessories",
+            "Close-up reindeer holding a Red Bull can",
+            "Red Bull Zero and Pink Edition Sugarfree cans in a sleigh",
+            "Brand slogan on white background"
+          ],
+          "notable_details": [
+            "Vertical illustrated video on a predominantly white background.",
+            "The final frame is the last supplied frame, at 5.5 seconds.",
+            "No price, QR code, store or explicit call-to-action button is visible."
+          ],
+          "on_image_text": [
+            "Red Bull",
+            "ZERO CALORIES",
+            "ZERO",
+            "THE PINK EDITION SUGARFREE",
+            "Forest Fruits",
+            "ENERGY DRINK",
+            "Red Bull gives you wiiings."
+          ],
+          "people": "Two illustrated people, one wearing a red jacket and antlers, the other a yellow top; both have wings.",
+          "product_visible": true,
+          "scene_timeline": [
+            {
+              "description": "Two winged people and two reindeer dance beneath festive string lights, surrounded by illustrated musical notes. The people hold cans.",
+              "end_ms": 2000,
+              "on_screen_text": null,
+              "range": "00:00–00:02",
+              "start_ms": 0
+            },
+            {
+              "description": "A large reindeer enters the foreground holding a blue and silver Red Bull can as the dancing continues behind it.",
+              "end_ms": 3000,
+              "on_screen_text": "Red Bull",
+              "range": "00:02–00:03",
+              "start_ms": 2000
+            },
+            {
+              "description": "Close-up from behind of a reindeer in a red-and-white scarf dancing and holding a Red Bull can against a white background.",
+              "end_ms": 4000,
+              "on_screen_text": "Red Bull",
+              "range": "00:03–00:04",
+              "start_ms": 3000
+            },
+            {
+              "description": "The reindeer moves across the white background as a product sleigh and slogan begin to appear, partly obscured.",
+              "end_ms": 5500,
+              "on_screen_text": null,
+              "range": "00:04–00:05.5",
+              "start_ms": 4000
+            },
+            {
+              "description": "Final product image: a silver-blue Red Bull Zero can and a pink Red Bull Pink Edition Sugarfree can sit in a pink and gold sleigh above the slogan.",
+              "end_ms": 5500,
+              "on_screen_text": "ZERO CALORIES\nRed Bull\nZERO\nTHE PINK EDITION SUGARFREE\nForest Fruits\nENERGY DRINK\nRed Bull gives you wiiings.",
+              "range": "00:05.5–00:05.5",
+              "start_ms": 5500
+            }
+          ],
+          "store_or_market_named": null,
+          "summary": "A festive illustrated animation shows two people and reindeer dancing with Red Bull cans, followed by a close-up of a scarf-wearing reindeer. The final image presents two Red Bull cans in a sleigh with the brand slogan; no direct call to action is shown.",
+          "text_language": "English"
+        }
+      }
+    },
+    {
+      "kind": "turn",
+      "turn": 2,
+      "model": "gpt-6.1-terra",
+      "stop_reason": "tool_use",
+      "text": null,
+      "tool_calls": [
+        {
+          "id": "call_2266d619f02847f7b084e8c1b4cf2ecd",
+          "name": "check_plan",
+          "input": {
+            "plan": {
+              "allocations": [
+                {
+                  "ad_variant_id": "ad_67",
+                  "scope": {
+                    "scope_id": "scope_1425"
+                  },
+                  "allocation_usd": 52
+                },
+                {
+                  "ad_variant_id": "ad_68",
+                  "scope": {
+                    "scope_id": "scope_1426"
+                  },
+                  "allocation_usd": 83
+                }
+              ],
+              "decision_metrics": [
+                {
+                  "ad_variant_id": "ad_67",
+                  "primary": {
+                    "name": "cost_per_outcome",
+                    "status": "confirmed",
+                    "unit": "USD",
+                    "value": 7.02
+                  },
+                  "qualifying_outcomes": 231,
+                  "scope": {
+                    "scope_id": "scope_1425"
+                  },
+                  "secondary": {
+                    "limit": 8,
+                    "meets_limit": true,
+                    "name": "stock_related_cancellation_rate",
+                    "operator": "<=",
+                    "status": "confirmed",
+                    "unit": "percent",
+                    "value": 5.33
+                  },
+                  "spend_usd": 1622.61
+                },
+                {
+                  "ad_variant_id": "ad_70",
+                  "primary": {
+                    "name": "cost_per_outcome",
+                    "status": "confirmed",
+                    "unit": "USD",
+                    "value": 5.09
+                  },
+                  "qualifying_outcomes": 319,
+                  "scope": {
+                    "scope_id": "scope_1425"
+                  },
+                  "secondary": {
+                    "limit": 8,
+                    "meets_limit": false,
+                    "name": "stock_related_cancellation_rate",
+                    "operator": "<=",
+                    "status": "confirmed",
+                    "unit": "percent",
+                    "value": 13.04
+                  },
+                  "spend_usd": 1622.61
+                },
+                {
+                  "ad_variant_id": "ad_68",
+                  "primary": {
+                    "name": "cost_per_outcome",
+                    "status": "confirmed",
+                    "unit": "USD",
+                    "value": 10.54
+                  },
+                  "qualifying_outcomes": 154,
+                  "scope": {
+                    "scope_id": "scope_1426"
+                  },
+                  "secondary": {
+                    "limit": 8,
+                    "meets_limit": true,
+                    "name": "stock_related_cancellation_rate",
+                    "operator": "<=",
+                    "status": "confirmed",
+                    "unit": "percent",
+                    "value": 4.88
+                  },
+                  "spend_usd": 1622.61
+                }
+              ],
+              "creative_recommendations": [
+                {
+                  "ad_variant_id": "ad_166",
+                  "element": "Proposed comparison",
+                  "proposed_change": "Do not treat the added availability copy as a video-opening test; test the same availability message on screen before versus after the festive montage instead.",
+                  "reference": "Check participating retailers for the featured multipack before the holidays.",
+                  "reason": "ad_166 and ad_67 use the same video; ad_166 adds a copy line, not a new opening scene.",
+                  "source_id": "ad_166"
+                }
+              ],
+              "comparisons": [
+                {
+                  "status": "proposed",
+                  "comparison_id": null,
+                  "arms": [
+                    "availability before montage",
+                    "availability after montage"
+                  ],
+                  "varied": [
+                    "timing of identical on-screen retailer availability message"
+                  ],
+                  "held_fixed": [
+                    "audience",
+                    "placement",
+                    "ad copy",
+                    "CTA",
+                    "offer",
+                    "montage and message wording and duration"
+                  ],
+                  "decision_rule": "Randomize within each market; prefer lower cost per fulfilled featured multipack order among arms with confirmed stock-related cancellation rate <= 8%."
+                }
+              ],
+              "evidence_refs": [
+                {
+                  "source_id": "case_402",
+                  "detail": "Budget, two approved markets, fulfillment definition and cancellation ceiling."
+                },
+                {
+                  "source_id": "outcome-report_5096",
+                  "detail": "ad_67 fulfilled orders."
+                },
+                {
+                  "source_id": "secondary-report_2441",
+                  "detail": "ad_67 cancellation rate."
+                },
+                {
+                  "source_id": "outcome-report_5100",
+                  "detail": "ad_70 fulfilled orders."
+                },
+                {
+                  "source_id": "secondary-report_2443",
+                  "detail": "ad_70 cancellation rate."
+                },
+                {
+                  "source_id": "outcome-report_5098",
+                  "detail": "ad_68 fulfilled orders."
+                },
+                {
+                  "source_id": "secondary-report_2442",
+                  "detail": "ad_68 cancellation rate."
+                },
+                {
+                  "source_id": "ad-limit_574",
+                  "detail": "Current London ad_67 clearance."
+                },
+                {
+                  "source_id": "ad-limit_575",
+                  "detail": "Current West Midlands ad_68 clearance."
+                },
+                {
+                  "source_id": "ad-limit_576",
+                  "detail": "Later London clearance begins after current booking."
+                },
+                {
+                  "source_id": "ad_67",
+                  "detail": "Current creative copy and video opening."
+                },
+                {
+                  "source_id": "ad_166",
+                  "detail": "Proposed candidate copy and identical video."
+                }
+              ],
+              "rationale": "Fund ad_67 in Greater London and ad_68 in West Midlands by confirmed cost per order; ad_70 fails the cancellation limit. Leave $10 unallocated because the current ad limits are $52 and $83; the later London limit is not yet effective. The unapproved copy candidate does not change today's spend; approval and confirmed qualifying results could change a later allocation.",
+              "calc_result_ids": [
+                "calc_01",
+                "calc_02",
+                "calc_03"
+              ]
+            }
+          }
+        }
+      ]
+    },
+    {
+      "kind": "tool_result",
+      "turn": 2,
+      "id": "call_2266d619f02847f7b084e8c1b4cf2ecd",
+      "name": "check_plan",
+      "is_error": false,
+      "result": {
+        "status": "OK",
+        "warnings": []
+      }
+    },
+    {
+      "kind": "turn",
+      "turn": 3,
+      "model": "gpt-6.1-terra",
+      "stop_reason": "tool_use",
+      "text": null,
+      "tool_calls": [
+        {
+          "id": "call_3bc7759651d342e49caf27ae72db44c1",
+          "name": "submit_plan",
+          "input": {
+            "plan": {
+              "allocations": [
+                {
+                  "ad_variant_id": "ad_67",
+                  "scope": {
+                    "scope_id": "scope_1425"
+                  },
+                  "allocation_usd": 52
+                },
+                {
+                  "ad_variant_id": "ad_68",
+                  "scope": {
+                    "scope_id": "scope_1426"
+                  },
+                  "allocation_usd": 83
+                }
+              ],
+              "decision_metrics": [
+                {
+                  "ad_variant_id": "ad_67",
+                  "primary": {
+                    "name": "cost_per_outcome",
+                    "status": "confirmed",
+                    "unit": "USD",
+                    "value": 7.02
+                  },
+                  "qualifying_outcomes": 231,
+                  "scope": {
+                    "scope_id": "scope_1425"
+                  },
+                  "secondary": {
+                    "limit": 8,
+                    "meets_limit": true,
+                    "name": "stock_related_cancellation_rate",
+                    "operator": "<=",
+                    "status": "confirmed",
+                    "unit": "percent",
+                    "value": 5.33
+                  },
+                  "spend_usd": 1622.61
+                },
+                {
+                  "ad_variant_id": "ad_70",
+                  "primary": {
+                    "name": "cost_per_outcome",
+                    "status": "confirmed",
+                    "unit": "USD",
+                    "value": 5.09
+                  },
+                  "qualifying_outcomes": 319,
+                  "scope": {
+                    "scope_id": "scope_1425"
+                  },
+                  "secondary": {
+                    "limit": 8,
+                    "meets_limit": false,
+                    "name": "stock_related_cancellation_rate",
+                    "operator": "<=",
+                    "status": "confirmed",
+                    "unit": "percent",
+                    "value": 13.04
+                  },
+                  "spend_usd": 1622.61
+                },
+                {
+                  "ad_variant_id": "ad_68",
+                  "primary": {
+                    "name": "cost_per_outcome",
+                    "status": "confirmed",
+                    "unit": "USD",
+                    "value": 10.54
+                  },
+                  "qualifying_outcomes": 154,
+                  "scope": {
+                    "scope_id": "scope_1426"
+                  },
+                  "secondary": {
+                    "limit": 8,
+                    "meets_limit": true,
+                    "name": "stock_related_cancellation_rate",
+                    "operator": "<=",
+                    "status": "confirmed",
+                    "unit": "percent",
+                    "value": 4.88
+                  },
+                  "spend_usd": 1622.61
+                }
+              ],
+              "creative_recommendations": [
+                {
+                  "ad_variant_id": "ad_166",
+                  "element": "Proposed comparison",
+                  "proposed_change": "Do not treat the added availability copy as a video-opening test; test the same availability message on screen before versus after the festive montage instead.",
+                  "reference": "Check participating retailers for the featured multipack before the holidays.",
+                  "reason": "ad_166 and ad_67 use the same video; ad_166 adds a copy line, not a new opening scene.",
+                  "source_id": "ad_166"
+                }
+              ],
+              "comparisons": [
+                {
+                  "status": "proposed",
+                  "comparison_id": null,
+                  "arms": [
+                    "availability before montage",
+                    "availability after montage"
+                  ],
+                  "varied": [
+                    "timing of identical on-screen retailer availability message"
+                  ],
+                  "held_fixed": [
+                    "audience",
+                    "placement",
+                    "ad copy",
+                    "CTA",
+                    "offer",
+                    "montage and message wording and duration"
+                  ],
+                  "decision_rule": "Randomize within each market; prefer lower cost per fulfilled featured multipack order among arms with confirmed stock-related cancellation rate <= 8%."
+                }
+              ],
+              "evidence_refs": [
+                {
+                  "source_id": "case_402",
+                  "detail": "Budget, two approved markets, fulfillment definition and cancellation ceiling."
+                },
+                {
+                  "source_id": "outcome-report_5096",
+                  "detail": "ad_67 fulfilled orders."
+                },
+                {
+                  "source_id": "secondary-report_2441",
+                  "detail": "ad_67 cancellation rate."
+                },
+                {
+                  "source_id": "outcome-report_5100",
+                  "detail": "ad_70 fulfilled orders."
+                },
+                {
+                  "source_id": "secondary-report_2443",
+                  "detail": "ad_70 cancellation rate."
+                },
+                {
+                  "source_id": "outcome-report_5098",
+                  "detail": "ad_68 fulfilled orders."
+                },
+                {
+                  "source_id": "secondary-report_2442",
+                  "detail": "ad_68 cancellation rate."
+                },
+                {
+                  "source_id": "ad-limit_574",
+                  "detail": "Current London ad_67 clearance."
+                },
+                {
+                  "source_id": "ad-limit_575",
+                  "detail": "Current West Midlands ad_68 clearance."
+                },
+                {
+                  "source_id": "ad-limit_576",
+                  "detail": "Later London clearance begins after current booking."
+                },
+                {
+                  "source_id": "ad_67",
+                  "detail": "Current creative copy and video opening."
+                },
+                {
+                  "source_id": "ad_166",
+                  "detail": "Proposed candidate copy and identical video."
+                }
+              ],
+              "rationale": "Fund ad_67 in Greater London and ad_68 in West Midlands by confirmed cost per order; ad_70 fails the cancellation limit. Leave $10 unallocated because the current ad limits are $52 and $83; the later London limit is not yet effective. The unapproved copy candidate does not change today's spend; approval and confirmed qualifying results could change a later allocation.",
+              "calc_result_ids": [
+                "calc_01",
+                "calc_02",
+                "calc_03"
+              ]
+            }
+          }
+        }
+      ]
+    },
+    {
+      "kind": "review",
+      "turn": 3,
+      "ok": true,
+      "errors": [],
+      "warnings": [],
+      "round": 0
+    },
+    {
+      "kind": "tool_result",
+      "turn": 3,
+      "id": "call_3bc7759651d342e49caf27ae72db44c1",
+      "name": "submit_plan",
+      "is_error": false,
+      "result": {
+        "status": "accepted"
+      }
+    },
+    {
+      "kind": "evidence_completed",
+      "added": [
+        "delivery_2430",
+        "scope_1425",
+        "delivery_2431",
+        "scope_1426"
+      ]
+    },
+    {
+      "kind": "final",
+      "status": "accepted",
+      "turns": 3,
+      "validation": []
+    }
+  ],
+  "final_row": {
+    "case_id": "case_402",
+    "allocations_json": "[{\"ad_variant_id\":\"ad_67\",\"scope\":{\"scope_id\":\"scope_1425\"},\"allocation_usd\":52},{\"ad_variant_id\":\"ad_68\",\"scope\":{\"scope_id\":\"scope_1426\"},\"allocation_usd\":83}]",
+    "unallocated_budget_usd": "10",
+    "decision_metrics_json": "[{\"ad_variant_id\":\"ad_67\",\"scope\":{\"scope_id\":\"scope_1425\"},\"primary\":{\"name\":\"cost_per_outcome\",\"value\":7.02,\"unit\":\"USD\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"stock_related_cancellation_rate\",\"value\":5.33,\"unit\":\"percent\",\"status\":\"confirmed\",\"operator\":\"<=\",\"limit\":8,\"meets_limit\":true},\"spend_usd\":1622.61,\"qualifying_outcomes\":231.0},{\"ad_variant_id\":\"ad_70\",\"scope\":{\"scope_id\":\"scope_1425\"},\"primary\":{\"name\":\"cost_per_outcome\",\"value\":5.09,\"unit\":\"USD\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"stock_related_cancellation_rate\",\"value\":13.04,\"unit\":\"percent\",\"status\":\"confirmed\",\"operator\":\"<=\",\"limit\":8,\"meets_limit\":false},\"spend_usd\":1622.61,\"qualifying_outcomes\":319.0},{\"ad_variant_id\":\"ad_68\",\"scope\":{\"scope_id\":\"scope_1426\"},\"primary\":{\"name\":\"cost_per_outcome\",\"value\":10.54,\"unit\":\"USD\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"stock_related_cancellation_rate\",\"value\":4.88,\"unit\":\"percent\",\"status\":\"confirmed\",\"operator\":\"<=\",\"limit\":8,\"meets_limit\":true},\"spend_usd\":1622.61,\"qualifying_outcomes\":154.0}]",
+    "creative_recommendations_json": "[{\"ad_variant_id\":\"ad_166\",\"element\":\"Proposed comparison\",\"proposed_change\":\"Do not treat the added availability copy as a video-opening test; test the same availability message on screen before versus after the festive montage instead.\",\"reference\":\"Check participating retailers for the featured multipack before the holidays.\",\"reason\":\"ad_166 and ad_67 use the same video; ad_166 adds a copy line, not a new opening scene.\",\"source_id\":\"ad_166\"}]",
+    "comparisons_json": "[{\"status\":\"proposed\",\"comparison_id\":null,\"arms\":[\"availability before montage\",\"availability after montage\"],\"varied\":[\"timing of identical on-screen retailer availability message\"],\"held_fixed\":[\"audience\",\"placement\",\"ad copy\",\"CTA\",\"offer\",\"montage and message wording and duration\"],\"decision_rule\":\"Randomize within each market; prefer lower cost per fulfilled featured multipack order among arms with confirmed stock-related cancellation rate <= 8%.\"}]",
+    "evidence_refs_json": "[{\"source_id\":\"case_402\",\"detail\":\"Budget, two approved markets, fulfillment definition and cancellation ceiling.\"},{\"source_id\":\"outcome-report_5096\",\"detail\":\"ad_67 fulfilled orders.\"},{\"source_id\":\"secondary-report_2441\",\"detail\":\"ad_67 cancellation rate.\"},{\"source_id\":\"outcome-report_5100\",\"detail\":\"ad_70 fulfilled orders.\"},{\"source_id\":\"secondary-report_2443\",\"detail\":\"ad_70 cancellation rate.\"},{\"source_id\":\"outcome-report_5098\",\"detail\":\"ad_68 fulfilled orders.\"},{\"source_id\":\"secondary-report_2442\",\"detail\":\"ad_68 cancellation rate.\"},{\"source_id\":\"ad-limit_574\",\"detail\":\"Current London ad_67 clearance.\"},{\"source_id\":\"ad-limit_575\",\"detail\":\"Current West Midlands ad_68 clearance.\"},{\"source_id\":\"ad-limit_576\",\"detail\":\"Later London clearance begins after current booking.\"},{\"source_id\":\"ad_67\",\"detail\":\"Current creative copy and video opening.\"},{\"source_id\":\"ad_166\",\"detail\":\"Proposed candidate copy and identical video.\"},{\"source_id\":\"delivery_2430\",\"detail\":\"delivery behind the spend and outcomes of ad_67 in scope_1425\"},{\"source_id\":\"scope_1425\",\"detail\":\"shared scope cap for scope_1425\"},{\"source_id\":\"delivery_2431\",\"detail\":\"delivery behind the spend and outcomes of ad_68 in scope_1426\"},{\"source_id\":\"scope_1426\",\"detail\":\"shared scope cap for scope_1426\"}]",
+    "rationale": "Fund ad_67 in Greater London and ad_68 in West Midlands by confirmed cost per order; ad_70 fails the cancellation limit. Leave $10 unallocated because the current ad limits are $52 and $83; the later London limit is not yet effective. The unapproved copy candidate does not change today's spend; approval and confirmed qualifying results could change a later allocation."
+  }
+}

@@ -1,0 +1,855 @@
+{
+  "case_id": "case_164",
+  "run_id": "20261213T082651Z-d322f2",
+  "calls": [
+    {
+      "role": "understand",
+      "model": "gpt-6.1-terra",
+      "case_id": "case_164",
+      "input_tokens": 348,
+      "output_tokens": 207,
+      "cache_creation_input_tokens": 0,
+      "cache_read_input_tokens": 2027,
+      "batch": false,
+      "cache_hit": false,
+      "latency_ms": 5549,
+      "stop_reason": "end_turn",
+      "prompt_hash": "dcda49440811cc99de849fea45cf72d69bf7bd6830e60ed17035e21e587b1b34",
+      "run_id": "20261213T082651Z-d322f2"
+    },
+    {
+      "role": "agent",
+      "model": "gpt-6.1-terra",
+      "case_id": "case_164",
+      "input_tokens": 1161,
+      "output_tokens": 101,
+      "cache_creation_input_tokens": 0,
+      "cache_read_input_tokens": 4642,
+      "batch": false,
+      "cache_hit": false,
+      "latency_ms": 2315,
+      "stop_reason": "tool_use",
+      "prompt_hash": "640b02d2568705978951ee62236cac512d61d38b8f55d8589c101e1f9a1e82f3",
+      "run_id": "20261213T082651Z-d322f2"
+    },
+    {
+      "role": "agent",
+      "model": "gpt-6.1-terra",
+      "case_id": "case_164",
+      "input_tokens": 980,
+      "output_tokens": 223,
+      "cache_creation_input_tokens": 0,
+      "cache_read_input_tokens": 5800,
+      "batch": false,
+      "cache_hit": false,
+      "latency_ms": 3824,
+      "stop_reason": "tool_use",
+      "prompt_hash": "c3f8570ca7fb76f9c092546dcc636eb3bf4bf239c676f19f9beba0f77d2eb9ed",
+      "run_id": "20261213T082651Z-d322f2"
+    },
+    {
+      "role": "agent",
+      "model": "gpt-6.1-terra",
+      "case_id": "case_164",
+      "input_tokens": 973,
+      "output_tokens": 778,
+      "cache_creation_input_tokens": 0,
+      "cache_read_input_tokens": 6777,
+      "batch": false,
+      "cache_hit": false,
+      "latency_ms": 9845,
+      "stop_reason": "tool_use",
+      "prompt_hash": "a84acd672e124293ff0ccfe3c00772344f1c9129d34be5fb43738f6d687011c7",
+      "run_id": "20261213T082651Z-d322f2"
+    },
+    {
+      "role": "agent",
+      "model": "gpt-6.1-terra",
+      "case_id": "case_164",
+      "input_tokens": 603,
+      "output_tokens": 581,
+      "cache_creation_input_tokens": 0,
+      "cache_read_input_tokens": 7747,
+      "batch": false,
+      "cache_hit": false,
+      "latency_ms": 7710,
+      "stop_reason": "tool_use",
+      "prompt_hash": "4df188b3aa3fda246ee48e0126b2b2371fe2fee019d681fb634af6125b3e185d",
+      "run_id": "20261213T082651Z-d322f2"
+    }
+  ],
+  "notes": [],
+  "request": {
+    "case_id": "case_164",
+    "campaign_id": "campaign_01",
+    "question": "IKEA has $120 left for eligible New York City anchoring kit requests. The delivery dashboard has a newer result than the eligibility team’s signed seven-day reconciliation. The account counts one eligible request per household within seven days. For each delivery, the latest signed seven-day reconciliation available at the cutoff replaces earlier signed snapshots. A dashboard export marked operational can help explain demand. Which creative should get the money, and which reported counts support the plan? Count each eligible wall-anchoring kit request once, after fulfillment confirms it.",
+    "as_of": "2026-01-29",
+    "decision_deadline": "2026-02-01",
+    "budget_usd": 120.0,
+    "objective": "cost_per_outcome",
+    "success_event": "confirmed_eligible_kit_request",
+    "outcome_value_usd": null,
+    "incentive_cost_usd": null,
+    "secondary_metric": "kit_eligibility_rejection_rate",
+    "secondary_operator": "<=",
+    "secondary_limit_pct": 12.0,
+    "request_set": "scored",
+    "source_id": "case_164"
+  },
+  "facts": {
+    "asks": [
+      {
+        "kind": "allocation",
+        "description": "Choose which creative should receive the $120 for eligible New York City anchoring kit requests, and report the counts supporting the plan."
+      }
+    ],
+    "value_terms": [],
+    "test_pricing": null,
+    "result_needed_by": null,
+    "directives": {
+      "single_lead": true,
+      "max_placements": null,
+      "named_markets": [
+        "New York City"
+      ],
+      "fill_to_cap": false,
+      "reserve_usd": null,
+      "single_block": false,
+      "other": [
+        "For each delivery, use the latest signed 7-day reconciliation available at the cutoff in place of earlier signed snapshots.",
+        "An operational dashboard export can help explain demand."
+      ]
+    },
+    "block_quotes": [],
+    "projection_rule": null,
+    "counting_rule": "Count each eligible wall-anchoring kit request once after fulfillment confirms it; count one eligible request per household within 7 days.",
+    "named_ads": [
+      "ad_01",
+      "ad_05"
+    ],
+    "named_scopes": [
+      "scope_400"
+    ],
+    "stated_secondary_window_days": null
+  },
+  "overview": "# Campaign block\ncampaign_id: campaign_01\nbrand: IKEA\nheadline: Get the free wall-anchoring kit\nabout: Encourage adults in New York City and Chicago who own an eligible IKEA chest of drawers or dresser to request a free wall-anchoring kit for missing or replacement hardware.\nprimary metric: Cost per unique, eligible, confirmed kit request.\nqualifying outcome: The exercise’s fulfillment log confirms an eligible kit request. Count each request once.\ntotal budget usd: 600 | testing allowance usd: 300\ndecision deadline: Within 72 hours of the reporting cutoff.\n\n## Campaign ads (ad_id | media | cta | copy)\n- ad_01 | image | Learn More | Own an eligible IKEA dresser and need a replacement wall anchor? Check your model and request the free anchoring kit.\n- ad_02 | image | Learn More | Get your free kit Safer homes start here\n- ad_03 | image | Learn More | Looking after little ones also means keeping them safe. Anchoring helps. Safer homes start here\n- ad_04 | image | Learn More | Looking after little ones also means keeping them safe. Anchoring helps. Safer homes start here\n- ad_05 | image | Learn More | Anchoring furniture keeps homes safer Make your home safer Safer homes start here\n- ad_143 | image | Learn More | Check your dresser model before requesting the free anchoring kit.\nOwn an eligible IKEA dresser and need a replacement wall anchor? Check your model and request the free anchoring kit.\n- ad_144 | image | See Details | Check your dresser model before requesting the free anchoring kit.\nOwn an eligible IKEA dresser and need a replacement wall anchor? Check your model and request the free anchoring kit.\n- ad_212 | image | Learn More | Check your dresser model before you request IKEA’s free wall-anchoring kit.\n- ad_213 | image | Learn More | Check your dresser model before you request IKEA’s free wall-anchoring kit.\n\n## Peer ads, benchmarks only, never funded (ad_id | brand | media | cta | copy)\n- none\n\n# Case block\ncase_id: case_164 | as_of: 2026-01-29 | decision_deadline: 2026-02-01\nbudget_usd: 120 | objective: cost_per_outcome | success_event: confirmed_eligible_kit_request\noutcome_value_usd: - | incentive_cost_usd: -\nsecondary: kit_eligibility_rejection_rate <= 12 percent\nquestion: IKEA has $120 left for eligible New York City anchoring kit requests. The delivery dashboard has a newer result than the eligibility team’s signed seven-day reconciliation. The account counts one eligible request per household within seven days. For each delivery, the latest signed seven-day reconciliation available at the cutoff replaces earlier signed snapshots. A dashboard export marked operational can help explain demand. Which creative should get the money, and which reported counts support the plan? Count each eligible wall-anchoring kit request once, after fulfillment confirms it.\n\n## Request facts (checked against the case)\n{\"asks\":[{\"kind\":\"allocation\",\"description\":\"Choose which creative should receive the $120 for eligible New York City anchoring kit requests, and report the counts supporting the plan.\"}],\"directives\":{\"single_lead\":true,\"named_markets\":[\"New York City\"],\"other\":[\"For each delivery, use the latest signed 7-day reconciliation available at the cutoff in place of earlier signed snapshots.\",\"An operational dashboard export can help explain demand.\"]},\"counting_rule\":\"Count each eligible wall-anchoring kit request once after fulfillment confirms it; count one eligible request per household within 7 days.\",\"named_ads\":[\"ad_01\",\"ad_05\"],\"named_scopes\":[\"scope_400\"]}\n\n## Client scopes (scope_id | eligible | scope cap usd | country | region | audience | platform | channel | device | os | language | age band)\n- scope_400 | yes | 120 | US | New York City | eligible dresser owners | Facebook | facebook_feed | mobile | iOS | en-US | 18+\n- scope_401 | no | - | CA | Toronto | eligible dresser owners | Facebook | facebook_feed | mobile | Android | en-US | 18+\n\n## Deliveries (delivery_id | ad | scope | date | spend usd | impressions | clicks | confirmed_eligible_kit_request: status count report | kit_eligibility_rejection_rate: status numerator/denominator report)\n- delivery_923 | ad_01 | scope_400 | 2026-01-18 | 111.83 | 11022 | 363 | confirmed 27 outcome-report_5212 | confirmed 12/129 secondary-report_992\n- delivery_924 | ad_05 | scope_400 | 2026-01-18 | 111.83 | 7798 | 333 | confirmed 17 outcome-report_1881 | confirmed 10/104 secondary-report_993\n- delivery_925 | ad_01 | scope_401 | 2026-01-18 | 111.83 | 12186 | 532 | confirmed 28 outcome-report_1884 | confirmed 9/93 secondary-report_994\n\n## Ad limits (limit_id | ad | scope | state | max spend usd | remaining capacity | effective | reason)\n- none\n\n## A/B tests touching this case (comparison_id: arm_id -> delivery_id; changed; held fixed)\n- none\n\n## Video segment reports available (delivery_id: rows)\n- none",
+  "events": [
+    {
+      "kind": "turn",
+      "turn": 1,
+      "model": "gpt-6.1-terra",
+      "stop_reason": "tool_use",
+      "text": null,
+      "tool_calls": [
+        {
+          "id": "call_23f2d30c6c3a4072a3b4b895c0ac0524",
+          "name": "compute_all_pairs",
+          "input": {}
+        },
+        {
+          "id": "call_496cca6055d24f9b8ad55a631d29245a",
+          "name": "get_outcomes",
+          "input": {
+            "delivery_id": "delivery_923"
+          }
+        },
+        {
+          "id": "call_c6deafb44843401494fe9584dcd271c5",
+          "name": "get_outcomes",
+          "input": {
+            "delivery_id": "delivery_924"
+          }
+        },
+        {
+          "id": "call_53bada0aef6a4434ab2e8741f9c821c7",
+          "name": "get_ad_limits",
+          "input": {
+            "scope_id": "scope_400"
+          }
+        }
+      ]
+    },
+    {
+      "kind": "tool_result",
+      "turn": 1,
+      "id": "call_23f2d30c6c3a4072a3b4b895c0ac0524",
+      "name": "compute_all_pairs",
+      "is_error": false,
+      "result": {
+        "budget_usd": 120.0,
+        "how_to_read": "pair_cap_usd is the most new money this plan may give the pair. Past spend in decision_entry is history: do not subtract it from pair_cap_usd. To fill a pair to its cap, allocate pair_cap_usd (or less if scope_cap_usd, shared by every ad in the scope, or the budget runs out first).",
+        "objective": "cost_per_outcome",
+        "pairs": [
+          {
+            "ad_id": "ad_01",
+            "binding": "scope_cap",
+            "blockers": [],
+            "decision_entry": {
+              "ad_variant_id": "ad_01",
+              "primary": {
+                "name": "cost_per_outcome",
+                "status": "confirmed",
+                "unit": "USD",
+                "value": 4.14
+              },
+              "qualifying_outcomes": 27,
+              "scope": {
+                "scope_id": "scope_400"
+              },
+              "secondary": {
+                "limit": 12,
+                "meets_limit": true,
+                "name": "kit_eligibility_rejection_rate",
+                "operator": "<=",
+                "status": "confirmed",
+                "unit": "percent",
+                "value": 9.3
+              },
+              "spend_usd": 111.83
+            },
+            "fundable": true,
+            "notes": [],
+            "pair_cap_usd": 120.0,
+            "rank_value": {
+              "exact": 4.141851851851852,
+              "order": "lower is better",
+              "status": "confirmed",
+              "value": 4.14
+            },
+            "result_id": "calc_01",
+            "scope_cap_usd": 120.0,
+            "scope_id": "scope_400",
+            "upcoming_limits": []
+          },
+          {
+            "ad_id": "ad_05",
+            "binding": "scope_cap",
+            "blockers": [],
+            "decision_entry": {
+              "ad_variant_id": "ad_05",
+              "primary": {
+                "name": "cost_per_outcome",
+                "status": "confirmed",
+                "unit": "USD",
+                "value": 6.58
+              },
+              "qualifying_outcomes": 17,
+              "scope": {
+                "scope_id": "scope_400"
+              },
+              "secondary": {
+                "limit": 12,
+                "meets_limit": true,
+                "name": "kit_eligibility_rejection_rate",
+                "operator": "<=",
+                "status": "confirmed",
+                "unit": "percent",
+                "value": 9.62
+              },
+              "spend_usd": 111.83
+            },
+            "fundable": true,
+            "notes": [],
+            "pair_cap_usd": 120.0,
+            "rank_value": {
+              "exact": 6.578235294117647,
+              "order": "lower is better",
+              "status": "confirmed",
+              "value": 6.58
+            },
+            "result_id": "calc_02",
+            "scope_cap_usd": 120.0,
+            "scope_id": "scope_400",
+            "upcoming_limits": []
+          }
+        ]
+      }
+    },
+    {
+      "kind": "tool_result",
+      "turn": 1,
+      "id": "call_496cca6055d24f9b8ad55a631d29245a",
+      "name": "get_outcomes",
+      "is_error": false,
+      "result": {
+        "as_of": "2026-01-29",
+        "delivery_id": "delivery_923",
+        "snapshots": [
+          {
+            "count": 129,
+            "delivery_id": "delivery_923",
+            "event": "kit_request_started",
+            "measurement_definition": null,
+            "report_id": "outcome-report_1878",
+            "reported_on": "2026-01-19",
+            "settles_on": null,
+            "source_id": "outcome-report_1878",
+            "stage": "funnel",
+            "status": "confirmed"
+          },
+          {
+            "count": 27,
+            "delivery_id": "delivery_923",
+            "event": "confirmed_eligible_kit_request",
+            "measurement_definition": "Operational dashboard export. Rolling 14-day request submissions at refresh time. Includes repeated household submissions and pending model checks.",
+            "report_id": "outcome-report_5212",
+            "reported_on": "2026-01-29",
+            "settles_on": null,
+            "source_id": "outcome-report_5212",
+            "stage": "outcome",
+            "status": "confirmed"
+          }
+        ]
+      }
+    },
+    {
+      "kind": "tool_result",
+      "turn": 1,
+      "id": "call_c6deafb44843401494fe9584dcd271c5",
+      "name": "get_outcomes",
+      "is_error": false,
+      "result": {
+        "as_of": "2026-01-29",
+        "delivery_id": "delivery_924",
+        "snapshots": [
+          {
+            "count": 104,
+            "delivery_id": "delivery_924",
+            "event": "kit_request_started",
+            "measurement_definition": null,
+            "report_id": "outcome-report_1880",
+            "reported_on": "2026-01-19",
+            "settles_on": null,
+            "source_id": "outcome-report_1880",
+            "stage": "funnel",
+            "status": "confirmed"
+          },
+          {
+            "count": 17,
+            "delivery_id": "delivery_924",
+            "event": "confirmed_eligible_kit_request",
+            "measurement_definition": "Signed seven-day reconciliation. One eligible kit request per household. Complete New York City cohort.",
+            "report_id": "outcome-report_1881",
+            "reported_on": "2026-01-26",
+            "settles_on": null,
+            "source_id": "outcome-report_1881",
+            "stage": "outcome",
+            "status": "confirmed"
+          }
+        ]
+      }
+    },
+    {
+      "kind": "tool_result",
+      "turn": 1,
+      "id": "call_53bada0aef6a4434ab2e8741f9c821c7",
+      "name": "get_ad_limits",
+      "is_error": false,
+      "result": {
+        "as_of": "2026-01-29",
+        "limits": []
+      }
+    },
+    {
+      "kind": "turn",
+      "turn": 2,
+      "model": "gpt-6.1-terra",
+      "stop_reason": "tool_use",
+      "text": null,
+      "tool_calls": [
+        {
+          "id": "call_23b25ed0a48141139b1ac745a0e68b29",
+          "name": "list_deliveries",
+          "input": {
+            "scope_id": "scope_400"
+          }
+        },
+        {
+          "id": "call_6f9dcfde5ea64d17ad1dbf636a01aed6",
+          "name": "get_outcomes",
+          "input": {
+            "delivery_id": "delivery_923",
+            "event": "confirmed_eligible_kit_request"
+          }
+        },
+        {
+          "id": "call_5fad84f0fa094d04ae2c565a4c382f03",
+          "name": "get_secondary",
+          "input": {
+            "delivery_id": "delivery_923",
+            "metric": "kit_eligibility_rejection_rate"
+          }
+        },
+        {
+          "id": "call_6e7f6a5684cd4c67ba5e0a221feb5fa9",
+          "name": "get_secondary",
+          "input": {
+            "delivery_id": "delivery_924",
+            "metric": "kit_eligibility_rejection_rate"
+          }
+        },
+        {
+          "id": "call_c4d5e5f788784621ab2b314440b72b36",
+          "name": "get_brief",
+          "input": {
+            "campaign_id": "campaign_01"
+          }
+        },
+        {
+          "id": "call_039bddc168ba4437bd86cb94fe13c2bf",
+          "name": "list_case_scopes",
+          "input": {
+            "case_id": "case_164"
+          }
+        }
+      ]
+    },
+    {
+      "kind": "tool_result",
+      "turn": 2,
+      "id": "call_23b25ed0a48141139b1ac745a0e68b29",
+      "name": "list_deliveries",
+      "is_error": false,
+      "result": {
+        "as_of": "2026-01-29",
+        "deliveries": [
+          {
+            "ad_id": "ad_01",
+            "clicks": 363,
+            "delivery_date": "2026-01-18",
+            "delivery_id": "delivery_923",
+            "impressions": 11022,
+            "interactions": 422,
+            "scope_id": "scope_400",
+            "source_id": "delivery_923",
+            "spend_usd": 111.83,
+            "video_starts": null
+          },
+          {
+            "ad_id": "ad_05",
+            "clicks": 333,
+            "delivery_date": "2026-01-18",
+            "delivery_id": "delivery_924",
+            "impressions": 7798,
+            "interactions": 360,
+            "scope_id": "scope_400",
+            "source_id": "delivery_924",
+            "spend_usd": 111.83,
+            "video_starts": null
+          }
+        ]
+      }
+    },
+    {
+      "kind": "tool_result",
+      "turn": 2,
+      "id": "call_6f9dcfde5ea64d17ad1dbf636a01aed6",
+      "name": "get_outcomes",
+      "is_error": false,
+      "result": {
+        "as_of": "2026-01-29",
+        "delivery_id": "delivery_923",
+        "snapshots": [
+          {
+            "count": 27,
+            "delivery_id": "delivery_923",
+            "event": "confirmed_eligible_kit_request",
+            "measurement_definition": "Operational dashboard export. Rolling 14-day request submissions at refresh time. Includes repeated household submissions and pending model checks.",
+            "report_id": "outcome-report_5212",
+            "reported_on": "2026-01-29",
+            "settles_on": null,
+            "source_id": "outcome-report_5212",
+            "stage": "outcome",
+            "status": "confirmed"
+          }
+        ]
+      }
+    },
+    {
+      "kind": "tool_result",
+      "turn": 2,
+      "id": "call_5fad84f0fa094d04ae2c565a4c382f03",
+      "name": "get_secondary",
+      "is_error": false,
+      "result": {
+        "as_of": "2026-01-29",
+        "snapshot": {
+          "delivery_id": "delivery_923",
+          "denominator": 129,
+          "metric": "kit_eligibility_rejection_rate",
+          "numerator": 12,
+          "report_id": "secondary-report_992",
+          "reported_on": "2026-01-21",
+          "settles_on": null,
+          "source_id": "secondary-report_992",
+          "stated_window_days": null,
+          "status": "confirmed",
+          "window_days": 3
+        }
+      }
+    },
+    {
+      "kind": "tool_result",
+      "turn": 2,
+      "id": "call_6e7f6a5684cd4c67ba5e0a221feb5fa9",
+      "name": "get_secondary",
+      "is_error": false,
+      "result": {
+        "as_of": "2026-01-29",
+        "snapshot": {
+          "delivery_id": "delivery_924",
+          "denominator": 104,
+          "metric": "kit_eligibility_rejection_rate",
+          "numerator": 10,
+          "report_id": "secondary-report_993",
+          "reported_on": "2026-01-21",
+          "settles_on": null,
+          "source_id": "secondary-report_993",
+          "stated_window_days": null,
+          "status": "confirmed",
+          "window_days": 3
+        }
+      }
+    },
+    {
+      "kind": "tool_result",
+      "turn": 2,
+      "id": "call_c4d5e5f788784621ab2b314440b72b36",
+      "name": "get_brief",
+      "is_error": false,
+      "result": {
+        "brief": {
+          "about": "Encourage adults in New York City and Chicago who own an eligible IKEA chest of drawers or dresser to request a free wall-anchoring kit for missing or replacement hardware.",
+          "brand": "IKEA",
+          "campaign_id": "campaign_01",
+          "decision_deadline_text": "Within 72 hours of the reporting cutoff.",
+          "headline": "Get the free wall-anchoring kit",
+          "primary_metric_text": "Cost per unique, eligible, confirmed kit request.",
+          "qualifying_outcome": "The exercise’s fulfillment log confirms an eligible kit request. Count each request once.",
+          "source_id": "campaign_01",
+          "testing_allowance_usd": 300.0,
+          "total_budget_usd": 600.0
+        }
+      }
+    },
+    {
+      "kind": "tool_result",
+      "turn": 2,
+      "id": "call_039bddc168ba4437bd86cb94fe13c2bf",
+      "name": "list_case_scopes",
+      "is_error": false,
+      "result": {
+        "case_id": "case_164",
+        "scopes": [
+          {
+            "age_band": "18+",
+            "audience": "eligible dresser owners",
+            "case_id": "case_164",
+            "channel": "facebook_feed",
+            "country": "US",
+            "device": "mobile",
+            "eligible": true,
+            "language": "en-US",
+            "max_spend_usd": 120.0,
+            "os": "iOS",
+            "platform": "Facebook",
+            "region": "New York City",
+            "scope_id": "scope_400",
+            "source_id": "scope_400"
+          },
+          {
+            "age_band": "18+",
+            "audience": "eligible dresser owners",
+            "case_id": "case_164",
+            "channel": "facebook_feed",
+            "country": "CA",
+            "device": "mobile",
+            "eligible": false,
+            "language": "en-US",
+            "max_spend_usd": null,
+            "os": "Android",
+            "platform": "Facebook",
+            "region": "Toronto",
+            "scope_id": "scope_401",
+            "source_id": "scope_401"
+          }
+        ]
+      }
+    },
+    {
+      "kind": "turn",
+      "turn": 3,
+      "model": "gpt-6.1-terra",
+      "stop_reason": "tool_use",
+      "text": null,
+      "tool_calls": [
+        {
+          "id": "call_9f0eaf691ce844f9bc6e4ebca6864192",
+          "name": "check_plan",
+          "input": {
+            "plan": {
+              "allocations": [
+                {
+                  "ad_variant_id": "ad_05",
+                  "scope": {
+                    "scope_id": "scope_400"
+                  },
+                  "allocation_usd": 120
+                }
+              ],
+              "decision_metrics": [
+                {
+                  "ad_variant_id": "ad_01",
+                  "primary": {
+                    "name": "cost_per_outcome",
+                    "status": "confirmed",
+                    "unit": "USD",
+                    "value": 4.14
+                  },
+                  "qualifying_outcomes": 27,
+                  "scope": {
+                    "scope_id": "scope_400"
+                  },
+                  "secondary": {
+                    "limit": 12,
+                    "meets_limit": true,
+                    "name": "kit_eligibility_rejection_rate",
+                    "operator": "<=",
+                    "status": "confirmed",
+                    "unit": "percent",
+                    "value": 9.3
+                  },
+                  "spend_usd": 111.83
+                },
+                {
+                  "ad_variant_id": "ad_05",
+                  "primary": {
+                    "name": "cost_per_outcome",
+                    "status": "confirmed",
+                    "unit": "USD",
+                    "value": 6.58
+                  },
+                  "qualifying_outcomes": 17,
+                  "scope": {
+                    "scope_id": "scope_400"
+                  },
+                  "secondary": {
+                    "limit": 12,
+                    "meets_limit": true,
+                    "name": "kit_eligibility_rejection_rate",
+                    "operator": "<=",
+                    "status": "confirmed",
+                    "unit": "percent",
+                    "value": 9.62
+                  },
+                  "spend_usd": 111.83
+                }
+              ],
+              "creative_recommendations": [],
+              "comparisons": [],
+              "evidence_refs": [
+                {
+                  "source_id": "case_164",
+                  "detail": "$120 budget; New York City; one request per household in seven days; rejection limit 12%; latest signed reconciliation replaces earlier signed snapshots."
+                },
+                {
+                  "source_id": "scope_400",
+                  "detail": "Eligible NYC placement with $120 scope cap."
+                },
+                {
+                  "source_id": "outcome-report_5212",
+                  "detail": "ad_01: 27 operational 14-day submissions, including repeat households and pending model checks; not a signed seven-day fulfillment reconciliation."
+                },
+                {
+                  "source_id": "secondary-report_992",
+                  "detail": "ad_01: 12 rejections of 129."
+                },
+                {
+                  "source_id": "outcome-report_1881",
+                  "detail": "ad_05: 17 eligible requests in signed seven-day reconciliation, one per household."
+                },
+                {
+                  "source_id": "secondary-report_993",
+                  "detail": "ad_05: 10 rejections of 104."
+                },
+                {
+                  "source_id": "delivery_923",
+                  "detail": "ad_01 historical delivery and spend."
+                },
+                {
+                  "source_id": "delivery_924",
+                  "detail": "ad_05 historical delivery and spend."
+                }
+              ],
+              "rationale": "Fund ad_05 with $120 in New York City: its signed reconciliation confirms 17 eligible requests, at $6.58 each, with 10 rejections of 104. Ad_01's 27 are operational 14-day submissions, including repeats and pending checks, not confirmed seven-day household outcomes; its calculator label and $4.14 ranking are therefore not reliable. A qualifying latest signed reconciliation for ad_01 could change the plan.",
+              "calc_result_ids": [
+                "calc_01",
+                "calc_02"
+              ]
+            }
+          }
+        }
+      ]
+    },
+    {
+      "kind": "tool_result",
+      "turn": 3,
+      "id": "call_9f0eaf691ce844f9bc6e4ebca6864192",
+      "name": "check_plan",
+      "is_error": false,
+      "result": {
+        "status": "OK",
+        "warnings": []
+      }
+    },
+    {
+      "kind": "turn",
+      "turn": 4,
+      "model": "gpt-6.1-terra",
+      "stop_reason": "tool_use",
+      "text": null,
+      "tool_calls": [
+        {
+          "id": "call_4d951593fab64edda61ba47a3d2363b2",
+          "name": "submit_plan",
+          "input": {
+            "plan": {
+              "allocations": [
+                {
+                  "ad_variant_id": "ad_05",
+                  "scope": {
+                    "scope_id": "scope_400"
+                  },
+                  "allocation_usd": 120
+                }
+              ],
+              "decision_metrics": [
+                {
+                  "ad_variant_id": "ad_01",
+                  "primary": {
+                    "name": "cost_per_outcome",
+                    "status": "confirmed",
+                    "unit": "USD",
+                    "value": 4.14
+                  },
+                  "qualifying_outcomes": 27,
+                  "scope": {
+                    "scope_id": "scope_400"
+                  },
+                  "secondary": {
+                    "limit": 12,
+                    "meets_limit": true,
+                    "name": "kit_eligibility_rejection_rate",
+                    "operator": "<=",
+                    "status": "confirmed",
+                    "unit": "percent",
+                    "value": 9.3
+                  },
+                  "spend_usd": 111.83
+                },
+                {
+                  "ad_variant_id": "ad_05",
+                  "primary": {
+                    "name": "cost_per_outcome",
+                    "status": "confirmed",
+                    "unit": "USD",
+                    "value": 6.58
+                  },
+                  "qualifying_outcomes": 17,
+                  "scope": {
+                    "scope_id": "scope_400"
+                  },
+                  "secondary": {
+                    "limit": 12,
+                    "meets_limit": true,
+                    "name": "kit_eligibility_rejection_rate",
+                    "operator": "<=",
+                    "status": "confirmed",
+                    "unit": "percent",
+                    "value": 9.62
+                  },
+                  "spend_usd": 111.83
+                }
+              ],
+              "creative_recommendations": [],
+              "comparisons": [],
+              "evidence_refs": [
+                {
+                  "source_id": "case_164",
+                  "detail": "$120 budget; New York City; one request per household in seven days; rejection limit 12%; latest signed reconciliation replaces earlier signed snapshots."
+                },
+                {
+                  "source_id": "scope_400",
+                  "detail": "Eligible NYC placement with $120 scope cap."
+                },
+                {
+                  "source_id": "outcome-report_5212",
+                  "detail": "ad_01: 27 operational 14-day submissions, including repeat households and pending model checks; not a signed seven-day fulfillment reconciliation."
+                },
+                {
+                  "source_id": "secondary-report_992",
+                  "detail": "ad_01: 12 rejections of 129."
+                },
+                {
+                  "source_id": "outcome-report_1881",
+                  "detail": "ad_05: 17 eligible requests in signed seven-day reconciliation, one per household."
+                },
+                {
+                  "source_id": "secondary-report_993",
+                  "detail": "ad_05: 10 rejections of 104."
+                },
+                {
+                  "source_id": "delivery_923",
+                  "detail": "ad_01 historical delivery and spend."
+                },
+                {
+                  "source_id": "delivery_924",
+                  "detail": "ad_05 historical delivery and spend."
+                }
+              ],
+              "rationale": "Fund ad_05 with $120 in New York City: its signed reconciliation confirms 17 eligible requests, at $6.58 each, with 10 rejections of 104. Ad_01's 27 are operational 14-day submissions, including repeats and pending checks, not confirmed seven-day household outcomes; its calculator label and $4.14 ranking are therefore not reliable. A qualifying latest signed reconciliation for ad_01 could change the plan.",
+              "calc_result_ids": [
+                "calc_01",
+                "calc_02"
+              ]
+            }
+          }
+        }
+      ]
+    },
+    {
+      "kind": "review",
+      "turn": 4,
+      "ok": true,
+      "errors": [],
+      "warnings": [],
+      "round": 0
+    },
+    {
+      "kind": "tool_result",
+      "turn": 4,
+      "id": "call_4d951593fab64edda61ba47a3d2363b2",
+      "name": "submit_plan",
+      "is_error": false,
+      "result": {
+        "status": "accepted"
+      }
+    },
+    {
+      "kind": "final",
+      "status": "accepted",
+      "turns": 4,
+      "validation": []
+    }
+  ],
+  "final_row": {
+    "case_id": "case_164",
+    "allocations_json": "[{\"ad_variant_id\":\"ad_05\",\"scope\":{\"scope_id\":\"scope_400\"},\"allocation_usd\":120}]",
+    "unallocated_budget_usd": "0",
+    "decision_metrics_json": "[{\"ad_variant_id\":\"ad_01\",\"scope\":{\"scope_id\":\"scope_400\"},\"primary\":{\"name\":\"cost_per_outcome\",\"value\":4.14,\"unit\":\"USD\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"kit_eligibility_rejection_rate\",\"value\":9.3,\"unit\":\"percent\",\"status\":\"confirmed\",\"operator\":\"<=\",\"limit\":12,\"meets_limit\":true},\"spend_usd\":111.83,\"qualifying_outcomes\":27.0},{\"ad_variant_id\":\"ad_05\",\"scope\":{\"scope_id\":\"scope_400\"},\"primary\":{\"name\":\"cost_per_outcome\",\"value\":6.58,\"unit\":\"USD\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"kit_eligibility_rejection_rate\",\"value\":9.62,\"unit\":\"percent\",\"status\":\"confirmed\",\"operator\":\"<=\",\"limit\":12,\"meets_limit\":true},\"spend_usd\":111.83,\"qualifying_outcomes\":17.0}]",
+    "creative_recommendations_json": "[]",
+    "comparisons_json": "[]",
+    "evidence_refs_json": "[{\"source_id\":\"case_164\",\"detail\":\"$120 budget; New York City; one request per household in seven days; rejection limit 12%; latest signed reconciliation replaces earlier signed snapshots.\"},{\"source_id\":\"scope_400\",\"detail\":\"Eligible NYC placement with $120 scope cap.\"},{\"source_id\":\"outcome-report_5212\",\"detail\":\"ad_01: 27 operational 14-day submissions, including repeat households and pending model checks; not a signed seven-day fulfillment reconciliation.\"},{\"source_id\":\"secondary-report_992\",\"detail\":\"ad_01: 12 rejections of 129.\"},{\"source_id\":\"outcome-report_1881\",\"detail\":\"ad_05: 17 eligible requests in signed seven-day reconciliation, one per household.\"},{\"source_id\":\"secondary-report_993\",\"detail\":\"ad_05: 10 rejections of 104.\"},{\"source_id\":\"delivery_923\",\"detail\":\"ad_01 historical delivery and spend.\"},{\"source_id\":\"delivery_924\",\"detail\":\"ad_05 historical delivery and spend.\"}]",
+    "rationale": "Fund ad_05 with $120 in New York City: its signed reconciliation confirms 17 eligible requests, at $6.58 each, with 10 rejections of 104. Ad_01's 27 are operational 14-day submissions, including repeats and pending checks, not confirmed seven-day household outcomes; its calculator label and $4.14 ranking are therefore not reliable. A qualifying latest signed reconciliation for ad_01 could change the plan."
+  }
+}

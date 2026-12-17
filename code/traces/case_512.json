@@ -1,0 +1,728 @@
+{
+  "case_id": "case_512",
+  "run_id": "20261213T082651Z-d322f2",
+  "calls": [
+    {
+      "role": "understand",
+      "model": "gpt-6.1-terra",
+      "case_id": "case_512",
+      "input_tokens": 321,
+      "output_tokens": 218,
+      "cache_creation_input_tokens": 0,
+      "cache_read_input_tokens": 2027,
+      "batch": false,
+      "cache_hit": false,
+      "latency_ms": 3546,
+      "stop_reason": "end_turn",
+      "prompt_hash": "ecb3a41d66ca8e21c72130aef68adfbf15eb0d59c798d396bfb56ae277659192",
+      "run_id": "20261213T082651Z-d322f2"
+    },
+    {
+      "role": "agent",
+      "model": "gpt-6.1-terra",
+      "case_id": "case_512",
+      "input_tokens": 1199,
+      "output_tokens": 106,
+      "cache_creation_input_tokens": 0,
+      "cache_read_input_tokens": 4642,
+      "batch": false,
+      "cache_hit": false,
+      "latency_ms": 2056,
+      "stop_reason": "tool_use",
+      "prompt_hash": "bea41587532596b2bfd52040193e1a47b9a4210b9d1f58936ddbedf6c492772f",
+      "run_id": "20261213T082651Z-d322f2"
+    },
+    {
+      "role": "agent",
+      "model": "gpt-6.1-terra",
+      "case_id": "case_512",
+      "input_tokens": 1255,
+      "output_tokens": 668,
+      "cache_creation_input_tokens": 0,
+      "cache_read_input_tokens": 5838,
+      "batch": false,
+      "cache_hit": false,
+      "latency_ms": 8357,
+      "stop_reason": "tool_use",
+      "prompt_hash": "85f727ea2bc1cf0aff791828b35365ba3793728ec439f0338c0eb6d5a6507917",
+      "run_id": "20261213T082651Z-d322f2"
+    },
+    {
+      "role": "agent",
+      "model": "gpt-6.1-terra",
+      "case_id": "case_512",
+      "input_tokens": 668,
+      "output_tokens": 646,
+      "cache_creation_input_tokens": 0,
+      "cache_read_input_tokens": 7090,
+      "batch": false,
+      "cache_hit": false,
+      "latency_ms": 8502,
+      "stop_reason": "tool_use",
+      "prompt_hash": "f24153af9a25cb05fda6e846a41dfba8f67aea936b9760f9a1904865ab3a558a",
+      "run_id": "20261213T082651Z-d322f2"
+    }
+  ],
+  "notes": [],
+  "request": {
+    "case_id": "case_512",
+    "campaign_id": "campaign_02",
+    "question": "The latest performance deck credits one creative for net fulfilled featured Apple units. Which version should we fund, where, and how much? Account note: Use the available room in each approved market where the delivery-level results support it. Count individual featured Apple units that were paid for and fulfilled, with canceled or returned units deducted.",
+    "as_of": "2026-12-17",
+    "decision_deadline": "2026-12-20",
+    "budget_usd": 125.0,
+    "objective": "max_confirmed_outcomes",
+    "success_event": "net_fulfilled_featured_apple_unit",
+    "outcome_value_usd": null,
+    "incentive_cost_usd": null,
+    "secondary_metric": "late_gift_fulfillment_rate",
+    "secondary_operator": "<=",
+    "secondary_limit_pct": 6.0,
+    "request_set": "scored",
+    "source_id": "case_512"
+  },
+  "facts": {
+    "asks": [
+      {
+        "kind": "allocation",
+        "description": "Choose which creative version to fund, where, and how much, using available room in each approved market where delivery-level results support it."
+      }
+    ],
+    "value_terms": [],
+    "test_pricing": null,
+    "result_needed_by": null,
+    "directives": {
+      "single_lead": true,
+      "max_placements": null,
+      "named_markets": [],
+      "fill_to_cap": true,
+      "reserve_usd": null,
+      "single_block": false,
+      "other": []
+    },
+    "block_quotes": [],
+    "projection_rule": null,
+    "counting_rule": "Count individual featured Apple units that were paid for and fulfilled, deducting canceled or returned units.",
+    "named_ads": [],
+    "named_scopes": [],
+    "stated_secondary_window_days": null
+  },
+  "overview": "# Campaign block\ncampaign_id: campaign_02\nbrand: Target\nheadline: Sell more Apple gifts\nabout: Sell more Apple products at Target during the December gifting window. The campaign covers featured AirPods, Apple Watch and eligible accessories for shoppers in the Twin Cities and Chicago who can receive their order by the promised date.\nprimary metric: Net fulfilled units of featured Apple products sold through Target, within the campaign budget.\nqualifying outcome: One paid, fulfilled unit of a featured SKU attributed to the campaign. Count units using Target’s order lines and deduct cancellations and returns when the reporting window settles.\ntotal budget usd: 650 | testing allowance usd: 320\ndecision deadline: Within 72 hours of the reporting cutoff or earlier if the next holiday fulfillment window closes first.\n\n## Campaign ads (ad_id | media | cta | copy)\n- ad_06 | image | Shop Now | Shopping for Apple gifts? Check which featured products can reach your ZIP code in time for the holidays.\n- ad_07 | image | Shop Now | Shop the latest at Target. Apple AirPods Max - Blue\n- ad_08 | image | Shop Now | Explore Apple upgrades & add-ons for holiday gifting. Save 5% with Target Circle Card. See Target.com/CircleCard for details.\n- ad_09 | image | Shop Now | Apple Watch Series 12. Buy now & save 5% with Target Circle Card. Restrictions apply. See Target.com/CircleCard for details. Available at Target\n- ad_11 | image | Shop Now | Listening. Remastered. Shop AirPods Max 2 and save 5% with Target Circle Card. Restrictions apply. See Target.com/CircleCard for details. Available at Target\n- ad_145 | image | Shop Now | Check holiday pickup availability for this Apple Watch before you order.\nApple Watch Series 12. Buy now & save 5% with Target Circle Card. Restrictions apply. See Target.com/CircleCard for details. Available at Target\n\n## Peer ads, benchmarks only, never funded (ad_id | brand | media | cta | copy)\n- ad_10 | Best Buy | image | Shop Now | When you give a Garmin, they get new ways to track their health and wellness. And new reasons for holiday joy. Garmin fēnix 8 Smartwatch.\n\n# Case block\ncase_id: case_512 | as_of: 2026-12-17 | decision_deadline: 2026-12-20\nbudget_usd: 125 | objective: max_confirmed_outcomes | success_event: net_fulfilled_featured_apple_unit\noutcome_value_usd: - | incentive_cost_usd: -\nsecondary: late_gift_fulfillment_rate <= 6 percent\nquestion: The latest performance deck credits one creative for net fulfilled featured Apple units. Which version should we fund, where, and how much? Account note: Use the available room in each approved market where the delivery-level results support it. Count individual featured Apple units that were paid for and fulfilled, with canceled or returned units deducted.\n\n## Request facts (checked against the case)\n{\"asks\":[{\"kind\":\"allocation\",\"description\":\"Choose which creative version to fund, where, and how much, using available room in each approved market where delivery-level results support it.\"}],\"directives\":{\"single_lead\":true,\"fill_to_cap\":true},\"counting_rule\":\"Count individual featured Apple units that were paid for and fulfilled, deducting canceled or returned units.\"}\n\n## Client scopes (scope_id | eligible | scope cap usd | country | region | audience | platform | channel | device | os | language | age band)\n- scope_980 | yes | 62 | US | Twin Cities | Holiday shoppers browsing Apple gifts at Target | Instagram | instagram_stories | mobile | iOS | en-US | 25-44\n- scope_981 | yes | 35 | US | Chicago | Holiday shoppers browsing Apple gifts at Target | Instagram | instagram_stories | mobile | Android | en-US | 25-44\n\n## Deliveries (delivery_id | ad | scope | date | spend usd | impressions | clicks | net_fulfilled_featured_apple_unit: status count report | late_gift_fulfillment_rate: status numerator/denominator report)\n- delivery_1809 | ad_09 | scope_980 | 2026-12-05 | 1310.68 | 138453 | 2795 | confirmed 154 outcome-report_3800 | confirmed 18/747 secondary-report_1878\n- delivery_1810 | ad_11 | scope_980 | 2026-12-05 | 1310.68 | 134931 | 3324 | confirmed 238 outcome-report_3802 | confirmed 32/864 secondary-report_1879\n- delivery_1811 | ad_11 | scope_981 | 2026-12-05 | 1392.58 | 98783 | 3201 | confirmed 112 outcome-report_3804 | confirmed 28/812 secondary-report_1880\n\n## Ad limits (limit_id | ad | scope | state | max spend usd | remaining capacity | effective | reason)\n- ad-limit_398 | ad_09 | scope_980 | current | 62 | - | 2026-12-16 | Placement approval for this variant and segment.\n- ad-limit_399 | ad_11 | scope_980 | current | 62 | - | 2026-12-16 | Placement approval for this variant and segment.\n\n## A/B tests touching this case (comparison_id: arm_id -> delivery_id; changed; held fixed)\n- none\n\n## Video segment reports available (delivery_id: rows)\n- none",
+  "events": [
+    {
+      "kind": "turn",
+      "turn": 1,
+      "model": "gpt-6.1-terra",
+      "stop_reason": "tool_use",
+      "text": null,
+      "tool_calls": [
+        {
+          "id": "call_63ede196ec514daeb8448f40a3d1d83a",
+          "name": "compute_all_pairs",
+          "input": {}
+        },
+        {
+          "id": "call_d86989fea09040d992d5f4ab99a0422e",
+          "name": "get_ad_limits",
+          "input": {}
+        },
+        {
+          "id": "call_282134647e7b443fb6a77cd8e861c0e2",
+          "name": "get_outcomes",
+          "input": {
+            "delivery_id": "delivery_1811"
+          }
+        },
+        {
+          "id": "call_72d06ad2bae742f68b380f6ee0159285",
+          "name": "get_secondary",
+          "input": {
+            "delivery_id": "delivery_1811",
+            "metric": "late_gift_fulfillment_rate"
+          }
+        }
+      ]
+    },
+    {
+      "kind": "tool_result",
+      "turn": 1,
+      "id": "call_63ede196ec514daeb8448f40a3d1d83a",
+      "name": "compute_all_pairs",
+      "is_error": false,
+      "result": {
+        "budget_usd": 125.0,
+        "how_to_read": "pair_cap_usd is the most new money this plan may give the pair. Past spend in decision_entry is history: do not subtract it from pair_cap_usd. To fill a pair to its cap, allocate pair_cap_usd (or less if scope_cap_usd, shared by every ad in the scope, or the budget runs out first).",
+        "objective": "max_confirmed_outcomes",
+        "pairs": [
+          {
+            "ad_id": "ad_09",
+            "binding": "scope_cap",
+            "blockers": [],
+            "decision_entry": {
+              "ad_variant_id": "ad_09",
+              "primary": {
+                "name": "max_confirmed_outcomes",
+                "status": "confirmed",
+                "unit": "count",
+                "value": 154.0
+              },
+              "qualifying_outcomes": 154,
+              "scope": {
+                "scope_id": "scope_980"
+              },
+              "secondary": {
+                "limit": 6,
+                "meets_limit": true,
+                "name": "late_gift_fulfillment_rate",
+                "operator": "<=",
+                "status": "confirmed",
+                "unit": "percent",
+                "value": 2.41
+              },
+              "spend_usd": 1310.68
+            },
+            "fundable": true,
+            "notes": [],
+            "pair_cap_usd": 62.0,
+            "rank_value": {
+              "exact": 0.1174962614825892,
+              "order": "higher is better",
+              "status": "confirmed",
+              "value": 0.12
+            },
+            "result_id": "calc_01",
+            "scope_cap_usd": 62.0,
+            "scope_id": "scope_980",
+            "upcoming_limits": []
+          },
+          {
+            "ad_id": "ad_11",
+            "binding": "scope_cap",
+            "blockers": [],
+            "decision_entry": {
+              "ad_variant_id": "ad_11",
+              "primary": {
+                "name": "max_confirmed_outcomes",
+                "status": "confirmed",
+                "unit": "count",
+                "value": 238.0
+              },
+              "qualifying_outcomes": 238,
+              "scope": {
+                "scope_id": "scope_980"
+              },
+              "secondary": {
+                "limit": 6,
+                "meets_limit": true,
+                "name": "late_gift_fulfillment_rate",
+                "operator": "<=",
+                "status": "confirmed",
+                "unit": "percent",
+                "value": 3.7
+              },
+              "spend_usd": 1310.68
+            },
+            "fundable": true,
+            "notes": [],
+            "pair_cap_usd": 62.0,
+            "rank_value": {
+              "exact": 0.1815851313821833,
+              "order": "higher is better",
+              "status": "confirmed",
+              "value": 0.18
+            },
+            "result_id": "calc_02",
+            "scope_cap_usd": 62.0,
+            "scope_id": "scope_980",
+            "upcoming_limits": []
+          },
+          {
+            "ad_id": "ad_11",
+            "binding": "scope_cap",
+            "blockers": [],
+            "decision_entry": {
+              "ad_variant_id": "ad_11",
+              "primary": {
+                "name": "max_confirmed_outcomes",
+                "status": "confirmed",
+                "unit": "count",
+                "value": 112.0
+              },
+              "qualifying_outcomes": 112,
+              "scope": {
+                "scope_id": "scope_981"
+              },
+              "secondary": {
+                "limit": 6,
+                "meets_limit": true,
+                "name": "late_gift_fulfillment_rate",
+                "operator": "<=",
+                "status": "confirmed",
+                "unit": "percent",
+                "value": 3.45
+              },
+              "spend_usd": 1392.58
+            },
+            "fundable": true,
+            "notes": [],
+            "pair_cap_usd": 35.0,
+            "rank_value": {
+              "exact": 0.08042625917362019,
+              "order": "higher is better",
+              "status": "confirmed",
+              "value": 0.08
+            },
+            "result_id": "calc_03",
+            "scope_cap_usd": 35.0,
+            "scope_id": "scope_981",
+            "upcoming_limits": []
+          }
+        ]
+      }
+    },
+    {
+      "kind": "tool_result",
+      "turn": 1,
+      "id": "call_d86989fea09040d992d5f4ab99a0422e",
+      "name": "get_ad_limits",
+      "is_error": false,
+      "result": {
+        "as_of": "2026-12-17",
+        "limits": [
+          {
+            "ad_id": "ad_09",
+            "effective_on": "2026-12-16",
+            "hard_stop": false,
+            "limit_id": "ad-limit_398",
+            "max_spend_usd": 62.0,
+            "reason": "Placement approval for this variant and segment.",
+            "remaining_capacity": null,
+            "reported_on": "2026-12-16",
+            "scope_id": "scope_980",
+            "source_id": "ad-limit_398",
+            "state": "current"
+          },
+          {
+            "ad_id": "ad_11",
+            "effective_on": "2026-12-16",
+            "hard_stop": false,
+            "limit_id": "ad-limit_399",
+            "max_spend_usd": 62.0,
+            "reason": "Placement approval for this variant and segment.",
+            "remaining_capacity": null,
+            "reported_on": "2026-12-16",
+            "scope_id": "scope_980",
+            "source_id": "ad-limit_399",
+            "state": "current"
+          }
+        ]
+      }
+    },
+    {
+      "kind": "tool_result",
+      "turn": 1,
+      "id": "call_282134647e7b443fb6a77cd8e861c0e2",
+      "name": "get_outcomes",
+      "is_error": false,
+      "result": {
+        "as_of": "2026-12-17",
+        "delivery_id": "delivery_1811",
+        "snapshots": [
+          {
+            "count": 812,
+            "delivery_id": "delivery_1811",
+            "event": "featured_units_ordered",
+            "measurement_definition": null,
+            "report_id": "outcome-report_3803",
+            "reported_on": "2026-12-08",
+            "settles_on": null,
+            "source_id": "outcome-report_3803",
+            "stage": "funnel",
+            "status": "confirmed"
+          },
+          {
+            "count": 112,
+            "delivery_id": "delivery_1811",
+            "event": "net_fulfilled_featured_apple_unit",
+            "measurement_definition": null,
+            "report_id": "outcome-report_3804",
+            "reported_on": "2026-12-10",
+            "settles_on": null,
+            "source_id": "outcome-report_3804",
+            "stage": "outcome",
+            "status": "confirmed"
+          }
+        ]
+      }
+    },
+    {
+      "kind": "tool_result",
+      "turn": 1,
+      "id": "call_72d06ad2bae742f68b380f6ee0159285",
+      "name": "get_secondary",
+      "is_error": false,
+      "result": {
+        "as_of": "2026-12-17",
+        "snapshot": {
+          "delivery_id": "delivery_1811",
+          "denominator": 812,
+          "metric": "late_gift_fulfillment_rate",
+          "numerator": 28,
+          "report_id": "secondary-report_1880",
+          "reported_on": "2026-12-08",
+          "settles_on": null,
+          "source_id": "secondary-report_1880",
+          "stated_window_days": null,
+          "status": "confirmed",
+          "window_days": 3
+        }
+      }
+    },
+    {
+      "kind": "turn",
+      "turn": 2,
+      "model": "gpt-6.1-terra",
+      "stop_reason": "tool_use",
+      "text": null,
+      "tool_calls": [
+        {
+          "id": "call_45c2cfea788643b197a6f8da361ba533",
+          "name": "check_plan",
+          "input": {
+            "plan": {
+              "allocations": [
+                {
+                  "ad_variant_id": "ad_11",
+                  "scope": {
+                    "scope_id": "scope_980"
+                  },
+                  "allocation_usd": 62
+                },
+                {
+                  "ad_variant_id": "ad_11",
+                  "scope": {
+                    "scope_id": "scope_981"
+                  },
+                  "allocation_usd": 35
+                }
+              ],
+              "decision_metrics": [
+                {
+                  "ad_variant_id": "ad_09",
+                  "primary": {
+                    "name": "max_confirmed_outcomes",
+                    "status": "confirmed",
+                    "unit": "count",
+                    "value": 154
+                  },
+                  "qualifying_outcomes": 154,
+                  "scope": {
+                    "scope_id": "scope_980"
+                  },
+                  "secondary": {
+                    "limit": 6,
+                    "meets_limit": true,
+                    "name": "late_gift_fulfillment_rate",
+                    "operator": "<=",
+                    "status": "confirmed",
+                    "unit": "percent",
+                    "value": 2.41
+                  },
+                  "spend_usd": 1310.68
+                },
+                {
+                  "ad_variant_id": "ad_11",
+                  "primary": {
+                    "name": "max_confirmed_outcomes",
+                    "status": "confirmed",
+                    "unit": "count",
+                    "value": 238
+                  },
+                  "qualifying_outcomes": 238,
+                  "scope": {
+                    "scope_id": "scope_980"
+                  },
+                  "secondary": {
+                    "limit": 6,
+                    "meets_limit": true,
+                    "name": "late_gift_fulfillment_rate",
+                    "operator": "<=",
+                    "status": "confirmed",
+                    "unit": "percent",
+                    "value": 3.7
+                  },
+                  "spend_usd": 1310.68
+                },
+                {
+                  "ad_variant_id": "ad_11",
+                  "primary": {
+                    "name": "max_confirmed_outcomes",
+                    "status": "confirmed",
+                    "unit": "count",
+                    "value": 112
+                  },
+                  "qualifying_outcomes": 112,
+                  "scope": {
+                    "scope_id": "scope_981"
+                  },
+                  "secondary": {
+                    "limit": 6,
+                    "meets_limit": true,
+                    "name": "late_gift_fulfillment_rate",
+                    "operator": "<=",
+                    "status": "confirmed",
+                    "unit": "percent",
+                    "value": 3.45
+                  },
+                  "spend_usd": 1392.58
+                }
+              ],
+              "creative_recommendations": [],
+              "comparisons": [],
+              "evidence_refs": [
+                {
+                  "source_id": "case_512",
+                  "detail": "Budget, approved markets, single lead, fill-to-cap directive, qualifying units and 6% late fulfillment limit."
+                },
+                {
+                  "source_id": "outcome-report_3800",
+                  "detail": "ad_09 Twin Cities confirmed qualifying units."
+                },
+                {
+                  "source_id": "secondary-report_1878",
+                  "detail": "ad_09 Twin Cities late fulfillment."
+                },
+                {
+                  "source_id": "outcome-report_3802",
+                  "detail": "ad_11 Twin Cities confirmed qualifying units."
+                },
+                {
+                  "source_id": "secondary-report_1879",
+                  "detail": "ad_11 Twin Cities late fulfillment."
+                },
+                {
+                  "source_id": "outcome-report_3804",
+                  "detail": "ad_11 Chicago confirmed qualifying units."
+                },
+                {
+                  "source_id": "secondary-report_1880",
+                  "detail": "ad_11 Chicago late fulfillment."
+                },
+                {
+                  "source_id": "ad-limit_399",
+                  "detail": "Current ad_11 Twin Cities placement limit."
+                }
+              ],
+              "rationale": "Fund ad_11 in Twin Cities and Chicago: it leads on confirmed units per dollar in Twin Cities, and both markets pass the late-fulfillment limit. Leave $28 unallocated because the $62 Twin Cities and $35 Chicago scope caps are filled. Reconsider if confirmed outcomes, late fulfillment or approved caps change.",
+              "calc_result_ids": [
+                "calc_01",
+                "calc_02",
+                "calc_03"
+              ]
+            }
+          }
+        }
+      ]
+    },
+    {
+      "kind": "tool_result",
+      "turn": 2,
+      "id": "call_45c2cfea788643b197a6f8da361ba533",
+      "name": "check_plan",
+      "is_error": false,
+      "result": {
+        "status": "OK",
+        "warnings": []
+      }
+    },
+    {
+      "kind": "turn",
+      "turn": 3,
+      "model": "gpt-6.1-terra",
+      "stop_reason": "tool_use",
+      "text": null,
+      "tool_calls": [
+        {
+          "id": "call_50f01984266941f5a5afbeeb3268b83f",
+          "name": "submit_plan",
+          "input": {
+            "plan": {
+              "allocations": [
+                {
+                  "ad_variant_id": "ad_11",
+                  "scope": {
+                    "scope_id": "scope_980"
+                  },
+                  "allocation_usd": 62
+                },
+                {
+                  "ad_variant_id": "ad_11",
+                  "scope": {
+                    "scope_id": "scope_981"
+                  },
+                  "allocation_usd": 35
+                }
+              ],
+              "decision_metrics": [
+                {
+                  "ad_variant_id": "ad_09",
+                  "primary": {
+                    "name": "max_confirmed_outcomes",
+                    "status": "confirmed",
+                    "unit": "count",
+                    "value": 154
+                  },
+                  "qualifying_outcomes": 154,
+                  "scope": {
+                    "scope_id": "scope_980"
+                  },
+                  "secondary": {
+                    "limit": 6,
+                    "meets_limit": true,
+                    "name": "late_gift_fulfillment_rate",
+                    "operator": "<=",
+                    "status": "confirmed",
+                    "unit": "percent",
+                    "value": 2.41
+                  },
+                  "spend_usd": 1310.68
+                },
+                {
+                  "ad_variant_id": "ad_11",
+                  "primary": {
+                    "name": "max_confirmed_outcomes",
+                    "status": "confirmed",
+                    "unit": "count",
+                    "value": 238
+                  },
+                  "qualifying_outcomes": 238,
+                  "scope": {
+                    "scope_id": "scope_980"
+                  },
+                  "secondary": {
+                    "limit": 6,
+                    "meets_limit": true,
+                    "name": "late_gift_fulfillment_rate",
+                    "operator": "<=",
+                    "status": "confirmed",
+                    "unit": "percent",
+                    "value": 3.7
+                  },
+                  "spend_usd": 1310.68
+                },
+                {
+                  "ad_variant_id": "ad_11",
+                  "primary": {
+                    "name": "max_confirmed_outcomes",
+                    "status": "confirmed",
+                    "unit": "count",
+                    "value": 112
+                  },
+                  "qualifying_outcomes": 112,
+                  "scope": {
+                    "scope_id": "scope_981"
+                  },
+                  "secondary": {
+                    "limit": 6,
+                    "meets_limit": true,
+                    "name": "late_gift_fulfillment_rate",
+                    "operator": "<=",
+                    "status": "confirmed",
+                    "unit": "percent",
+                    "value": 3.45
+                  },
+                  "spend_usd": 1392.58
+                }
+              ],
+              "creative_recommendations": [],
+              "comparisons": [],
+              "evidence_refs": [
+                {
+                  "source_id": "case_512",
+                  "detail": "Budget, approved markets, single lead, fill-to-cap directive, qualifying units and 6% late fulfillment limit."
+                },
+                {
+                  "source_id": "outcome-report_3800",
+                  "detail": "ad_09 Twin Cities confirmed qualifying units."
+                },
+                {
+                  "source_id": "secondary-report_1878",
+                  "detail": "ad_09 Twin Cities late fulfillment."
+                },
+                {
+                  "source_id": "outcome-report_3802",
+                  "detail": "ad_11 Twin Cities confirmed qualifying units."
+                },
+                {
+                  "source_id": "secondary-report_1879",
+                  "detail": "ad_11 Twin Cities late fulfillment."
+                },
+                {
+                  "source_id": "outcome-report_3804",
+                  "detail": "ad_11 Chicago confirmed qualifying units."
+                },
+                {
+                  "source_id": "secondary-report_1880",
+                  "detail": "ad_11 Chicago late fulfillment."
+                },
+                {
+                  "source_id": "ad-limit_399",
+                  "detail": "Current ad_11 Twin Cities placement limit."
+                }
+              ],
+              "rationale": "Fund ad_11 in Twin Cities and Chicago: it leads on confirmed units per dollar in Twin Cities, and both markets pass the late-fulfillment limit. Leave $28 unallocated because the $62 Twin Cities and $35 Chicago scope caps are filled. Reconsider if confirmed outcomes, late fulfillment or approved caps change.",
+              "calc_result_ids": [
+                "calc_01",
+                "calc_02",
+                "calc_03"
+              ]
+            }
+          }
+        }
+      ]
+    },
+    {
+      "kind": "review",
+      "turn": 3,
+      "ok": true,
+      "errors": [],
+      "warnings": [],
+      "round": 0
+    },
+    {
+      "kind": "tool_result",
+      "turn": 3,
+      "id": "call_50f01984266941f5a5afbeeb3268b83f",
+      "name": "submit_plan",
+      "is_error": false,
+      "result": {
+        "status": "accepted"
+      }
+    },
+    {
+      "kind": "evidence_completed",
+      "added": [
+        "delivery_1810",
+        "scope_980",
+        "delivery_1811",
+        "scope_981"
+      ]
+    },
+    {
+      "kind": "final",
+      "status": "accepted",
+      "turns": 3,
+      "validation": []
+    }
+  ],
+  "final_row": {
+    "case_id": "case_512",
+    "allocations_json": "[{\"ad_variant_id\":\"ad_11\",\"scope\":{\"scope_id\":\"scope_980\"},\"allocation_usd\":62},{\"ad_variant_id\":\"ad_11\",\"scope\":{\"scope_id\":\"scope_981\"},\"allocation_usd\":35}]",
+    "unallocated_budget_usd": "28",
+    "decision_metrics_json": "[{\"ad_variant_id\":\"ad_09\",\"scope\":{\"scope_id\":\"scope_980\"},\"primary\":{\"name\":\"max_confirmed_outcomes\",\"value\":154.0,\"unit\":\"count\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"late_gift_fulfillment_rate\",\"value\":2.41,\"unit\":\"percent\",\"status\":\"confirmed\",\"operator\":\"<=\",\"limit\":6,\"meets_limit\":true},\"spend_usd\":1310.68,\"qualifying_outcomes\":154.0},{\"ad_variant_id\":\"ad_11\",\"scope\":{\"scope_id\":\"scope_980\"},\"primary\":{\"name\":\"max_confirmed_outcomes\",\"value\":238.0,\"unit\":\"count\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"late_gift_fulfillment_rate\",\"value\":3.7,\"unit\":\"percent\",\"status\":\"confirmed\",\"operator\":\"<=\",\"limit\":6,\"meets_limit\":true},\"spend_usd\":1310.68,\"qualifying_outcomes\":238.0},{\"ad_variant_id\":\"ad_11\",\"scope\":{\"scope_id\":\"scope_981\"},\"primary\":{\"name\":\"max_confirmed_outcomes\",\"value\":112.0,\"unit\":\"count\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"late_gift_fulfillment_rate\",\"value\":3.45,\"unit\":\"percent\",\"status\":\"confirmed\",\"operator\":\"<=\",\"limit\":6,\"meets_limit\":true},\"spend_usd\":1392.58,\"qualifying_outcomes\":112.0}]",
+    "creative_recommendations_json": "[]",
+    "comparisons_json": "[]",
+    "evidence_refs_json": "[{\"source_id\":\"case_512\",\"detail\":\"Budget, approved markets, single lead, fill-to-cap directive, qualifying units and 6% late fulfillment limit.\"},{\"source_id\":\"outcome-report_3800\",\"detail\":\"ad_09 Twin Cities confirmed qualifying units.\"},{\"source_id\":\"secondary-report_1878\",\"detail\":\"ad_09 Twin Cities late fulfillment.\"},{\"source_id\":\"outcome-report_3802\",\"detail\":\"ad_11 Twin Cities confirmed qualifying units.\"},{\"source_id\":\"secondary-report_1879\",\"detail\":\"ad_11 Twin Cities late fulfillment.\"},{\"source_id\":\"outcome-report_3804\",\"detail\":\"ad_11 Chicago confirmed qualifying units.\"},{\"source_id\":\"secondary-report_1880\",\"detail\":\"ad_11 Chicago late fulfillment.\"},{\"source_id\":\"ad-limit_399\",\"detail\":\"Current ad_11 Twin Cities placement limit.\"},{\"source_id\":\"delivery_1810\",\"detail\":\"delivery behind the spend and outcomes of ad_11 in scope_980\"},{\"source_id\":\"scope_980\",\"detail\":\"shared scope cap for scope_980\"},{\"source_id\":\"delivery_1811\",\"detail\":\"delivery behind the spend and outcomes of ad_11 in scope_981\"},{\"source_id\":\"scope_981\",\"detail\":\"shared scope cap for scope_981\"}]",
+    "rationale": "Fund ad_11 in Twin Cities and Chicago: it leads on confirmed units per dollar in Twin Cities, and both markets pass the late-fulfillment limit. Leave $28 unallocated because the $62 Twin Cities and $35 Chicago scope caps are filled. Reconsider if confirmed outcomes, late fulfillment or approved caps change."
+  }
+}

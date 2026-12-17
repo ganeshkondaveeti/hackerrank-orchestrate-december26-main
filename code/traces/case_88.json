@@ -1,0 +1,1084 @@
+{
+  "case_id": "case_88",
+  "run_id": "20261213T082651Z-d322f2",
+  "calls": [
+    {
+      "role": "understand",
+      "model": "gpt-6.1-terra",
+      "case_id": "case_88",
+      "input_tokens": 311,
+      "output_tokens": 325,
+      "cache_creation_input_tokens": 0,
+      "cache_read_input_tokens": 2027,
+      "batch": false,
+      "cache_hit": true,
+      "latency_ms": 8,
+      "stop_reason": "end_turn",
+      "prompt_hash": "3415ac6a3c49952801ab1b92abeadb5d52949de46148de4e4a5884c940fa4797",
+      "run_id": "20261213T082651Z-d322f2"
+    },
+    {
+      "role": "agent",
+      "model": "gpt-6.1-terra",
+      "case_id": "case_88",
+      "input_tokens": 1337,
+      "output_tokens": 117,
+      "cache_creation_input_tokens": 0,
+      "cache_read_input_tokens": 4642,
+      "batch": false,
+      "cache_hit": false,
+      "latency_ms": 2432,
+      "stop_reason": "tool_use",
+      "prompt_hash": "89f8167a99509932ab1b4a154b3ba159b4db13259c97817e75f93e4fd90c20ba",
+      "run_id": "20261213T082651Z-d322f2"
+    },
+    {
+      "role": "agent",
+      "model": "gpt-6.1-terra",
+      "case_id": "case_88",
+      "input_tokens": 1425,
+      "output_tokens": 347,
+      "cache_creation_input_tokens": 0,
+      "cache_read_input_tokens": 5976,
+      "batch": false,
+      "cache_hit": false,
+      "latency_ms": 5024,
+      "stop_reason": "tool_use",
+      "prompt_hash": "a2849f2ebf8213c0f95c316a53bc1fcfff241fa6c2ab4aaf2c5e542241792de2",
+      "run_id": "20261213T082651Z-d322f2"
+    },
+    {
+      "role": "agent",
+      "model": "gpt-6.1-terra",
+      "case_id": "case_88",
+      "input_tokens": 942,
+      "output_tokens": 1267,
+      "cache_creation_input_tokens": 0,
+      "cache_read_input_tokens": 7398,
+      "batch": false,
+      "cache_hit": false,
+      "latency_ms": 15401,
+      "stop_reason": "tool_use",
+      "prompt_hash": "25ed65fb32aed2d2e3eb76dd0520b2d3c7d32cab0cf8546da1b7a9e34ee7be60",
+      "run_id": "20261213T082651Z-d322f2"
+    },
+    {
+      "role": "agent",
+      "model": "gpt-6.1-terra",
+      "case_id": "case_88",
+      "input_tokens": 1030,
+      "output_tokens": 1008,
+      "cache_creation_input_tokens": 0,
+      "cache_read_input_tokens": 8337,
+      "batch": false,
+      "cache_hit": false,
+      "latency_ms": 13020,
+      "stop_reason": "tool_use",
+      "prompt_hash": "534ba718997b79bd75f7cb69852512913bafe9e2cb6250f9364d15824098b3b4",
+      "run_id": "20261213T082651Z-d322f2"
+    }
+  ],
+  "notes": [
+    "test price from ad-limit_13: $22 per arm, $6 one-time (minimum per arm); the question states none"
+  ],
+  "request": {
+    "case_id": "case_88",
+    "campaign_id": "campaign_01",
+    "question": "Approve the next IKEA bookings in New York City and Chicago, then tell us whether the balance can buy the model-check opening test in New York City. Use the current signed quote, with the setup and settlement included, and give the decision if the January 31 result deadline cannot be met. Only confirmed fulfilled requests for eligible dresser models count.",
+    "as_of": "2026-01-27",
+    "decision_deadline": "2026-01-30",
+    "budget_usd": 166.0,
+    "objective": "cost_per_outcome",
+    "success_event": "confirmed_eligible_kit_request",
+    "outcome_value_usd": null,
+    "incentive_cost_usd": null,
+    "secondary_metric": "kit_eligibility_rejection_rate",
+    "secondary_operator": "<=",
+    "secondary_limit_pct": 12.0,
+    "request_set": "scored",
+    "source_id": "case_88"
+  },
+  "facts": {
+    "asks": [
+      {
+        "kind": "allocation",
+        "description": "Approve the next IKEA bookings in New York City and Chicago using the current signed quote, including setup and settlement."
+      },
+      {
+        "kind": "opening_test",
+        "description": "Determine whether the balance can buy the model-check opening test in New York City, and give the decision if the January 31 result deadline cannot be met."
+      }
+    ],
+    "value_terms": [],
+    "test_pricing": {
+      "per_arm_usd": 22.0,
+      "one_time_fees_usd": 6.0,
+      "min_per_arm_usd": 22.0
+    },
+    "result_needed_by": "2026-01-31",
+    "directives": {
+      "single_lead": false,
+      "max_placements": null,
+      "named_markets": [
+        "New York City",
+        "Chicago"
+      ],
+      "fill_to_cap": false,
+      "reserve_usd": null,
+      "single_block": false,
+      "other": [
+        "Use the current signed quote, including setup and settlement."
+      ]
+    },
+    "block_quotes": [],
+    "projection_rule": null,
+    "counting_rule": "Only confirmed fulfilled requests for eligible dresser models count; count each request once.",
+    "named_ads": [
+      "ad_01",
+      "ad_05"
+    ],
+    "named_scopes": [
+      "scope_289",
+      "scope_290"
+    ],
+    "stated_secondary_window_days": null
+  },
+  "overview": "# Campaign block\ncampaign_id: campaign_01\nbrand: IKEA\nheadline: Get the free wall-anchoring kit\nabout: Encourage adults in New York City and Chicago who own an eligible IKEA chest of drawers or dresser to request a free wall-anchoring kit for missing or replacement hardware.\nprimary metric: Cost per unique, eligible, confirmed kit request.\nqualifying outcome: The exercise’s fulfillment log confirms an eligible kit request. Count each request once.\ntotal budget usd: 600 | testing allowance usd: 300\ndecision deadline: Within 72 hours of the reporting cutoff.\n\n## Campaign ads (ad_id | media | cta | copy)\n- ad_01 | image | Learn More | Own an eligible IKEA dresser and need a replacement wall anchor? Check your model and request the free anchoring kit.\n- ad_02 | image | Learn More | Get your free kit Safer homes start here\n- ad_03 | image | Learn More | Looking after little ones also means keeping them safe. Anchoring helps. Safer homes start here\n- ad_04 | image | Learn More | Looking after little ones also means keeping them safe. Anchoring helps. Safer homes start here\n- ad_05 | image | Learn More | Anchoring furniture keeps homes safer Make your home safer Safer homes start here\n- ad_143 | image | Learn More | Check your dresser model before requesting the free anchoring kit.\nOwn an eligible IKEA dresser and need a replacement wall anchor? Check your model and request the free anchoring kit.\n- ad_144 | image | See Details | Check your dresser model before requesting the free anchoring kit.\nOwn an eligible IKEA dresser and need a replacement wall anchor? Check your model and request the free anchoring kit.\n- ad_212 | image | Learn More | Check your dresser model before you request IKEA’s free wall-anchoring kit.\n- ad_213 | image | Learn More | Check your dresser model before you request IKEA’s free wall-anchoring kit.\n\n## Peer ads, benchmarks only, never funded (ad_id | brand | media | cta | copy)\n- none\n\n# Case block\ncase_id: case_88 | as_of: 2026-01-27 | decision_deadline: 2026-01-30\nbudget_usd: 166 | objective: cost_per_outcome | success_event: confirmed_eligible_kit_request\noutcome_value_usd: - | incentive_cost_usd: -\nsecondary: kit_eligibility_rejection_rate <= 12 percent\nquestion: Approve the next IKEA bookings in New York City and Chicago, then tell us whether the balance can buy the model-check opening test in New York City. Use the current signed quote, with the setup and settlement included, and give the decision if the January 31 result deadline cannot be met. Only confirmed fulfilled requests for eligible dresser models count.\n\n## Request facts (checked against the case)\n{\"asks\":[{\"kind\":\"allocation\",\"description\":\"Approve the next IKEA bookings in New York City and Chicago using the current signed quote, including setup and settlement.\"},{\"kind\":\"opening_test\",\"description\":\"Determine whether the balance can buy the model-check opening test in New York City, and give the decision if the January 31 result deadline cannot be met.\"}],\"test_pricing\":{\"per_arm_usd\":22.0,\"one_time_fees_usd\":6.0,\"min_per_arm_usd\":22.0},\"result_needed_by\":\"2026-01-31\",\"directives\":{\"named_markets\":[\"New York City\",\"Chicago\"],\"other\":[\"Use the current signed quote, including setup and settlement.\"]},\"counting_rule\":\"Only confirmed fulfilled requests for eligible dresser models count; count each request once.\",\"named_ads\":[\"ad_01\",\"ad_05\"],\"named_scopes\":[\"scope_289\",\"scope_290\"]}\n\n## Client scopes (scope_id | eligible | scope cap usd | country | region | audience | platform | channel | device | os | language | age band)\n- scope_289 | yes | 99 | US | New York City | eligible dresser owners | Facebook | facebook_feed | mobile | iOS | en-US | 18+\n- scope_290 | yes | 68 | US | Chicago | eligible dresser owners | Facebook | facebook_feed | mobile | Android | en-US | 18+\n\n## Deliveries (delivery_id | ad | scope | date | spend usd | impressions | clicks | confirmed_eligible_kit_request: status count report | kit_eligibility_rejection_rate: status numerator/denominator report)\n- delivery_753 | ad_01 | scope_289 | 2026-01-16 | 91 | 5365 | 174 | confirmed 21 outcome-report_1505 | confirmed 4/48 secondary-report_822\n- delivery_754 | ad_05 | scope_290 | 2026-01-16 | 91 | 5775 | 213 | confirmed 15 outcome-report_1507 | confirmed 4/45 secondary-report_823\n- delivery_755 | ad_05 | scope_289 | 2026-01-16 | 91 | 6185 | 252 | confirmed 28 outcome-report_1509 | confirmed 8/56 secondary-report_824\n\n## Ad limits (limit_id | ad | scope | state | max spend usd | remaining capacity | effective | reason)\n- ad-limit_12 | ad_01 | scope_289 | superseded | 91 | - | 2026-01-22 | Provisional clearance before the placement review.\n- ad-limit_13 | ad_01 | scope_289 | current | 81 | - | 2026-01-26 | Signed placement clearance for the current rollout. The separate New York test slot is January 28. The agreed media floor is $22 for each arm and the experiment readout setup is $6 once. Each arm must book 15 distinct eligible recipients, with 34 available per arm in total and 18 assigned per arm per day. Allow two days after delivery for fulfillment and eligibility reports. Compute the result date by adding full delivery days and then full review days to the start date. The start date is day zero.\n\n## A/B tests touching this case (comparison_id: arm_id -> delivery_id; changed; held fixed)\n- none\n\n## Video segment reports available (delivery_id: rows)\n- none",
+  "events": [
+    {
+      "kind": "turn",
+      "turn": 1,
+      "model": "gpt-6.1-terra",
+      "stop_reason": "tool_use",
+      "text": null,
+      "tool_calls": [
+        {
+          "id": "call_d6ad6867d5234e0bbb53d29862ce791f",
+          "name": "compute_all_pairs",
+          "input": {}
+        },
+        {
+          "id": "call_28239c68ce5646208e7ee539cb9a6012",
+          "name": "get_ad_limits",
+          "input": {}
+        },
+        {
+          "id": "call_fdcf6d8c37ed47c9ad4ef39bb3f60ac9",
+          "name": "get_brief",
+          "input": {
+            "campaign_id": "campaign_01"
+          }
+        },
+        {
+          "id": "call_9b7364dd364d4f94a2cdf9e3e4d0b88b",
+          "name": "list_case_scopes",
+          "input": {
+            "case_id": "case_88"
+          }
+        },
+        {
+          "id": "call_34fc90df61a5425fa5735ef2e334581f",
+          "name": "get_ab_test",
+          "input": {}
+        }
+      ]
+    },
+    {
+      "kind": "tool_result",
+      "turn": 1,
+      "id": "call_d6ad6867d5234e0bbb53d29862ce791f",
+      "name": "compute_all_pairs",
+      "is_error": false,
+      "result": {
+        "budget_usd": 166.0,
+        "how_to_read": "pair_cap_usd is the most new money this plan may give the pair. Past spend in decision_entry is history: do not subtract it from pair_cap_usd. To fill a pair to its cap, allocate pair_cap_usd (or less if scope_cap_usd, shared by every ad in the scope, or the budget runs out first).",
+        "objective": "cost_per_outcome",
+        "pairs": [
+          {
+            "ad_id": "ad_01",
+            "binding": "ad_limit",
+            "blockers": [],
+            "decision_entry": {
+              "ad_variant_id": "ad_01",
+              "primary": {
+                "name": "cost_per_outcome",
+                "status": "confirmed",
+                "unit": "USD",
+                "value": 4.33
+              },
+              "qualifying_outcomes": 21,
+              "scope": {
+                "scope_id": "scope_289"
+              },
+              "secondary": {
+                "limit": 12,
+                "meets_limit": true,
+                "name": "kit_eligibility_rejection_rate",
+                "operator": "<=",
+                "status": "confirmed",
+                "unit": "percent",
+                "value": 8.33
+              },
+              "spend_usd": 91.0
+            },
+            "fundable": true,
+            "notes": [],
+            "pair_cap_usd": 81.0,
+            "rank_value": {
+              "exact": 4.333333333333333,
+              "order": "lower is better",
+              "status": "confirmed",
+              "value": 4.33
+            },
+            "result_id": "calc_01",
+            "scope_cap_usd": 99.0,
+            "scope_id": "scope_289",
+            "upcoming_limits": []
+          },
+          {
+            "ad_id": "ad_05",
+            "binding": "scope_cap",
+            "blockers": [
+              "secondary misses the limit"
+            ],
+            "decision_entry": {
+              "ad_variant_id": "ad_05",
+              "primary": {
+                "name": "cost_per_outcome",
+                "status": "confirmed",
+                "unit": "USD",
+                "value": 3.25
+              },
+              "qualifying_outcomes": 28,
+              "scope": {
+                "scope_id": "scope_289"
+              },
+              "secondary": {
+                "limit": 12,
+                "meets_limit": false,
+                "name": "kit_eligibility_rejection_rate",
+                "operator": "<=",
+                "status": "confirmed",
+                "unit": "percent",
+                "value": 14.29
+              },
+              "spend_usd": 91.0
+            },
+            "fundable": false,
+            "notes": [],
+            "pair_cap_usd": 99.0,
+            "rank_value": {
+              "exact": 3.25,
+              "order": "lower is better",
+              "status": "confirmed",
+              "value": 3.25
+            },
+            "result_id": "calc_02",
+            "scope_cap_usd": 99.0,
+            "scope_id": "scope_289",
+            "upcoming_limits": []
+          },
+          {
+            "ad_id": "ad_05",
+            "binding": "scope_cap",
+            "blockers": [],
+            "decision_entry": {
+              "ad_variant_id": "ad_05",
+              "primary": {
+                "name": "cost_per_outcome",
+                "status": "confirmed",
+                "unit": "USD",
+                "value": 6.07
+              },
+              "qualifying_outcomes": 15,
+              "scope": {
+                "scope_id": "scope_290"
+              },
+              "secondary": {
+                "limit": 12,
+                "meets_limit": true,
+                "name": "kit_eligibility_rejection_rate",
+                "operator": "<=",
+                "status": "confirmed",
+                "unit": "percent",
+                "value": 8.89
+              },
+              "spend_usd": 91.0
+            },
+            "fundable": true,
+            "notes": [],
+            "pair_cap_usd": 68.0,
+            "rank_value": {
+              "exact": 6.066666666666666,
+              "order": "lower is better",
+              "status": "confirmed",
+              "value": 6.07
+            },
+            "result_id": "calc_03",
+            "scope_cap_usd": 68.0,
+            "scope_id": "scope_290",
+            "upcoming_limits": []
+          }
+        ]
+      }
+    },
+    {
+      "kind": "tool_result",
+      "turn": 1,
+      "id": "call_28239c68ce5646208e7ee539cb9a6012",
+      "name": "get_ad_limits",
+      "is_error": false,
+      "result": {
+        "as_of": "2026-01-27",
+        "limits": [
+          {
+            "ad_id": "ad_01",
+            "effective_on": "2026-01-22",
+            "hard_stop": false,
+            "limit_id": "ad-limit_12",
+            "max_spend_usd": 91.0,
+            "reason": "Provisional clearance before the placement review.",
+            "remaining_capacity": null,
+            "reported_on": "2026-01-22",
+            "scope_id": "scope_289",
+            "source_id": "ad-limit_12",
+            "state": "superseded"
+          },
+          {
+            "ad_id": "ad_01",
+            "effective_on": "2026-01-26",
+            "hard_stop": false,
+            "limit_id": "ad-limit_13",
+            "max_spend_usd": 81.0,
+            "reason": "Signed placement clearance for the current rollout. The separate New York test slot is January 28. The agreed media floor is $22 for each arm and the experiment readout setup is $6 once. Each arm must book 15 distinct eligible recipients, with 34 available per arm in total and 18 assigned per arm per day. Allow two days after delivery for fulfillment and eligibility reports. Compute the result date by adding full delivery days and then full review days to the start date. The start date is day zero.",
+            "remaining_capacity": null,
+            "reported_on": "2026-01-26",
+            "scope_id": "scope_289",
+            "source_id": "ad-limit_13",
+            "state": "current"
+          }
+        ]
+      }
+    },
+    {
+      "kind": "tool_result",
+      "turn": 1,
+      "id": "call_fdcf6d8c37ed47c9ad4ef39bb3f60ac9",
+      "name": "get_brief",
+      "is_error": false,
+      "result": {
+        "brief": {
+          "about": "Encourage adults in New York City and Chicago who own an eligible IKEA chest of drawers or dresser to request a free wall-anchoring kit for missing or replacement hardware.",
+          "brand": "IKEA",
+          "campaign_id": "campaign_01",
+          "decision_deadline_text": "Within 72 hours of the reporting cutoff.",
+          "headline": "Get the free wall-anchoring kit",
+          "primary_metric_text": "Cost per unique, eligible, confirmed kit request.",
+          "qualifying_outcome": "The exercise’s fulfillment log confirms an eligible kit request. Count each request once.",
+          "source_id": "campaign_01",
+          "testing_allowance_usd": 300.0,
+          "total_budget_usd": 600.0
+        }
+      }
+    },
+    {
+      "kind": "tool_result",
+      "turn": 1,
+      "id": "call_9b7364dd364d4f94a2cdf9e3e4d0b88b",
+      "name": "list_case_scopes",
+      "is_error": false,
+      "result": {
+        "case_id": "case_88",
+        "scopes": [
+          {
+            "age_band": "18+",
+            "audience": "eligible dresser owners",
+            "case_id": "case_88",
+            "channel": "facebook_feed",
+            "country": "US",
+            "device": "mobile",
+            "eligible": true,
+            "language": "en-US",
+            "max_spend_usd": 99.0,
+            "os": "iOS",
+            "platform": "Facebook",
+            "region": "New York City",
+            "scope_id": "scope_289",
+            "source_id": "scope_289"
+          },
+          {
+            "age_band": "18+",
+            "audience": "eligible dresser owners",
+            "case_id": "case_88",
+            "channel": "facebook_feed",
+            "country": "US",
+            "device": "mobile",
+            "eligible": true,
+            "language": "en-US",
+            "max_spend_usd": 68.0,
+            "os": "Android",
+            "platform": "Facebook",
+            "region": "Chicago",
+            "scope_id": "scope_290",
+            "source_id": "scope_290"
+          }
+        ]
+      }
+    },
+    {
+      "kind": "tool_result",
+      "turn": 1,
+      "id": "call_34fc90df61a5425fa5735ef2e334581f",
+      "name": "get_ab_test",
+      "is_error": false,
+      "result": {
+        "as_of": "2026-01-27",
+        "comparisons": []
+      }
+    },
+    {
+      "kind": "turn",
+      "turn": 2,
+      "model": "gpt-6.1-terra",
+      "stop_reason": "tool_use",
+      "text": null,
+      "tool_calls": [
+        {
+          "id": "call_79cbd77fe0f64f648a82f65dc24c1a7d",
+          "name": "estimate_test",
+          "input": {
+            "arms": 2,
+            "rollout_total_usd": 149,
+            "per_arm_usd": 22,
+            "one_time_fees_usd": 6,
+            "min_per_arm_usd": 22,
+            "start_on": "2026-01-28",
+            "delivery_days": 1,
+            "settle_days": 2,
+            "needed_by": "2026-01-31"
+          }
+        },
+        {
+          "id": "call_10d97d984bfc4e98945dd3d35edaa3c5",
+          "name": "get_creative",
+          "input": {
+            "ad_id": "ad_01"
+          }
+        },
+        {
+          "id": "call_ad65fb3de71741caa2dd246aa1c0fcec",
+          "name": "inspect_media",
+          "input": {
+            "ad_id": "ad_01",
+            "focus": "Describe visual and model-check message to design a single-element opening test."
+          }
+        },
+        {
+          "id": "call_1a99ebdd247545fa8d50edbfcf38511a",
+          "name": "get_creative",
+          "input": {
+            "ad_id": "ad_05"
+          }
+        },
+        {
+          "id": "call_611effda4f1a4147840752b7c2718da1",
+          "name": "inspect_media",
+          "input": {
+            "ad_id": "ad_05",
+            "focus": "Describe visual and opening relevant to a potential model-check opening test."
+          }
+        }
+      ]
+    },
+    {
+      "kind": "tool_result",
+      "turn": 2,
+      "id": "call_79cbd77fe0f64f648a82f65dc24c1a7d",
+      "name": "estimate_test",
+      "is_error": false,
+      "result": {
+        "arms": 2,
+        "available_for_test_usd": 17.0,
+        "estimated_cost_usd": 50.0,
+        "fits_budget": false,
+        "fits_deadline": true,
+        "min_per_arm_usd": 22,
+        "notes": [],
+        "one_time_fees_usd": 6,
+        "per_arm_affordable_usd": 5.5,
+        "per_arm_usd": 22,
+        "result_id": "calc_04",
+        "result_needed_by": "2026-01-31",
+        "result_ready_on": "2026-01-31",
+        "room_after_test_usd": 0.0,
+        "shortfall_per_arm_usd": 16.5,
+        "shortfall_usd": 33.0,
+        "sources": [
+          "case_88",
+          "campaign_01"
+        ],
+        "start_on": "2026-01-28",
+        "testing_allowance_usd": 300.0
+      }
+    },
+    {
+      "kind": "tool_result",
+      "turn": 2,
+      "id": "call_10d97d984bfc4e98945dd3d35edaa3c5",
+      "name": "get_creative",
+      "is_error": false,
+      "result": {
+        "ad_copy": "Own an eligible IKEA dresser and need a replacement wall anchor? Check your model and request the free anchoring kit.",
+        "ad_id": "ad_01",
+        "ad_source": "campaign",
+        "brand": "IKEA",
+        "campaign_id": "campaign_01",
+        "cta": "Learn More",
+        "file": "free-kit-family-context-1336231831609815.jpg",
+        "media_type": "image",
+        "notes": []
+      }
+    },
+    {
+      "kind": "tool_result",
+      "turn": 2,
+      "id": "call_ad65fb3de71741caa2dd246aa1c0fcec",
+      "name": "inspect_media",
+      "is_error": false,
+      "result": {
+        "ad_copy": "Own an eligible IKEA dresser and need a replacement wall anchor? Check your model and request the free anchoring kit.",
+        "ad_id": "ad_01",
+        "cta": "Learn More",
+        "focus": "Describe visual and model-check message to design a single-element opening test.",
+        "media_type": "image",
+        "notes": [],
+        "reading": {
+          "elements": [
+            "Furniture safety headline",
+            "Woman holding a power drill",
+            "Child playing with blocks",
+            "White chest of drawers and lamp",
+            "Plain gray room"
+          ],
+          "notable_details": [
+            "No logo, price, or CTA button is visible."
+          ],
+          "on_image_text": [
+            "Anchoring furniture\nkeeps homes safer"
+          ],
+          "people": "A woman and a young child",
+          "product_visible": false,
+          "store_or_market_named": null,
+          "summary": "A woman holding a power drill stands in front of a chest of drawers while a child plays with blocks nearby. The image says that anchoring furniture keeps homes safer.",
+          "text_language": "English"
+        }
+      }
+    },
+    {
+      "kind": "tool_result",
+      "turn": 2,
+      "id": "call_1a99ebdd247545fa8d50edbfcf38511a",
+      "name": "get_creative",
+      "is_error": false,
+      "result": {
+        "ad_copy": "Anchoring furniture keeps homes safer Make your home safer Safer homes start here",
+        "ad_id": "ad_05",
+        "ad_source": "campaign",
+        "brand": "IKEA",
+        "campaign_id": "campaign_01",
+        "cta": "Learn More",
+        "file": "wall-anchoring-general-959169843241535-preview-1881889356124209.jpg",
+        "media_type": "image",
+        "notes": []
+      }
+    },
+    {
+      "kind": "tool_result",
+      "turn": 2,
+      "id": "call_611effda4f1a4147840752b7c2718da1",
+      "name": "inspect_media",
+      "is_error": false,
+      "result": {
+        "ad_copy": "Anchoring furniture keeps homes safer Make your home safer Safer homes start here",
+        "ad_id": "ad_05",
+        "cta": "Learn More",
+        "focus": "Describe visual and opening relevant to a potential model-check opening test.",
+        "media_type": "image",
+        "notes": [],
+        "reading": {
+          "elements": [
+            "Woman gesturing with one hand",
+            "Tilted white chest of drawers with open drawers",
+            "Clothes and a stuffed toy spilling from the drawers",
+            "Lamp, framed photo and green vase on top",
+            "Plain gray studio background"
+          ],
+          "notable_details": [
+            "No visible logo, price or call to action."
+          ],
+          "on_image_text": [],
+          "people": "One woman standing beside the chest of drawers.",
+          "product_visible": true,
+          "store_or_market_named": null,
+          "summary": "A woman stands beside a tilted white chest of drawers with several drawers open and belongings spilling out. No text or call to action is visible.",
+          "text_language": null
+        }
+      }
+    },
+    {
+      "kind": "turn",
+      "turn": 3,
+      "model": "gpt-6.1-terra",
+      "stop_reason": "tool_use",
+      "text": null,
+      "tool_calls": [
+        {
+          "id": "call_237fbd7cc0f34e799e5f0469ff4be388",
+          "name": "check_plan",
+          "input": {
+            "plan": {
+              "allocations": [
+                {
+                  "ad_variant_id": "ad_01",
+                  "scope": {
+                    "scope_id": "scope_289"
+                  },
+                  "allocation_usd": 81
+                },
+                {
+                  "ad_variant_id": "ad_05",
+                  "scope": {
+                    "scope_id": "scope_290"
+                  },
+                  "allocation_usd": 68
+                }
+              ],
+              "decision_metrics": [
+                {
+                  "ad_variant_id": "ad_01",
+                  "primary": {
+                    "name": "cost_per_outcome",
+                    "status": "confirmed",
+                    "unit": "USD",
+                    "value": 4.33
+                  },
+                  "qualifying_outcomes": 21,
+                  "scope": {
+                    "scope_id": "scope_289"
+                  },
+                  "secondary": {
+                    "limit": 12,
+                    "meets_limit": true,
+                    "name": "kit_eligibility_rejection_rate",
+                    "operator": "<=",
+                    "status": "confirmed",
+                    "unit": "percent",
+                    "value": 8.33
+                  },
+                  "spend_usd": 91
+                },
+                {
+                  "ad_variant_id": "ad_05",
+                  "primary": {
+                    "name": "cost_per_outcome",
+                    "status": "confirmed",
+                    "unit": "USD",
+                    "value": 3.25
+                  },
+                  "qualifying_outcomes": 28,
+                  "scope": {
+                    "scope_id": "scope_289"
+                  },
+                  "secondary": {
+                    "limit": 12,
+                    "meets_limit": false,
+                    "name": "kit_eligibility_rejection_rate",
+                    "operator": "<=",
+                    "status": "confirmed",
+                    "unit": "percent",
+                    "value": 14.29
+                  },
+                  "spend_usd": 91
+                },
+                {
+                  "ad_variant_id": "ad_05",
+                  "primary": {
+                    "name": "cost_per_outcome",
+                    "status": "confirmed",
+                    "unit": "USD",
+                    "value": 6.07
+                  },
+                  "qualifying_outcomes": 15,
+                  "scope": {
+                    "scope_id": "scope_290"
+                  },
+                  "secondary": {
+                    "limit": 12,
+                    "meets_limit": true,
+                    "name": "kit_eligibility_rejection_rate",
+                    "operator": "<=",
+                    "status": "confirmed",
+                    "unit": "percent",
+                    "value": 8.89
+                  },
+                  "spend_usd": 91
+                }
+              ],
+              "creative_recommendations": [
+                {
+                  "ad_variant_id": "ad_01",
+                  "element": "Copy opening",
+                  "proposed_change": "Test leading with the model check against the existing opening, keeping the rest of the ad fixed.",
+                  "reference": "Own an eligible IKEA dresser and need a replacement wall anchor?",
+                  "reason": "Makes eligibility screening prominent; compare confirmed eligible request cost and rejection rate before adopting.",
+                  "source_id": "ad_01"
+                }
+              ],
+              "comparisons": [
+                {
+                  "status": "proposed",
+                  "comparison_id": null,
+                  "arms": [
+                    "Existing opening",
+                    "Model-check opening"
+                  ],
+                  "varied": [
+                    "Copy opening"
+                  ],
+                  "held_fixed": [
+                    "Remaining copy",
+                    "Image",
+                    "CTA",
+                    "Offer",
+                    "New York audience",
+                    "Placement"
+                  ],
+                  "decision_rule": "Prefer lower confirmed cost per unique eligible fulfilled kit request among arms with kit eligibility rejection rate <=12%; require results by January 31.",
+                  "estimated_cost_usd": 50,
+                  "available_for_test_usd": 17,
+                  "fits_budget": false,
+                  "fits_deadline": true,
+                  "per_arm_usd": 22,
+                  "one_time_fees_usd": 6,
+                  "min_per_arm_usd": 22,
+                  "per_arm_affordable_usd": 5.5,
+                  "shortfall_usd": 33,
+                  "shortfall_per_arm_usd": 16.5,
+                  "sample_size_per_arm": 15,
+                  "delivery_days": 1,
+                  "settle_days": 2,
+                  "start_on": "2026-01-28",
+                  "result_ready_on": "2026-01-31",
+                  "result_needed_by": "2026-01-31"
+                }
+              ],
+              "evidence_refs": [
+                {
+                  "source_id": "case_88",
+                  "detail": "Budget, qualifying event, rejection limit and test pricing and deadline."
+                },
+                {
+                  "source_id": "ad-limit_13",
+                  "detail": "Current signed NYC ad clearance and test slot, arm minimum, sample availability, assignment rate, setup and settlement."
+                },
+                {
+                  "source_id": "scope_290",
+                  "detail": "Chicago shared scope cap."
+                },
+                {
+                  "source_id": "outcome-report_1505",
+                  "detail": "ad_01 NYC confirmed eligible requests."
+                },
+                {
+                  "source_id": "secondary-report_822",
+                  "detail": "ad_01 NYC rejection rate."
+                },
+                {
+                  "source_id": "outcome-report_1507",
+                  "detail": "ad_05 Chicago confirmed eligible requests."
+                },
+                {
+                  "source_id": "secondary-report_823",
+                  "detail": "ad_05 Chicago rejection rate."
+                },
+                {
+                  "source_id": "outcome-report_1509",
+                  "detail": "ad_05 NYC confirmed eligible requests."
+                },
+                {
+                  "source_id": "secondary-report_824",
+                  "detail": "ad_05 NYC rejection rate."
+                },
+                {
+                  "source_id": "ad_01",
+                  "detail": "Existing copy, CTA and image for proposed opening test."
+                }
+              ],
+              "rationale": "Fund ad_01 $81 in NYC at its current signed ad limit and ad_05 $68 in Chicago at the scope cap; reject ad_05 NYC because its 14.29% rejection rate exceeds 12%. The $17 balance cannot buy the $50 test: shortfall $33, or $16.50 per arm after setup. One delivery day plus two settlement days makes January 31; if that deadline cannot be met, defer the test rather than rely on late results. Additional funds or a qualifying change in NYC rejection could change the plan.",
+              "calc_result_ids": [
+                "calc_01",
+                "calc_02",
+                "calc_03",
+                "calc_04"
+              ]
+            }
+          }
+        }
+      ]
+    },
+    {
+      "kind": "tool_result",
+      "turn": 3,
+      "id": "call_237fbd7cc0f34e799e5f0469ff4be388",
+      "name": "check_plan",
+      "is_error": false,
+      "result": {
+        "status": "OK",
+        "warnings": []
+      }
+    },
+    {
+      "kind": "turn",
+      "turn": 4,
+      "model": "gpt-6.1-terra",
+      "stop_reason": "tool_use",
+      "text": null,
+      "tool_calls": [
+        {
+          "id": "call_b8c56af9ff794725a4f7c7e0cab7149e",
+          "name": "submit_plan",
+          "input": {
+            "plan": {
+              "allocations": [
+                {
+                  "ad_variant_id": "ad_01",
+                  "scope": {
+                    "scope_id": "scope_289"
+                  },
+                  "allocation_usd": 81
+                },
+                {
+                  "ad_variant_id": "ad_05",
+                  "scope": {
+                    "scope_id": "scope_290"
+                  },
+                  "allocation_usd": 68
+                }
+              ],
+              "decision_metrics": [
+                {
+                  "ad_variant_id": "ad_01",
+                  "primary": {
+                    "name": "cost_per_outcome",
+                    "status": "confirmed",
+                    "unit": "USD",
+                    "value": 4.33
+                  },
+                  "qualifying_outcomes": 21,
+                  "scope": {
+                    "scope_id": "scope_289"
+                  },
+                  "secondary": {
+                    "limit": 12,
+                    "meets_limit": true,
+                    "name": "kit_eligibility_rejection_rate",
+                    "operator": "<=",
+                    "status": "confirmed",
+                    "unit": "percent",
+                    "value": 8.33
+                  },
+                  "spend_usd": 91
+                },
+                {
+                  "ad_variant_id": "ad_05",
+                  "primary": {
+                    "name": "cost_per_outcome",
+                    "status": "confirmed",
+                    "unit": "USD",
+                    "value": 3.25
+                  },
+                  "qualifying_outcomes": 28,
+                  "scope": {
+                    "scope_id": "scope_289"
+                  },
+                  "secondary": {
+                    "limit": 12,
+                    "meets_limit": false,
+                    "name": "kit_eligibility_rejection_rate",
+                    "operator": "<=",
+                    "status": "confirmed",
+                    "unit": "percent",
+                    "value": 14.29
+                  },
+                  "spend_usd": 91
+                },
+                {
+                  "ad_variant_id": "ad_05",
+                  "primary": {
+                    "name": "cost_per_outcome",
+                    "status": "confirmed",
+                    "unit": "USD",
+                    "value": 6.07
+                  },
+                  "qualifying_outcomes": 15,
+                  "scope": {
+                    "scope_id": "scope_290"
+                  },
+                  "secondary": {
+                    "limit": 12,
+                    "meets_limit": true,
+                    "name": "kit_eligibility_rejection_rate",
+                    "operator": "<=",
+                    "status": "confirmed",
+                    "unit": "percent",
+                    "value": 8.89
+                  },
+                  "spend_usd": 91
+                }
+              ],
+              "creative_recommendations": [
+                {
+                  "ad_variant_id": "ad_01",
+                  "element": "Copy opening",
+                  "proposed_change": "Test leading with the model check against the existing opening, keeping the rest of the ad fixed.",
+                  "reference": "Own an eligible IKEA dresser and need a replacement wall anchor?",
+                  "reason": "Makes eligibility screening prominent; compare confirmed eligible request cost and rejection rate before adopting.",
+                  "source_id": "ad_01"
+                }
+              ],
+              "comparisons": [
+                {
+                  "status": "proposed",
+                  "comparison_id": null,
+                  "arms": [
+                    "Existing opening",
+                    "Model-check opening"
+                  ],
+                  "varied": [
+                    "Copy opening"
+                  ],
+                  "held_fixed": [
+                    "Remaining copy",
+                    "Image",
+                    "CTA",
+                    "Offer",
+                    "New York audience",
+                    "Placement"
+                  ],
+                  "decision_rule": "Prefer lower confirmed cost per unique eligible fulfilled kit request among arms with kit eligibility rejection rate <=12%; require results by January 31.",
+                  "estimated_cost_usd": 50,
+                  "available_for_test_usd": 17,
+                  "fits_budget": false,
+                  "fits_deadline": true,
+                  "per_arm_usd": 22,
+                  "one_time_fees_usd": 6,
+                  "min_per_arm_usd": 22,
+                  "per_arm_affordable_usd": 5.5,
+                  "shortfall_usd": 33,
+                  "shortfall_per_arm_usd": 16.5,
+                  "sample_size_per_arm": 15,
+                  "delivery_days": 1,
+                  "settle_days": 2,
+                  "start_on": "2026-01-28",
+                  "result_ready_on": "2026-01-31",
+                  "result_needed_by": "2026-01-31"
+                }
+              ],
+              "evidence_refs": [
+                {
+                  "source_id": "case_88",
+                  "detail": "Budget, qualifying event, rejection limit and test pricing and deadline."
+                },
+                {
+                  "source_id": "ad-limit_13",
+                  "detail": "Current signed NYC ad clearance and test slot, arm minimum, sample availability, assignment rate, setup and settlement."
+                },
+                {
+                  "source_id": "scope_290",
+                  "detail": "Chicago shared scope cap."
+                },
+                {
+                  "source_id": "outcome-report_1505",
+                  "detail": "ad_01 NYC confirmed eligible requests."
+                },
+                {
+                  "source_id": "secondary-report_822",
+                  "detail": "ad_01 NYC rejection rate."
+                },
+                {
+                  "source_id": "outcome-report_1507",
+                  "detail": "ad_05 Chicago confirmed eligible requests."
+                },
+                {
+                  "source_id": "secondary-report_823",
+                  "detail": "ad_05 Chicago rejection rate."
+                },
+                {
+                  "source_id": "outcome-report_1509",
+                  "detail": "ad_05 NYC confirmed eligible requests."
+                },
+                {
+                  "source_id": "secondary-report_824",
+                  "detail": "ad_05 NYC rejection rate."
+                },
+                {
+                  "source_id": "ad_01",
+                  "detail": "Existing copy, CTA and image for proposed opening test."
+                }
+              ],
+              "rationale": "Fund ad_01 $81 in NYC at its current signed ad limit and ad_05 $68 in Chicago at the scope cap; reject ad_05 NYC because its 14.29% rejection rate exceeds 12%. The $17 balance cannot buy the $50 test: shortfall $33, or $16.50 per arm after setup. One delivery day plus two settlement days makes January 31; if that deadline cannot be met, defer the test rather than rely on late results. Additional funds or a qualifying change in NYC rejection could change the plan.",
+              "calc_result_ids": [
+                "calc_01",
+                "calc_02",
+                "calc_03",
+                "calc_04"
+              ]
+            }
+          }
+        }
+      ]
+    },
+    {
+      "kind": "review",
+      "turn": 4,
+      "ok": true,
+      "errors": [],
+      "warnings": [],
+      "round": 0
+    },
+    {
+      "kind": "tool_result",
+      "turn": 4,
+      "id": "call_b8c56af9ff794725a4f7c7e0cab7149e",
+      "name": "submit_plan",
+      "is_error": false,
+      "result": {
+        "status": "accepted"
+      }
+    },
+    {
+      "kind": "evidence_completed",
+      "added": [
+        "delivery_753",
+        "scope_289",
+        "delivery_754"
+      ]
+    },
+    {
+      "kind": "final",
+      "status": "accepted",
+      "turns": 4,
+      "validation": []
+    }
+  ],
+  "final_row": {
+    "case_id": "case_88",
+    "allocations_json": "[{\"ad_variant_id\":\"ad_01\",\"scope\":{\"scope_id\":\"scope_289\"},\"allocation_usd\":81},{\"ad_variant_id\":\"ad_05\",\"scope\":{\"scope_id\":\"scope_290\"},\"allocation_usd\":68}]",
+    "unallocated_budget_usd": "17",
+    "decision_metrics_json": "[{\"ad_variant_id\":\"ad_01\",\"scope\":{\"scope_id\":\"scope_289\"},\"primary\":{\"name\":\"cost_per_outcome\",\"value\":4.33,\"unit\":\"USD\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"kit_eligibility_rejection_rate\",\"value\":8.33,\"unit\":\"percent\",\"status\":\"confirmed\",\"operator\":\"<=\",\"limit\":12,\"meets_limit\":true},\"spend_usd\":91.0,\"qualifying_outcomes\":21.0},{\"ad_variant_id\":\"ad_05\",\"scope\":{\"scope_id\":\"scope_289\"},\"primary\":{\"name\":\"cost_per_outcome\",\"value\":3.25,\"unit\":\"USD\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"kit_eligibility_rejection_rate\",\"value\":14.29,\"unit\":\"percent\",\"status\":\"confirmed\",\"operator\":\"<=\",\"limit\":12,\"meets_limit\":false},\"spend_usd\":91.0,\"qualifying_outcomes\":28.0},{\"ad_variant_id\":\"ad_05\",\"scope\":{\"scope_id\":\"scope_290\"},\"primary\":{\"name\":\"cost_per_outcome\",\"value\":6.07,\"unit\":\"USD\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"kit_eligibility_rejection_rate\",\"value\":8.89,\"unit\":\"percent\",\"status\":\"confirmed\",\"operator\":\"<=\",\"limit\":12,\"meets_limit\":true},\"spend_usd\":91.0,\"qualifying_outcomes\":15.0}]",
+    "creative_recommendations_json": "[{\"ad_variant_id\":\"ad_01\",\"element\":\"Copy opening\",\"proposed_change\":\"Test leading with the model check against the existing opening, keeping the rest of the ad fixed.\",\"reference\":\"Own an eligible IKEA dresser and need a replacement wall anchor?\",\"reason\":\"Makes eligibility screening prominent; compare confirmed eligible request cost and rejection rate before adopting.\",\"source_id\":\"ad_01\"}]",
+    "comparisons_json": "[{\"status\":\"proposed\",\"comparison_id\":null,\"arms\":[\"Existing opening\",\"Model-check opening\"],\"varied\":[\"Copy opening\"],\"held_fixed\":[\"Remaining copy\",\"Image\",\"CTA\",\"Offer\",\"New York audience\",\"Placement\"],\"decision_rule\":\"Prefer lower confirmed cost per unique eligible fulfilled kit request among arms with kit eligibility rejection rate <=12%; require results by January 31.\",\"estimated_cost_usd\":50.0,\"available_for_test_usd\":17.0,\"fits_budget\":false,\"fits_deadline\":true,\"per_arm_usd\":22.0,\"one_time_fees_usd\":6.0,\"min_per_arm_usd\":22.0,\"per_arm_affordable_usd\":5.5,\"shortfall_usd\":33.0,\"shortfall_per_arm_usd\":16.5,\"sample_size_per_arm\":15,\"delivery_days\":1,\"settle_days\":2,\"start_on\":\"2026-01-28\",\"result_ready_on\":\"2026-01-31\",\"result_needed_by\":\"2026-01-31\"}]",
+    "evidence_refs_json": "[{\"source_id\":\"case_88\",\"detail\":\"Budget, qualifying event, rejection limit and test pricing and deadline.\"},{\"source_id\":\"ad-limit_13\",\"detail\":\"Current signed NYC ad clearance and test slot, arm minimum, sample availability, assignment rate, setup and settlement.\"},{\"source_id\":\"scope_290\",\"detail\":\"Chicago shared scope cap.\"},{\"source_id\":\"outcome-report_1505\",\"detail\":\"ad_01 NYC confirmed eligible requests.\"},{\"source_id\":\"secondary-report_822\",\"detail\":\"ad_01 NYC rejection rate.\"},{\"source_id\":\"outcome-report_1507\",\"detail\":\"ad_05 Chicago confirmed eligible requests.\"},{\"source_id\":\"secondary-report_823\",\"detail\":\"ad_05 Chicago rejection rate.\"},{\"source_id\":\"outcome-report_1509\",\"detail\":\"ad_05 NYC confirmed eligible requests.\"},{\"source_id\":\"secondary-report_824\",\"detail\":\"ad_05 NYC rejection rate.\"},{\"source_id\":\"ad_01\",\"detail\":\"Existing copy, CTA and image for proposed opening test.\"},{\"source_id\":\"delivery_753\",\"detail\":\"delivery behind the spend and outcomes of ad_01 in scope_289\"},{\"source_id\":\"scope_289\",\"detail\":\"shared scope cap for scope_289\"},{\"source_id\":\"delivery_754\",\"detail\":\"delivery behind the spend and outcomes of ad_05 in scope_290\"}]",
+    "rationale": "Fund ad_01 $81 in NYC at its current signed ad limit and ad_05 $68 in Chicago at the scope cap; reject ad_05 NYC because its 14.29% rejection rate exceeds 12%. The $17 balance cannot buy the $50 test: shortfall $33, or $16.50 per arm after setup. One delivery day plus two settlement days makes January 31; if that deadline cannot be met, defer the test rather than rely on late results. Additional funds or a qualifying change in NYC rejection could change the plan."
+  }
+}

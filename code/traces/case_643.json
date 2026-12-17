@@ -1,0 +1,1228 @@
+{
+  "case_id": "case_643",
+  "run_id": "20261213T082651Z-d322f2",
+  "calls": [
+    {
+      "role": "understand",
+      "model": "gpt-6.1-terra",
+      "case_id": "case_643",
+      "input_tokens": 444,
+      "output_tokens": 352,
+      "cache_creation_input_tokens": 0,
+      "cache_read_input_tokens": 2027,
+      "batch": false,
+      "cache_hit": false,
+      "latency_ms": 5345,
+      "stop_reason": "end_turn",
+      "prompt_hash": "b797a9c4ec3fb6e582756771854868cbd452d4293919122f5d15a6e5495c36e9",
+      "run_id": "20261213T082651Z-d322f2"
+    },
+    {
+      "role": "agent",
+      "model": "gpt-6.1-terra",
+      "case_id": "case_643",
+      "input_tokens": 1568,
+      "output_tokens": 222,
+      "cache_creation_input_tokens": 0,
+      "cache_read_input_tokens": 4642,
+      "batch": false,
+      "cache_hit": false,
+      "latency_ms": 3685,
+      "stop_reason": "tool_use",
+      "prompt_hash": "58204a21b38da5cd5ee2c9d5c0cebc4c6f4c342fc1786b01b4f75302a6580da4",
+      "run_id": "20261213T082651Z-d322f2"
+    },
+    {
+      "role": "ab_text",
+      "model": "gpt-6.1-terra",
+      "case_id": "case_643",
+      "input_tokens": 809,
+      "output_tokens": 99,
+      "cache_creation_input_tokens": 0,
+      "cache_read_input_tokens": 0,
+      "batch": false,
+      "cache_hit": false,
+      "latency_ms": 2673,
+      "stop_reason": "end_turn",
+      "prompt_hash": "2ec1fbabfe2720366da89d7b9d36b5784f25eb8759283cdc03f42bd033845024",
+      "run_id": "20261213T082651Z-d322f2"
+    },
+    {
+      "role": "agent",
+      "model": "gpt-6.1-terra",
+      "case_id": "case_643",
+      "input_tokens": 2941,
+      "output_tokens": 154,
+      "cache_creation_input_tokens": 0,
+      "cache_read_input_tokens": 6207,
+      "batch": false,
+      "cache_hit": false,
+      "latency_ms": 3038,
+      "stop_reason": "tool_use",
+      "prompt_hash": "c562d1956c73860338de1e223b53563b47ab8620d6cba69d9854a82a5c1fe701",
+      "run_id": "20261213T082651Z-d322f2"
+    },
+    {
+      "role": "agent",
+      "model": "gpt-6.1-terra",
+      "case_id": "case_643",
+      "input_tokens": 593,
+      "output_tokens": 939,
+      "cache_creation_input_tokens": 0,
+      "cache_read_input_tokens": 9145,
+      "batch": false,
+      "cache_hit": false,
+      "latency_ms": 11731,
+      "stop_reason": "tool_use",
+      "prompt_hash": "2e7e18fd62d8ef583b885cf7e51d2cc0c943ef23d1da4a4c82968f02981f1ec7",
+      "run_id": "20261213T082651Z-d322f2"
+    },
+    {
+      "role": "agent",
+      "model": "gpt-6.1-terra",
+      "case_id": "case_643",
+      "input_tokens": 765,
+      "output_tokens": 743,
+      "cache_creation_input_tokens": 0,
+      "cache_read_input_tokens": 9735,
+      "batch": false,
+      "cache_hit": false,
+      "latency_ms": 9664,
+      "stop_reason": "tool_use",
+      "prompt_hash": "7bc04c7fc2d5fde2848d98330f8631e3bffa3b198989a04fac9cb9faa0d7829f",
+      "run_id": "20261213T082651Z-d322f2"
+    }
+  ],
+  "notes": [],
+  "request": {
+    "case_id": "case_643",
+    "campaign_id": "campaign_23",
+    "question": "Stripe must commit today’s budget for the US Eastern Payment Link rollout. Both English and Spanish arms used the same video. Find the latest routing audit for the Spanish delivery. It covers a fixed 100-checkout cohort: 98 have been adjudicated and two are unresolved. The reconciler confirmed that each unresolved checkout can add at most one misroute and that the denominator stays 100. The audit handoff records 1 misroutes among the 98 adjudicated checkouts. Require the Spanish variant’s worst-case rate to be at or below the 2% limit before spending today. For today’s authorization, assume no new reports after the request cutoff. Report the best- and worst-case rates, the most additional misroutes the option can tolerate, and what evidence would change your decision. Credit the merchant’s first completed checkout on the assigned Payment Link in test mode.",
+    "as_of": "2026-10-24",
+    "decision_deadline": "2026-10-27",
+    "budget_usd": 140.0,
+    "objective": "cost_per_outcome",
+    "success_event": "first_completed_assigned_test_mode_checkout",
+    "outcome_value_usd": null,
+    "incentive_cost_usd": null,
+    "secondary_metric": "live_mode_misrouting_rate",
+    "secondary_operator": "<=",
+    "secondary_limit_pct": 2.0,
+    "request_set": "scored",
+    "source_id": "case_643"
+  },
+  "facts": {
+    "asks": [
+      {
+        "kind": "allocation",
+        "description": "Decide today's budget authorization for the US Eastern Payment Link rollout, requiring the Spanish variant's worst-case misrouting rate to be at or below 2%."
+      },
+      {
+        "kind": "other",
+        "description": "Find the latest routing audit for Spanish delivery and report best- and worst-case rates for the fixed 100-checkout cohort: 98 adjudicated, 2 unresolved, and 1 adjudicated misroute. Each unresolved checkout can add at most 1 misroute; the denominator remains 100."
+      },
+      {
+        "kind": "cushion_pp",
+        "description": "Report the most additional misroutes the Spanish option can tolerate under the 2% limit."
+      },
+      {
+        "kind": "other",
+        "description": "Explain what evidence would change the authorization decision."
+      }
+    ],
+    "value_terms": [],
+    "test_pricing": null,
+    "result_needed_by": null,
+    "directives": {
+      "single_lead": false,
+      "max_placements": null,
+      "named_markets": [
+        "US Eastern"
+      ],
+      "fill_to_cap": false,
+      "reserve_usd": null,
+      "single_block": false,
+      "other": [
+        "Assume no new reports after the request cutoff.",
+        "English and Spanish arms used the same video."
+      ]
+    },
+    "block_quotes": [],
+    "projection_rule": null,
+    "counting_rule": "Credit the merchant's first completed checkout on the assigned Payment Link in test mode.",
+    "named_ads": [
+      "ad_107",
+      "ad_191"
+    ],
+    "named_scopes": [
+      "scope_1464"
+    ],
+    "stated_secondary_window_days": null
+  },
+  "overview": "# Campaign block\ncampaign_id: campaign_23\nbrand: Stripe\nheadline: Get merchants to complete their first Payment Link checkout\nabout: Get small merchants in the US Eastern and Pacific time zones to complete their first Stripe Payment Link checkout in test mode. Each merchant uses the assigned test exercise.\nprimary metric: Cost per completed test checkout.\nqualifying outcome: The first completed Stripe test checkout on the Payment Link for the assigned exercise.\ntotal budget usd: 620 | testing allowance usd: 310\ndecision deadline: Within three days of the reporting cutoff, using settled test-mode events.\n\n## Campaign ads (ad_id | media | cta | copy)\n- ad_107 | video | Sign Up | Try the Payment Link workflow in test mode. Share your link, open it as a customer, and complete your first test checkout.\n- ad_108 | video | Sign Up | Start with a Payment Link instead of building a checkout page. Create a link and try a payment in Stripe test mode.\n- ad_111 | video | Sign Up | Create a payment link and share with your customers across multiple channels. Get started with Stripe\n- ad_112 | video | Sign Up | Get paid today with no code, no website. Launch today\n- ad_177 | video | Sign Up | Open the assigned Payment Link in test mode before starting checkout.\nTry the Payment Link workflow in test mode. Share your link, open it as a customer, and complete your first test checkout.\n- ad_178 | video | Learn More | Open the assigned Payment Link in test mode before starting checkout.\nTry the Payment Link workflow in test mode. Share your link, open it as a customer, and complete your first test checkout.\n- ad_191 | video | Sign Up | Prueba el proceso de Payment Link en modo de prueba. Comparte tu enlace, ábrelo como si fueras un cliente y completa tu primer pago de prueba.\n- ad_204 | video | Learn More | Use the assigned Stripe Payment Link to complete a test-mode checkout.\n- ad_205 | video | Sign Up | Use the assigned Stripe Payment Link to complete a test-mode checkout.\n\n## Peer ads, benchmarks only, never funded (ad_id | brand | media | cta | copy)\n- ad_109 | Square | image | Learn More | Automate billing by storing customer cards on file — which means you get paid faster. Get Square Invoices now.\n- ad_110 | Square | image | See details | Square makes it easy to get your business set up and ready to take payments. Sign up and start selling today.\n\n# Case block\ncase_id: case_643 | as_of: 2026-10-24 | decision_deadline: 2026-10-27\nbudget_usd: 140 | objective: cost_per_outcome | success_event: first_completed_assigned_test_mode_checkout\noutcome_value_usd: - | incentive_cost_usd: -\nsecondary: live_mode_misrouting_rate <= 2 percent\nquestion: Stripe must commit today’s budget for the US Eastern Payment Link rollout. Both English and Spanish arms used the same video. Find the latest routing audit for the Spanish delivery. It covers a fixed 100-checkout cohort: 98 have been adjudicated and two are unresolved. The reconciler confirmed that each unresolved checkout can add at most one misroute and that the denominator stays 100. The audit handoff records 1 misroutes among the 98 adjudicated checkouts. Require the Spanish variant’s worst-case rate to be at or below the 2% limit before spending today. For today’s authorization, assume no new reports after the request cutoff. Report the best- and worst-case rates, the most additional misroutes the option can tolerate, and what evidence would change your decision. Credit the merchant’s first completed checkout on the assigned Payment Link in test mode.\n\n## Request facts (checked against the case)\n{\"asks\":[{\"kind\":\"allocation\",\"description\":\"Decide today's budget authorization for the US Eastern Payment Link rollout, requiring the Spanish variant's worst-case misrouting rate to be at or below 2%.\"},{\"kind\":\"other\",\"description\":\"Find the latest routing audit for Spanish delivery and report best- and worst-case rates for the fixed 100-checkout cohort: 98 adjudicated, 2 unresolved, and 1 adjudicated misroute. Each unresolved checkout can add at most 1 misroute; the denominator remains 100.\"},{\"kind\":\"cushion_pp\",\"description\":\"Report the most additional misroutes the Spanish option can tolerate under the 2% limit.\"},{\"kind\":\"other\",\"description\":\"Explain what evidence would change the authorization decision.\"}],\"directives\":{\"named_markets\":[\"US Eastern\"],\"other\":[\"Assume no new reports after the request cutoff.\",\"English and Spanish arms used the same video.\"]},\"counting_rule\":\"Credit the merchant's first completed checkout on the assigned Payment Link in test mode.\",\"named_ads\":[\"ad_107\",\"ad_191\"],\"named_scopes\":[\"scope_1464\"]}\n\n## Client scopes (scope_id | eligible | scope cap usd | country | region | audience | platform | channel | device | os | language | age band)\n- scope_1464 | yes | 140 | US | US Eastern | eligible small merchants in the test exercise. Preferred language: Spanish | Facebook | facebook_feed | desktop | web | es-US | 18+\n- scope_1465 | no | - | US | US Pacific | eligible small merchants in the test exercise | Facebook | facebook_feed | desktop | web | en-US | 18+\n\n## Deliveries (delivery_id | ad | scope | date | spend usd | impressions | clicks | first_completed_assigned_test_mode_checkout: status count report | live_mode_misrouting_rate: status numerator/denominator report)\n- delivery_2485 | ad_107 | scope_1464 | 2026-10-13 | 112.7 | 6061 | 263 | confirmed 14 outcome-report_5206 | confirmed 1/101 secondary-report_2496\n- delivery_2486 | ad_191 | scope_1464 | 2026-10-13 | 112.7 | 6061 | 312 | confirmed 28 outcome-report_5208 | pending -/100 secondary-report_2497\n- delivery_2487 | ad_108 | scope_1465 | 2026-10-13 | 95.79 | 5558 | 381 | confirmed 33 outcome-report_5210 | confirmed 1/89 secondary-report_2498\n\n## Ad limits (limit_id | ad | scope | state | max spend usd | remaining capacity | effective | reason)\n- none\n\n## A/B tests touching this case (comparison_id: arm_id -> delivery_id; changed; held fixed)\n- ab-test_643: arm_01 -> delivery_2485, arm_02 -> delivery_2486; changed: This is the Stripe control in US Eastern. Arm B contains the change. Primary ad copy language from English to Spanish. The caption opens with “Try the Payment Link workflow in test mode. Share your link, open it as a customer, and complete your…” The button reads “Sign Up”.; held fixed: The Stripe control ran on Facebook feed in US Eastern on 2026-10-13. Both arms shared audience eligibility, platform and placement, delivery dates, media asset, offer, destination, CTA label, and total arm spend.\n\n## Video segment reports available (delivery_id: rows)\n- none",
+  "events": [
+    {
+      "kind": "turn",
+      "turn": 1,
+      "model": "gpt-6.1-terra",
+      "stop_reason": "tool_use",
+      "text": null,
+      "tool_calls": [
+        {
+          "id": "call_a3c9c8bd5ff442e38bac1a3fae9657b6",
+          "name": "compute_all_pairs",
+          "input": {}
+        },
+        {
+          "id": "call_e064c7f057d24166a79faea7320e4a14",
+          "name": "get_secondary",
+          "input": {
+            "delivery_id": "delivery_2486",
+            "metric": "live_mode_misrouting_rate"
+          }
+        },
+        {
+          "id": "call_24c2e521c40d4b4f87d9c96cbac4eba7",
+          "name": "analyze_ab_test",
+          "input": {
+            "comparison_id": "ab-test_643"
+          }
+        },
+        {
+          "id": "call_04027685feb14cbd9a59db6cb6dea2a6",
+          "name": "get_ab_test",
+          "input": {
+            "comparison_id": "ab-test_643"
+          }
+        },
+        {
+          "id": "call_d4843ccbea864528aefe19e94d4e254a",
+          "name": "get_creative",
+          "input": {
+            "ad_id": "ad_107"
+          }
+        },
+        {
+          "id": "call_f3d9ead7359046d79964bdb5bb28e959",
+          "name": "get_creative",
+          "input": {
+            "ad_id": "ad_191"
+          }
+        },
+        {
+          "id": "call_e15efcdd670d4e08bf45725d3fe79ce7",
+          "name": "list_case_scopes",
+          "input": {
+            "case_id": "case_643"
+          }
+        },
+        {
+          "id": "call_f452f17e31a14e9aa762055ab827c2e3",
+          "name": "get_outcomes",
+          "input": {
+            "delivery_id": "delivery_2486"
+          }
+        },
+        {
+          "id": "call_4b32ccab5d6840baafb9f1d7a52fa447",
+          "name": "get_outcomes",
+          "input": {
+            "delivery_id": "delivery_2485"
+          }
+        }
+      ]
+    },
+    {
+      "kind": "tool_result",
+      "turn": 1,
+      "id": "call_a3c9c8bd5ff442e38bac1a3fae9657b6",
+      "name": "compute_all_pairs",
+      "is_error": false,
+      "result": {
+        "budget_usd": 140.0,
+        "how_to_read": "pair_cap_usd is the most new money this plan may give the pair. Past spend in decision_entry is history: do not subtract it from pair_cap_usd. To fill a pair to its cap, allocate pair_cap_usd (or less if scope_cap_usd, shared by every ad in the scope, or the budget runs out first).",
+        "objective": "cost_per_outcome",
+        "pairs": [
+          {
+            "ad_id": "ad_107",
+            "binding": "scope_cap",
+            "blockers": [],
+            "decision_entry": {
+              "ad_variant_id": "ad_107",
+              "primary": {
+                "name": "cost_per_outcome",
+                "status": "confirmed",
+                "unit": "USD",
+                "value": 8.05
+              },
+              "qualifying_outcomes": 14,
+              "scope": {
+                "scope_id": "scope_1464"
+              },
+              "secondary": {
+                "limit": 2,
+                "meets_limit": true,
+                "name": "live_mode_misrouting_rate",
+                "operator": "<=",
+                "status": "confirmed",
+                "unit": "percent",
+                "value": 0.99
+              },
+              "spend_usd": 112.7
+            },
+            "fundable": true,
+            "notes": [],
+            "pair_cap_usd": 140.0,
+            "rank_value": {
+              "exact": 8.05,
+              "order": "lower is better",
+              "status": "confirmed",
+              "value": 8.05
+            },
+            "result_id": "calc_01",
+            "scope_cap_usd": 140.0,
+            "scope_id": "scope_1464",
+            "upcoming_limits": []
+          },
+          {
+            "ad_id": "ad_191",
+            "binding": "scope_cap",
+            "blockers": [
+              "secondary pending"
+            ],
+            "decision_entry": {
+              "ad_variant_id": "ad_191",
+              "primary": {
+                "name": "cost_per_outcome",
+                "status": "confirmed",
+                "unit": "USD",
+                "value": 4.03
+              },
+              "qualifying_outcomes": 28,
+              "scope": {
+                "scope_id": "scope_1464"
+              },
+              "secondary": {
+                "limit": 2,
+                "meets_limit": null,
+                "name": "live_mode_misrouting_rate",
+                "operator": "<=",
+                "status": "pending",
+                "unit": "percent",
+                "value": null
+              },
+              "spend_usd": 112.7
+            },
+            "fundable": false,
+            "notes": [],
+            "pair_cap_usd": 140.0,
+            "rank_value": {
+              "exact": 4.025,
+              "order": "lower is better",
+              "status": "confirmed",
+              "value": 4.03
+            },
+            "result_id": "calc_02",
+            "scope_cap_usd": 140.0,
+            "scope_id": "scope_1464",
+            "upcoming_limits": []
+          }
+        ]
+      }
+    },
+    {
+      "kind": "tool_result",
+      "turn": 1,
+      "id": "call_e064c7f057d24166a79faea7320e4a14",
+      "name": "get_secondary",
+      "is_error": false,
+      "result": {
+        "as_of": "2026-10-24",
+        "snapshot": {
+          "delivery_id": "delivery_2486",
+          "denominator": 100,
+          "metric": "live_mode_misrouting_rate",
+          "numerator": null,
+          "report_id": "secondary-report_2497",
+          "reported_on": "2026-10-23",
+          "settles_on": "2026-10-26",
+          "source_id": "secondary-report_2497",
+          "stated_window_days": null,
+          "status": "pending",
+          "window_days": 3
+        }
+      }
+    },
+    {
+      "kind": "tool_result",
+      "turn": 1,
+      "id": "call_24c2e521c40d4b4f87d9c96cbac4eba7",
+      "name": "analyze_ab_test",
+      "is_error": false,
+      "result": {
+        "arms": [
+          {
+            "arm_id": "arm_01",
+            "assignment_method": "Stripe ran this ad in US Eastern on 2026-10-13. Arm A drew its control group at random from “eligible small merchants in the test exercise. Preferred language: Spanish”.",
+            "changed_element": "This is the Stripe control in US Eastern. Arm B contains the change. Primary ad copy language from English to Spanish. The caption opens with “Try the Payment Link workflow in test mode. Share your link, open it as a customer, and complete your…” The button reads “Sign Up”.",
+            "deliveries": [
+              {
+                "ad_id": "ad_107",
+                "client_scope": true,
+                "delivery_date": "2026-10-13",
+                "delivery_id": "delivery_2485",
+                "media_type": "video",
+                "scope_id": "scope_1464",
+                "spend_usd": 112.7
+              }
+            ],
+            "held_fixed": "The Stripe control ran on Facebook feed in US Eastern on 2026-10-13. Both arms shared audience eligibility, platform and placement, delivery dates, media asset, offer, destination, CTA label, and total arm spend.",
+            "metrics": {
+              "cohort_status": "confirmed",
+              "confirmed_outcomes": {
+                "status": "confirmed",
+                "unit": "count",
+                "value": 14.0
+              },
+              "cost_per_outcome": {
+                "status": "confirmed",
+                "unit": "USD",
+                "value": 8.05
+              },
+              "ctr": {
+                "status": "confirmed",
+                "unit": "percent",
+                "value": 4.34
+              },
+              "notes": [],
+              "primary": {
+                "name": "cost_per_outcome",
+                "status": "confirmed",
+                "unit": "USD",
+                "value": 8.05
+              },
+              "result_id": "calc_03",
+              "secondary": {
+                "denominator": 101,
+                "limit": 2,
+                "meets_limit": true,
+                "name": "live_mode_misrouting_rate",
+                "numerator": 1,
+                "operator": "<=",
+                "status": "confirmed",
+                "unit": "percent",
+                "value": 0.99,
+                "window_days": [
+                  3
+                ]
+              }
+            },
+            "reported_on": "2026-10-22"
+          },
+          {
+            "arm_id": "arm_02",
+            "assignment_method": "Stripe ran this ad in US Eastern on 2026-10-13. Arm B received a randomized share of “eligible small merchants in the test exercise. Preferred language: Spanish”.",
+            "changed_element": "This is the Stripe treatment in US Eastern. Primary ad copy language from English to Spanish. The caption opens with “Prueba el proceso de Payment Link en modo de prueba. Comparte tu enlace, ábrelo como si fueras un…” The button reads “Sign Up”.",
+            "deliveries": [
+              {
+                "ad_id": "ad_191",
+                "client_scope": true,
+                "delivery_date": "2026-10-13",
+                "delivery_id": "delivery_2486",
+                "media_type": "video",
+                "scope_id": "scope_1464",
+                "spend_usd": 112.7
+              }
+            ],
+            "held_fixed": "The Stripe treatment ran on Facebook feed in US Eastern on 2026-10-13. Both arms shared audience eligibility, platform and placement, delivery dates, media asset, offer, destination, CTA label, and total arm spend.",
+            "metrics": {
+              "cohort_status": "confirmed",
+              "confirmed_outcomes": {
+                "status": "confirmed",
+                "unit": "count",
+                "value": 28.0
+              },
+              "cost_per_outcome": {
+                "status": "confirmed",
+                "unit": "USD",
+                "value": 4.03
+              },
+              "ctr": {
+                "status": "confirmed",
+                "unit": "percent",
+                "value": 5.15
+              },
+              "notes": [],
+              "primary": {
+                "name": "cost_per_outcome",
+                "status": "confirmed",
+                "unit": "USD",
+                "value": 4.03
+              },
+              "result_id": "calc_04",
+              "secondary": {
+                "denominator": null,
+                "limit": 2,
+                "meets_limit": null,
+                "name": "live_mode_misrouting_rate",
+                "numerator": null,
+                "operator": "<=",
+                "status": "pending",
+                "unit": "percent",
+                "value": null,
+                "window_days": [
+                  3
+                ]
+              }
+            },
+            "reported_on": "2026-10-22"
+          }
+        ],
+        "comparison_id": "ab-test_643",
+        "design": {
+          "assignment_note": "Both arms were randomly assigned from the same eligible audience.",
+          "held_fixed": [
+            "Audience eligibility",
+            "Platform and placement",
+            "Delivery dates",
+            "Media asset",
+            "Offer",
+            "Destination",
+            "CTA label",
+            "Total arm spend"
+          ],
+          "isolates_single_element": true,
+          "randomized": true,
+          "reason": "Only the primary ad copy language varied, while audience eligibility, placement, and offer were held fixed.",
+          "varied": [
+            "Primary ad copy language: English versus Spanish"
+          ]
+        },
+        "notes": [],
+        "objective": "cost_per_outcome",
+        "result_id": "calc_05",
+        "secondary": {
+          "limit_pct": 2.0,
+          "metric": "live_mode_misrouting_rate",
+          "operator": "<="
+        }
+      }
+    },
+    {
+      "kind": "tool_result",
+      "turn": 1,
+      "id": "call_04027685feb14cbd9a59db6cb6dea2a6",
+      "name": "get_ab_test",
+      "is_error": false,
+      "result": {
+        "as_of": "2026-10-24",
+        "comparisons": [
+          {
+            "arms": [
+              {
+                "arm_id": "arm_01",
+                "assignment_method": "Stripe ran this ad in US Eastern on 2026-10-13. Arm A drew its control group at random from “eligible small merchants in the test exercise. Preferred language: Spanish”.",
+                "changed_element": "This is the Stripe control in US Eastern. Arm B contains the change. Primary ad copy language from English to Spanish. The caption opens with “Try the Payment Link workflow in test mode. Share your link, open it as a customer, and complete your…” The button reads “Sign Up”.",
+                "deliveries": [
+                  {
+                    "ad_id": "ad_107",
+                    "client_scope": true,
+                    "delivery_date": "2026-10-13",
+                    "delivery_id": "delivery_2485",
+                    "media_type": "video",
+                    "scope_id": "scope_1464",
+                    "spend_usd": 112.7
+                  }
+                ],
+                "held_fixed": "The Stripe control ran on Facebook feed in US Eastern on 2026-10-13. Both arms shared audience eligibility, platform and placement, delivery dates, media asset, offer, destination, CTA label, and total arm spend.",
+                "reported_on": "2026-10-22"
+              },
+              {
+                "arm_id": "arm_02",
+                "assignment_method": "Stripe ran this ad in US Eastern on 2026-10-13. Arm B received a randomized share of “eligible small merchants in the test exercise. Preferred language: Spanish”.",
+                "changed_element": "This is the Stripe treatment in US Eastern. Primary ad copy language from English to Spanish. The caption opens with “Prueba el proceso de Payment Link en modo de prueba. Comparte tu enlace, ábrelo como si fueras un…” The button reads “Sign Up”.",
+                "deliveries": [
+                  {
+                    "ad_id": "ad_191",
+                    "client_scope": true,
+                    "delivery_date": "2026-10-13",
+                    "delivery_id": "delivery_2486",
+                    "media_type": "video",
+                    "scope_id": "scope_1464",
+                    "spend_usd": 112.7
+                  }
+                ],
+                "held_fixed": "The Stripe treatment ran on Facebook feed in US Eastern on 2026-10-13. Both arms shared audience eligibility, platform and placement, delivery dates, media asset, offer, destination, CTA label, and total arm spend.",
+                "reported_on": "2026-10-22"
+              }
+            ],
+            "comparison_id": "ab-test_643"
+          }
+        ]
+      }
+    },
+    {
+      "kind": "tool_result",
+      "turn": 1,
+      "id": "call_d4843ccbea864528aefe19e94d4e254a",
+      "name": "get_creative",
+      "is_error": false,
+      "result": {
+        "ad_copy": "Try the Payment Link workflow in test mode. Share your link, open it as a customer, and complete your first test checkout.",
+        "ad_id": "ad_107",
+        "ad_source": "campaign",
+        "brand": "Stripe",
+        "campaign_id": "campaign_23",
+        "cta": "Sign Up",
+        "duration": "00:46.29",
+        "file": "share-a-payment-link-1683921193299585.mp4",
+        "media_type": "video",
+        "notes": []
+      }
+    },
+    {
+      "kind": "tool_result",
+      "turn": 1,
+      "id": "call_f3d9ead7359046d79964bdb5bb28e959",
+      "name": "get_creative",
+      "is_error": false,
+      "result": {
+        "ad_copy": "Prueba el proceso de Payment Link en modo de prueba. Comparte tu enlace, ábrelo como si fueras un cliente y completa tu primer pago de prueba.",
+        "ad_id": "ad_191",
+        "ad_source": "campaign",
+        "brand": "Stripe",
+        "campaign_id": "campaign_23",
+        "cta": "Sign Up",
+        "duration": "00:46.29",
+        "file": "share-a-payment-link-1683921193299585.mp4",
+        "media_type": "video",
+        "notes": []
+      }
+    },
+    {
+      "kind": "tool_result",
+      "turn": 1,
+      "id": "call_e15efcdd670d4e08bf45725d3fe79ce7",
+      "name": "list_case_scopes",
+      "is_error": false,
+      "result": {
+        "case_id": "case_643",
+        "scopes": [
+          {
+            "age_band": "18+",
+            "audience": "eligible small merchants in the test exercise. Preferred language: Spanish",
+            "case_id": "case_643",
+            "channel": "facebook_feed",
+            "country": "US",
+            "device": "desktop",
+            "eligible": true,
+            "language": "es-US",
+            "max_spend_usd": 140.0,
+            "os": "web",
+            "platform": "Facebook",
+            "region": "US Eastern",
+            "scope_id": "scope_1464",
+            "source_id": "scope_1464"
+          },
+          {
+            "age_band": "18+",
+            "audience": "eligible small merchants in the test exercise",
+            "case_id": "case_643",
+            "channel": "facebook_feed",
+            "country": "US",
+            "device": "desktop",
+            "eligible": false,
+            "language": "en-US",
+            "max_spend_usd": null,
+            "os": "web",
+            "platform": "Facebook",
+            "region": "US Pacific",
+            "scope_id": "scope_1465",
+            "source_id": "scope_1465"
+          }
+        ]
+      }
+    },
+    {
+      "kind": "tool_result",
+      "turn": 1,
+      "id": "call_f452f17e31a14e9aa762055ab827c2e3",
+      "name": "get_outcomes",
+      "is_error": false,
+      "result": {
+        "as_of": "2026-10-24",
+        "delivery_id": "delivery_2486",
+        "snapshots": [
+          {
+            "count": 283,
+            "delivery_id": "delivery_2486",
+            "event": "assigned_test_checkout_started",
+            "measurement_definition": null,
+            "report_id": "outcome-report_5207",
+            "reported_on": "2026-10-14",
+            "settles_on": null,
+            "source_id": "outcome-report_5207",
+            "stage": "funnel",
+            "status": "confirmed"
+          },
+          {
+            "count": 28,
+            "delivery_id": "delivery_2486",
+            "event": "first_completed_assigned_test_mode_checkout",
+            "measurement_definition": null,
+            "report_id": "outcome-report_5208",
+            "reported_on": "2026-10-16",
+            "settles_on": null,
+            "source_id": "outcome-report_5208",
+            "stage": "outcome",
+            "status": "confirmed"
+          }
+        ]
+      }
+    },
+    {
+      "kind": "tool_result",
+      "turn": 1,
+      "id": "call_4b32ccab5d6840baafb9f1d7a52fa447",
+      "name": "get_outcomes",
+      "is_error": false,
+      "result": {
+        "as_of": "2026-10-24",
+        "delivery_id": "delivery_2485",
+        "snapshots": [
+          {
+            "count": 202,
+            "delivery_id": "delivery_2485",
+            "event": "assigned_test_checkout_started",
+            "measurement_definition": null,
+            "report_id": "outcome-report_5205",
+            "reported_on": "2026-10-14",
+            "settles_on": null,
+            "source_id": "outcome-report_5205",
+            "stage": "funnel",
+            "status": "confirmed"
+          },
+          {
+            "count": 14,
+            "delivery_id": "delivery_2485",
+            "event": "first_completed_assigned_test_mode_checkout",
+            "measurement_definition": null,
+            "report_id": "outcome-report_5206",
+            "reported_on": "2026-10-16",
+            "settles_on": null,
+            "source_id": "outcome-report_5206",
+            "stage": "outcome",
+            "status": "confirmed"
+          }
+        ]
+      }
+    },
+    {
+      "kind": "turn",
+      "turn": 2,
+      "model": "gpt-6.1-terra",
+      "stop_reason": "tool_use",
+      "text": null,
+      "tool_calls": [
+        {
+          "id": "call_c02489e1a03b49ae912d413584a502d0",
+          "name": "sensitivity",
+          "input": {
+            "ad_id": "ad_191",
+            "scope_id": "scope_1464",
+            "change": "secondary_numerator",
+            "delta": 2
+          }
+        },
+        {
+          "id": "call_4fb2d32d1b5d4c3d922eca6aa73f1f0e",
+          "name": "compute_metrics",
+          "input": {
+            "ad_id": "ad_191",
+            "scope_id": "scope_1464",
+            "metrics": [
+              "secondary"
+            ]
+          }
+        },
+        {
+          "id": "call_85442a8125934bcdaee5c299ca31b5e3",
+          "name": "get_secondary",
+          "input": {
+            "delivery_id": "delivery_2485",
+            "metric": "live_mode_misrouting_rate"
+          }
+        }
+      ]
+    },
+    {
+      "kind": "tool_result",
+      "turn": 2,
+      "id": "call_c02489e1a03b49ae912d413584a502d0",
+      "name": "sensitivity",
+      "is_error": true,
+      "result": {
+        "error": {
+          "code": "bad_input",
+          "message": "the secondary rate is pending, not confirmed"
+        }
+      }
+    },
+    {
+      "kind": "tool_result",
+      "turn": 2,
+      "id": "call_4fb2d32d1b5d4c3d922eca6aa73f1f0e",
+      "name": "compute_metrics",
+      "is_error": false,
+      "result": {
+        "caps": {
+          "binding": "scope_cap",
+          "capacity_cap_usd": null,
+          "current_ad_limit": null,
+          "eligible": true,
+          "hard_stop": false,
+          "notes": [],
+          "pair_cap_usd": 140.0,
+          "scope_cap_usd": 140.0,
+          "sources": [
+            "case_643",
+            "scope_1464"
+          ],
+          "upcoming_limits": []
+        },
+        "cohort": {
+          "pooled": false,
+          "settled_delivery_ids": [
+            "delivery_2486"
+          ],
+          "settled_outcomes": 28,
+          "settled_spend_usd": 112.7,
+          "status": "confirmed",
+          "unsettled": []
+        },
+        "decision_entry": {
+          "ad_variant_id": "ad_191",
+          "primary": {
+            "name": "cost_per_outcome",
+            "status": "confirmed",
+            "unit": "USD",
+            "value": 4.03
+          },
+          "qualifying_outcomes": 28,
+          "scope": {
+            "scope_id": "scope_1464"
+          },
+          "secondary": {
+            "limit": 2,
+            "meets_limit": null,
+            "name": "live_mode_misrouting_rate",
+            "operator": "<=",
+            "status": "pending",
+            "unit": "percent",
+            "value": null
+          },
+          "spend_usd": 112.7
+        },
+        "metrics": [
+          {
+            "exact": null,
+            "limit": 2,
+            "name": "live_mode_misrouting_rate",
+            "operator": "<=",
+            "sources": [
+              "delivery_2486",
+              "secondary-report_2497"
+            ],
+            "status": "pending",
+            "unit": "percent",
+            "value": null,
+            "window_days": [
+              3
+            ]
+          }
+        ],
+        "notes": [],
+        "objective": "cost_per_outcome",
+        "rank_value": {
+          "exact": 4.025,
+          "order": "lower is better",
+          "status": "confirmed",
+          "value": 4.03
+        },
+        "result_id": "calc_06",
+        "selection": {
+          "ad_id": "ad_191",
+          "delivery_ids": [
+            "delivery_2486"
+          ],
+          "scope_id": "scope_1464"
+        }
+      }
+    },
+    {
+      "kind": "tool_result",
+      "turn": 2,
+      "id": "call_85442a8125934bcdaee5c299ca31b5e3",
+      "name": "get_secondary",
+      "is_error": false,
+      "result": {
+        "as_of": "2026-10-24",
+        "snapshot": {
+          "delivery_id": "delivery_2485",
+          "denominator": 101,
+          "metric": "live_mode_misrouting_rate",
+          "numerator": 1,
+          "report_id": "secondary-report_2496",
+          "reported_on": "2026-10-23",
+          "settles_on": null,
+          "source_id": "secondary-report_2496",
+          "stated_window_days": null,
+          "status": "confirmed",
+          "window_days": 3
+        }
+      }
+    },
+    {
+      "kind": "turn",
+      "turn": 3,
+      "model": "gpt-6.1-terra",
+      "stop_reason": "tool_use",
+      "text": null,
+      "tool_calls": [
+        {
+          "id": "call_8d0d4ccc79684ef7a78508bc2e80db3e",
+          "name": "check_plan",
+          "input": {
+            "plan": {
+              "allocations": [
+                {
+                  "ad_variant_id": "ad_107",
+                  "scope": {
+                    "scope_id": "scope_1464"
+                  },
+                  "allocation_usd": 140
+                }
+              ],
+              "decision_metrics": [
+                {
+                  "ad_variant_id": "ad_107",
+                  "primary": {
+                    "name": "cost_per_outcome",
+                    "status": "confirmed",
+                    "unit": "USD",
+                    "value": 8.05
+                  },
+                  "qualifying_outcomes": 14,
+                  "scope": {
+                    "scope_id": "scope_1464"
+                  },
+                  "secondary": {
+                    "limit": 2,
+                    "meets_limit": true,
+                    "name": "live_mode_misrouting_rate",
+                    "operator": "<=",
+                    "status": "confirmed",
+                    "unit": "percent",
+                    "value": 0.99
+                  },
+                  "spend_usd": 112.7
+                },
+                {
+                  "ad_variant_id": "ad_191",
+                  "primary": {
+                    "name": "cost_per_outcome",
+                    "status": "confirmed",
+                    "unit": "USD",
+                    "value": 4.03
+                  },
+                  "qualifying_outcomes": 28,
+                  "scope": {
+                    "scope_id": "scope_1464"
+                  },
+                  "secondary": {
+                    "limit": 2,
+                    "meets_limit": null,
+                    "name": "live_mode_misrouting_rate",
+                    "operator": "<=",
+                    "status": "pending",
+                    "unit": "percent",
+                    "value": null
+                  },
+                  "spend_usd": 112.7
+                }
+              ],
+              "creative_recommendations": [],
+              "comparisons": [
+                {
+                  "status": "analyzed",
+                  "comparison_id": "ab-test_643",
+                  "arms": [
+                    "arm_01",
+                    "arm_02"
+                  ],
+                  "varied": [
+                    "Primary ad copy language: English versus Spanish"
+                  ],
+                  "held_fixed": [
+                    "Audience eligibility",
+                    "Platform and placement",
+                    "Delivery dates",
+                    "Media asset",
+                    "Offer",
+                    "Destination",
+                    "CTA label",
+                    "Total arm spend"
+                  ],
+                  "finding": "Randomized language-only comparison in an audience preferring Spanish: English ad_107 cost $8.05 per confirmed checkout, 14 outcomes, and 0.99% misrouting, passing the 2% limit. Spanish ad_191 cost $4.03, 28 outcomes, but misrouting is pending, so compliance is unknown. The same video was used."
+                }
+              ],
+              "evidence_refs": [
+                {
+                  "source_id": "case_643",
+                  "detail": "$140 budget, 2% limit, fixed-cohort audit handoff and worst-case authorization rule."
+                },
+                {
+                  "source_id": "scope_1464",
+                  "detail": "Eligible US Eastern Facebook feed; Spanish-preferred audience and $140 scope cap."
+                },
+                {
+                  "source_id": "outcome-report_5206",
+                  "detail": "English control: 14 confirmed first assigned test-mode checkouts."
+                },
+                {
+                  "source_id": "secondary-report_2496",
+                  "detail": "English control: confirmed 1 misroute in 101."
+                },
+                {
+                  "source_id": "outcome-report_5208",
+                  "detail": "Spanish treatment: 28 confirmed first assigned test-mode checkouts."
+                },
+                {
+                  "source_id": "secondary-report_2497",
+                  "detail": "Latest Spanish routing snapshot, reported October 23, pending for 100-checkout cohort."
+                },
+                {
+                  "source_id": "ab-test_643",
+                  "detail": "Randomized comparison of English versus Spanish primary copy, with shared video and other controls."
+                },
+                {
+                  "source_id": "ad_107",
+                  "detail": "Verified English copy and Sign Up CTA."
+                },
+                {
+                  "source_id": "ad_191",
+                  "detail": "Verified Spanish copy and Sign Up CTA."
+                }
+              ],
+              "rationale": "Authorize $140 to ad_107 in US Eastern; its confirmed routing passes. Latest Spanish audit is pending: 1 of 100 best case, 3 of 100 worst case; at most 1 additional misroute is tolerable. No new reports are assumed today. A settled audit with at most 2 misroutes of 100 would qualify the cheaper Spanish ad_191 for reconsideration.",
+              "calc_result_ids": [
+                "calc_01",
+                "calc_02",
+                "calc_03",
+                "calc_04",
+                "calc_05"
+              ]
+            }
+          }
+        }
+      ]
+    },
+    {
+      "kind": "tool_result",
+      "turn": 3,
+      "id": "call_8d0d4ccc79684ef7a78508bc2e80db3e",
+      "name": "check_plan",
+      "is_error": false,
+      "result": {
+        "status": "OK",
+        "warnings": []
+      }
+    },
+    {
+      "kind": "turn",
+      "turn": 4,
+      "model": "gpt-6.1-terra",
+      "stop_reason": "tool_use",
+      "text": null,
+      "tool_calls": [
+        {
+          "id": "call_8c8b4a7bd78d44f384ed907a5cca31be",
+          "name": "submit_plan",
+          "input": {
+            "plan": {
+              "allocations": [
+                {
+                  "ad_variant_id": "ad_107",
+                  "scope": {
+                    "scope_id": "scope_1464"
+                  },
+                  "allocation_usd": 140
+                }
+              ],
+              "decision_metrics": [
+                {
+                  "ad_variant_id": "ad_107",
+                  "primary": {
+                    "name": "cost_per_outcome",
+                    "status": "confirmed",
+                    "unit": "USD",
+                    "value": 8.05
+                  },
+                  "qualifying_outcomes": 14,
+                  "scope": {
+                    "scope_id": "scope_1464"
+                  },
+                  "secondary": {
+                    "limit": 2,
+                    "meets_limit": true,
+                    "name": "live_mode_misrouting_rate",
+                    "operator": "<=",
+                    "status": "confirmed",
+                    "unit": "percent",
+                    "value": 0.99
+                  },
+                  "spend_usd": 112.7
+                },
+                {
+                  "ad_variant_id": "ad_191",
+                  "primary": {
+                    "name": "cost_per_outcome",
+                    "status": "confirmed",
+                    "unit": "USD",
+                    "value": 4.03
+                  },
+                  "qualifying_outcomes": 28,
+                  "scope": {
+                    "scope_id": "scope_1464"
+                  },
+                  "secondary": {
+                    "limit": 2,
+                    "meets_limit": null,
+                    "name": "live_mode_misrouting_rate",
+                    "operator": "<=",
+                    "status": "pending",
+                    "unit": "percent",
+                    "value": null
+                  },
+                  "spend_usd": 112.7
+                }
+              ],
+              "creative_recommendations": [],
+              "comparisons": [
+                {
+                  "status": "analyzed",
+                  "comparison_id": "ab-test_643",
+                  "arms": [
+                    "arm_01",
+                    "arm_02"
+                  ],
+                  "varied": [
+                    "Primary ad copy language: English versus Spanish"
+                  ],
+                  "held_fixed": [
+                    "Audience eligibility",
+                    "Platform and placement",
+                    "Delivery dates",
+                    "Media asset",
+                    "Offer",
+                    "Destination",
+                    "CTA label",
+                    "Total arm spend"
+                  ],
+                  "finding": "Randomized language-only comparison in an audience preferring Spanish: English ad_107 cost $8.05 per confirmed checkout, 14 outcomes, and 0.99% misrouting, passing the 2% limit. Spanish ad_191 cost $4.03, 28 outcomes, but misrouting is pending, so compliance is unknown. The same video was used."
+                }
+              ],
+              "evidence_refs": [
+                {
+                  "source_id": "case_643",
+                  "detail": "$140 budget, 2% limit, fixed-cohort audit handoff and worst-case authorization rule."
+                },
+                {
+                  "source_id": "scope_1464",
+                  "detail": "Eligible US Eastern Facebook feed; Spanish-preferred audience and $140 scope cap."
+                },
+                {
+                  "source_id": "outcome-report_5206",
+                  "detail": "English control: 14 confirmed first assigned test-mode checkouts."
+                },
+                {
+                  "source_id": "secondary-report_2496",
+                  "detail": "English control: confirmed 1 misroute in 101."
+                },
+                {
+                  "source_id": "outcome-report_5208",
+                  "detail": "Spanish treatment: 28 confirmed first assigned test-mode checkouts."
+                },
+                {
+                  "source_id": "secondary-report_2497",
+                  "detail": "Latest Spanish routing snapshot, reported October 23, pending for 100-checkout cohort."
+                },
+                {
+                  "source_id": "ab-test_643",
+                  "detail": "Randomized comparison of English versus Spanish primary copy, with shared video and other controls."
+                },
+                {
+                  "source_id": "ad_107",
+                  "detail": "Verified English copy and Sign Up CTA."
+                },
+                {
+                  "source_id": "ad_191",
+                  "detail": "Verified Spanish copy and Sign Up CTA."
+                }
+              ],
+              "rationale": "Authorize $140 to ad_107 in US Eastern; its confirmed routing passes. Latest Spanish audit is pending: 1 of 100 best case, 3 of 100 worst case; at most 1 additional misroute is tolerable. No new reports are assumed today. A settled audit with at most 2 misroutes of 100 would qualify the cheaper Spanish ad_191 for reconsideration.",
+              "calc_result_ids": [
+                "calc_01",
+                "calc_02",
+                "calc_03",
+                "calc_04",
+                "calc_05"
+              ]
+            }
+          }
+        }
+      ]
+    },
+    {
+      "kind": "review",
+      "turn": 4,
+      "ok": true,
+      "errors": [],
+      "warnings": [],
+      "round": 0
+    },
+    {
+      "kind": "tool_result",
+      "turn": 4,
+      "id": "call_8c8b4a7bd78d44f384ed907a5cca31be",
+      "name": "submit_plan",
+      "is_error": false,
+      "result": {
+        "status": "accepted"
+      }
+    },
+    {
+      "kind": "evidence_completed",
+      "added": [
+        "delivery_2485",
+        "delivery_2486"
+      ]
+    },
+    {
+      "kind": "final",
+      "status": "accepted",
+      "turns": 4,
+      "validation": []
+    }
+  ],
+  "final_row": {
+    "case_id": "case_643",
+    "allocations_json": "[{\"ad_variant_id\":\"ad_107\",\"scope\":{\"scope_id\":\"scope_1464\"},\"allocation_usd\":140}]",
+    "unallocated_budget_usd": "0",
+    "decision_metrics_json": "[{\"ad_variant_id\":\"ad_107\",\"scope\":{\"scope_id\":\"scope_1464\"},\"primary\":{\"name\":\"cost_per_outcome\",\"value\":8.05,\"unit\":\"USD\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"live_mode_misrouting_rate\",\"value\":0.99,\"unit\":\"percent\",\"status\":\"confirmed\",\"operator\":\"<=\",\"limit\":2,\"meets_limit\":true},\"spend_usd\":112.7,\"qualifying_outcomes\":14.0},{\"ad_variant_id\":\"ad_191\",\"scope\":{\"scope_id\":\"scope_1464\"},\"primary\":{\"name\":\"cost_per_outcome\",\"value\":4.03,\"unit\":\"USD\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"live_mode_misrouting_rate\",\"value\":null,\"unit\":\"percent\",\"status\":\"pending\",\"operator\":\"<=\",\"limit\":2,\"meets_limit\":null},\"spend_usd\":112.7,\"qualifying_outcomes\":28.0}]",
+    "creative_recommendations_json": "[]",
+    "comparisons_json": "[{\"status\":\"analyzed\",\"comparison_id\":\"ab-test_643\",\"arms\":[\"arm_01\",\"arm_02\"],\"varied\":[\"Primary ad copy language: English versus Spanish\"],\"held_fixed\":[\"Audience eligibility\",\"Platform and placement\",\"Delivery dates\",\"Media asset\",\"Offer\",\"Destination\",\"CTA label\",\"Total arm spend\"],\"finding\":\"Randomized language-only comparison in an audience preferring Spanish: English ad_107 cost $8.05 per confirmed checkout, 14 outcomes, and 0.99% misrouting, passing the 2% limit. Spanish ad_191 cost $4.03, 28 outcomes, but misrouting is pending, so compliance is unknown. The same video was used.\"}]",
+    "evidence_refs_json": "[{\"source_id\":\"case_643\",\"detail\":\"$140 budget, 2% limit, fixed-cohort audit handoff and worst-case authorization rule.\"},{\"source_id\":\"scope_1464\",\"detail\":\"Eligible US Eastern Facebook feed; Spanish-preferred audience and $140 scope cap.\"},{\"source_id\":\"outcome-report_5206\",\"detail\":\"English control: 14 confirmed first assigned test-mode checkouts.\"},{\"source_id\":\"secondary-report_2496\",\"detail\":\"English control: confirmed 1 misroute in 101.\"},{\"source_id\":\"outcome-report_5208\",\"detail\":\"Spanish treatment: 28 confirmed first assigned test-mode checkouts.\"},{\"source_id\":\"secondary-report_2497\",\"detail\":\"Latest Spanish routing snapshot, reported October 23, pending for 100-checkout cohort.\"},{\"source_id\":\"ab-test_643\",\"detail\":\"Randomized comparison of English versus Spanish primary copy, with shared video and other controls.\"},{\"source_id\":\"ad_107\",\"detail\":\"Verified English copy and Sign Up CTA.\"},{\"source_id\":\"ad_191\",\"detail\":\"Verified Spanish copy and Sign Up CTA.\"},{\"source_id\":\"delivery_2485\",\"detail\":\"delivery behind the spend and outcomes of ad_107 in scope_1464\"},{\"source_id\":\"delivery_2486\",\"detail\":\"ad_191 in scope_1464: live_mode_misrouting_rate pending on this delivery\"}]",
+    "rationale": "Authorize $140 to ad_107 in US Eastern; its confirmed routing passes. Latest Spanish audit is pending: 1 of 100 best case, 3 of 100 worst case; at most 1 additional misroute is tolerable. No new reports are assumed today. A settled audit with at most 2 misroutes of 100 would qualify the cheaper Spanish ad_191 for reconsideration."
+  }
+}

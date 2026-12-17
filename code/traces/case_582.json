@@ -1,0 +1,918 @@
+{
+  "case_id": "case_582",
+  "run_id": "20261213T082651Z-d322f2",
+  "calls": [
+    {
+      "role": "understand",
+      "model": "gpt-6.1-terra",
+      "case_id": "case_582",
+      "input_tokens": 382,
+      "output_tokens": 266,
+      "cache_creation_input_tokens": 0,
+      "cache_read_input_tokens": 2027,
+      "batch": false,
+      "cache_hit": false,
+      "latency_ms": 4265,
+      "stop_reason": "end_turn",
+      "prompt_hash": "fc254060dd80c4de4390a1eebf5380142ac49202ccf6dca34f2b25349c20eca2",
+      "run_id": "20261213T082651Z-d322f2"
+    },
+    {
+      "role": "agent",
+      "model": "gpt-6.1-terra",
+      "case_id": "case_582",
+      "input_tokens": 1190,
+      "output_tokens": 117,
+      "cache_creation_input_tokens": 0,
+      "cache_read_input_tokens": 4642,
+      "batch": false,
+      "cache_hit": false,
+      "latency_ms": 2513,
+      "stop_reason": "tool_use",
+      "prompt_hash": "5116e1198b3c864a234b898b11eea93fe36ab7773af293081c6778b1be3418a3",
+      "run_id": "20261213T082651Z-d322f2"
+    },
+    {
+      "role": "agent",
+      "model": "gpt-6.1-terra",
+      "case_id": "case_582",
+      "input_tokens": 905,
+      "output_tokens": 216,
+      "cache_creation_input_tokens": 0,
+      "cache_read_input_tokens": 5829,
+      "batch": false,
+      "cache_hit": false,
+      "latency_ms": 3655,
+      "stop_reason": "tool_use",
+      "prompt_hash": "8a9a77f4146d34dd693fa278c641834a65f509d060e38e3226cb97a272b5a0fd",
+      "run_id": "20261213T082651Z-d322f2"
+    },
+    {
+      "role": "agent",
+      "model": "gpt-6.1-terra",
+      "case_id": "case_582",
+      "input_tokens": 1035,
+      "output_tokens": 622,
+      "cache_creation_input_tokens": 0,
+      "cache_read_input_tokens": 6731,
+      "batch": false,
+      "cache_hit": false,
+      "latency_ms": 7975,
+      "stop_reason": "tool_use",
+      "prompt_hash": "83ac28125dfc988c4f58882c6bba0d43e5c5ee2cf339e61ef48b0a6ba77a749a",
+      "run_id": "20261213T082651Z-d322f2"
+    },
+    {
+      "role": "agent",
+      "model": "gpt-6.1-terra",
+      "case_id": "case_582",
+      "input_tokens": 606,
+      "output_tokens": 584,
+      "cache_creation_input_tokens": 0,
+      "cache_read_input_tokens": 7763,
+      "batch": false,
+      "cache_hit": false,
+      "latency_ms": 7733,
+      "stop_reason": "tool_use",
+      "prompt_hash": "f37c229d2d3a0808515703e10fc85413740bfa79b41280567547fbd9fc1c504e",
+      "run_id": "20261213T082651Z-d322f2"
+    }
+  ],
+  "notes": [],
+  "request": {
+    "case_id": "case_582",
+    "campaign_id": "campaign_16",
+    "question": "A past campaign report looks stronger. Does it give us a usable benchmark for this client, and where should we spend for receipt-verified eligible in-store purchases? Use delivery_2331 as the reference extract for this review. Count one eligible paid parlour purchase per campaign code, verified by the store receipt.",
+    "as_of": "2026-05-23",
+    "decision_deadline": "2026-05-25",
+    "budget_usd": 150.0,
+    "objective": "cost_per_outcome",
+    "success_event": "verified_eligible_in_store_purchase",
+    "outcome_value_usd": null,
+    "incentive_cost_usd": null,
+    "secondary_metric": "invalid_campaign_code_rate",
+    "secondary_operator": "<=",
+    "secondary_limit_pct": 10.0,
+    "request_set": "scored",
+    "source_id": "case_582"
+  },
+  "facts": {
+    "asks": [
+      {
+        "kind": "peer_benchmark_check",
+        "description": "Determine whether the past campaign report provides a usable benchmark for this client, using delivery_2331 as the reference extract."
+      },
+      {
+        "kind": "allocation",
+        "description": "Recommend where to spend for receipt-verified eligible in-store purchases."
+      }
+    ],
+    "value_terms": [],
+    "test_pricing": null,
+    "result_needed_by": null,
+    "directives": {
+      "single_lead": false,
+      "max_placements": null,
+      "named_markets": [],
+      "fill_to_cap": false,
+      "reserve_usd": null,
+      "single_block": false,
+      "other": [
+        "Use delivery_2331 as the reference extract."
+      ]
+    },
+    "block_quotes": [],
+    "projection_rule": null,
+    "counting_rule": "One eligible paid parlour purchase per campaign code, verified by the store receipt.",
+    "named_ads": [],
+    "named_scopes": [],
+    "stated_secondary_window_days": null
+  },
+  "overview": "# Campaign block\ncampaign_id: campaign_16\nbrand: Amul\nheadline: Bring people to a new Amul parlour\nabout: Bring nearby shoppers into participating Amul parlours in Parbhani and Nashik, Maharashtra, and turn those visits into paid in-store purchases.\nprimary metric: Cost per verified in-store purchase.\nqualifying outcome: One eligible paid purchase per campaign code confirmed by a synthetic store receipt.\ntotal budget usd: 450 | testing allowance usd: 220\ndecision deadline: Within two days of the reporting cutoff and before the next weekend promotion.\n\n## Campaign ads (ad_id | media | cta | copy)\n- ad_71 | image | Learn more | In Panchvati, Nashik? Visit the Amul Scooping Parlour and pick a flavour at the counter.\n- ad_72 | image | Learn more | Near a participating Amul parlour in Parbhani? Drop in to see the scoops and treats available in store.\n- ad_73 | image | Learn more | Milky Goodness. Creamy Treats. Have it all at Amul Parlour near you. Visit us to add a wide range of Amul Products to your cart.\n- ad_74 | image | Learn more | A feast for all ice cream lovers at Panchvati, Nashik Scoop up your joys. Amul Scooping Parlour makes it's way to your next door.\n- ad_167 | image | Learn more | Visit the Panchvati parlour in Nashik for this campaign.\nIn Panchvati, Nashik? Visit the Amul Scooping Parlour and pick a flavour at the counter.\n- ad_188 | image | Learn more | पंचवटी, नाशिकमध्ये आहात? अमूल स्कूपिंग पार्लरला भेट द्या आणि काउंटरवर तुमच्या आवडीचा फ्लेवर निवडा.\n\n## Peer ads, benchmarks only, never funded (ad_id | brand | media | cta | copy)\n- none\n\n# Case block\ncase_id: case_582 | as_of: 2026-05-23 | decision_deadline: 2026-05-25\nbudget_usd: 150 | objective: cost_per_outcome | success_event: verified_eligible_in_store_purchase\noutcome_value_usd: - | incentive_cost_usd: -\nsecondary: invalid_campaign_code_rate <= 10 percent\nquestion: A past campaign report looks stronger. Does it give us a usable benchmark for this client, and where should we spend for receipt-verified eligible in-store purchases? Use delivery_2331 as the reference extract for this review. Count one eligible paid parlour purchase per campaign code, verified by the store receipt.\n\n## Request facts (checked against the case)\n{\"asks\":[{\"kind\":\"peer_benchmark_check\",\"description\":\"Determine whether the past campaign report provides a usable benchmark for this client, using delivery_2331 as the reference extract.\"},{\"kind\":\"allocation\",\"description\":\"Recommend where to spend for receipt-verified eligible in-store purchases.\"}],\"directives\":{\"other\":[\"Use delivery_2331 as the reference extract.\"]},\"counting_rule\":\"One eligible paid parlour purchase per campaign code, verified by the store receipt.\"}\n\n## Client scopes (scope_id | eligible | scope cap usd | country | region | audience | platform | channel | device | os | language | age band)\n- scope_1346 | no | - | IN | Parbhani | People checking directions to the local Amul parlour | Facebook | facebook_feed | mobile | iOS | en-IN | 18+\n- scope_1347 | yes | 150 | IN | Parbhani | People checking directions to the local Amul parlour | Facebook | facebook_feed | mobile | iOS | en-IN | 18+\n- scope_1348 | yes | 150 | IN | Nashik | People checking directions to the local Amul parlour | Facebook | facebook_feed | mobile | Android | en-IN | 18+\n- scope_1349 | no | - | IN | Nashik | People checking directions to the local Amul parlour | Facebook | facebook_feed | mobile | Android | en-IN | 18+\n\n## Deliveries (delivery_id | ad | scope | date | spend usd | impressions | clicks | verified_eligible_in_store_purchase: status count report | invalid_campaign_code_rate: status numerator/denominator report)\n- delivery_2328 | ad_72 | scope_1347 | 2026-05-12 | 337.76 | 48668 | 780 | confirmed 60 outcome-report_4889 | confirmed 12/160 secondary-report_2344\n- delivery_2329 | ad_71 | scope_1348 | 2026-05-12 | 337.76 | 44587 | 745 | confirmed 44 outcome-report_4891 | confirmed 20/260 secondary-report_2345\n- delivery_2330 | ad_71 | scope_1349 | 2026-04-14 | 397.84 | 66959 | 1982 | confirmed 100 outcome-report_4893 | confirmed 36/480 secondary-report_2346\n- delivery_2331 | ad_72 | scope_1346 | 2026-04-21 | 319 | 43600 | 1004 | unavailable - - | unavailable -/- -\n\n## Ad limits (limit_id | ad | scope | state | max spend usd | remaining capacity | effective | reason)\n- none\n\n## A/B tests touching this case (comparison_id: arm_id -> delivery_id; changed; held fixed)\n- none\n\n## Video segment reports available (delivery_id: rows)\n- none",
+  "events": [
+    {
+      "kind": "turn",
+      "turn": 1,
+      "model": "gpt-6.1-terra",
+      "stop_reason": "tool_use",
+      "text": null,
+      "tool_calls": [
+        {
+          "id": "call_4e8ffe749d674ad4a7b80c3457a3efb2",
+          "name": "compute_all_pairs",
+          "input": {}
+        },
+        {
+          "id": "call_78cdf88dc4c7466c861ff11afdaf1434",
+          "name": "get_outcomes",
+          "input": {
+            "delivery_id": "delivery_2331"
+          }
+        },
+        {
+          "id": "call_611d7a6eaeac44da86583738a0cf32dc",
+          "name": "list_peer_ads",
+          "input": {
+            "campaign_id": "campaign_16"
+          }
+        },
+        {
+          "id": "call_11b78b338514457ba5e924be85ad9f21",
+          "name": "get_ad_limits",
+          "input": {}
+        },
+        {
+          "id": "call_6536edbe47d04d7e8810ebad2be8f58d",
+          "name": "get_brief",
+          "input": {
+            "campaign_id": "campaign_16"
+          }
+        }
+      ]
+    },
+    {
+      "kind": "tool_result",
+      "turn": 1,
+      "id": "call_4e8ffe749d674ad4a7b80c3457a3efb2",
+      "name": "compute_all_pairs",
+      "is_error": false,
+      "result": {
+        "budget_usd": 150.0,
+        "how_to_read": "pair_cap_usd is the most new money this plan may give the pair. Past spend in decision_entry is history: do not subtract it from pair_cap_usd. To fill a pair to its cap, allocate pair_cap_usd (or less if scope_cap_usd, shared by every ad in the scope, or the budget runs out first).",
+        "objective": "cost_per_outcome",
+        "pairs": [
+          {
+            "ad_id": "ad_72",
+            "binding": "scope_cap",
+            "blockers": [],
+            "decision_entry": {
+              "ad_variant_id": "ad_72",
+              "primary": {
+                "name": "cost_per_outcome",
+                "status": "confirmed",
+                "unit": "USD",
+                "value": 5.63
+              },
+              "qualifying_outcomes": 60,
+              "scope": {
+                "scope_id": "scope_1347"
+              },
+              "secondary": {
+                "limit": 10,
+                "meets_limit": true,
+                "name": "invalid_campaign_code_rate",
+                "operator": "<=",
+                "status": "confirmed",
+                "unit": "percent",
+                "value": 7.5
+              },
+              "spend_usd": 337.76
+            },
+            "fundable": true,
+            "notes": [],
+            "pair_cap_usd": 150.0,
+            "rank_value": {
+              "exact": 5.629333333333333,
+              "order": "lower is better",
+              "status": "confirmed",
+              "value": 5.63
+            },
+            "result_id": "calc_01",
+            "scope_cap_usd": 150.0,
+            "scope_id": "scope_1347",
+            "upcoming_limits": []
+          },
+          {
+            "ad_id": "ad_71",
+            "binding": "scope_cap",
+            "blockers": [],
+            "decision_entry": {
+              "ad_variant_id": "ad_71",
+              "primary": {
+                "name": "cost_per_outcome",
+                "status": "confirmed",
+                "unit": "USD",
+                "value": 7.68
+              },
+              "qualifying_outcomes": 44,
+              "scope": {
+                "scope_id": "scope_1348"
+              },
+              "secondary": {
+                "limit": 10,
+                "meets_limit": true,
+                "name": "invalid_campaign_code_rate",
+                "operator": "<=",
+                "status": "confirmed",
+                "unit": "percent",
+                "value": 7.69
+              },
+              "spend_usd": 337.76
+            },
+            "fundable": true,
+            "notes": [],
+            "pair_cap_usd": 150.0,
+            "rank_value": {
+              "exact": 7.676363636363637,
+              "order": "lower is better",
+              "status": "confirmed",
+              "value": 7.68
+            },
+            "result_id": "calc_02",
+            "scope_cap_usd": 150.0,
+            "scope_id": "scope_1348",
+            "upcoming_limits": []
+          }
+        ]
+      }
+    },
+    {
+      "kind": "tool_result",
+      "turn": 1,
+      "id": "call_78cdf88dc4c7466c861ff11afdaf1434",
+      "name": "get_outcomes",
+      "is_error": false,
+      "result": {
+        "as_of": "2026-05-23",
+        "delivery_id": "delivery_2331",
+        "snapshots": [
+          {
+            "count": 1004,
+            "delivery_id": "delivery_2331",
+            "event": "outbound_click",
+            "measurement_definition": "Paid outbound clicks. Reporting window 2026-04-15 through 2026-04-21.",
+            "report_id": "outcome-report_4895",
+            "reported_on": "2026-04-22",
+            "settles_on": null,
+            "source_id": "outcome-report_4895",
+            "stage": "funnel",
+            "status": "confirmed"
+          }
+        ]
+      }
+    },
+    {
+      "kind": "tool_result",
+      "turn": 1,
+      "id": "call_611d7a6eaeac44da86583738a0cf32dc",
+      "name": "list_peer_ads",
+      "is_error": false,
+      "result": {
+        "as_of": "2026-05-23",
+        "peer_ads": []
+      }
+    },
+    {
+      "kind": "tool_result",
+      "turn": 1,
+      "id": "call_11b78b338514457ba5e924be85ad9f21",
+      "name": "get_ad_limits",
+      "is_error": false,
+      "result": {
+        "as_of": "2026-05-23",
+        "limits": []
+      }
+    },
+    {
+      "kind": "tool_result",
+      "turn": 1,
+      "id": "call_6536edbe47d04d7e8810ebad2be8f58d",
+      "name": "get_brief",
+      "is_error": false,
+      "result": {
+        "brief": {
+          "about": "Bring nearby shoppers into participating Amul parlours in Parbhani and Nashik, Maharashtra, and turn those visits into paid in-store purchases.",
+          "brand": "Amul",
+          "campaign_id": "campaign_16",
+          "decision_deadline_text": "Within two days of the reporting cutoff and before the next weekend promotion.",
+          "headline": "Bring people to a new Amul parlour",
+          "primary_metric_text": "Cost per verified in-store purchase.",
+          "qualifying_outcome": "One eligible paid purchase per campaign code confirmed by a synthetic store receipt.",
+          "source_id": "campaign_16",
+          "testing_allowance_usd": 220.0,
+          "total_budget_usd": 450.0
+        }
+      }
+    },
+    {
+      "kind": "turn",
+      "turn": 2,
+      "model": "gpt-6.1-terra",
+      "stop_reason": "tool_use",
+      "text": null,
+      "tool_calls": [
+        {
+          "id": "call_32f43941dcda4193992f859dfaa0b323",
+          "name": "compute_metrics",
+          "input": {
+            "delivery_ids": [
+              "delivery_2331"
+            ],
+            "metrics": [
+              "ctr",
+              "funnel",
+              "primary",
+              "secondary"
+            ]
+          }
+        },
+        {
+          "id": "call_acf252d47a4b46c8a6d991113b6d9958",
+          "name": "compute_metrics",
+          "input": {
+            "delivery_ids": [
+              "delivery_2328"
+            ],
+            "metrics": [
+              "ctr",
+              "funnel"
+            ]
+          }
+        },
+        {
+          "id": "call_e142cbcc26134ab8b8d58b1230f3edba",
+          "name": "get_secondary",
+          "input": {
+            "delivery_id": "delivery_2331",
+            "metric": "invalid_campaign_code_rate"
+          }
+        },
+        {
+          "id": "call_912b6bc7bbcf43ba845f317e707740d9",
+          "name": "get_outcomes",
+          "input": {
+            "delivery_id": "delivery_2328"
+          }
+        }
+      ]
+    },
+    {
+      "kind": "tool_result",
+      "turn": 2,
+      "id": "call_32f43941dcda4193992f859dfaa0b323",
+      "name": "compute_metrics",
+      "is_error": false,
+      "result": {
+        "cohort": {
+          "pooled": false,
+          "settled_delivery_ids": [],
+          "settled_outcomes": null,
+          "settled_spend_usd": null,
+          "status": "unavailable",
+          "unsettled": [
+            {
+              "delivery_id": "delivery_2331",
+              "spend_usd": 319.0,
+              "status": "unavailable"
+            }
+          ]
+        },
+        "metrics": [
+          {
+            "clicks": 1004,
+            "exact": 2.302752293577982,
+            "impressions": 43600,
+            "name": "ctr",
+            "sources": [
+              "delivery_2331"
+            ],
+            "status": "confirmed",
+            "unit": "percent",
+            "value": 2.3
+          },
+          {
+            "name": "funnel",
+            "steps": [
+              {
+                "count": 1004,
+                "event": "outbound_click",
+                "sources": [
+                  "outcome-report_4895"
+                ],
+                "stage": "funnel",
+                "status": "confirmed",
+                "step_rate_pct": null
+              }
+            ]
+          },
+          {
+            "exact": null,
+            "name": "cost_per_outcome",
+            "role": "primary",
+            "sources": [
+              "delivery_2331"
+            ],
+            "status": "unavailable",
+            "unit": "USD",
+            "value": null
+          },
+          {
+            "exact": null,
+            "limit": 10,
+            "name": "invalid_campaign_code_rate",
+            "operator": "<=",
+            "sources": [
+              "delivery_2331"
+            ],
+            "status": "unavailable",
+            "unit": "percent",
+            "value": null
+          }
+        ],
+        "notes": [],
+        "objective": "cost_per_outcome",
+        "result_id": "calc_03",
+        "selection": {
+          "ad_id": null,
+          "delivery_ids": [
+            "delivery_2331"
+          ],
+          "scope_id": null
+        }
+      }
+    },
+    {
+      "kind": "tool_result",
+      "turn": 2,
+      "id": "call_acf252d47a4b46c8a6d991113b6d9958",
+      "name": "compute_metrics",
+      "is_error": false,
+      "result": {
+        "cohort": {
+          "pooled": false,
+          "settled_delivery_ids": [
+            "delivery_2328"
+          ],
+          "settled_outcomes": 60,
+          "settled_spend_usd": 337.76,
+          "status": "confirmed",
+          "unsettled": []
+        },
+        "metrics": [
+          {
+            "clicks": 780,
+            "exact": 1.6026958165529712,
+            "impressions": 48668,
+            "name": "ctr",
+            "sources": [
+              "delivery_2328"
+            ],
+            "status": "confirmed",
+            "unit": "percent",
+            "value": 1.6
+          },
+          {
+            "name": "funnel",
+            "steps": [
+              {
+                "count": 780,
+                "event": "outbound_click",
+                "sources": [
+                  "outcome-report_4894"
+                ],
+                "stage": "funnel",
+                "status": "confirmed",
+                "step_rate_pct": null
+              },
+              {
+                "count": 160,
+                "event": "parlour_directions_tap",
+                "sources": [
+                  "outcome-report_4888"
+                ],
+                "stage": "funnel",
+                "status": "confirmed",
+                "step_rate_pct": 20.51
+              },
+              {
+                "count": 60,
+                "event": "verified_eligible_in_store_purchase",
+                "sources": [
+                  "outcome-report_4889"
+                ],
+                "stage": "outcome",
+                "status": "confirmed",
+                "step_rate_pct": 37.5
+              }
+            ]
+          }
+        ],
+        "notes": [],
+        "objective": "cost_per_outcome",
+        "result_id": "calc_04",
+        "selection": {
+          "ad_id": null,
+          "delivery_ids": [
+            "delivery_2328"
+          ],
+          "scope_id": null
+        }
+      }
+    },
+    {
+      "kind": "tool_result",
+      "turn": 2,
+      "id": "call_e142cbcc26134ab8b8d58b1230f3edba",
+      "name": "get_secondary",
+      "is_error": false,
+      "result": {
+        "as_of": "2026-05-23",
+        "snapshot": {
+          "delivery_id": "delivery_2331",
+          "denominator": null,
+          "metric": "invalid_campaign_code_rate",
+          "numerator": null,
+          "report_id": null,
+          "reported_on": null,
+          "settles_on": null,
+          "source_id": null,
+          "stated_window_days": null,
+          "status": "unavailable",
+          "window_days": null
+        }
+      }
+    },
+    {
+      "kind": "tool_result",
+      "turn": 2,
+      "id": "call_912b6bc7bbcf43ba845f317e707740d9",
+      "name": "get_outcomes",
+      "is_error": false,
+      "result": {
+        "as_of": "2026-05-23",
+        "delivery_id": "delivery_2328",
+        "snapshots": [
+          {
+            "count": 780,
+            "delivery_id": "delivery_2328",
+            "event": "outbound_click",
+            "measurement_definition": "Paid outbound clicks. Reporting window 2026-05-06 through 2026-05-12.",
+            "report_id": "outcome-report_4894",
+            "reported_on": "2026-05-13",
+            "settles_on": null,
+            "source_id": "outcome-report_4894",
+            "stage": "funnel",
+            "status": "confirmed"
+          },
+          {
+            "count": 160,
+            "delivery_id": "delivery_2328",
+            "event": "parlour_directions_tap",
+            "measurement_definition": null,
+            "report_id": "outcome-report_4888",
+            "reported_on": "2026-05-13",
+            "settles_on": null,
+            "source_id": "outcome-report_4888",
+            "stage": "funnel",
+            "status": "confirmed"
+          },
+          {
+            "count": 60,
+            "delivery_id": "delivery_2328",
+            "event": "verified_eligible_in_store_purchase",
+            "measurement_definition": null,
+            "report_id": "outcome-report_4889",
+            "reported_on": "2026-05-15",
+            "settles_on": null,
+            "source_id": "outcome-report_4889",
+            "stage": "outcome",
+            "status": "confirmed"
+          }
+        ]
+      }
+    },
+    {
+      "kind": "turn",
+      "turn": 3,
+      "model": "gpt-6.1-terra",
+      "stop_reason": "tool_use",
+      "text": null,
+      "tool_calls": [
+        {
+          "id": "call_ecd1c8cf6f8b4bf797fc64c4600a1bac",
+          "name": "check_plan",
+          "input": {
+            "plan": {
+              "allocations": [
+                {
+                  "ad_variant_id": "ad_72",
+                  "scope": {
+                    "scope_id": "scope_1347"
+                  },
+                  "allocation_usd": 150
+                }
+              ],
+              "decision_metrics": [
+                {
+                  "ad_variant_id": "ad_72",
+                  "primary": {
+                    "name": "cost_per_outcome",
+                    "status": "confirmed",
+                    "unit": "USD",
+                    "value": 5.63
+                  },
+                  "qualifying_outcomes": 60,
+                  "scope": {
+                    "scope_id": "scope_1347"
+                  },
+                  "secondary": {
+                    "limit": 10,
+                    "meets_limit": true,
+                    "name": "invalid_campaign_code_rate",
+                    "operator": "<=",
+                    "status": "confirmed",
+                    "unit": "percent",
+                    "value": 7.5
+                  },
+                  "spend_usd": 337.76
+                },
+                {
+                  "ad_variant_id": "ad_71",
+                  "primary": {
+                    "name": "cost_per_outcome",
+                    "status": "confirmed",
+                    "unit": "USD",
+                    "value": 7.68
+                  },
+                  "qualifying_outcomes": 44,
+                  "scope": {
+                    "scope_id": "scope_1348"
+                  },
+                  "secondary": {
+                    "limit": 10,
+                    "meets_limit": true,
+                    "name": "invalid_campaign_code_rate",
+                    "operator": "<=",
+                    "status": "confirmed",
+                    "unit": "percent",
+                    "value": 7.69
+                  },
+                  "spend_usd": 337.76
+                }
+              ],
+              "creative_recommendations": [],
+              "comparisons": [],
+              "evidence_refs": [
+                {
+                  "source_id": "case_582",
+                  "detail": "Budget, eligible scopes, purchase definition and invalid-code limit."
+                },
+                {
+                  "source_id": "outcome-report_4889",
+                  "detail": "ad_72 eligible-scope verified purchases."
+                },
+                {
+                  "source_id": "secondary-report_2344",
+                  "detail": "ad_72 eligible-scope invalid codes."
+                },
+                {
+                  "source_id": "outcome-report_4891",
+                  "detail": "ad_71 eligible-scope verified purchases."
+                },
+                {
+                  "source_id": "secondary-report_2345",
+                  "detail": "ad_71 eligible-scope invalid codes."
+                },
+                {
+                  "source_id": "delivery_2331",
+                  "detail": "Past ineligible-scope reference extract lacks purchase and invalid-code results."
+                },
+                {
+                  "source_id": "outcome-report_4895",
+                  "detail": "Reference extract outbound clicks and reporting window."
+                },
+                {
+                  "source_id": "outcome-report_4894",
+                  "detail": "Current Parbhani outbound clicks and reporting window."
+                },
+                {
+                  "source_id": "delivery_2328",
+                  "detail": "Current Parbhani delivery and impressions."
+                }
+              ],
+              "rationale": "Fund $150 to ad_72 in Parbhani (scope_1347): its $5.63 purchase cost beats ad_71's $7.68 and both pass the invalid-code limit. Nothing remains. delivery_2331 is not a usable purchase benchmark: its 2.3% CTR versus 1.6% for delivery_2328 is click-only, its older scope is ineligible, and verified purchases and invalid-code results are unavailable. Comparable receipt and code results could change the benchmark assessment.",
+              "calc_result_ids": [
+                "calc_01",
+                "calc_02",
+                "calc_03",
+                "calc_04"
+              ]
+            }
+          }
+        }
+      ]
+    },
+    {
+      "kind": "tool_result",
+      "turn": 3,
+      "id": "call_ecd1c8cf6f8b4bf797fc64c4600a1bac",
+      "name": "check_plan",
+      "is_error": false,
+      "result": {
+        "status": "OK",
+        "warnings": []
+      }
+    },
+    {
+      "kind": "turn",
+      "turn": 4,
+      "model": "gpt-6.1-terra",
+      "stop_reason": "tool_use",
+      "text": null,
+      "tool_calls": [
+        {
+          "id": "call_57a9de7e031a484f9d0b471c6d021e8f",
+          "name": "submit_plan",
+          "input": {
+            "plan": {
+              "allocations": [
+                {
+                  "ad_variant_id": "ad_72",
+                  "scope": {
+                    "scope_id": "scope_1347"
+                  },
+                  "allocation_usd": 150
+                }
+              ],
+              "decision_metrics": [
+                {
+                  "ad_variant_id": "ad_72",
+                  "primary": {
+                    "name": "cost_per_outcome",
+                    "status": "confirmed",
+                    "unit": "USD",
+                    "value": 5.63
+                  },
+                  "qualifying_outcomes": 60,
+                  "scope": {
+                    "scope_id": "scope_1347"
+                  },
+                  "secondary": {
+                    "limit": 10,
+                    "meets_limit": true,
+                    "name": "invalid_campaign_code_rate",
+                    "operator": "<=",
+                    "status": "confirmed",
+                    "unit": "percent",
+                    "value": 7.5
+                  },
+                  "spend_usd": 337.76
+                },
+                {
+                  "ad_variant_id": "ad_71",
+                  "primary": {
+                    "name": "cost_per_outcome",
+                    "status": "confirmed",
+                    "unit": "USD",
+                    "value": 7.68
+                  },
+                  "qualifying_outcomes": 44,
+                  "scope": {
+                    "scope_id": "scope_1348"
+                  },
+                  "secondary": {
+                    "limit": 10,
+                    "meets_limit": true,
+                    "name": "invalid_campaign_code_rate",
+                    "operator": "<=",
+                    "status": "confirmed",
+                    "unit": "percent",
+                    "value": 7.69
+                  },
+                  "spend_usd": 337.76
+                }
+              ],
+              "creative_recommendations": [],
+              "comparisons": [],
+              "evidence_refs": [
+                {
+                  "source_id": "case_582",
+                  "detail": "Budget, eligible scopes, purchase definition and invalid-code limit."
+                },
+                {
+                  "source_id": "outcome-report_4889",
+                  "detail": "ad_72 eligible-scope verified purchases."
+                },
+                {
+                  "source_id": "secondary-report_2344",
+                  "detail": "ad_72 eligible-scope invalid codes."
+                },
+                {
+                  "source_id": "outcome-report_4891",
+                  "detail": "ad_71 eligible-scope verified purchases."
+                },
+                {
+                  "source_id": "secondary-report_2345",
+                  "detail": "ad_71 eligible-scope invalid codes."
+                },
+                {
+                  "source_id": "delivery_2331",
+                  "detail": "Past ineligible-scope reference extract lacks purchase and invalid-code results."
+                },
+                {
+                  "source_id": "outcome-report_4895",
+                  "detail": "Reference extract outbound clicks and reporting window."
+                },
+                {
+                  "source_id": "outcome-report_4894",
+                  "detail": "Current Parbhani outbound clicks and reporting window."
+                },
+                {
+                  "source_id": "delivery_2328",
+                  "detail": "Current Parbhani delivery and impressions."
+                }
+              ],
+              "rationale": "Fund $150 to ad_72 in Parbhani (scope_1347): its $5.63 purchase cost beats ad_71's $7.68 and both pass the invalid-code limit. Nothing remains. delivery_2331 is not a usable purchase benchmark: its 2.3% CTR versus 1.6% for delivery_2328 is click-only, its older scope is ineligible, and verified purchases and invalid-code results are unavailable. Comparable receipt and code results could change the benchmark assessment.",
+              "calc_result_ids": [
+                "calc_01",
+                "calc_02",
+                "calc_03",
+                "calc_04"
+              ]
+            }
+          }
+        }
+      ]
+    },
+    {
+      "kind": "review",
+      "turn": 4,
+      "ok": true,
+      "errors": [],
+      "warnings": [],
+      "round": 0
+    },
+    {
+      "kind": "tool_result",
+      "turn": 4,
+      "id": "call_57a9de7e031a484f9d0b471c6d021e8f",
+      "name": "submit_plan",
+      "is_error": false,
+      "result": {
+        "status": "accepted"
+      }
+    },
+    {
+      "kind": "evidence_completed",
+      "added": [
+        "scope_1347"
+      ]
+    },
+    {
+      "kind": "final",
+      "status": "accepted",
+      "turns": 4,
+      "validation": []
+    }
+  ],
+  "final_row": {
+    "case_id": "case_582",
+    "allocations_json": "[{\"ad_variant_id\":\"ad_72\",\"scope\":{\"scope_id\":\"scope_1347\"},\"allocation_usd\":150}]",
+    "unallocated_budget_usd": "0",
+    "decision_metrics_json": "[{\"ad_variant_id\":\"ad_72\",\"scope\":{\"scope_id\":\"scope_1347\"},\"primary\":{\"name\":\"cost_per_outcome\",\"value\":5.63,\"unit\":\"USD\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"invalid_campaign_code_rate\",\"value\":7.5,\"unit\":\"percent\",\"status\":\"confirmed\",\"operator\":\"<=\",\"limit\":10,\"meets_limit\":true},\"spend_usd\":337.76,\"qualifying_outcomes\":60.0},{\"ad_variant_id\":\"ad_71\",\"scope\":{\"scope_id\":\"scope_1348\"},\"primary\":{\"name\":\"cost_per_outcome\",\"value\":7.68,\"unit\":\"USD\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"invalid_campaign_code_rate\",\"value\":7.69,\"unit\":\"percent\",\"status\":\"confirmed\",\"operator\":\"<=\",\"limit\":10,\"meets_limit\":true},\"spend_usd\":337.76,\"qualifying_outcomes\":44.0}]",
+    "creative_recommendations_json": "[]",
+    "comparisons_json": "[]",
+    "evidence_refs_json": "[{\"source_id\":\"case_582\",\"detail\":\"Budget, eligible scopes, purchase definition and invalid-code limit.\"},{\"source_id\":\"outcome-report_4889\",\"detail\":\"ad_72 eligible-scope verified purchases.\"},{\"source_id\":\"secondary-report_2344\",\"detail\":\"ad_72 eligible-scope invalid codes.\"},{\"source_id\":\"outcome-report_4891\",\"detail\":\"ad_71 eligible-scope verified purchases.\"},{\"source_id\":\"secondary-report_2345\",\"detail\":\"ad_71 eligible-scope invalid codes.\"},{\"source_id\":\"delivery_2331\",\"detail\":\"Past ineligible-scope reference extract lacks purchase and invalid-code results.\"},{\"source_id\":\"outcome-report_4895\",\"detail\":\"Reference extract outbound clicks and reporting window.\"},{\"source_id\":\"outcome-report_4894\",\"detail\":\"Current Parbhani outbound clicks and reporting window.\"},{\"source_id\":\"delivery_2328\",\"detail\":\"Current Parbhani delivery and impressions.\"},{\"source_id\":\"scope_1347\",\"detail\":\"shared scope cap for scope_1347\"}]",
+    "rationale": "Fund $150 to ad_72 in Parbhani (scope_1347): its $5.63 purchase cost beats ad_71's $7.68 and both pass the invalid-code limit. Nothing remains. delivery_2331 is not a usable purchase benchmark: its 2.3% CTR versus 1.6% for delivery_2328 is click-only, its older scope is ineligible, and verified purchases and invalid-code results are unavailable. Comparable receipt and code results could change the benchmark assessment."
+  }
+}
